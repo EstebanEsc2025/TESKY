@@ -5,6 +5,7 @@
 {% enddoc %}
 {%- assign p = closest.product -%}
 <div class="tk-pbox" {{ block.shopify_attributes }}>
+  {% render 'tk-save', product: p, label: block.settings.save_label %}
   {% render 'tk-cuota', product: p, size: 'pdp' %}
   {%- if settings.tk_ref_plan_enabled and settings.tk_ref_plan_label != blank and p.metafields.tesky.cuota_desde.value -%}<small class="tk-muted">{{ settings.tk_ref_plan_label | escape }}. {{ block.settings.legend | escape }}</small>{%- endif -%}
   {%- if p.type == 'Celular' -%}<span class="tk-tag">{% render 'tk-icon', name: 'truck', size: 18 %} {{ block.settings.shipping_text | escape }}</span>{%- endif -%}
@@ -14,5 +15,5 @@
 .tk-pbox small{font-size:.8125rem}
 {% endstylesheet %}
 {% schema %}
-{"name":"Tesky · Cuota y envío","settings":[{"type":"text","id":"shipping_text","label":"Texto de envío","default":"Envío gratis a toda Colombia, ya incluido en el precio"},{"type":"text","id":"legend","label":"Leyenda de la cuota","default":"Valor aproximado, sujeto a aprobación."}],"presets":[{"name":"Tesky · Cuota y envío"}]}
+{"name":"Tesky · Cuota y envío","settings":[{"type":"text","id":"save_label","label":"Texto de ahorro","default":"Pagando de contado ahorras"},{"type":"text","id":"shipping_text","label":"Texto de envío","default":"Envío gratis a toda Colombia, ya incluido en el precio"},{"type":"text","id":"legend","label":"Leyenda de la cuota","default":"Valor aproximado, sujeto a aprobación."}],"presets":[{"name":"Tesky · Cuota y envío"}]}
 {% endschema %}

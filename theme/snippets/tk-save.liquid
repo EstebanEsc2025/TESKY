@@ -1,0 +1,11 @@
+{% doc %}
+  Ahorro por pago de contado: se muestra solo si el producto tiene un precio de comparación mayor al precio.
+  @param {object} product - Producto
+  @param {string} [label] - Texto antes del valor
+  @example
+  {% render 'tk-save', product: product, label: 'De contado ahorras' %}
+{% enddoc %}
+{%- if product.compare_at_price > product.price -%}
+  {%- assign tk_off = product.compare_at_price | minus: product.price -%}
+  <span class="tk-save">{{ label | default: 'De contado ahorras' | escape }} {{ tk_off | money_without_trailing_zeros }}</span>
+{%- endif -%}

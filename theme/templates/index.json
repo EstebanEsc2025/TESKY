@@ -93,8 +93,8 @@
   "best": {
    "type": "tk-products",
    "settings": {
-    "title": "Los más vendidos",
-    "collection": "mas-vendidos",
+    "title": "Todos los celulares",
+    "collection": "celulares",
     "limit": 8
    }
   },
@@ -300,11 +300,19 @@
   "club": {
    "type": "tk-club",
    "settings": {}
+  },
+  "hot": {
+   "type": "tk-hot-picks",
+   "settings": {
+    "collection": "mas-vendidos",
+    "limit": 5
+   }
   }
  },
  "order": [
   "hero",
   "trust",
+  "hot",
   "budget",
   "best",
   "brands",
