@@ -14,11 +14,12 @@
   {%- elsif p.type == 'Celular' and settings.tk_installments_text != blank -%}
     <span class="tk-cardq__credit">{{ settings.tk_installments_text | escape }}</span>
   {%- endif -%}
+  {%- if block.settings.cta != blank -%}<span class="tk-pc__cta">{{ block.settings.cta | escape }}</span>{%- endif -%}
 </div>
 {%- endif -%}
 {% stylesheet %}
 .tk-cardq{display:flex;flex-direction:column;align-items:flex-start;width:100%}
 {% endstylesheet %}
 {% schema %}
-{"name":"Tesky · Cuota","settings":[],"presets":[{"name":"Tesky · Cuota"}]}
+{"name":"Tesky · Cuota","settings":[{"type":"text","id":"cta","label":"Texto del botón","default":"Ver equipo"}],"presets":[{"name":"Tesky · Cuota"}]}
 {% endschema %}

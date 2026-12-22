@@ -131,3 +131,8 @@ main .shopify-section h2:not([class]),main .shopify-section .rte h2{font-size:cl
 .tk-sbuy__btn{box-shadow:none}
 .tk-sbuy[data-mode="cuotas"] .tk-sbuy__btn{background:var(--tk-grad);color:#fff}
 @media (prefers-reduced-motion:reduce){.tk-sbuy,.tk-pc{transition:none}}
+.product-details .text-block[class*="vendor"]{margin-top:var(--s1)}
+.product-grid product-price .price{font-family:var(--font-heading--family);font-weight:800;font-size:1.0625rem;color:var(--tk-navy)}
+.product-grid product-price .compare-at-price{display:block;font-size:.8125rem;color:var(--tk-ink)}
+.tk-cardq{gap:var(--s1)}
+.tk-cardq .tk-pc__cta{width:100%;min-height:40px;font-size:.875rem;color:var(--tk-navy)}

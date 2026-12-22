@@ -1,12 +1,127 @@
-{"sections":{
-"head":{"type":"tk-page-hero","settings":{"mode":"collection"}},
-"main":{"type":"main-collection","blocks":{
- "filters":{"type":"filters","static":true,"settings":{"enable_filtering":true,"filter_style":"horizontal","filter_width":"centered","text_label_case":"default","show_swatch_label":false,"show_filter_label":false,"enable_sorting":true,"enable_grid_density":false,"padding-block-start":8,"padding-block-end":8,"padding-inline-start":0,"padding-inline-end":0,"facets_margin_bottom":8,"facets_margin_right":20},"blocks":{}},
- "product-card":{"type":"_product-card","static":true,"settings":{"product_card_gap":4,"border":"none","border_width":1,"border_opacity":100,"border_radius":0,"padding-block-start":0,"padding-block-end":0,"padding-inline-start":0,"padding-inline-end":0},"blocks":{
-  "card-gallery":{"type":"_product-card-gallery","settings":{"image_ratio":"square","border":"none","border_width":1,"border_opacity":100,"border_radius":16,"padding-block-start":0,"padding-block-end":0,"padding-inline-start":0,"padding-inline-end":0},"blocks":{}},
-  "title":{"type":"product-title","settings":{"width":"100%","max_width":"normal","alignment":"left","type_preset":"h6","padding-block-start":6,"padding-block-end":0,"padding-inline-start":0,"padding-inline-end":0},"blocks":{}},
-  "cuota":{"type":"tk-card-cuota","settings":{},"blocks":{}},
-  "price":{"type":"price","settings":{"show_sale_price_first":true,"show_installments":false,"show_tax_info":false,"type_preset":"paragraph","width":"100%","alignment":"left"},"blocks":{}}},
-  "block_order":["card-gallery","title","cuota","price"]}},
- "settings":{"layout_type":"grid","product_card_size":"medium","mobile_product_card_size":"small","enable_infinite_scroll":true,"products_per_page":24,"product_grid_width":"centered","full_width_on_mobile":false,"columns_gap_horizontal":12,"columns_gap_vertical":24,"padding-inline-start":0,"padding-inline-end":0,"background_color":"{{ settings.color_palette.color8 }}","padding-block-start":0,"padding-block-end":64}}},
-"order":["head","main"]}
+{
+ "sections": {
+  "head": {
+   "type": "tk-page-hero",
+   "settings": {
+    "mode": "collection"
+   }
+  },
+  "main": {
+   "type": "main-collection",
+   "blocks": {
+    "filters": {
+     "type": "filters",
+     "static": true,
+     "settings": {
+      "enable_filtering": true,
+      "filter_style": "horizontal",
+      "filter_width": "centered",
+      "text_label_case": "default",
+      "show_swatch_label": false,
+      "show_filter_label": false,
+      "enable_sorting": true,
+      "enable_grid_density": false,
+      "padding-block-start": 8,
+      "padding-block-end": 8,
+      "padding-inline-start": 0,
+      "padding-inline-end": 0,
+      "facets_margin_bottom": 8,
+      "facets_margin_right": 20
+     },
+     "blocks": {}
+    },
+    "product-card": {
+     "type": "_product-card",
+     "static": true,
+     "settings": {
+      "product_card_gap": 4,
+      "border": "none",
+      "border_width": 1,
+      "border_opacity": 100,
+      "border_radius": 0,
+      "padding-block-start": 0,
+      "padding-block-end": 0,
+      "padding-inline-start": 0,
+      "padding-inline-end": 0
+     },
+     "blocks": {
+      "card-gallery": {
+       "type": "_product-card-gallery",
+       "settings": {
+        "image_ratio": "square",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 16,
+        "padding-block-start": 0,
+        "padding-block-end": 0,
+        "padding-inline-start": 0,
+        "padding-inline-end": 0
+       },
+       "blocks": {}
+      },
+      "title": {
+       "type": "product-title",
+       "settings": {
+        "width": "100%",
+        "max_width": "normal",
+        "alignment": "left",
+        "type_preset": "h6",
+        "padding-block-start": 6,
+        "padding-block-end": 0,
+        "padding-inline-start": 0,
+        "padding-inline-end": 0
+       },
+       "blocks": {}
+      },
+      "cuota": {
+       "type": "tk-card-cuota",
+       "settings": {
+        "cta": "Ver equipo"
+       },
+       "blocks": {}
+      },
+      "price": {
+       "type": "price",
+       "settings": {
+        "show_sale_price_first": true,
+        "show_installments": false,
+        "show_tax_info": false,
+        "type_preset": "paragraph",
+        "width": "100%",
+        "alignment": "left"
+       },
+       "blocks": {}
+      }
+     },
+     "block_order": [
+      "card-gallery",
+      "title",
+      "price",
+      "cuota"
+     ]
+    }
+   },
+   "settings": {
+    "layout_type": "grid",
+    "product_card_size": "medium",
+    "mobile_product_card_size": "small",
+    "enable_infinite_scroll": true,
+    "products_per_page": 24,
+    "product_grid_width": "centered",
+    "full_width_on_mobile": false,
+    "columns_gap_horizontal": 12,
+    "columns_gap_vertical": 24,
+    "padding-inline-start": 0,
+    "padding-inline-end": 0,
+    "background_color": "{{ settings.color_palette.color8 }}",
+    "padding-block-start": 0,
+    "padding-block-end": 64
+   }
+  }
+ },
+ "order": [
+  "head",
+  "main"
+ ]
+}
