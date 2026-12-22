@@ -1,0 +1,59 @@
+{% comment %}
+  Section contract.
+  Fila de confianza: íconos con una promesa corta cada uno. En celular es una cinta que se desplaza sola y en bucle
+  (se pausa al tocarla). En pantallas anchas se muestran todas a la vez. Con movimiento reducido queda en cuadrícula.
+{% endcomment %}
+{%- capture tk_items -%}
+  {%- for block in section.blocks -%}
+    <li class="tk-trust__item" {{ block.shopify_attributes }}>
+      <span class="tk-trust__icon">{% render 'tk-icon', name: block.settings.icon, size: 22 %}</span>
+      <span><b>{{ block.settings.title | escape }}</b>{% if block.settings.text != blank %}<small>{{ block.settings.text | escape }}</small>{% endif %}</span>
+    </li>
+  {%- endfor -%}
+{%- endcapture -%}
+{%- capture tk_items_copy -%}
+  {%- for block in section.blocks -%}
+    <li class="tk-trust__item">
+      <span class="tk-trust__icon">{% render 'tk-icon', name: block.settings.icon, size: 22 %}</span>
+      <span><b>{{ block.settings.title | escape }}</b>{% if block.settings.text != blank %}<small>{{ block.settings.text | escape }}</small>{% endif %}</span>
+    </li>
+  {%- endfor -%}
+{%- endcapture -%}
+{%- if section.blocks.size > 0 -%}
+<div class="tk-trust" style="--tk-trust-time:{{ section.blocks.size | times: section.settings.speed }}s">
+  <div class="tk-trust__track">
+    <ul class="tk-trust__list">{{ tk_items }}</ul>
+    <ul class="tk-trust__list tk-trust__list--copy" aria-hidden="true">{{ tk_items_copy }}</ul>
+  </div>
+</div>
+{%- endif -%}
+{% stylesheet %}
+.tk-trust{background:#fff;border-bottom:1px solid var(--tk-border);padding-block:14px;overflow:hidden}
+.tk-trust__track{display:flex;width:max-content;animation:tk-trust var(--tk-trust-time,20s) linear infinite}
+.tk-trust:active .tk-trust__track,.tk-trust:hover .tk-trust__track{animation-play-state:paused}
+.tk-trust__list{list-style:none;margin:0;padding:0 14px;display:flex;gap:28px;flex:none}
+.tk-trust__item{display:flex;align-items:center;gap:10px;flex:none}
+.tk-trust__icon{display:grid;place-items:center;width:40px;height:40px;border-radius:12px 12px 12px 3px;background:var(--tk-navy);color:#fff;flex:none}
+.tk-trust__item b{display:block;font-size:.875rem;line-height:1.2;color:var(--tk-navy);white-space:nowrap}
+.tk-trust__item small{display:block;font-size:.75rem;color:var(--tk-ink);white-space:nowrap}
+@keyframes tk-trust{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){
+  .tk-trust__track{animation:none;width:auto;display:block}
+  .tk-trust__list{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding-inline:var(--tk-pad)}
+  .tk-trust__list--copy{display:none}
+  .tk-trust__item b,.tk-trust__item small{white-space:normal}
+}
+@media (min-width:990px){
+  .tk-trust__track{animation:none;width:auto;display:block;max-width:1280px;margin-inline:auto;padding-inline:var(--tk-pad)}
+  .tk-trust__list{padding:0;justify-content:space-between;gap:16px}
+  .tk-trust__list--copy{display:none}
+}
+{% endstylesheet %}
+{% schema %}
+{"name":"Tesky · Confianza","max_blocks":6,"settings":[{"type":"range","id":"speed","label":"Segundos por promesa (celular)","min":3,"max":10,"step":1,"default":5}],
+"blocks":[{"type":"item","name":"Promesa","settings":[
+{"type":"select","id":"icon","label":"Ícono","default":"truck","options":[{"value":"truck","label":"Envío"},{"value":"card","label":"Tarjeta"},{"value":"shield","label":"Garantía"},{"value":"pin","label":"Ubicación"},{"value":"cash","label":"Efectivo"},{"value":"chat","label":"Chat"},{"value":"box","label":"Caja"},{"value":"id","label":"Cédula"},{"value":"clock","label":"Reloj"},{"value":"check","label":"Chulo"}]},
+{"type":"text","id":"title","label":"Título","default":"Envío gratis"},
+{"type":"text","id":"text","label":"Detalle"}]}],
+"presets":[{"name":"Tesky · Confianza"}]}
+{% endschema %}
