@@ -3,3 +3,33 @@
 Ruling: la bitácora vive en este archivo y no en el espacio de trabajo de scripts — el trabajo ocurre en los servidores de Shopify, no en git — si falla, se pierde el formato automático de registro, no el contenido.
 Ruling: la verificación por tarea es validación JSON + captura móvil revisada (lo que define el plan), no pruebas unitarias — un tema Liquid no tiene corredor de pruebas en el entorno de Shopify — costo: errores de lógica solo se ven en captura.
 Pre-flight: tk-cuota (Tarea 5) la consumen Tareas 6 y 7; tk-whatsapp-link (Tarea 2) la consumen 4, 6, 7; ajustes tk_* (Tarea 1) los consumen todas. Sin conflictos.
+
+## Estado al 2026-12-22
+
+Tema de trabajo: "Tesky" `gid://shopify/OnlineStoreTheme/169439920357` (copia de Helio / Horizon 4.5.0), sin publicar.
+Vista previa: `https://nimbret.com/?preview_theme_id=169439920357`
+
+Task 1: complete — paleta, tipografías (Archivo + Instrument Sans), radios, logo, favicon, ajustes "Tesky", `assets/tk-base.css`.
+Task 2: complete — barra de anuncios, encabezado, pie, navegación inferior, enlace de WhatsApp. Menús `tesky-principal` y `tesky-pie`.
+Task 3: complete salvo reglas automáticas — 10 metacampos `tesky.*`, 7 colecciones, 14 productos de muestra (etiqueta `muestra`).
+Task 4: complete salvo comparador y combo — inicio con portada, confianza, presupuesto (oculto), más vendidos, marcas, cómo pagar, accesorios, local, preguntas, club.
+Task 5: complete — listado a 2 columnas en móvil con cuota y envío gratis en la tarjeta.
+Task 6: complete — ficha de producto con cuota, calculadora (apagada), entrega, llévalo completo, promesa, ficha técnica, barra fija de compra. Pruebas de la fórmula: 5/5.
+Task 7: complete, sin verificar en vivo — extras del carrito (envío gratis, accesorios, WhatsApp). No se pudo probar agregar al carrito: la tienda reporta todos los productos como no disponibles (ver abajo).
+Task 8: complete — páginas crédito (con "Conoce tu cupo"), nuestra tienda, preguntas frecuentes, rastrea tu pedido. Falta `contacto` y `garantia`.
+Task 9: pendiente — requiere el sí del dueño para sobrescribir las 6 políticas en inglés.
+Task 10: pendiente — correos, reseñas, combos, SEO, medición.
+Task 11: pendiente — pasada final y revisión independiente.
+
+Ruling: los archivos del tema se escriben en `theme/` y se suben con `themeFilesUpsert` por URL del repositorio — la herramienta de edición de Shopify limita la velocidad — costo: el repositorio debe ser público para que Shopify lea los archivos.
+Ruling: 10 archivos del primer lote existen solo en el tema de Shopify y no en `theme/` (tk-base.css, tk-announce, tk-bottom-nav, tk-hero, tk-trust-strip, tk-products, tk-cuota, tk-icon, tk-product-card, tk-whatsapp-link, más cambios a settings_*, stylesheets.liquid, _product-card.liquid y cart-summary.liquid) — se escribieron antes del cambio de método — costo: para editarlos hay que traerlos primero del tema; los ajustes posteriores van en `assets/tk-extra.css`.
+Ruling: los textos visibles propios van como ajustes de sección con valor por defecto en español, no en archivos de idioma — el idioma principal de la tienda sigue en inglés — costo: los textos nativos del tema (Filter, Sold out, Unavailable) salen en inglés hasta que el dueño cambie el idioma.
+Ruling: encabezado blanco con logo navy en vez de encabezado navy — el tema usa un solo logo fuera del modo transparente — costo: menos presencia de marca arriba; la portada navy lo compensa.
+Ruling: menús nuevos en vez de editar `main-menu` y `footer` — esos menús los usa la tienda Nimbret en vivo — costo: ninguno.
+Ruling: "Llévalo completo" agrega cada accesorio con su propio botón, no con casillas enviadas junto al celular — no se puede interceptar el formulario del tema sin acoplarse a su código — costo: un toque más por accesorio.
+Ruling: productos relacionados con el carrusel de Tesky sobre "Más vendidos", no con recomendaciones de Shopify — la sección nativa exigía una tarjeta estática completa — costo: no son personalizados por producto.
+Ruling: imágenes de muestra ilustradas y rotuladas "IMAGEN DE MUESTRA", precios ilustrativos — no hay lista de productos ni fotos del dueño — costo: hay que reemplazarlas antes de lanzar.
+Ruling: colecciones creadas vacías/manuales, sin reglas automáticas por tipo o marca — la API nueva de colecciones exige otra estructura — costo: el dueño debe agregar productos a mano hasta que se configuren las reglas.
+Ruling: productos de muestra publicados en la tienda en línea — la vista previa los necesita — costo: también son visibles en nimbret.com/collections/all con el tema actual.
+
+Hallazgo: la tienda devuelve `available: false` para todos los productos, incluida la almohada de Nimbret con 20 unidades; `checkoutApiSupported` es falso, no hay billeteras ni marcas de tarjeta, y Colombia no está entre los países de envío. Causa probable: no hay medio de pago activo y/o no hay zona de envío para Colombia. Mientras tanto los botones dicen "Agotado"/"Unavailable".
