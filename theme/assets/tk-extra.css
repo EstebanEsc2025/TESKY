@@ -6,3 +6,4 @@
 .tk-list b{display:block}
 .tk-list small{color:var(--tk-ink);font-size:.8125rem}
 .tk-block-title{font-family:var(--font-heading--family);font-weight:800;font-size:1.0625rem;margin:0 0 12px;color:var(--tk-navy)}
+.tk-scroller{scroll-padding-inline:var(--tk-pad)}
