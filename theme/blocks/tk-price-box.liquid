@@ -1,19 +1,18 @@
 {% doc %}
-  Bloque de cuota y envío para la página de producto. El precio de contado lo muestra el bloque de precio del tema.
+  Bajo el precio de la página de producto: ahorro de contado, nota del precio y envío.
+  El precio lo muestra el bloque de precio del tema (se actualiza con la variante).
   @example
   {% content_for 'block', type: 'tk-price-box', id: 'tk-price' %}
 {% enddoc %}
 {%- assign p = closest.product -%}
 <div class="tk-pbox" {{ block.shopify_attributes }}>
   {% render 'tk-save', product: p, variant: p.selected_or_first_available_variant, label: block.settings.save_label %}
-  {% render 'tk-cuota', product: p, size: 'pdp' %}
-  {%- if settings.tk_ref_plan_enabled and settings.tk_ref_plan_label != blank and p.metafields.tesky.cuota_desde.value -%}<small class="tk-muted">{{ settings.tk_ref_plan_label | escape }}. {{ block.settings.legend | escape }}</small>{%- endif -%}
+  {%- if block.settings.note != blank -%}<span class="tk-pbox__note">{{ block.settings.note | escape }}</span>{%- endif -%}
   {%- if p.type == 'Celular' -%}<span class="tk-tag">{% render 'tk-icon', name: 'truck', size: 18 %} {{ block.settings.shipping_text | escape }}</span>{%- endif -%}
 </div>
 {% stylesheet %}
 .tk-pbox{display:flex;flex-direction:column;align-items:flex-start;gap:6px;width:100%}
-.tk-pbox small{font-size:.8125rem}
 {% endstylesheet %}
 {% schema %}
-{"name":"Tesky · Cuota y envío","settings":[{"type":"text","id":"save_label","label":"Texto de ahorro","default":"Pagando de contado ahorras"},{"type":"text","id":"shipping_text","label":"Texto de envío","default":"Envío gratis a toda Colombia, ya incluido en el precio"},{"type":"text","id":"legend","label":"Leyenda de la cuota","default":"Valor aproximado, sujeto a aprobación."}],"presets":[{"name":"Tesky · Cuota y envío"}]}
+{"name":"Tesky · Ahorro y envío","settings":[{"type":"text","id":"save_label","label":"Texto de ahorro","default":"Pagando de contado ahorras"},{"type":"text","id":"note","label":"Nota del precio","default":"Precio de contado, impuestos incluidos."},{"type":"text","id":"shipping_text","label":"Texto de envío","default":"Envío gratis a toda Colombia, ya incluido"}],"presets":[{"name":"Tesky · Ahorro y envío"}]}
 {% endschema %}

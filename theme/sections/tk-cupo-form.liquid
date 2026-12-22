@@ -29,7 +29,7 @@
   </div>
 </div>
 <script>
-(function(){var f=document.getElementById('tk-cupo-form');if(!f)return;f.querySelectorAll('[data-msg]').forEach(function(el){el.addEventListener('invalid',function(){el.setCustomValidity(el.dataset.msg)});el.addEventListener('input',function(){el.setCustomValidity('')});el.addEventListener('change',function(){el.setCustomValidity('')})});var ok=f.querySelector('.tk-cupo__ok');if(ok){ok.focus()}})();
+(function(){var f=document.getElementById('tk-cupo-form');if(!f)return;f.querySelectorAll('[data-msg]').forEach(function(el){el.addEventListener('invalid',function(){el.setCustomValidity(el.dataset.msg)});el.addEventListener('input',function(){el.setCustomValidity('')});el.addEventListener('change',function(){el.setCustomValidity('')})});try{var eq=new URLSearchParams(location.search).get('equipo');var ei=f.querySelector('[name="contact[Equipo]"]');if(eq&&ei&&!ei.value){ei.value=eq.slice(0,120)}}catch(e){}var ok=f.querySelector('.tk-cupo__ok');if(ok){ok.focus()}})();
 </script>
 {% stylesheet %}
 .tk-cupo__wrap{max-width:640px}

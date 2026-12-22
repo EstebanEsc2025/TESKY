@@ -34,3 +34,74 @@ a.tk-cx__add{display:inline-flex;align-items:center;text-decoration:none}
 .tk-local__ph small{max-width:52%}
 @media (max-width:749px){.tk-phero::after{width:64px;right:-24px}.tk-phero__title,.tk-phero__text{max-width:calc(100% - 72px)}}
 main .shopify-section h2:not([class]),main .shopify-section .rte h2{font-size:clamp(1.375rem,5.2vw,1.75rem);line-height:1.15;margin-top:1.4em}
+
+/* Tesky v2: acentos complementarios y degradados. Lima queda solo para la acción principal. */
+:root{--tk-violet:#6B4EFF;--tk-violet-ink:#4B2FD6;--tk-blue:#2F7BFF;--tk-lav:#EEEAFF;--tk-grad:linear-gradient(120deg,#6B4EFF 0%,#2F7BFF 100%);--tk-grad-hot:linear-gradient(120deg,#FFB347 0%,#FF7A59 100%);--tk-grad-night:radial-gradient(120% 90% at 85% 10%,#3A2A9B 0%,#161A45 45%,#0B1026 100%)}
+/* Barra de anuncios, confianza, pasos */
+.tk-announce{background:var(--tk-navy);color:#fff}
+.tk-trust__icon{background:var(--tk-grad);color:#fff}
+.tk-steps__n{background:var(--tk-grad);color:#fff}
+.tk-tag{color:var(--tk-navy)}
+.tk-tag svg{color:var(--tk-violet)}
+.tk-cuota--soft{background:var(--tk-lav);color:var(--tk-violet-ink)}
+.tk-save{background:var(--tk-grad-hot);color:var(--tk-navy);border-radius:999px;padding:.3em .8em}
+.tk-hot .tk-hot__body .tk-save,.tk-section--navy .tk-save,.tk-hot .tk-save{background:var(--tk-grad-hot);color:var(--tk-navy)}
+/* Portada y encabezados */
+.tk-hero{background:var(--tk-grad-night)}
+.tk-hero__slab{background:var(--tk-grad);opacity:.95}
+.tk-phero{background:var(--tk-grad-night)}
+.tk-phero::after{background:var(--tk-grad)}
+.tk-hot{background:var(--tk-grad-night)}
+.tk-hot__title{background:var(--tk-grad-hot)}
+.tk-hot__slab{display:none}
+.tk-section--navy{background:var(--tk-grad-night)}
+.tk-pay__mode--pagar{background:var(--tk-grad);color:#fff}
+.tk-club__box{background:var(--tk-grad);color:#fff}
+.tk-club__box small{opacity:.85}
+.tk-club__box .tk-btn--navy{background:var(--tk-lime);color:var(--tk-navy)}
+.tk-club__form input[type=email]{border-color:transparent}
+.tk-local__ph{background:var(--tk-grad-night)}
+.tk-local__ph::after{content:"";position:absolute;inset:auto -10% -30% 40%;height:70%;background:var(--tk-grad);transform:skewY(-18deg);opacity:.9;z-index:0}
+.tk-local__ph{position:relative;overflow:hidden}
+.tk-local__ph>*{position:relative;z-index:1}
+.tk-chips__chip:hover{background:var(--tk-lav)}
+.tk-faq__item[open]{border-color:var(--tk-violet)}
+/* Página de producto */
+.product-details .text-block[class*="vendor"] p{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--tk-violet-ink);margin:0}
+.product-details product-price{display:block;width:100%}
+.product-details product-price .price{font-family:var(--font-heading--family);font-weight:800;font-size:2.25rem;line-height:1;letter-spacing:-.02em;color:var(--tk-navy);font-variant-numeric:tabular-nums}
+.product-details product-price .compare-at-price{display:inline-block;margin-left:.4em;font-size:1rem;font-weight:500;color:var(--tk-ink)}
+.tk-badges{display:flex;flex-wrap:wrap;gap:6px;width:100%}
+.tk-badge{display:inline-flex;align-items:center;gap:.3em;font-size:.75rem;font-weight:700;padding:.35em .75em;border-radius:999px;background:var(--tk-mist);color:var(--tk-navy)}
+.tk-badge--hot{background:var(--tk-grad-hot)}
+.tk-badge--v{background:var(--tk-lav);color:var(--tk-violet-ink)}
+.tk-pbox{gap:8px}
+.tk-pbox__note{font-size:.875rem;color:var(--tk-ink)}
+.tk-credit{position:relative;width:100%;border-radius:18px;padding:2px;background:var(--tk-grad)}
+.tk-credit__in{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;background:#fff;border-radius:16px;padding:14px}
+.tk-credit__k{display:flex;align-items:center;gap:8px;font-family:var(--font-heading--family);font-weight:800;font-size:1.0625rem;color:var(--tk-navy)}
+.tk-credit__k i{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:var(--tk-grad);color:#fff;font-style:normal}
+.tk-credit__t{grid-column:1;margin:0;font-size:.875rem;line-height:1.35;color:var(--tk-ink)}
+.tk-credit__t b{color:var(--tk-navy)}
+.tk-credit__btn{grid-column:2;grid-row:1/span 2;min-height:44px;padding:0 16px;border-radius:12px;background:var(--tk-violet);color:#fff;font-weight:700;font-size:.9375rem;display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap}
+.tk-credit__btn:hover{background:var(--tk-violet-ink)}
+.tk-credit__foot{grid-column:1/-1;margin:4px 0 0;padding-top:10px;border-top:1px dashed var(--tk-border);font-size:.75rem;color:var(--tk-ink)}
+.product-details .variant-option legend{font-weight:700;color:var(--tk-navy);font-size:.9375rem;margin-bottom:8px}
+.product-details .variant-option__button-label{min-height:48px;border-radius:12px;font-weight:700;border-width:1.5px}
+.product-details .variant-option__button-label:has(input:checked){background:var(--tk-navy);color:#fff;border-color:var(--tk-navy);box-shadow:0 0 0 3px var(--tk-lav)}
+.tk-buynow{width:100%;min-height:54px;border:0;border-radius:14px;background:var(--tk-lime);color:var(--tk-navy);font-family:var(--font-accent--family);font-weight:800;font-size:1.0625rem;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:.5em;box-shadow:0 10px 24px -10px rgba(107,78,255,.55);transition:transform .15s var(--tk-ease)}
+.tk-buynow:active{transform:scale(.98)}
+.tk-buynow[disabled]{background:var(--tk-border);color:var(--tk-ink);box-shadow:none;cursor:not-allowed}
+.tk-buynow__sub{display:block;width:100%;text-align:center;font-size:.75rem;color:var(--tk-ink);margin-top:6px}
+.tk-delivery{border:0;padding:0;grid-template-columns:1fr;gap:8px}
+.tk-delivery li{background:var(--tk-mist);border-radius:14px;padding:12px}
+.tk-delivery svg{color:var(--tk-violet)}
+.tk-list svg{color:var(--tk-violet)}
+.tk-specs__grid div{background:#fff;border:1px solid var(--tk-border)}
+.tk-specs__grid dt{color:var(--tk-violet-ink)}
+.tk-sbuy__btn{box-shadow:0 8px 20px -8px rgba(107,78,255,.6)}
+.tk-sbuy .tk-cuota--soft{align-self:flex-start}
+.tk-sbuy__price{font-family:var(--font-heading--family);font-weight:800;font-size:1.125rem;color:var(--tk-navy)}
+@media (prefers-reduced-motion:reduce){.tk-buynow{transition:none}}
+.tk-badges{margin-top:14px}
+.tk-pbox .tk-save,.tk-cardq .tk-save{background:var(--tk-grad-hot);color:var(--tk-navy)}

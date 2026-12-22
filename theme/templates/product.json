@@ -77,17 +77,22 @@
           "show_sale_price_first": true,
           "show_installments": false,
           "show_tax_info": false,
-          "type_preset": "h5",
+          "type_preset": "h3",
           "width": "100%",
           "alignment": "left"
          }
+        },
+        "badges": {
+         "type": "tk-pdp-badges",
+         "settings": {}
         }
        },
        "block_order": [
+        "badges",
         "vendor",
         "title",
-        "tkprice",
-        "price"
+        "price",
+        "tkprice"
        ]
       },
       "variants": {
@@ -98,10 +103,6 @@
         "alignment": "left"
        },
        "blocks": {}
-      },
-      "calc": {
-       "type": "tk-calculator",
-       "settings": {}
       },
       "buy": {
        "type": "buy-buttons",
@@ -120,7 +121,7 @@
          "type": "add-to-cart",
          "static": true,
          "settings": {
-          "style_class": "button"
+          "style_class": "button-secondary"
          }
         },
         "accelerated-checkout": {
@@ -156,13 +157,27 @@
         "type_preset": "rte"
        },
        "blocks": {}
+      },
+      "credit": {
+       "type": "tk-credit-card",
+       "settings": {}
+      },
+      "buynow": {
+       "type": "tk-buy-now",
+       "settings": {}
+      },
+      "calc": {
+       "type": "tk-calculator",
+       "settings": {}
       }
      },
      "block_order": [
       "head",
+      "credit",
       "variants",
-      "calc",
+      "buynow",
       "buy",
+      "calc",
       "delivery",
       "complete",
       "promise",
