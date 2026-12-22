@@ -1,0 +1,61 @@
+{% doc %}
+  Extras del carrito de Tesky: barra de envío gratis, accesorios sugeridos y botón para finalizar por WhatsApp.
+  Lee el carrito global, por eso se actualiza cada vez que el tema vuelve a pintar el carrito.
+  @example
+  {% render 'tk-cart-extras' %}
+{% enddoc %}
+{%- liquid
+  assign has_phone = false
+  assign in_cart = ''
+  assign sug = ''
+  for item in cart.items
+    assign in_cart = in_cart | append: ',' | append: item.product_id | append: ','
+    if item.product.type == 'Celular'
+      assign has_phone = true
+    endif
+  endfor
+  assign threshold = settings.tk_free_shipping_threshold | plus: 0 | times: 100
+  assign remaining = threshold | minus: cart.total_price
+  assign pct = 100
+  if threshold > 0 and remaining > 0
+    assign pct = cart.total_price | times: 100 | divided_by: threshold
+  endif
+  assign wa = 'Hola Tesky, quiero finalizar este pedido:'
+  for item in cart.items
+    assign wa = wa | append: ' ' | append: item.quantity | append: ' x ' | append: item.product.title | append: ';'
+  endfor
+  assign total_txt = cart.total_price | money_without_trailing_zeros
+  assign wa = wa | append: ' Total: ' | append: total_txt
+-%}
+{%- if cart.item_count > 0 -%}
+<div class="tk-cx">
+  {%- if has_phone -%}
+    <div class="tk-cx__bar tk-cx__bar--done">Tu envío es gratis</div>
+  {%- elsif threshold > 0 -%}
+    {%- if remaining > 0 -%}
+      <div class="tk-cx__bar">Te faltan {{ remaining | money_without_trailing_zeros }} para envío gratis<div class="tk-cx__track"><div class="tk-cx__fill" style="width:{{ pct }}%"></div></div></div>
+    {%- else -%}
+      <div class="tk-cx__bar tk-cx__bar--done">Tu envío es gratis</div>
+    {%- endif -%}
+  {%- endif -%}
+  {%- capture sug -%}
+    {%- assign n = 0 -%}
+    {%- for item in cart.items -%}
+      {%- for a in item.product.metafields.tesky.accesorios.value -%}
+        {%- assign key = ',' | append: a.id | append: ',' -%}
+        {%- if a.available and n < 3 -%}{%- unless in_cart contains key -%}
+          {%- assign in_cart = in_cart | append: key -%}{%- assign n = n | plus: 1 -%}
+          <li>{%- if a.featured_image -%}{{ a.featured_image | image_url: width: 100 | image_tag: loading: 'lazy', alt: '' }}{%- else -%}<span></span>{%- endif -%}<span><b>{{ a.title | escape }}</b><small>{{ a.price | money_without_trailing_zeros }}</small></span>
+          <form method="post" action="{{ routes.cart_add_url }}"><input type="hidden" name="id" value="{{ a.selected_or_first_available_variant.id }}"><input type="hidden" name="quantity" value="1"><button class="tk-cx__add" type="submit">Agregar<span class="tk-visually-hidden"> {{ a.title | escape }}</span></button></form></li>
+        {%- endunless -%}{%- endif -%}
+      {%- endfor -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+  {%- assign sug_clean = sug | strip -%}
+  {%- if sug_clean != blank -%}
+    <p class="tk-cx__title">Protege tu equipo</p>
+    <ul class="tk-cx__list">{{ sug }}</ul>
+  {%- endif -%}
+  {% render 'tk-whatsapp-link', message: wa, class: 'tk-btn tk-btn--ghost', label: 'Finalizar por WhatsApp', icon: true %}
+</div>
+{%- endif -%}
