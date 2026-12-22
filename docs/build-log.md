@@ -67,3 +67,12 @@ Final: Ruling: sin verificar en vivo el cambio de variante en calculadora y barr
 - Imágenes de muestra regeneradas sin franja lima (afecta también al tema en vivo).
 Ruling: copia del tema en vez de editar el tema en vivo — permite ver el resultado real antes de publicar y subir por URL — costo: el identificador del tema cambia al publicar v2; el tema "Tesky" anterior queda como respaldo.
 - "Tesky v2" publicado como tema en vivo con el sí del dueño y verificado en nimbret.com (inicio, producto, listado y crédito responden sin errores; sellos, tarjeta de crédito, "Comprar ahora" y el nuevo sistema de color presentes). El tema "Tesky" anterior queda sin publicar como respaldo. Tema de trabajo a partir de ahora: `gid://shopify/OnlineStoreTheme/169441886437`.
+
+## 2026-12-22 (quinta tanda): Tesky v3
+
+- El dueño rechazó Hot picks y la página de producto de v2. Plan nuevo en `docs/diseno-v3.md`.
+- Copia de trabajo "Tesky v3" `gid://shopify/OnlineStoreTheme/169443033317`.
+- Nuevo: `snippets/tk-product-card` (tarjeta única), `blocks/tk-buybox` (interruptor De contado / A cuotas), `blocks/tk-buy-actions`, `sections/tk-sticky-buy` y `sections/tk-hot-picks` reescritos, `tk-card-cuota` con botón, sistema v3 al final de `assets/tk-extra.css`. Eliminados `tk-buy-now` y `tk-credit-card`; `tk-price-box` queda sin uso.
+- Verificado en la vista previa real: interruptor cambia panel, botón y barra fija; "Pide tu cupo" abre `/pages/credito?equipo=…#cupo` con el campo prellenado; sin desbordes ni errores de Liquid.
+Ruling: se quitan el violeta y el naranja añadidos en v2 y queda un solo degradado azul — el dueño pidió aplicar las correcciones del video — costo: menos variedad de color; el lima vuelve a pesar más.
+Ruling: Material 3 se leyó renderizando la página en el navegador; no se pudieron leer las medidas exactas de la pestaña de especificaciones — costo: radios y espaciados son decisión propia, no los de Material.
