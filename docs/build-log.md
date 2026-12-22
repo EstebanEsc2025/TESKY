@@ -33,3 +33,14 @@ Ruling: colecciones creadas vacías/manuales, sin reglas automáticas por tipo o
 Ruling: productos de muestra publicados en la tienda en línea — la vista previa los necesita — costo: también son visibles en nimbret.com/collections/all con el tema actual.
 
 Hallazgo: la tienda devuelve `available: false` para todos los productos, incluida la almohada de Nimbret con 20 unidades; `checkoutApiSupported` es falso, no hay billeteras ni marcas de tarjeta, y Colombia no está entre los países de envío. Causa probable: no hay medio de pago activo y/o no hay zona de envío para Colombia. Mientras tanto los botones dicen "Agotado"/"Unavailable".
+
+## 2026-12-22 (segunda tanda)
+
+- El dueño publicó el tema Tesky: ahora es el tema en vivo. Las escrituras por GraphQL quedan bloqueadas; se edita con la herramienta de temas y cada cambio espera `theme_publish` con el sí del dueño.
+- Almohada de Nimbret archivada (autorizado por el dueño).
+- Task 9: bloqueada — la conexión no tiene permiso `write_legal_policies`. Textos en `docs/politicas.md` para pegar en Configuración → Políticas.
+- Nuevo: sección `tk-hot-picks` en el inicio (colección "Más vendidos") y sello de ahorro `tk-save` en tarjeta, ficha y Hot picks. Guardado, pendiente de publicar. Verificado solo con un boceto local del CSS: la captura de Shopify no carga el CSS de secciones nuevas sin publicar.
+- Precios de comparación de muestra en 5 celulares para mostrar el ahorro de contado.
+
+Ruling: el ahorro "de contado" usa el precio de comparación de Shopify (precio anterior tachado) — es el campo nativo y se actualiza con las variantes — costo: el precio tachado debe ser un precio real de venta; si no lo es, la publicidad sería engañosa ante la SIC.
+Ruling: Hot picks toma la colección "Más vendidos" y "Los más vendidos" pasa a "Todos los celulares" — evitar dos carruseles iguales — costo: ninguno.
