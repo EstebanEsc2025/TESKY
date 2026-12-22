@@ -1,0 +1,51 @@
+{% comment %}
+  Section contract.
+  Pie de página de Tesky: logo, menú, datos legales, políticas, SIC, consulta de IMEI.
+{% endcomment %}
+<div class="tk-footer">
+  <div class="tk-wrap tk-footer__grid">
+    <div>
+      {%- if settings.logo_inverse -%}{{ settings.logo_inverse | image_url: width: 300 | image_tag: class: 'tk-footer__logo', loading: 'lazy', alt: shop.name }}{%- endif -%}
+      <p class="tk-footer__about">{{ section.settings.about | escape }}</p>
+      {% render 'tk-whatsapp-link', message: 'Hola Tesky, quiero información', class: 'tk-btn tk-btn--lime', label: section.settings.wa_label, icon: true %}
+    </div>
+    <nav aria-label="Ayuda">
+      <h2 class="tk-footer__h">{{ section.settings.menu_title | escape }}</h2>
+      <ul>{%- for link in section.settings.menu.links -%}<li><a href="{{ link.url }}">{{ link.title | escape }}</a></li>{%- endfor -%}</ul>
+    </nav>
+    <nav aria-label="Legal">
+      <h2 class="tk-footer__h">{{ section.settings.legal_title | escape }}</h2>
+      <ul>
+        {%- for policy in shop.policies -%}<li><a href="{{ policy.url }}">{{ policy.title | escape }}</a></li>{%- endfor -%}
+        <li><a href="https://www.sic.gov.co" target="_blank" rel="noopener">Superintendencia de Industria y Comercio</a></li>
+        <li><a href="https://www.imeicolombia.com.co" target="_blank" rel="noopener">Consulta tu IMEI</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="tk-wrap tk-footer__base">
+    <p>{{ settings.tk_legal_name | escape }}{% if settings.tk_legal_nit != blank %} · NIT {{ settings.tk_legal_nit | escape }}{% endif %}{% if settings.tk_legal_address != blank %} · {{ settings.tk_legal_address | escape }}{% endif %}</p>
+    <p>© {{ 'now' | date: '%Y' }} {{ settings.tk_legal_name | escape }}. {{ section.settings.rights | escape }}</p>
+  </div>
+</div>
+{% stylesheet %}
+.tk-footer{background:var(--tk-navy);color:rgba(255,255,255,.8);padding-block:40px 28px;font-size:.9375rem}
+.tk-footer__grid{display:grid;gap:32px}
+.tk-footer__logo{height:30px;width:auto;display:block}
+.tk-footer__about{margin:14px 0 18px;max-width:34ch;line-height:1.45}
+.tk-footer__h{font-family:var(--font-heading--family);font-weight:800;font-size:1rem;color:#fff;margin:0 0 10px}
+.tk-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.tk-footer li a{display:inline-flex;align-items:center;min-height:40px;color:inherit;text-decoration:none}
+.tk-footer li a:hover{color:var(--tk-lime)}
+.tk-footer__base{margin-top:28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);font-size:.8125rem;display:grid;gap:4px}
+.tk-footer__base p{margin:0}
+@media (min-width:750px){.tk-footer__grid{grid-template-columns:1.4fr 1fr 1fr}.tk-footer{padding-block:64px 32px}}
+{% endstylesheet %}
+{% schema %}
+{"name":"Tesky · Pie de página","settings":[
+{"type":"text","id":"about","label":"Descripción","default":"Celulares y tecnología a cuotas, con envío a toda Colombia. Desde Facatativá hace 12 años."},
+{"type":"text","id":"wa_label","label":"Botón de WhatsApp","default":"Escríbenos por WhatsApp"},
+{"type":"text","id":"menu_title","label":"Título del menú","default":"Ayuda"},
+{"type":"link_list","id":"menu","label":"Menú","default":"footer"},
+{"type":"text","id":"legal_title","label":"Título legal","default":"Legal"},
+{"type":"text","id":"rights","label":"Texto final","default":"Todos los derechos reservados."}]}
+{% endschema %}

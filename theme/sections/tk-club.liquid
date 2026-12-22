@@ -1,0 +1,42 @@
+{% comment %}
+  Section contract.
+  Club Tesky: captura de correo con el formulario de clientes de Shopify.
+{% endcomment %}
+<div class="tk-section tk-club">
+  <div class="tk-wrap">
+    <div class="tk-club__box tk-cut">
+      <h2 class="tk-h2">{{ section.settings.title | escape }}</h2>
+      <p>{{ section.settings.text | escape }}</p>
+      {%- form 'customer', class: 'tk-club__form' -%}
+        <input type="hidden" name="contact[tags]" value="newsletter,club-tesky">
+        {%- if form.posted_successfully? -%}
+          <p class="tk-club__ok" role="status">{{ section.settings.success | escape }}</p>
+        {%- else -%}
+          <label class="tk-visually-hidden" for="tk-club-{{ section.id }}">Correo electrónico</label>
+          <input id="tk-club-{{ section.id }}" type="email" name="contact[email]" required autocomplete="email" placeholder="tucorreo@ejemplo.com">
+          <button class="tk-btn tk-btn--navy" type="submit">{{ section.settings.btn | escape }}</button>
+          {%- if form.errors -%}<p class="tk-club__err" role="alert">{{ form.errors | default_errors }}</p>{%- endif -%}
+        {%- endif -%}
+      {%- endform -%}
+      <small>{{ section.settings.legal | escape }}</small>
+    </div>
+  </div>
+</div>
+{% stylesheet %}
+.tk-club__box{background:var(--tk-lime);color:var(--tk-navy);border-radius:var(--tk-radius);padding:28px 20px}
+.tk-club__box p{margin:.5rem 0 1rem;max-width:44ch;font-weight:500}
+.tk-club__form{display:flex;flex-wrap:wrap;gap:8px;max-width:520px}
+.tk-club__form input[type=email]{flex:1 1 220px;min-height:48px;border-radius:14px;border:1.5px solid var(--tk-navy);padding:0 14px;font-size:1rem;background:#fff;color:var(--tk-navy)}
+.tk-club__box small{display:block;margin-top:10px;font-size:.75rem;opacity:.8}
+.tk-club__ok{font-weight:700}
+@media (min-width:750px){.tk-club__box{padding:48px}}
+{% endstylesheet %}
+{% schema %}
+{"name":"Tesky · Club","settings":[
+{"type":"text","id":"title","label":"Título","default":"Entérate primero de las ofertas"},
+{"type":"text","id":"text","label":"Texto","default":"Déjanos tu correo y te avisamos cuando lleguen equipos nuevos y promociones."},
+{"type":"text","id":"btn","label":"Botón","default":"Quiero enterarme"},
+{"type":"text","id":"success","label":"Mensaje de éxito","default":"¡Listo! Ya estás en la lista."},
+{"type":"text","id":"legal","label":"Texto legal","default":"Al enviar aceptas nuestra política de tratamiento de datos. Puedes salirte cuando quieras."}],
+"presets":[{"name":"Tesky · Club"}]}
+{% endschema %}

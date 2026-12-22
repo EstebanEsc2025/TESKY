@@ -1,0 +1,47 @@
+{% comment %}
+  Section contract.
+  "¿Cómo quieres pagar?": una tarjeta por medio de pago o financiera, con su modo (al pagar / con asesor).
+  Cada bloque se puede ocultar hasta que la entidad esté activa.
+{% endcomment %}
+<div class="tk-section tk-section--navy tk-pay" id="como-pagar">
+  <div class="tk-wrap">
+    <h2 class="tk-h2">{{ section.settings.title | escape }}</h2>
+    {%- if section.settings.text != blank -%}<p class="tk-sub">{{ section.settings.text | escape }}</p>{%- endif -%}
+    <ul class="tk-pay__list tk-scroller">
+      {%- for block in section.blocks -%}
+        {%- if block.settings.visible -%}
+        <li class="tk-pay__card" {{ block.shopify_attributes }}>
+          <span class="tk-pay__mode tk-pay__mode--{{ block.settings.mode }}">{% if block.settings.mode == 'asesor' %}{{ section.settings.label_asesor | escape }}{% else %}{{ section.settings.label_pagar | escape }}{% endif %}</span>
+          <b class="tk-pay__name">{{ block.settings.name | escape }}</b>
+          <p>{{ block.settings.text | escape }}</p>
+        </li>
+        {%- endif -%}
+      {%- endfor -%}
+    </ul>
+    {%- if section.settings.btn_label != blank -%}<a class="tk-btn tk-btn--lime" href="{{ section.settings.btn_link | default: '/pages/credito' }}">{{ section.settings.btn_label | escape }} <span aria-hidden="true">→</span></a>{%- endif -%}
+  </div>
+</div>
+{% stylesheet %}
+.tk-pay__list{list-style:none;margin-block:22px;padding-block:0}
+.tk-pay__card{width:74vw;max-width:290px;background:var(--tk-navy-2);border:1px solid rgba(255,255,255,.1);border-radius:16px 16px 16px 4px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.tk-pay__card p{margin:0;font-size:.9375rem;line-height:1.4;color:rgba(255,255,255,.75)}
+.tk-pay__name{font-family:var(--font-heading--family);font-weight:800;font-size:1.25rem;line-height:1.1}
+.tk-pay__mode{align-self:flex-start;font-size:.6875rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:.3em .6em;border-radius:6px}
+.tk-pay__mode--pagar{background:var(--tk-lime);color:var(--tk-navy)}
+.tk-pay__mode--asesor{background:rgba(255,255,255,.14);color:#fff}
+{% endstylesheet %}
+{% schema %}
+{"name":"Tesky · Cómo pagar","max_blocks":10,"settings":[
+{"type":"text","id":"title","label":"Título","default":"¿Cómo quieres pagar?"},
+{"type":"text","id":"text","label":"Texto","default":"Si una opción no te aprueba, otra sí puede. Elige la que mejor te quede."},
+{"type":"text","id":"label_pagar","label":"Etiqueta: al pagar","default":"Al pagar"},
+{"type":"text","id":"label_asesor","label":"Etiqueta: con asesor","default":"Con asesor"},
+{"type":"text","id":"btn_label","label":"Botón","default":"Ver cómo funciona el crédito"},
+{"type":"url","id":"btn_link","label":"Enlace del botón"}],
+"blocks":[{"type":"metodo","name":"Medio de pago","settings":[
+{"type":"checkbox","id":"visible","label":"Visible","default":true},
+{"type":"text","id":"name","label":"Nombre","default":"Addi"},
+{"type":"text","id":"text","label":"Descripción","default":"Paga a cuotas, solo con tu cédula."},
+{"type":"select","id":"mode","label":"Modo","default":"pagar","options":[{"value":"pagar","label":"Al pagar"},{"value":"asesor","label":"Con asesor"}]}]}],
+"presets":[{"name":"Tesky · Cómo pagar"}]}
+{% endschema %}

@@ -1,0 +1,57 @@
+{% comment %}
+  Section contract.
+  "Somos reales": la tienda física de Facatativá con foto, dirección, horario, mapa y WhatsApp. Incluye datos de negocio local.
+{% endcomment %}
+<div class="tk-section tk-local">
+  <div class="tk-wrap tk-local__grid">
+    <div class="tk-local__media tk-cut">
+      {%- if section.settings.image -%}
+        {{ section.settings.image | image_url: width: 1200 | image_tag: loading: 'lazy', widths: '480,720,960,1200', sizes: '(min-width:750px) 50vw, 100vw' }}
+      {%- else -%}
+        <div class="tk-local__ph"><span class="tk-display">{{ section.settings.years | escape }}</span><small>{{ section.settings.years_label | escape }}</small></div>
+      {%- endif -%}
+    </div>
+    <div>
+      <h2 class="tk-h2">{{ section.settings.title | escape }}</h2>
+      <p class="tk-sub">{{ section.settings.text | escape }}</p>
+      <ul class="tk-local__facts">
+        {%- if settings.tk_legal_address != blank -%}<li>{% render 'tk-icon', name: 'pin', size: 20 %}<span>{{ settings.tk_legal_address | escape }}</span></li>{%- endif -%}
+        {%- if section.settings.hours != blank -%}<li>{% render 'tk-icon', name: 'clock', size: 20 %}<span>{{ section.settings.hours | escape }}</span></li>{%- endif -%}
+      </ul>
+      <div class="tk-local__cta">
+        {%- if section.settings.map_link != blank -%}<a class="tk-btn tk-btn--navy" href="{{ section.settings.map_link }}" target="_blank" rel="noopener">{{ section.settings.map_label | escape }}</a>{%- endif -%}
+        {% render 'tk-whatsapp-link', message: section.settings.wa_message, class: 'tk-btn tk-btn--ghost', label: section.settings.wa_label, icon: true %}
+      </div>
+    </div>
+  </div>
+</div>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ElectronicsStore","name":{{ settings.tk_legal_name | default: shop.name | json }},"url":{{ shop.url | json }},"address":{"@type":"PostalAddress","streetAddress":{{ settings.tk_legal_address | json }},"addressLocality":"Facatativá","addressRegion":"Cundinamarca","addressCountry":"CO"}}
+</script>
+{% stylesheet %}
+.tk-local__grid{display:grid;gap:24px}
+.tk-local__media{border-radius:var(--tk-radius);overflow:hidden;background:var(--tk-navy);aspect-ratio:4/3}
+.tk-local__media img{width:100%;height:100%;object-fit:cover;display:block}
+.tk-local__ph{height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding:20px;color:#fff;background:linear-gradient(135deg,transparent 0 62%,var(--tk-lime) 62% 78%,transparent 78%)}
+.tk-local__ph span{font-size:clamp(4rem,22vw,8rem);line-height:.85}
+.tk-local__ph small{font-size:1rem;font-weight:600;margin-top:6px}
+.tk-local__facts{list-style:none;margin:18px 0;padding:0;display:grid;gap:10px}
+.tk-local__facts li{display:flex;gap:10px;align-items:flex-start;font-weight:600;color:var(--tk-navy)}
+.tk-local__facts svg{flex:none;margin-top:2px}
+.tk-local__cta{display:flex;flex-wrap:wrap;gap:10px}
+@media (min-width:750px){.tk-local__grid{grid-template-columns:1fr 1fr;align-items:center;gap:56px}}
+{% endstylesheet %}
+{% schema %}
+{"name":"Tesky · Nuestra tienda","settings":[
+{"type":"image_picker","id":"image","label":"Foto del local"},
+{"type":"text","id":"years","label":"Número grande (sin foto)","default":"12"},
+{"type":"text","id":"years_label","label":"Texto bajo el número","default":"años en Facatativá"},
+{"type":"text","id":"title","label":"Título","default":"Una tienda de verdad, con puerta y mostrador"},
+{"type":"textarea","id":"text","label":"Texto","default":"Llevamos 12 años vendiendo celulares y tecnología en Facatativá. Ahora enviamos a toda Colombia con el mismo trato de siempre."},
+{"type":"text","id":"hours","label":"Horario"},
+{"type":"text","id":"map_label","label":"Botón del mapa","default":"Cómo llegar"},
+{"type":"url","id":"map_link","label":"Enlace del mapa"},
+{"type":"text","id":"wa_label","label":"Botón de WhatsApp","default":"Escríbenos"},
+{"type":"text","id":"wa_message","label":"Mensaje de WhatsApp","default":"Hola Tesky, quiero visitar la tienda"}],
+"presets":[{"name":"Tesky · Nuestra tienda"}]}
+{% endschema %}
