@@ -79,3 +79,11 @@ Ruling: Material 3 se leyó renderizando la página en el navegador; no se pudie
 - v3, imagen y movimiento: portada reescrita (`sections/tk-hero.liquid`, ahora en el repositorio) con imagen y video de Higgsfield; nueva sección `tk-cats`; logos de PayJoy y Krediya en `tk-buybox` y `tk-pay-methods`. Video subido a Archivos de Shopify por carga preparada. Verificado en la vista previa en móvil y escritorio.
 Ruling: Higgsfield se usó solo para la portada (1 imagen y 1 video) y 4 imágenes de categoría — un solo momento de movimiento rinde más que varios — costo: el resto de la tienda sigue sin fotos reales hasta que el dueño las aporte.
 - "Tesky v3" publicado como tema en vivo con el sí del dueño y verificado en nimbret.com: portada con video, 4 categorías, interruptor de pago, botón principal, tarjeta única en inicio, producto y listado, y logos de PayJoy y Krediya en producto, inicio y crédito. Sin errores de Liquid en las cinco páginas revisadas. Temas "Tesky" y "Tesky v2" quedan sin publicar como respaldo. Tema de trabajo: `gid://shopify/OnlineStoreTheme/169443033317`.
+
+## 2026-12-22 (sexta tanda): Tesky v4
+
+- Copia de trabajo "Tesky v4" `gid://shopify/OnlineStoreTheme/169443459301`.
+- Titular de portada restaurado a "Tu celular nuevo, a cuotas y con envío gratis" con "a cuotas" resaltado en lima (pedido expreso del dueño).
+- Video de portada: mejorado con Higgsfield a 1440 × 1920 y servido a 1080 × 1440 (932 KB) como archivo del tema (`assets/tk-hero.mp4`). Antes el navegador tomaba la versión de 480p de Shopify. Imagen de respaldo regenerada a 1200 px.
+- Verificado en la vista previa: `videoWidth` 1080, `videoHeight` 1440, titular correcto en móvil y escritorio.
+Ruling: el video en alta va como archivo del tema y no como video de Archivos — Shopify limita sus versiones a 1080 px de alto — costo: para cambiarlo hay que reemplazar el archivo en el editor de código o dejar vacío el campo y usar el selector de video normal.
