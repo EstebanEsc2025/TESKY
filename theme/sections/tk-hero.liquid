@@ -9,11 +9,24 @@
       {{ section.settings.image | image_url: width: 1400 | image_tag: loading: 'eager', fetchpriority: 'high', widths: '480,720,960,1400', sizes: '(min-width:750px) 55vw, 100vw', alt: '', class: 'tk-hero2__img' }}
     {%- endif -%}
     {%- if section.settings.video -%}
-      {{ section.settings.video | video_tag: autoplay: true, loop: true, muted: true, controls: false, playsinline: true, preload: 'metadata', image_size: '900x', class: 'tk-hero2__video' }}
+      {%- liquid
+        assign tk_v = section.settings.video
+        assign tk_best = nil
+        assign tk_h = 0
+        for src in tk_v.sources
+          if src.mime_type == 'video/mp4' and src.height > tk_h and src.height <= 1440
+            assign tk_best = src
+            assign tk_h = src.height
+          endif
+        endfor
+      -%}
+      {%- if tk_best -%}
+        <video class="tk-hero2__video" autoplay muted loop playsinline preload="metadata" poster="{{ tk_v.preview_image | image_url: width: 1100 }}"><source src="{{ tk_best.url }}" type="video/mp4"></video>
+      {%- endif -%}
     {%- endif -%}
   </div>
   <div class="tk-wrap tk-hero2__copy">
-    <h1 class="tk-display tk-hero2__title">{{ section.settings.title | newline_to_br }}</h1>
+    <h1 class="tk-display tk-hero2__title">{{ section.settings.title_a | escape }} {% if section.settings.title_mark != blank %}<mark>{{ section.settings.title_mark | escape }}</mark> {% endif %}{{ section.settings.title_b | escape }}</h1>
     {%- if section.settings.text != blank -%}<p class="tk-hero2__text">{{ section.settings.text | escape }}</p>{%- endif -%}
     <div class="tk-hero2__cta">
       {%- if section.settings.btn1_label != blank -%}<a class="tk-btn tk-btn--lime" href="{{ section.settings.btn1_link | default: '/collections/celulares' }}">{{ section.settings.btn1_label | escape }}</a>{%- endif -%}
@@ -22,12 +35,13 @@
   </div>
 </div>
 {% stylesheet %}
-.tk-hero2{position:relative;background:#0B1026;color:#fff;overflow:hidden;isolation:isolate;min-height:660px;display:flex}
-.tk-hero2__media{position:absolute;z-index:-1;inset:auto 0 0 0;height:64%}
+.tk-hero2{position:relative;background:#0B1026;color:#fff;overflow:hidden;isolation:isolate;min-height:780px;display:flex}
+.tk-hero2__media{position:absolute;z-index:-1;inset:auto 0 0 0;height:56%}
 .tk-hero2__media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0B1026 0%,rgba(11,16,38,.5) 14%,rgba(11,16,38,0) 34%)}
 .tk-hero2__img,.tk-hero2__video,.tk-hero2__media video,.tk-hero2__media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
 .tk-hero2__copy{width:100%;padding-block:28px 0}
-.tk-hero2__title{font-size:clamp(2rem,8.8vw,4.5rem);margin:0}
+.tk-hero2__title{font-size:clamp(2.35rem,11.5vw,5rem);margin:0;max-width:12ch}
+.tk-hero2__title mark{background:var(--tk-lime);color:var(--tk-navy);padding:0 .14em;border-radius:.12em .12em .12em 0;white-space:nowrap;display:inline-block;line-height:1.05}
 .tk-hero2__text{margin:14px 0 0;font-size:1.0625rem;line-height:1.45;color:rgba(255,255,255,.82);max-width:32ch}
 .tk-hero2__cta{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
 @media (prefers-reduced-motion:reduce){.tk-hero2__media video{display:none}}
@@ -40,8 +54,10 @@
 {% endstylesheet %}
 {% schema %}
 {"name":"Tesky · Portada","settings":[
-{"type":"textarea","id":"title","label":"Titular","default":"Estrena celular.\nPágalo a tu ritmo."},
-{"type":"text","id":"text","label":"Texto","default":"De contado con descuento o a cuotas. Envío gratis a toda Colombia."},
+{"type":"text","id":"title_a","label":"Titular (inicio)","default":"Tu celular nuevo,"},
+{"type":"text","id":"title_mark","label":"Titular (resaltado en lima)","default":"a cuotas"},
+{"type":"text","id":"title_b","label":"Titular (final)","default":"y con envío gratis"},
+{"type":"text","id":"text","label":"Texto","default":"Elige tu equipo, paga a tu ritmo y recíbelo en cualquier lugar de Colombia."},
 {"type":"text","id":"btn1_label","label":"Botón principal","default":"Ver celulares"},
 {"type":"url","id":"btn1_link","label":"Enlace del botón principal"},
 {"type":"text","id":"btn2_label","label":"Botón secundario","default":"Conoce tu cupo"},
