@@ -72,3 +72,12 @@ Llévalo completo · Lo esencial · Promesa · Descripción
 
 - Logos de PayJoy, Krediya y de las marcas: hoy van como texto. Se necesitan los archivos.
 - Prueba real de "Comprar ahora" y cambio de variante: la tienda no permite comprar hasta activar pagos y envío.
+
+## Imagen y movimiento (añadido)
+
+- **Portada:** imagen y video de 5 segundos en bucle y sin sonido, generados con Higgsfield: un celular genérico sobre navy con un haz de luz lima en diagonal, que repite el corte de la "k" del logo. Es el único elemento en movimiento de la tienda. Con "reducir movimiento" activado se muestra la imagen fija. El video pesa 379 KB.
+- **Titular:** "Estrena celular. Págalo a tu ritmo." en blanco, sin palabras resaltadas; el color lo pone la luz.
+- **Categorías:** cuatro fichas con foto (Celulares, Accesorios, Audio, Relojes) en la misma dirección de arte; el nombre va en una etiqueta blanca para que siempre se lea.
+- **Logos de PayJoy y Krediya:** en el panel "A cuotas" de la página de producto y en "¿Cómo quieres pagar?".
+- **Lo que no se generó a propósito:** fotos del local (deben ser reales) y fotos de productos concretos (serían engañosas).
+- Archivos fuente en `brand/visual/` y `brand/aliados/`.
