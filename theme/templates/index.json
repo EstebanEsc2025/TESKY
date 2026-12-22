@@ -4,7 +4,8 @@
    "type": "tk-hero",
    "settings": {
     "image": "shopify://shop_images/tesky-hero.jpg",
-    "video": "shopify://files/videos/tesky-hero.mp4"
+    "video": "shopify://files/videos/tesky-hero.mp4",
+    "video_asset": "tk-hero.mp4"
    }
   },
   "trust": {

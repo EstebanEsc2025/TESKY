@@ -8,7 +8,9 @@
     {%- if section.settings.image -%}
       {{ section.settings.image | image_url: width: 1400 | image_tag: loading: 'eager', fetchpriority: 'high', widths: '480,720,960,1400', sizes: '(min-width:750px) 55vw, 100vw', alt: '', class: 'tk-hero2__img' }}
     {%- endif -%}
-    {%- if section.settings.video -%}
+    {%- if section.settings.video_asset != blank -%}
+      <video class="tk-hero2__video" autoplay muted loop playsinline preload="metadata"{% if section.settings.image %} poster="{{ section.settings.image | image_url: width: 1200 }}"{% endif %}><source src="{{ section.settings.video_asset | asset_url }}" type="video/mp4"></video>
+    {%- elsif section.settings.video -%}
       {%- liquid
         assign tk_v = section.settings.video
         assign tk_best = nil
@@ -63,6 +65,7 @@
 {"type":"text","id":"btn2_label","label":"Botón secundario","default":"Conoce tu cupo"},
 {"type":"url","id":"btn2_link","label":"Enlace del botón secundario"},
 {"type":"image_picker","id":"image","label":"Imagen de portada"},
-{"type":"video","id":"video","label":"Video de portada (opcional, en bucle y sin sonido)"}],
+{"type":"video","id":"video","label":"Video de portada (opcional, en bucle y sin sonido)"},
+{"type":"text","id":"video_asset","label":"Video en alta resolución (archivo del tema)","info":"Nombre de un archivo .mp4 guardado en los archivos del tema. Si se llena, se usa en lugar del video de arriba."}],
 "presets":[{"name":"Tesky · Portada"}]}
 {% endschema %}
