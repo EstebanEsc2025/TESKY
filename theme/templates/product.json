@@ -153,7 +153,10 @@
       },
       "buybox": {
        "type": "tk-buybox",
-       "settings": {}
+       "settings": {
+        "logo_1": "shopify://shop_images/tesky-payjoy.png",
+        "logo_2": "shopify://shop_images/tesky-krediya.png"
+       }
       },
       "actions": {
        "type": "tk-buy-actions",

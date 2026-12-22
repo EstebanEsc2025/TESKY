@@ -3,8 +3,7 @@
   "hero": {
    "type": "tk-hero",
    "settings": {
-    "product": "samsung-galaxy-a36-5g-256-gb",
-    "image": "shopify://shop_images/tesky-hero-muestra.png"
+    "image": "shopify://shop_images/tesky-hero.jpg"
    }
   },
   "trust": {
@@ -192,7 +191,8 @@
       "visible": true,
       "name": "PayJoy",
       "text": "Cuota inicial baja y el resto a plazos. Un asesor te acompaña.",
-      "mode": "asesor"
+      "mode": "asesor",
+      "logo": "shopify://shop_images/tesky-payjoy.png"
      }
     },
     "p5": {
@@ -201,7 +201,8 @@
       "visible": true,
       "name": "Krediya",
       "text": "Financia tu celular con tu cédula. Te guiamos por WhatsApp.",
-      "mode": "asesor"
+      "mode": "asesor",
+      "logo": "shopify://shop_images/tesky-krediya.png"
      }
     },
     "p6": {
@@ -307,19 +308,64 @@
     "collection": "mas-vendidos",
     "limit": 5
    }
+  },
+  "cats": {
+   "type": "tk-cats",
+   "blocks": {
+    "c1": {
+     "type": "categoria",
+     "settings": {
+      "image": "shopify://shop_images/tesky-celulares.jpg",
+      "label": "Celulares",
+      "link": "shopify://collections/celulares"
+     }
+    },
+    "c2": {
+     "type": "categoria",
+     "settings": {
+      "image": "shopify://shop_images/tesky-accesorios.jpg",
+      "label": "Accesorios",
+      "link": "shopify://collections/accesorios"
+     }
+    },
+    "c3": {
+     "type": "categoria",
+     "settings": {
+      "image": "shopify://shop_images/tesky-audio.jpg",
+      "label": "Audio",
+      "link": "shopify://collections/audio"
+     }
+    },
+    "c4": {
+     "type": "categoria",
+     "settings": {
+      "image": "shopify://shop_images/tesky-relojes.jpg",
+      "label": "Relojes",
+      "link": "shopify://collections/relojes"
+     }
+    }
+   },
+   "block_order": [
+    "c1",
+    "c2",
+    "c3",
+    "c4"
+   ],
+   "settings": {}
   }
  },
  "order": [
   "hero",
   "trust",
   "hot",
-  "budget",
+  "cats",
   "best",
   "brands",
   "pay",
   "accesorios",
   "local",
   "faq",
-  "club"
+  "club",
+  "budget"
  ]
 }

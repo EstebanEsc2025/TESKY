@@ -30,7 +30,19 @@
   <div class="tk-bb__panel" role="tabpanel" id="tk-panel-cuotas-{{ block.id }}" aria-labelledby="tk-tab-cuotas-{{ block.id }}" data-panel="cuotas" hidden>
     <p class="tk-bb__lead">{% if settings.tk_ref_plan_enabled and c > 0 %}Desde {{ c | times: 100 | money_without_trailing_zeros }} al mes{% else %}{{ block.settings.credit_title | escape }}{% endif %}</p>
     <p class="tk-bb__line">{{ block.settings.credit_text | escape }}</p>
-    {%- if ents.size > 0 -%}<ul class="tk-bb__ents" aria-label="Entidades">{%- for e in ents -%}{%- assign en = e | strip -%}{%- if en != blank -%}<li>{{ en | escape }}</li>{%- endif -%}{%- endfor -%}</ul>{%- endif -%}
+    {%- if block.settings.logo_1 or block.settings.logo_2 or block.settings.logo_3 -%}
+      <ul class="tk-bb__logos" aria-label="Entidades">
+        {%- for i in (1..3) -%}
+          {%- liquid
+            assign lk = 'logo_' | append: i
+            assign lg = block.settings[lk]
+            assign idx = i | minus: 1
+            assign nm = ents[idx] | strip
+          -%}
+          {%- if lg -%}<li>{{ lg | image_url: height: 80 | image_tag: loading: 'lazy', alt: nm }}</li>{%- endif -%}
+        {%- endfor -%}
+      </ul>
+    {%- elsif ents.size > 0 -%}<ul class="tk-bb__ents" aria-label="Entidades">{%- for e in ents -%}{%- assign en = e | strip -%}{%- if en != blank -%}<li>{{ en | escape }}</li>{%- endif -%}{%- endfor -%}</ul>{%- endif -%}
     <p class="tk-bb__note">{{ block.settings.credit_note | escape }}</p>
   </div>
 </tk-buybox>
@@ -49,6 +61,7 @@ if(!customElements.get('tk-buybox')){customElements.define('tk-buybox',class ext
 {"type":"text","id":"credit_title","label":"Título de cuotas","default":"Págalo a tu ritmo"},
 {"type":"text","id":"credit_text","label":"Texto de cuotas","default":"Pide tu cupo con el equipo ya elegido y un asesor te dice con qué entidad puedes financiarlo."},
 {"type":"text","id":"entities","label":"Entidades (separadas por coma)","default":"PayJoy, Krediya"},
+{"type":"image_picker","id":"logo_1","label":"Logo de la entidad 1"},{"type":"image_picker","id":"logo_2","label":"Logo de la entidad 2"},{"type":"image_picker","id":"logo_3","label":"Logo de la entidad 3"},
 {"type":"text","id":"credit_note","label":"Nota de cuotas","default":"Si una no te aprueba, otra sí puede. La aprobación y las condiciones las define cada entidad."}],
 "presets":[{"name":"Tesky · Cómo pagar"}]}
 {% endschema %}

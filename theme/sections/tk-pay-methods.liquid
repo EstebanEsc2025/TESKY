@@ -12,7 +12,7 @@
         {%- if block.settings.visible -%}
         <li class="tk-pay__card" {{ block.shopify_attributes }}>
           <span class="tk-pay__mode tk-pay__mode--{{ block.settings.mode }}">{% if block.settings.mode == 'asesor' %}{{ section.settings.label_asesor | escape }}{% else %}{{ section.settings.label_pagar | escape }}{% endif %}</span>
-          <b class="tk-pay__name">{{ block.settings.name | escape }}</b>
+          {%- if block.settings.logo -%}<span class="tk-pay__logo">{{ block.settings.logo | image_url: height: 72 | image_tag: loading: 'lazy', alt: block.settings.name }}</span>{%- else -%}<b class="tk-pay__name">{{ block.settings.name | escape }}</b>{%- endif -%}
           <p>{{ block.settings.text | escape }}</p>
         </li>
         {%- endif -%}
@@ -41,6 +41,7 @@
 "blocks":[{"type":"metodo","name":"Medio de pago","settings":[
 {"type":"checkbox","id":"visible","label":"Visible","default":true},
 {"type":"text","id":"name","label":"Nombre","default":"Addi"},
+{"type":"image_picker","id":"logo","label":"Logo (opcional)"},
 {"type":"text","id":"text","label":"Descripción","default":"Paga a cuotas, solo con tu cédula."},
 {"type":"select","id":"mode","label":"Modo","default":"pagar","options":[{"value":"pagar","label":"Al pagar"},{"value":"asesor","label":"Con asesor"}]}]}],
 "presets":[{"name":"Tesky · Cómo pagar"}]}

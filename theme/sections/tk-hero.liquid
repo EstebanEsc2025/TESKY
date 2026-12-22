@@ -1,0 +1,53 @@
+{% comment %}
+  Section contract.
+  Portada de Tesky: imagen o video de marca a sangre completa (el haz de luz lima repite el corte de la "k" del logo),
+  titular, texto y dos botones. El video se reproduce en silencio y en bucle; con movimiento reducido se muestra la imagen.
+{% endcomment %}
+<div class="tk-hero2">
+  <div class="tk-hero2__media" aria-hidden="true">
+    {%- if section.settings.image -%}
+      {{ section.settings.image | image_url: width: 1400 | image_tag: loading: 'eager', fetchpriority: 'high', widths: '480,720,960,1400', sizes: '(min-width:750px) 55vw, 100vw', alt: '', class: 'tk-hero2__img' }}
+    {%- endif -%}
+    {%- if section.settings.video -%}
+      {{ section.settings.video | video_tag: autoplay: true, loop: true, muted: true, controls: false, playsinline: true, preload: 'metadata', image_size: '900x', class: 'tk-hero2__video' }}
+    {%- endif -%}
+  </div>
+  <div class="tk-wrap tk-hero2__copy">
+    <h1 class="tk-display tk-hero2__title">{{ section.settings.title | newline_to_br }}</h1>
+    {%- if section.settings.text != blank -%}<p class="tk-hero2__text">{{ section.settings.text | escape }}</p>{%- endif -%}
+    <div class="tk-hero2__cta">
+      {%- if section.settings.btn1_label != blank -%}<a class="tk-btn tk-btn--lime" href="{{ section.settings.btn1_link | default: '/collections/celulares' }}">{{ section.settings.btn1_label | escape }}</a>{%- endif -%}
+      {%- if section.settings.btn2_label != blank -%}<a class="tk-btn tk-btn--ghost-light" href="{{ section.settings.btn2_link | default: '/pages/credito#cupo' }}">{{ section.settings.btn2_label | escape }}</a>{%- endif -%}
+    </div>
+  </div>
+</div>
+{% stylesheet %}
+.tk-hero2{position:relative;background:#0B1026;color:#fff;overflow:hidden;isolation:isolate;min-height:640px;display:flex}
+.tk-hero2__media{position:absolute;z-index:-1;inset:auto 0 0 0;height:74%}
+.tk-hero2__media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0B1026 0%,rgba(11,16,38,.55) 22%,rgba(11,16,38,0) 46%)}
+.tk-hero2__img,.tk-hero2__video,.tk-hero2__media video,.tk-hero2__media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.tk-hero2__copy{width:100%;padding-block:28px 0}
+.tk-hero2__title{font-size:clamp(2.5rem,12vw,5rem);margin:0;max-width:11ch}
+.tk-hero2__text{margin:14px 0 0;font-size:1.0625rem;line-height:1.45;color:rgba(255,255,255,.82);max-width:32ch}
+.tk-hero2__cta{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+@media (prefers-reduced-motion:reduce){.tk-hero2__media video{display:none}}
+@media (min-width:750px){
+  .tk-hero2{min-height:620px;align-items:center}
+  .tk-hero2__media{inset:0 0 0 auto;width:58%;height:100%}
+  .tk-hero2__media::after{background:linear-gradient(90deg,#0B1026 0%,rgba(11,16,38,.5) 22%,rgba(11,16,38,0) 50%)}
+  .tk-hero2__copy{padding-block:64px}
+  .tk-hero2__title{max-width:9ch}
+}
+{% endstylesheet %}
+{% schema %}
+{"name":"Tesky · Portada","settings":[
+{"type":"textarea","id":"title","label":"Titular","default":"Estrena celular hoy.\nPágalo a tu ritmo."},
+{"type":"text","id":"text","label":"Texto","default":"De contado con descuento o a cuotas. Envío gratis a toda Colombia."},
+{"type":"text","id":"btn1_label","label":"Botón principal","default":"Ver celulares"},
+{"type":"url","id":"btn1_link","label":"Enlace del botón principal"},
+{"type":"text","id":"btn2_label","label":"Botón secundario","default":"Conoce tu cupo"},
+{"type":"url","id":"btn2_link","label":"Enlace del botón secundario"},
+{"type":"image_picker","id":"image","label":"Imagen de portada"},
+{"type":"video","id":"video","label":"Video de portada (opcional, en bucle y sin sonido)"}],
+"presets":[{"name":"Tesky · Portada"}]}
+{% endschema %}
