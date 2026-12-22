@@ -88,3 +88,10 @@ Ruling: Higgsfield se usó solo para la portada (1 imagen y 1 video) y 4 imágen
 - Verificado en la vista previa: `videoWidth` 1080, `videoHeight` 1440, titular correcto en móvil y escritorio.
 Ruling: el video en alta va como archivo del tema y no como video de Archivos — Shopify limita sus versiones a 1080 px de alto — costo: para cambiarlo hay que reemplazar el archivo en el editor de código o dejar vacío el campo y usar el selector de video normal.
 - "Tesky v4" publicado como tema en vivo con el sí del dueño y verificado en nimbret.com: titular con "a cuotas" resaltado, video reproduciéndose a 1080 × 1440, sin errores en inicio, producto, listado y crédito. Temas "Tesky", "Tesky v2" y "Tesky v3" quedan como respaldo. Tema de trabajo: `gid://shopify/OnlineStoreTheme/169443459301`.
+
+## 2026-12-22 (séptima tanda): Tesky v5
+
+- Copia de trabajo "Tesky v5" `gid://shopify/OnlineStoreTheme/169443885285`.
+- Fila de confianza (`sections/tk-trust-strip.liquid`, ahora en el repositorio): en celular es una cinta que se desplaza sola en bucle, 5 segundos por promesa, y se pausa al tocarla. En pantallas de 990 px o más queda fija; con "reducir movimiento" pasa a cuadrícula de 2 columnas.
+- Verificado en la vista previa: la cinta avanzó 116 px en 3 segundos, 4 promesas más su copia para el bucle, sin desborde horizontal; en escritorio sin animación; con movimiento reducido en cuadrícula.
+Ruling: se añade un segundo elemento en movimiento (antes solo el video) — lo pidió el dueño porque la fila no se descubría — costo: algo más de movimiento en la portada; es lento y se pausa al tocar.
