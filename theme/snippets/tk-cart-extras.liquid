@@ -22,7 +22,7 @@
   endif
   assign wa = 'Hola Tesky, quiero finalizar este pedido:'
   for item in cart.items
-    assign wa = wa | append: ' ' | append: item.quantity | append: ' x ' | append: item.product.title | append: ';'
+    assign wa = wa | append: ' ' | append: item.quantity | append: ' x ' | append: item.title | append: ';'
   endfor
   assign total_txt = cart.total_price | money_without_trailing_zeros
   assign wa = wa | append: ' Total: ' | append: total_txt

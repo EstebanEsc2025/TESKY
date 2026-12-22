@@ -6,17 +6,19 @@
 {%- liquid
   assign v = product.selected_or_first_available_variant
   assign wa_msg = section.settings.wa_message | append: ' ' | append: product.title
+  assign notify_msg = section.settings.notify_message | append: ' ' | append: product.title
 -%}
-<tk-sticky-buy class="tk-sbuy" data-variants='{%- for vv in product.variants -%}{{ vv.id }}:{{ vv.price }}:{% if vv.available %}1{% else %}0{% endif %}{% unless forloop.last %},{% endunless %}{%- endfor -%}' data-buy="{{ section.settings.buy | escape }}" data-out="{{ section.settings.sold_out | escape }}">
+<tk-sticky-buy class="tk-sbuy{% unless v.available %} is-out{% endunless %}" data-variants='{%- for vv in product.variants -%}{{ vv.id }}:{{ vv.price }}:{% if vv.available %}1{% else %}0{% endif %}{% unless forloop.last %},{% endunless %}{%- endfor -%}' data-buy="{{ section.settings.buy | escape }}" data-out="{{ section.settings.sold_out | escape }}">
   <div class="tk-sbuy__info">
     {% render 'tk-cuota', product: product, size: 'card' %}
     <span class="tk-sbuy__price" data-price>{{ v.price | money_without_trailing_zeros }}</span>
   </div>
   {% render 'tk-whatsapp-link', message: wa_msg, class: 'tk-sbuy__wa tk-focus', label: 'WhatsApp', icon: true %}
+  {% render 'tk-whatsapp-link', message: notify_msg, class: 'tk-btn tk-btn--navy tk-sbuy__notify', label: section.settings.notify %}
   <button type="button" class="tk-btn tk-btn--lime tk-sbuy__btn" data-go {% unless v.available %}disabled{% endunless %}>{% if v.available %}{{ section.settings.buy | escape }}{% else %}{{ section.settings.sold_out | escape }}{% endif %}</button>
 </tk-sticky-buy>
 <script>
-if(!customElements.get('tk-sticky-buy')){customElements.define('tk-sticky-buy',class extends HTMLElement{connectedCallback(){document.body.classList.add('tk-has-bottom-nav');this.v={};(this.dataset.variants||'').split(',').filter(Boolean).forEach(s=>{const[a,p,o]=s.split(':');this.v[a]={p:Number(p),o:o==='1'}});this.btn=this.querySelector('[data-go]');this.btn.addEventListener('click',()=>{const t=document.querySelector('main form[action*="/cart/add"] button[type="submit"], main form[action*="/cart/add"] [name="add"]');if(t){t.click()}else{const f=document.querySelector('main form[action*="/cart/add"]');if(f)f.requestSubmit?f.requestSubmit():f.submit()}});document.addEventListener('change',()=>{const id=document.querySelector('main form[action*="/cart/add"] [name="id"]');const d=id&&this.v[id.value];if(!d)return;this.btn.disabled=!d.o;this.btn.textContent=d.o?this.dataset.buy:this.dataset.out;const pr=this.querySelector('[data-price]');if(pr)pr.textContent='$'+Math.round(d.p/100).toLocaleString('es-CO')});}});}
+if(!customElements.get('tk-sticky-buy')){customElements.define('tk-sticky-buy',class extends HTMLElement{connectedCallback(){document.body.classList.add('tk-has-bottom-nav');this.v={};(this.dataset.variants||'').split(',').filter(Boolean).forEach(s=>{const[a,p,o]=s.split(':');this.v[a]={p:Number(p),o:o==='1'}});this.btn=this.querySelector('[data-go]');this.btn.addEventListener('click',()=>{const t=document.querySelector('main form[action*="/cart/add"] button[type="submit"], main form[action*="/cart/add"] [name="add"]');if(t){t.click()}else{const f=document.querySelector('main form[action*="/cart/add"]');if(f)f.requestSubmit?f.requestSubmit():f.submit()}});document.addEventListener('change',()=>{const id=document.querySelector('main form[action*="/cart/add"] [name="id"]');const d=id&&this.v[id.value];if(!d)return;this.btn.disabled=!d.o;this.classList.toggle('is-out',!d.o);this.btn.textContent=d.o?this.dataset.buy:this.dataset.out;const pr=this.querySelector('[data-price]');if(pr)pr.textContent='$'+Math.round(d.p/100).toLocaleString('es-CO')});}});}
 </script>
 {% stylesheet %}
 .tk-sbuy{position:fixed;inset:auto 0 0 0;z-index:30;display:flex;align-items:center;gap:10px;background:#fff;border-top:1px solid var(--tk-border);padding:10px 14px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -6px 24px rgba(11,16,38,.1)}
@@ -29,5 +31,5 @@ if(!customElements.get('tk-sticky-buy')){customElements.define('tk-sticky-buy',c
 @media (min-width:750px){.tk-sbuy{display:none}}
 {% endstylesheet %}
 {% schema %}
-{"name":"Tesky · Barra de compra","settings":[{"type":"text","id":"buy","label":"Botón","default":"Comprar"},{"type":"text","id":"sold_out","label":"Botón (agotado)","default":"Agotado"},{"type":"text","id":"wa_message","label":"Mensaje de WhatsApp","default":"Hola, me interesa el"}],"presets":[{"name":"Tesky · Barra de compra"}]}
+{"name":"Tesky · Barra de compra","settings":[{"type":"text","id":"buy","label":"Botón","default":"Comprar"},{"type":"text","id":"sold_out","label":"Botón (agotado)","default":"Agotado"},{"type":"text","id":"notify","label":"Botón (avísame)","default":"Avísame"},{"type":"text","id":"notify_message","label":"Mensaje de avísame","default":"Hola, avísenme cuando llegue el"},{"type":"text","id":"wa_message","label":"Mensaje de WhatsApp","default":"Hola, me interesa el"}],"presets":[{"name":"Tesky · Barra de compra"}]}
 {% endschema %}

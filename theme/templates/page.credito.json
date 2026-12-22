@@ -1,21 +1,181 @@
-{"sections":{
-"head":{"type":"tk-page-hero","settings":{"title":"Tu celular a cuotas, sin enredos","text":"Trabajamos con varias entidades. Si una no te aprueba, otra sí puede.","btn_label":"Conoce tu cupo","btn_link":"#cupo"}},
-"steps":{"type":"tk-steps","blocks":{
- "s1":{"type":"paso","settings":{"title":"Elige tu equipo","text":"Mira el catálogo y escoge el celular que quieres."}},
- "s2":{"type":"paso","settings":{"title":"Cuéntanos de ti","text":"Llena el formulario o escríbenos por WhatsApp. Solo necesitas tu cédula."}},
- "s3":{"type":"paso","settings":{"title":"Recíbelo","text":"Cuando la entidad aprueba, te lo enviamos gratis o lo recoges en Facatativá."}}},"block_order":["s1","s2","s3"],"settings":{"title":"Así funciona"}},
-"pay":{"type":"tk-pay-methods","blocks":{
- "p1":{"type":"metodo","settings":{"visible":false,"name":"Addi","text":"Cuotas con respuesta en minutos, solo con tu cédula.","mode":"pagar"}},
- "p2":{"type":"metodo","settings":{"visible":false,"name":"Sistecrédito","text":"Paga semanal, quincenal o mensual.","mode":"pagar"}},
- "p3":{"type":"metodo","settings":{"visible":false,"name":"Sumas","text":"Crédito aunque no tengas historial.","mode":"pagar"}},
- "p4":{"type":"metodo","settings":{"visible":true,"name":"PayJoy","text":"Cuota inicial baja y el resto a plazos. Un asesor te acompaña en el proceso.","mode":"asesor"}},
- "p5":{"type":"metodo","settings":{"visible":true,"name":"Krediya","text":"Financia tu celular con tu cédula. Te guiamos por WhatsApp.","mode":"asesor"}},
- "p6":{"type":"metodo","settings":{"visible":true,"name":"Contraentrega","text":"Pagas cuando recibes, donde la transportadora lo permita.","mode":"pagar"}},
- "p7":{"type":"metodo","settings":{"visible":true,"name":"PSE y tarjetas","text":"Débito, crédito y billeteras.","mode":"pagar"}}},"block_order":["p1","p2","p3","p4","p5","p6","p7"],"settings":{"title":"Opciones para pagar","btn_label":""}},
-"cupo":{"type":"tk-cupo-form","settings":{}},
-"faq":{"type":"tk-faq","blocks":{
- "q1":{"type":"pregunta","settings":{"q":"¿Qué necesito para pedir crédito?","a":"<p>Tu cédula y un número de celular. Algunas entidades piden una cuota inicial.</p>"}},
- "q2":{"type":"pregunta","settings":{"q":"¿Quién aprueba el crédito?","a":"<p>La entidad financiera. Tesky no presta dinero ni define las tasas: te ayudamos a hacer la solicitud y te entregamos el equipo.</p>"}},
- "q3":{"type":"pregunta","settings":{"q":"¿Puedo pedir crédito si estoy reportado?","a":"<p>Depende de la entidad. Algunas estudian tu caso aunque no tengas historial o estés reportado. Déjanos tus datos y lo revisamos contigo.</p>"}},
- "q4":{"type":"pregunta","settings":{"q":"¿Qué pasa con mis datos?","a":"<p>Los usamos solo para estudiar tu solicitud y contactarte. No los compartimos con nadie distinto a la entidad que tú elijas.</p>"}}},"block_order":["q1","q2","q3","q4"],"settings":{"title":"Preguntas sobre el crédito"}}},
-"order":["head","steps","pay","cupo","faq"]}
+{
+  "sections": {
+    "head": {
+      "type": "tk-page-hero",
+      "settings": {
+        "title": "Tu celular a cuotas, sin enredos",
+        "text": "Trabajamos con varias entidades. Si una no te aprueba, otra sí puede.",
+        "btn_label": "Conoce tu cupo",
+        "btn_link": "#cupo"
+      }
+    },
+    "steps": {
+      "type": "tk-steps",
+      "blocks": {
+        "s1": {
+          "type": "paso",
+          "settings": {
+            "title": "Elige tu equipo",
+            "text": "Mira el catálogo y escoge el celular que quieres."
+          }
+        },
+        "s2": {
+          "type": "paso",
+          "settings": {
+            "title": "Cuéntanos de ti",
+            "text": "Llena el formulario o escríbenos por WhatsApp. Ten tu cédula a la mano."
+          }
+        },
+        "s3": {
+          "type": "paso",
+          "settings": {
+            "title": "Recíbelo",
+            "text": "Cuando la entidad aprueba, te confirmamos si te lo enviamos o lo recoges en Facatativá."
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "settings": {
+        "title": "Así funciona"
+      }
+    },
+    "pay": {
+      "type": "tk-pay-methods",
+      "blocks": {
+        "p1": {
+          "type": "metodo",
+          "settings": {
+            "visible": false,
+            "name": "Addi",
+            "text": "Cuotas con respuesta en minutos, solo con tu cédula.",
+            "mode": "pagar"
+          }
+        },
+        "p2": {
+          "type": "metodo",
+          "settings": {
+            "visible": false,
+            "name": "Sistecrédito",
+            "text": "Paga semanal, quincenal o mensual.",
+            "mode": "pagar"
+          }
+        },
+        "p3": {
+          "type": "metodo",
+          "settings": {
+            "visible": false,
+            "name": "Sumas",
+            "text": "Crédito aunque no tengas historial.",
+            "mode": "pagar"
+          }
+        },
+        "p4": {
+          "type": "metodo",
+          "settings": {
+            "visible": true,
+            "name": "PayJoy",
+            "text": "Cuota inicial baja y el resto a plazos. Un asesor te acompaña en el proceso.",
+            "mode": "asesor"
+          }
+        },
+        "p5": {
+          "type": "metodo",
+          "settings": {
+            "visible": true,
+            "name": "Krediya",
+            "text": "Financia tu celular con tu cédula. Te guiamos por WhatsApp.",
+            "mode": "asesor"
+          }
+        },
+        "p6": {
+          "type": "metodo",
+          "settings": {
+            "visible": true,
+            "name": "Contraentrega",
+            "text": "Pagas cuando recibes, donde la transportadora lo permita.",
+            "mode": "pagar"
+          }
+        },
+        "p7": {
+          "type": "metodo",
+          "settings": {
+            "visible": true,
+            "name": "PSE y tarjetas",
+            "text": "Débito, crédito y billeteras.",
+            "mode": "pagar"
+          }
+        }
+      },
+      "block_order": [
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6",
+        "p7"
+      ],
+      "settings": {
+        "title": "Opciones para pagar",
+        "btn_label": ""
+      }
+    },
+    "cupo": {
+      "type": "tk-cupo-form",
+      "settings": {}
+    },
+    "faq": {
+      "type": "tk-faq",
+      "blocks": {
+        "q1": {
+          "type": "pregunta",
+          "settings": {
+            "q": "¿Qué necesito para pedir crédito?",
+            "a": "<p>Tu cédula y un número de celular. Algunas entidades piden una cuota inicial.</p>"
+          }
+        },
+        "q2": {
+          "type": "pregunta",
+          "settings": {
+            "q": "¿Quién aprueba el crédito?",
+            "a": "<p>La entidad financiera. Tesky no presta dinero ni define las tasas: te ayudamos a hacer la solicitud y te entregamos el equipo.</p>"
+          }
+        },
+        "q3": {
+          "type": "pregunta",
+          "settings": {
+            "q": "¿Puedo pedir crédito si estoy reportado?",
+            "a": "<p>Depende de la entidad. Algunas estudian tu caso aunque no tengas historial o estés reportado. Déjanos tus datos y lo revisamos contigo.</p>"
+          }
+        },
+        "q4": {
+          "type": "pregunta",
+          "settings": {
+            "q": "¿Qué pasa con mis datos?",
+            "a": "<p>Los usamos solo para estudiar tu solicitud y contactarte. No los compartimos con nadie distinto a la entidad que tú elijas.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4"
+      ],
+      "settings": {
+        "title": "Preguntas sobre el crédito"
+      }
+    }
+  },
+  "order": [
+    "head",
+    "steps",
+    "pay",
+    "cupo",
+    "faq"
+  ]
+}

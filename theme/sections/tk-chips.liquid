@@ -4,7 +4,7 @@
 {% endcomment %}
 {%- liquid
   assign show = true
-  if section.settings.only_with_plan and settings.tk_ref_plan_enabled == false
+  if section.settings.only_with_plan and settings.tk_ref_plan_enabled != true
     assign show = false
   endif
 -%}

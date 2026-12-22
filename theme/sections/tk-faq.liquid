@@ -4,7 +4,7 @@
 {% endcomment %}
 <div class="tk-section tk-section--mist tk-faq">
   <div class="tk-wrap tk-faq__wrap">
-    <h2 class="tk-h2">{{ section.settings.title | escape }}</h2>
+    {%- if section.settings.title != blank -%}<h2 class="tk-h2">{{ section.settings.title | escape }}</h2>{%- endif -%}
     <div class="tk-faq__list">
       {%- for block in section.blocks -%}
         <details class="tk-faq__item" {{ block.shopify_attributes }}>
