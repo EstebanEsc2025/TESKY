@@ -44,3 +44,16 @@ Hallazgo: la tienda devuelve `available: false` para todos los productos, inclui
 
 Ruling: el ahorro "de contado" usa el precio de comparación de Shopify (precio anterior tachado) — es el campo nativo y se actualiza con las variantes — costo: el precio tachado debe ser un precio real de venta; si no lo es, la publicidad sería engañosa ante la SIC.
 Ruling: Hot picks toma la colección "Más vendidos" y "Los más vendidos" pasa a "Todos los celulares" — evitar dos carruseles iguales — costo: ninguno.
+
+## 2026-12-22 (tercera tanda)
+
+- Hot picks y ahorro de contado publicados y verificados en la tienda.
+- Páginas `garantia` y `contacto` creadas. Textos de correos en `docs/emails.md`. Lista de lanzamiento en `docs/lanzamiento.md`.
+- Final review: revisor independiente sobre `theme/`. Sin críticos. 5 importantes corregidos y guardados (pendientes de publicar): "Avísame" cuando está agotado; texto de envío distinto para accesorios; ahorro calculado sobre una sola variante; textos de crédito sin prometer envío ni "solo con tu cédula"; franja lima del encabezado de página más angosta en móvil. Verificación: comprobaciones de texto en los archivos; sin prueba visual porque no se han publicado.
+- Menores corregidos de paso: condición de fichas, título vacío en preguntas, variante en el mensaje de WhatsApp del carrito, botones de 44 px, texto de Hot picks, tamaño de subtítulos en páginas de texto.
+
+Final: minor (deferred): las tres fichas de presupuesto enlazan a la misma colección sin filtrar (sección oculta hoy).
+Final: minor (deferred): `strip_html` + `escape` muestra entidades literales en descripciones de colección.
+Final: minor (deferred): `tk-extra.css` carga desde el pie; los bloques de producto pueden pintar un instante sin esos estilos.
+Final: Ruling: la validación de "Conoce tu cupo" usa los avisos nativos del navegador con texto en español, no mensajes en línea — bloquea el envío igual — costo: el aviso se ve distinto en cada navegador.
+Final: Ruling: sin verificar en vivo el cambio de variante en calculadora y barra de compra, ni la reacción del carrito al agregar accesorios — la tienda no permite agregar al carrito hasta que haya pagos y envío — costo: puede haber un desfase al cambiar de variante.
