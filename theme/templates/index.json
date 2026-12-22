@@ -3,7 +3,8 @@
   "hero": {
    "type": "tk-hero",
    "settings": {
-    "image": "shopify://shop_images/tesky-hero.jpg"
+    "image": "shopify://shop_images/tesky-hero.jpg",
+    "video": "shopify://files/videos/tesky-hero.mp4"
    }
   },
   "trust": {
