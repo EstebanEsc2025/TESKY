@@ -58,3 +58,11 @@ Final: minor (deferred): `tk-extra.css` carga desde el pie; los bloques de produ
 Final: Ruling: la validación de "Conoce tu cupo" usa los avisos nativos del navegador con texto en español, no mensajes en línea — bloquea el envío igual — costo: el aviso se ve distinto en cada navegador.
 Final: Ruling: sin verificar en vivo el cambio de variante en calculadora y barra de compra, ni la reacción del carrito al agregar accesorios — la tienda no permite agregar al carrito hasta que haya pagos y envío — costo: puede haber un desfase al cambiar de variante.
 - Correcciones de la revisión publicadas y verificadas en la tienda en vivo (textos de anuncios, confianza, pasos de crédito, envío de accesorios, ahorro por variante, franja de 64 px, subtítulos de 22 px, sin títulos vacíos ni errores de Liquid). "Avísame" no se pudo ver: no hay número de WhatsApp configurado.
+
+## 2026-12-22 (cuarta tanda): Tesky v2
+
+- Estudio de lawsofux.com y de los principios de UI de Figma; decisiones en `docs/diseno-v2.md`.
+- Copia de trabajo "Tesky v2" `gid://shopify/OnlineStoreTheme/169441886437` para previsualizar con datos reales y subir archivos por URL.
+- Nuevos bloques: `tk-pdp-badges`, `tk-credit-card`, `tk-buy-now`; `tk-price-box` reescrito; `templates/product.json` reordenado; sistema de acentos añadido al final de `assets/tk-extra.css`; formulario de cupo prellena el equipo desde `?equipo=`.
+- Imágenes de muestra regeneradas sin franja lima (afecta también al tema en vivo).
+Ruling: copia del tema en vez de editar el tema en vivo — permite ver el resultado real antes de publicar y subir por URL — costo: el identificador del tema cambia al publicar v2; el tema "Tesky" anterior queda como respaldo.
