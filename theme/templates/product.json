@@ -35,7 +35,7 @@
       "width_mobile": "fill",
       "height": "fit",
       "details_position": "flex-start",
-      "gap": 20,
+      "gap": 24,
       "sticky_details_desktop": true
      },
      "blocks": {
@@ -52,7 +52,7 @@
          "type": "text",
          "settings": {
           "text": "<p>{{ closest.product.vendor }}</p>",
-          "type_preset": "h6",
+          "type_preset": "paragraph",
           "width": "100%",
           "alignment": "left"
          }
@@ -67,32 +67,15 @@
           "alignment": "left"
          }
         },
-        "tkprice": {
-         "type": "tk-price-box",
-         "settings": {}
-        },
-        "price": {
-         "type": "price",
-         "settings": {
-          "show_sale_price_first": true,
-          "show_installments": false,
-          "show_tax_info": false,
-          "type_preset": "h3",
-          "width": "100%",
-          "alignment": "left"
-         }
-        },
         "badges": {
          "type": "tk-pdp-badges",
          "settings": {}
         }
        },
        "block_order": [
-        "badges",
         "vendor",
         "title",
-        "price",
-        "tkprice"
+        "badges"
        ]
       },
       "variants": {
@@ -133,7 +116,15 @@
       },
       "delivery": {
        "type": "tk-delivery",
-       "settings": {}
+       "settings": {
+        "row_1": "Llega a tu ciudad",
+        "note_1": "Te confirmamos el tiempo de entrega antes de despachar.",
+        "row_1_other": "Llega a tu ciudad",
+        "note_1_other": "Te confirmamos el tiempo de entrega antes de despachar.",
+        "row_2": "O recógelo en Facatativá",
+        "note_2": "Sin costo. Te avisamos cuando esté listo.",
+        "row_3": ""
+       }
       },
       "complete": {
        "type": "tk-complete-it",
@@ -141,7 +132,9 @@
       },
       "promise": {
        "type": "tk-promise",
-       "settings": {}
+       "settings": {
+        "item_4": ""
+       }
       },
       "specs": {
        "type": "tk-specs",
@@ -158,30 +151,25 @@
        },
        "blocks": {}
       },
-      "credit": {
-       "type": "tk-credit-card",
+      "buybox": {
+       "type": "tk-buybox",
        "settings": {}
       },
-      "buynow": {
-       "type": "tk-buy-now",
-       "settings": {}
-      },
-      "calc": {
-       "type": "tk-calculator",
+      "actions": {
+       "type": "tk-buy-actions",
        "settings": {}
       }
      },
      "block_order": [
       "head",
-      "credit",
+      "buybox",
       "variants",
-      "buynow",
+      "actions",
       "buy",
-      "calc",
       "delivery",
       "complete",
-      "promise",
       "specs",
+      "promise",
       "desc"
      ]
     }

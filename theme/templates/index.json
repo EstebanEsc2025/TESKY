@@ -1,325 +1,325 @@
 {
-  "sections": {
-    "hero": {
-      "type": "tk-hero",
-      "settings": {
-        "product": "samsung-galaxy-a36-5g-256-gb",
-        "image": "shopify://shop_images/tesky-hero-muestra.png"
-      }
-    },
-    "trust": {
-      "type": "tk-trust-strip",
-      "blocks": {
-        "t1": {
-          "type": "item",
-          "settings": {
-            "icon": "truck",
-            "title": "Envío gratis",
-            "text": "En todos los celulares"
-          }
-        },
-        "t2": {
-          "type": "item",
-          "settings": {
-            "icon": "id",
-            "title": "Paga a cuotas",
-            "text": "Con varias entidades"
-          }
-        },
-        "t3": {
-          "type": "item",
-          "settings": {
-            "icon": "shield",
-            "title": "Equipos nuevos",
-            "text": "Sellados y con garantía"
-          }
-        },
-        "t4": {
-          "type": "item",
-          "settings": {
-            "icon": "pin",
-            "title": "12 años en Faca",
-            "text": "Tienda física real"
-          }
-        }
-      },
-      "block_order": [
-        "t1",
-        "t2",
-        "t3",
-        "t4"
-      ],
-      "settings": {}
-    },
-    "budget": {
-      "type": "tk-chips",
-      "blocks": {
-        "b1": {
-          "type": "ficha",
-          "settings": {
-            "label": "Hasta $80 mil",
-            "note": "al mes",
-            "link": "shopify://collections/celulares"
-          }
-        },
-        "b2": {
-          "type": "ficha",
-          "settings": {
-            "label": "$80 a $150 mil",
-            "note": "al mes",
-            "link": "shopify://collections/celulares"
-          }
-        },
-        "b3": {
-          "type": "ficha",
-          "settings": {
-            "label": "Más de $150 mil",
-            "note": "al mes",
-            "link": "shopify://collections/celulares"
-          }
-        }
-      },
-      "block_order": [
-        "b1",
-        "b2",
-        "b3"
-      ],
-      "settings": {
-        "title": "¿Cuánto quieres pagar al mes?",
-        "text": "Elige tu presupuesto y te mostramos los equipos que te alcanzan.",
-        "only_with_plan": true
-      }
-    },
-    "best": {
-      "type": "tk-products",
-      "settings": {
-        "title": "Todos los celulares",
-        "collection": "celulares",
-        "limit": 8
-      }
-    },
-    "brands": {
-      "type": "tk-chips",
-      "blocks": {
-        "m1": {
-          "type": "ficha",
-          "settings": {
-            "label": "Samsung",
-            "link": "/collections/celulares?filter.p.vendor=Samsung"
-          }
-        },
-        "m2": {
-          "type": "ficha",
-          "settings": {
-            "label": "Xiaomi",
-            "link": "/collections/celulares?filter.p.vendor=Xiaomi"
-          }
-        },
-        "m3": {
-          "type": "ficha",
-          "settings": {
-            "label": "Motorola",
-            "link": "/collections/celulares?filter.p.vendor=Motorola"
-          }
-        },
-        "m4": {
-          "type": "ficha",
-          "settings": {
-            "label": "Tecno",
-            "link": "/collections/celulares?filter.p.vendor=Tecno"
-          }
-        },
-        "m5": {
-          "type": "ficha",
-          "settings": {
-            "label": "Honor",
-            "link": "/collections/celulares?filter.p.vendor=Honor"
-          }
-        },
-        "m6": {
-          "type": "ficha",
-          "settings": {
-            "label": "Todas",
-            "link": "shopify://collections/celulares"
-          }
-        }
-      },
-      "block_order": [
-        "m1",
-        "m2",
-        "m3",
-        "m4",
-        "m5",
-        "m6"
-      ],
-      "settings": {
-        "title": "Compra por marca"
-      }
-    },
-    "pay": {
-      "type": "tk-pay-methods",
-      "blocks": {
-        "p1": {
-          "type": "metodo",
-          "settings": {
-            "visible": false,
-            "name": "Addi",
-            "text": "Cuotas con respuesta en minutos, solo con tu cédula.",
-            "mode": "pagar"
-          }
-        },
-        "p2": {
-          "type": "metodo",
-          "settings": {
-            "visible": false,
-            "name": "Sistecrédito",
-            "text": "Paga semanal, quincenal o mensual.",
-            "mode": "pagar"
-          }
-        },
-        "p3": {
-          "type": "metodo",
-          "settings": {
-            "visible": false,
-            "name": "Sumas",
-            "text": "Crédito aunque no tengas historial.",
-            "mode": "pagar"
-          }
-        },
-        "p4": {
-          "type": "metodo",
-          "settings": {
-            "visible": true,
-            "name": "PayJoy",
-            "text": "Cuota inicial baja y el resto a plazos. Un asesor te acompaña.",
-            "mode": "asesor"
-          }
-        },
-        "p5": {
-          "type": "metodo",
-          "settings": {
-            "visible": true,
-            "name": "Krediya",
-            "text": "Financia tu celular con tu cédula. Te guiamos por WhatsApp.",
-            "mode": "asesor"
-          }
-        },
-        "p6": {
-          "type": "metodo",
-          "settings": {
-            "visible": true,
-            "name": "Contraentrega",
-            "text": "Pagas cuando recibes, donde la transportadora lo permita.",
-            "mode": "pagar"
-          }
-        },
-        "p7": {
-          "type": "metodo",
-          "settings": {
-            "visible": true,
-            "name": "PSE y tarjetas",
-            "text": "Débito, crédito y billeteras.",
-            "mode": "pagar"
-          }
-        }
-      },
-      "block_order": [
-        "p1",
-        "p2",
-        "p3",
-        "p4",
-        "p5",
-        "p6",
-        "p7"
-      ],
-      "settings": {}
-    },
-    "accesorios": {
-      "type": "tk-products",
-      "settings": {
-        "title": "Protege y completa tu equipo",
-        "collection": "accesorios",
-        "limit": 8,
-        "mist": true
-      }
-    },
-    "local": {
-      "type": "tk-local-store",
-      "settings": {
-        "map_link": "https://maps.app.goo.gl/tK3m5J7Usx9P9J7u8"
-      }
-    },
-    "faq": {
-      "type": "tk-faq",
-      "blocks": {
-        "q1": {
-          "type": "pregunta",
-          "settings": {
-            "q": "¿Los celulares son nuevos?",
-            "a": "<p>Sí. Todos los equipos son nuevos, vienen sellados y tienen garantía.</p>"
-          }
-        },
-        "q2": {
-          "type": "pregunta",
-          "settings": {
-            "q": "¿Cómo funciona el pago a cuotas?",
-            "a": "<p>Eliges tu equipo y la entidad con la que quieres financiarlo. La aprobación y las condiciones las define cada entidad. Si necesitas ayuda, un asesor te acompaña por WhatsApp.</p>"
-          }
-        },
-        "q3": {
-          "type": "pregunta",
-          "settings": {
-            "q": "¿El envío de verdad es gratis?",
-            "a": "<p>En todos los celulares, sí: el precio que ves ya incluye el envío a cualquier lugar de Colombia.</p>"
-          }
-        },
-        "q4": {
-          "type": "pregunta",
-          "settings": {
-            "q": "¿Puedo recoger en la tienda?",
-            "a": "<p>Claro. Puedes recoger tu pedido en nuestro local de Facatativá.</p>"
-          }
-        },
-        "q5": {
-          "type": "pregunta",
-          "settings": {
-            "q": "¿Qué pasa si quiero devolverlo?",
-            "a": "<p>En compras por internet tienes derecho de retracto dentro de los 5 días hábiles siguientes a la entrega, con el producto en las mismas condiciones en que lo recibiste.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "q1",
-        "q2",
-        "q3",
-        "q4",
-        "q5"
-      ],
-      "settings": {}
-    },
-    "club": {
-      "type": "tk-club",
-      "settings": {}
-    },
-    "hot": {
-      "type": "tk-hot-picks",
-      "settings": {
-        "collection": "mas-vendidos",
-        "limit": 5
-      }
-    }
+ "sections": {
+  "hero": {
+   "type": "tk-hero",
+   "settings": {
+    "product": "samsung-galaxy-a36-5g-256-gb",
+    "image": "shopify://shop_images/tesky-hero-muestra.png"
+   }
   },
-  "order": [
-    "hero",
-    "trust",
-    "hot",
-    "budget",
-    "best",
-    "brands",
-    "pay",
-    "accesorios",
-    "local",
-    "faq",
-    "club"
-  ]
+  "trust": {
+   "type": "tk-trust-strip",
+   "blocks": {
+    "t1": {
+     "type": "item",
+     "settings": {
+      "icon": "truck",
+      "title": "Envío gratis",
+      "text": "En todos los celulares"
+     }
+    },
+    "t2": {
+     "type": "item",
+     "settings": {
+      "icon": "id",
+      "title": "Paga a cuotas",
+      "text": "Con varias entidades"
+     }
+    },
+    "t3": {
+     "type": "item",
+     "settings": {
+      "icon": "shield",
+      "title": "Equipos nuevos",
+      "text": "Sellados y con garantía"
+     }
+    },
+    "t4": {
+     "type": "item",
+     "settings": {
+      "icon": "pin",
+      "title": "12 años en Faca",
+      "text": "Tienda física real"
+     }
+    }
+   },
+   "block_order": [
+    "t1",
+    "t2",
+    "t3",
+    "t4"
+   ],
+   "settings": {}
+  },
+  "budget": {
+   "type": "tk-chips",
+   "blocks": {
+    "b1": {
+     "type": "ficha",
+     "settings": {
+      "label": "Hasta $80 mil",
+      "note": "al mes",
+      "link": "shopify://collections/celulares"
+     }
+    },
+    "b2": {
+     "type": "ficha",
+     "settings": {
+      "label": "$80 a $150 mil",
+      "note": "al mes",
+      "link": "shopify://collections/celulares"
+     }
+    },
+    "b3": {
+     "type": "ficha",
+     "settings": {
+      "label": "Más de $150 mil",
+      "note": "al mes",
+      "link": "shopify://collections/celulares"
+     }
+    }
+   },
+   "block_order": [
+    "b1",
+    "b2",
+    "b3"
+   ],
+   "settings": {
+    "title": "¿Cuánto quieres pagar al mes?",
+    "text": "Elige tu presupuesto y te mostramos los equipos que te alcanzan.",
+    "only_with_plan": true
+   }
+  },
+  "best": {
+   "type": "tk-products",
+   "settings": {
+    "title": "Todos los celulares",
+    "collection": "celulares",
+    "limit": 8
+   }
+  },
+  "brands": {
+   "type": "tk-chips",
+   "blocks": {
+    "m1": {
+     "type": "ficha",
+     "settings": {
+      "label": "Samsung",
+      "link": "/collections/celulares?filter.p.vendor=Samsung"
+     }
+    },
+    "m2": {
+     "type": "ficha",
+     "settings": {
+      "label": "Xiaomi",
+      "link": "/collections/celulares?filter.p.vendor=Xiaomi"
+     }
+    },
+    "m3": {
+     "type": "ficha",
+     "settings": {
+      "label": "Motorola",
+      "link": "/collections/celulares?filter.p.vendor=Motorola"
+     }
+    },
+    "m4": {
+     "type": "ficha",
+     "settings": {
+      "label": "Tecno",
+      "link": "/collections/celulares?filter.p.vendor=Tecno"
+     }
+    },
+    "m5": {
+     "type": "ficha",
+     "settings": {
+      "label": "Honor",
+      "link": "/collections/celulares?filter.p.vendor=Honor"
+     }
+    },
+    "m6": {
+     "type": "ficha",
+     "settings": {
+      "label": "Todas",
+      "link": "shopify://collections/celulares"
+     }
+    }
+   },
+   "block_order": [
+    "m1",
+    "m2",
+    "m3",
+    "m4",
+    "m5",
+    "m6"
+   ],
+   "settings": {
+    "title": "Compra por marca"
+   }
+  },
+  "pay": {
+   "type": "tk-pay-methods",
+   "blocks": {
+    "p1": {
+     "type": "metodo",
+     "settings": {
+      "visible": false,
+      "name": "Addi",
+      "text": "Cuotas con respuesta en minutos, solo con tu cédula.",
+      "mode": "pagar"
+     }
+    },
+    "p2": {
+     "type": "metodo",
+     "settings": {
+      "visible": false,
+      "name": "Sistecrédito",
+      "text": "Paga semanal, quincenal o mensual.",
+      "mode": "pagar"
+     }
+    },
+    "p3": {
+     "type": "metodo",
+     "settings": {
+      "visible": false,
+      "name": "Sumas",
+      "text": "Crédito aunque no tengas historial.",
+      "mode": "pagar"
+     }
+    },
+    "p4": {
+     "type": "metodo",
+     "settings": {
+      "visible": true,
+      "name": "PayJoy",
+      "text": "Cuota inicial baja y el resto a plazos. Un asesor te acompaña.",
+      "mode": "asesor"
+     }
+    },
+    "p5": {
+     "type": "metodo",
+     "settings": {
+      "visible": true,
+      "name": "Krediya",
+      "text": "Financia tu celular con tu cédula. Te guiamos por WhatsApp.",
+      "mode": "asesor"
+     }
+    },
+    "p6": {
+     "type": "metodo",
+     "settings": {
+      "visible": true,
+      "name": "Contraentrega",
+      "text": "Pagas cuando recibes, donde la transportadora lo permita.",
+      "mode": "pagar"
+     }
+    },
+    "p7": {
+     "type": "metodo",
+     "settings": {
+      "visible": true,
+      "name": "PSE y tarjetas",
+      "text": "Débito, crédito y billeteras.",
+      "mode": "pagar"
+     }
+    }
+   },
+   "block_order": [
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "p5",
+    "p6",
+    "p7"
+   ],
+   "settings": {}
+  },
+  "accesorios": {
+   "type": "tk-products",
+   "settings": {
+    "title": "Protege y completa tu equipo",
+    "collection": "accesorios",
+    "limit": 8,
+    "mist": true
+   }
+  },
+  "local": {
+   "type": "tk-local-store",
+   "settings": {
+    "map_link": "https://maps.app.goo.gl/tK3m5J7Usx9P9J7u8"
+   }
+  },
+  "faq": {
+   "type": "tk-faq",
+   "blocks": {
+    "q1": {
+     "type": "pregunta",
+     "settings": {
+      "q": "¿Los celulares son nuevos?",
+      "a": "<p>Sí. Todos los equipos son nuevos, vienen sellados y tienen garantía.</p>"
+     }
+    },
+    "q2": {
+     "type": "pregunta",
+     "settings": {
+      "q": "¿Cómo funciona el pago a cuotas?",
+      "a": "<p>Eliges tu equipo y la entidad con la que quieres financiarlo. La aprobación y las condiciones las define cada entidad. Si necesitas ayuda, un asesor te acompaña por WhatsApp.</p>"
+     }
+    },
+    "q3": {
+     "type": "pregunta",
+     "settings": {
+      "q": "¿El envío de verdad es gratis?",
+      "a": "<p>En todos los celulares, sí: el precio que ves ya incluye el envío a cualquier lugar de Colombia.</p>"
+     }
+    },
+    "q4": {
+     "type": "pregunta",
+     "settings": {
+      "q": "¿Puedo recoger en la tienda?",
+      "a": "<p>Claro. Puedes recoger tu pedido en nuestro local de Facatativá.</p>"
+     }
+    },
+    "q5": {
+     "type": "pregunta",
+     "settings": {
+      "q": "¿Qué pasa si quiero devolverlo?",
+      "a": "<p>En compras por internet tienes derecho de retracto dentro de los 5 días hábiles siguientes a la entrega, con el producto en las mismas condiciones en que lo recibiste.</p>"
+     }
+    }
+   },
+   "block_order": [
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5"
+   ],
+   "settings": {}
+  },
+  "club": {
+   "type": "tk-club",
+   "settings": {}
+  },
+  "hot": {
+   "type": "tk-hot-picks",
+   "settings": {
+    "collection": "mas-vendidos",
+    "limit": 5
+   }
+  }
+ },
+ "order": [
+  "hero",
+  "trust",
+  "hot",
+  "budget",
+  "best",
+  "brands",
+  "pay",
+  "accesorios",
+  "local",
+  "faq",
+  "club"
+ ]
 }

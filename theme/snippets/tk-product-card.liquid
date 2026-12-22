@@ -1,0 +1,39 @@
+{% doc %}
+  Tarjeta de producto de Tesky (única para carruseles y Hot picks): foto, descuento, marca, nombre,
+  precio de contado con el anterior, línea de crédito y botón de ancho completo. Toda la tarjeta es un enlace.
+  @param {object} product - Producto
+  @param {string} [cta] - Texto del botón
+  @param {boolean} [strong] - Botón lima (para selecciones destacadas)
+  @example
+  {% render 'tk-product-card', product: product, cta: 'Ver equipo' %}
+{% enddoc %}
+{%- liquid
+  assign v = product.variants.first
+  assign pct = 0
+  if v.compare_at_price > v.price
+    assign pct = v.compare_at_price | minus: v.price | times: 100 | divided_by: v.compare_at_price
+  endif
+  assign c = product.metafields.tesky.cuota_desde.value | plus: 0
+-%}
+<a class="tk-pc{% if strong %} tk-pc--strong{% endif %} tk-focus" href="{{ product.url }}">
+  <span class="tk-pc__media">
+    {%- if product.featured_image -%}
+      {{ product.featured_image | image_url: width: 560 | image_tag: loading: 'lazy', widths: '280,420,560', sizes: '(min-width:750px) 240px, 60vw', alt: product.featured_image.alt | default: product.title }}
+    {%- else -%}
+      {{ 'product-1' | placeholder_svg_tag }}
+    {%- endif -%}
+    {%- if pct > 0 -%}<span class="tk-pc__off">−{{ pct }}%</span>{%- endif -%}
+    {%- unless product.available -%}<span class="tk-pc__out">Agotado</span>{%- endunless -%}
+  </span>
+  <span class="tk-pc__body">
+    <span class="tk-pc__vendor">{{ product.vendor | escape }}</span>
+    <span class="tk-pc__title">{{ product.title | escape }}</span>
+    <span class="tk-pc__price"><b>{% if product.price_varies %}Desde {% endif %}{{ v.price | money_without_trailing_zeros }}</b>{% if pct > 0 %}<s>{{ v.compare_at_price | money_without_trailing_zeros }}</s>{% endif %}</span>
+    {%- if settings.tk_ref_plan_enabled and c > 0 -%}
+      <span class="tk-pc__credit">o desde {{ c | times: 100 | money_without_trailing_zeros }} al mes</span>
+    {%- elsif product.type == 'Celular' and settings.tk_installments_text != blank -%}
+      <span class="tk-pc__credit">{{ settings.tk_installments_text | escape }}</span>
+    {%- endif -%}
+  </span>
+  <span class="tk-pc__cta">{{ cta | default: 'Ver equipo' | escape }}</span>
+</a>

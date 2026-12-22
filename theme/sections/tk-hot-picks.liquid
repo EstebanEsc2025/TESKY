@@ -1,72 +1,29 @@
 {% comment %}
   Section contract.
-  "Hot picks": selección destacada de una colección, en tarjetas grandes numeradas sobre fondo azul oscuro.
-  Muestra precio de contado, precio anterior y ahorro cuando el producto tiene precio de comparación.
+  "Hot picks": selección destacada de una colección con la tarjeta de producto de Tesky y botón lima.
 {% endcomment %}
 {%- assign col = section.settings.collection -%}
 {%- if col.products.size > 0 -%}
 <div class="tk-hot">
-  <div class="tk-hot__slab" aria-hidden="true"></div>
   <div class="tk-wrap">
     <div class="tk-hot__head">
       <h2 class="tk-display tk-hot__title">{{ section.settings.title | escape }}</h2>
       {%- if section.settings.text != blank -%}<p>{{ section.settings.text | escape }}</p>{%- endif -%}
     </div>
-    <ol class="tk-scroller tk-hot__row">
+    <ul class="tk-scroller tk-hot__row">
       {%- for product in col.products limit: section.settings.limit -%}
-        <li class="tk-hot__card">
-          <a class="tk-hot__link tk-focus" href="{{ product.url }}">
-            <span class="tk-hot__n" aria-hidden="true">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>
-            <span class="tk-hot__media">
-              {%- if product.featured_image -%}{{ product.featured_image | image_url: width: 640 | image_tag: loading: 'lazy', widths: '320,480,640', sizes: '(min-width:750px) 300px, 70vw', alt: product.featured_image.alt | default: product.title }}{%- endif -%}
-            </span>
-            <span class="tk-hot__body">
-              <span class="tk-hot__vendor">{{ product.vendor | escape }}</span>
-              <b class="tk-hot__name">{{ product.title | escape }}</b>
-              {% render 'tk-save', product: product, label: section.settings.save_label %}
-              <span class="tk-hot__price"><b>{{ product.price | money_without_trailing_zeros }}</b>{% if product.compare_at_price > product.price %} <s>{{ product.compare_at_price | money_without_trailing_zeros }}</s>{% endif %}</span>
-              <span class="tk-hot__sub">{{ section.settings.price_note | escape }}</span>
-              <span class="tk-btn tk-btn--lime tk-hot__cta">{{ section.settings.cta | escape }} <span aria-hidden="true">→</span></span>
-            </span>
-          </a>
-        </li>
+        <li class="tk-hot__card">{% render 'tk-product-card', product: product, cta: section.settings.cta, strong: true %}</li>
       {%- endfor -%}
-    </ol>
+    </ul>
   </div>
 </div>
 {%- endif -%}
-{% stylesheet %}
-.tk-hot{position:relative;background:var(--tk-navy);color:#fff;padding-block:44px 48px;overflow:hidden;isolation:isolate}
-.tk-hot__slab{position:absolute;z-index:-1;right:-25%;bottom:-12%;width:80%;height:30%;background:var(--tk-navy-2);transform:skewY(-14deg)}
-.tk-hot__head{margin-bottom:22px}
-.tk-hot__title{display:inline-block;font-size:clamp(2.75rem,15vw,5.5rem);margin:0;background:var(--tk-lime);color:var(--tk-navy);text-transform:uppercase;letter-spacing:-.03em;padding:.04em .16em;border-radius:.1em .1em .1em 0;transform:rotate(-3deg);transform-origin:left bottom}
-.tk-hot__head p{margin:18px 0 0;max-width:36ch;color:rgba(255,255,255,.8);font-weight:500}
-.tk-hot__row{list-style:none;margin-block:0;padding-block:8px 4px;counter-reset:hot}
-.tk-hot__card{width:74vw;max-width:300px}
-.tk-hot__link{position:relative;display:flex;flex-direction:column;height:100%;background:#fff;color:var(--tk-navy);border-radius:20px 20px 20px 6px;overflow:hidden;text-decoration:none;transition:transform .25s var(--tk-ease)}
-.tk-hot__link:hover{transform:translateY(-6px)}
-.tk-hot__n{position:absolute;left:12px;top:6px;z-index:1;font-family:var(--font-heading--family);font-weight:800;font-size:3rem;line-height:1;color:var(--tk-navy);-webkit-text-stroke:0;opacity:.92}
-.tk-hot__media{display:block;aspect-ratio:1;background:var(--tk-mist)}
-.tk-hot__media img{width:100%;height:100%;object-fit:contain;display:block}
-.tk-hot__body{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:14px 16px 16px;flex:1}
-.tk-hot__vendor{font-size:.6875rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--tk-ink)}
-.tk-hot__name{font-weight:700;font-size:1rem;line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.4em}
-.tk-hot .tk-hot__body .tk-save{background:var(--tk-navy);color:var(--tk-lime)}
-.tk-hot__price b{font-family:var(--font-heading--family);font-weight:800;font-size:1.625rem;line-height:1;font-variant-numeric:tabular-nums}
-.tk-hot__price s{color:var(--tk-ink);font-size:.875rem}
-.tk-hot__sub{font-size:.8125rem;color:var(--tk-ink)}
-.tk-hot__cta{margin-top:auto;width:100%;min-height:44px}
-@media (prefers-reduced-motion:reduce){.tk-hot__link{transition:none}}
-@media (min-width:750px){.tk-hot{padding-block:72px}}
-{% endstylesheet %}
 {% schema %}
 {"name":"Tesky · Hot picks","settings":[
 {"type":"text","id":"title","label":"Título","default":"Hot picks"},
-{"type":"text","id":"text","label":"Texto","default":"Nuestra selección de la semana. Llévalo de contado o págalo a cuotas."},
+{"type":"text","id":"text","label":"Texto","default":"Lo que más recomendamos esta semana. De contado con descuento, o a cuotas."},
 {"type":"collection","id":"collection","label":"Colección"},
 {"type":"range","id":"limit","label":"Cantidad","min":3,"max":8,"step":1,"default":5},
-{"type":"text","id":"save_label","label":"Texto de ahorro","default":"De contado ahorras"},
-{"type":"text","id":"price_note","label":"Nota bajo el precio","default":"Precio de contado · o paga a cuotas"},
 {"type":"text","id":"cta","label":"Botón","default":"Lo quiero"}],
 "presets":[{"name":"Tesky · Hot picks"}]}
 {% endschema %}

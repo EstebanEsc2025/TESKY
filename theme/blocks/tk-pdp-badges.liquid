@@ -1,21 +1,14 @@
 {% doc %}
-  Fila de sellos sobre el título del producto: oferta con porcentaje, estado y red.
+  Sellos cortos bajo el título del producto: estado y red.
   @example
   {% content_for 'block', type: 'tk-pdp-badges', id: 'tk-badges' %}
 {% enddoc %}
-{%- liquid
-  assign p = closest.product
-  assign v = p.selected_or_first_available_variant
-  assign pct = 0
-  if v.compare_at_price > v.price
-    assign pct = v.compare_at_price | minus: v.price | times: 100 | divided_by: v.compare_at_price
-  endif
--%}
+{%- assign p = closest.product -%}
 <div class="tk-badges" {{ block.shopify_attributes }}>
-  {%- if pct > 0 -%}<span class="tk-badge tk-badge--hot">{{ block.settings.offer | escape }} −{{ pct }}%</span>{%- endif -%}
   {%- if block.settings.state != blank -%}<span class="tk-badge">{{ block.settings.state | escape }}</span>{%- endif -%}
-  {%- if p.metafields.tesky.red.value -%}<span class="tk-badge tk-badge--v">{{ p.metafields.tesky.red.value | escape }}</span>{%- endif -%}
+  {%- if p.metafields.tesky.red.value -%}<span class="tk-badge">{{ p.metafields.tesky.red.value | escape }}</span>{%- endif -%}
+  {%- if p.metafields.tesky.garantia_meses.value -%}<span class="tk-badge">Garantía {{ p.metafields.tesky.garantia_meses.value }} meses</span>{%- endif -%}
 </div>
 {% schema %}
-{"name":"Tesky · Sellos","settings":[{"type":"text","id":"offer","label":"Texto de oferta","default":"Oferta"},{"type":"text","id":"state","label":"Estado","default":"Nuevo y sellado"}],"presets":[{"name":"Tesky · Sellos"}]}
+{"name":"Tesky · Sellos","settings":[{"type":"text","id":"state","label":"Estado","default":"Nuevo y sellado"}],"presets":[{"name":"Tesky · Sellos"}]}
 {% endschema %}
