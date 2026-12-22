@@ -37,10 +37,10 @@
 {%- endif -%}
 {% stylesheet %}
 .tk-hot{position:relative;background:var(--tk-navy);color:#fff;padding-block:44px 48px;overflow:hidden;isolation:isolate}
-.tk-hot__slab{position:absolute;z-index:-1;left:-20%;top:-10%;width:70%;height:42%;background:var(--tk-lime);transform:skewY(-14deg);opacity:.95}
+.tk-hot__slab{position:absolute;z-index:-1;right:-25%;bottom:-12%;width:80%;height:30%;background:var(--tk-navy-2);transform:skewY(-14deg)}
 .tk-hot__head{margin-bottom:22px}
-.tk-hot__title{font-size:clamp(2.75rem,15vw,5.5rem);margin:0;color:var(--tk-navy);text-transform:uppercase;letter-spacing:-.03em}
-.tk-hot__head p{margin:26px 0 0;max-width:36ch;color:rgba(255,255,255,.8);font-weight:500}
+.tk-hot__title{display:inline-block;font-size:clamp(2.75rem,15vw,5.5rem);margin:0;background:var(--tk-lime);color:var(--tk-navy);text-transform:uppercase;letter-spacing:-.03em;padding:.04em .16em;border-radius:.1em .1em .1em 0;transform:rotate(-3deg);transform-origin:left bottom}
+.tk-hot__head p{margin:18px 0 0;max-width:36ch;color:rgba(255,255,255,.8);font-weight:500}
 .tk-hot__row{list-style:none;margin-block:0;padding-block:8px 4px;counter-reset:hot}
 .tk-hot__card{width:74vw;max-width:300px}
 .tk-hot__link{position:relative;display:flex;flex-direction:column;height:100%;background:#fff;color:var(--tk-navy);border-radius:20px 20px 20px 6px;overflow:hidden;text-decoration:none;transition:transform .25s var(--tk-ease)}
@@ -57,7 +57,7 @@
 .tk-hot__sub{font-size:.8125rem;color:var(--tk-ink)}
 .tk-hot__cta{margin-top:auto;width:100%;min-height:44px}
 @media (prefers-reduced-motion:reduce){.tk-hot__link{transition:none}}
-@media (min-width:750px){.tk-hot{padding-block:72px}.tk-hot__slab{width:44%;height:52%}}
+@media (min-width:750px){.tk-hot{padding-block:72px}}
 {% endstylesheet %}
 {% schema %}
 {"name":"Tesky · Hot picks","settings":[
