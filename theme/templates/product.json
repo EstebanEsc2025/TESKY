@@ -113,19 +113,22 @@
        "blocks": {
         "quantity": {
          "type": "quantity",
+         "static": true,
          "settings": {}
         },
         "add-to-cart": {
          "type": "add-to-cart",
+         "static": true,
          "settings": {
           "style_class": "button"
          }
+        },
+        "accelerated-checkout": {
+         "type": "accelerated-checkout",
+         "static": true,
+         "settings": {}
         }
-       },
-       "block_order": [
-        "quantity",
-        "add-to-cart"
-       ]
+       }
       },
       "delivery": {
        "type": "tk-delivery",
