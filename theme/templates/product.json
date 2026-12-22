@@ -1,0 +1,29 @@
+{"sections":{
+"main":{"type":"product-information","blocks":{
+ "media-gallery":{"type":"_product-media-gallery","static":true,"settings":{"media_presentation":"carousel","media_columns":"two","image_gap":4,"large_first_image":false,"icons_style":"chevron","slideshow_controls_style":"dots","slideshow_mobile_controls_style":"dots","thumbnail_position":"right","thumbnail_width":44,"thumbnail_radius":0,"aspect_ratio":"1","constrain_to_viewport":false,"media_fit":"contain","media_radius":16,"extend_media":false,"zoom":true,"hide_variants":true},"blocks":{}},
+ "product-details":{"type":"_product-details","static":true,"settings":{"width":"fill","width_mobile":"fill","height":"fit","details_position":"flex-start","gap":20,"sticky_details_desktop":true},"blocks":{
+  "head":{"type":"group","settings":{"content_direction":"column","gap":8,"width":"fill","width_mobile":"fill"},"blocks":{
+    "vendor":{"type":"text","settings":{"text":"<p>{{ closest.product.vendor }}</p>","type_preset":"h6","width":"100%","alignment":"left"}},
+    "title":{"type":"text","settings":{"text":"<h1>{{ closest.product.title }}</h1>","type_preset":"h3","width":"100%","max_width":"normal","alignment":"left"}},
+    "tkprice":{"type":"tk-price-box","settings":{}},
+    "price":{"type":"price","settings":{"show_sale_price_first":true,"show_installments":false,"show_tax_info":false,"type_preset":"h5","width":"100%","alignment":"left"}}},
+   "block_order":["vendor","title","tkprice","price"]},
+  "variants":{"type":"variant-picker","settings":{"variant_style":"buttons","show_swatches":true,"alignment":"left"},"blocks":{}},
+  "calc":{"type":"tk-calculator","settings":{}},
+  "buy":{"type":"buy-buttons","settings":{"stacking":true,"show_pickup_availability":true,"gift_card_form":false},"blocks":{
+    "quantity":{"type":"quantity","settings":{}},
+    "add-to-cart":{"type":"add-to-cart","settings":{"style_class":"button"}}},"block_order":["quantity","add-to-cart"]},
+  "delivery":{"type":"tk-delivery","settings":{}},
+  "complete":{"type":"tk-complete-it","settings":{}},
+  "promise":{"type":"tk-promise","settings":{}},
+  "specs":{"type":"tk-specs","settings":{}},
+  "desc":{"type":"text","settings":{"text":"{{ closest.product.description }}","width":"100%","max_width":"none","alignment":"left","type_preset":"rte"},"blocks":{}}},
+  "block_order":["head","variants","calc","buy","delivery","complete","promise","specs","desc"]}},
+ "settings":{"content_width":"content-center-aligned","desktop_media_position":"left","equal_columns":false,"limit_details_width":false,"gap":48,"enable_sticky_add_to_cart":false,"background_color":"{{ settings.color_palette.color8 }}","padding-block-start":16,"padding-block-end":40}},
+"related":{"type":"product-recommendations","settings":{}},
+"faq":{"type":"tk-faq","blocks":{
+ "q1":{"type":"pregunta","settings":{"q":"¿Cómo lo pago a cuotas?","a":"<p>Escríbenos por WhatsApp o deja tus datos en la página de crédito. Un asesor te dice con qué entidad puedes financiarlo y cuánto te queda la cuota.</p>"}},
+ "q2":{"type":"pregunta","settings":{"q":"¿Cuánto tarda en llegar?","a":"<p>Depende de tu ciudad. Te confirmamos el tiempo de entrega antes de despachar y te enviamos el número de guía.</p>"}},
+ "q3":{"type":"pregunta","settings":{"q":"¿Tiene garantía?","a":"<p>Sí. Todos los equipos son nuevos y tienen garantía. Puedes tramitarla en el local o por envío.</p>"}}},"block_order":["q1","q2","q3"],"settings":{"title":"Dudas sobre tu compra"}},
+"sticky":{"type":"tk-sticky-buy","settings":{}}},
+"order":["main","related","faq","sticky"]}

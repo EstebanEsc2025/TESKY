@@ -1,0 +1,38 @@
+{% doc %}
+  "Llévalo completo": accesorios sugeridos (metacampo tesky.accesorios) con botón para agregarlos al carrito en un toque.
+  @example
+  {% content_for 'block', type: 'tk-complete-it', id: 'tk-complete' %}
+{% enddoc %}
+{%- assign acc = closest.product.metafields.tesky.accesorios.value -%}
+{%- if acc and acc.count > 0 -%}
+<tk-complete class="tk-complete" {{ block.shopify_attributes }}>
+  <h3 class="tk-block-title">{{ block.settings.title | escape }}</h3>
+  <ul class="tk-complete__list">
+    {%- for a in acc limit: 4 -%}
+      {%- if a.available -%}
+      <li>
+        {%- if a.featured_image -%}{{ a.featured_image | image_url: width: 120 | image_tag: loading: 'lazy', alt: '' }}{%- endif -%}
+        <span><b>{{ a.title | escape }}</b><small>{{ a.price | money_without_trailing_zeros }}</small></span>
+        <button type="button" class="tk-complete__add tk-focus" data-variant="{{ a.selected_or_first_available_variant.id }}" data-done="{{ block.settings.added | escape }}">{{ block.settings.add | escape }}<span class="tk-visually-hidden"> {{ a.title | escape }}</span></button>
+      </li>
+      {%- endif -%}
+    {%- endfor -%}
+  </ul>
+</tk-complete>
+<script>
+if(!customElements.get('tk-complete')){customElements.define('tk-complete',class extends HTMLElement{connectedCallback(){this.addEventListener('click',async(e)=>{const b=e.target.closest('[data-variant]');if(!b||b.disabled)return;b.disabled=true;try{const r=await fetch((window.Shopify&&Shopify.routes?Shopify.routes.root:'/')+'cart/add.js',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({items:[{id:Number(b.dataset.variant),quantity:1}]})});if(!r.ok)throw new Error();b.firstChild.textContent=b.dataset.done;b.classList.add('is-done');const c=await (await fetch((window.Shopify&&Shopify.routes?Shopify.routes.root:'/')+'cart.js')).json();document.dispatchEvent(new CustomEvent('cart:update',{bubbles:true,detail:{resource:c,sourceId:'tk-complete',data:{itemCount:c.item_count,source:'tk-complete'}}}));}catch(err){b.disabled=false;b.firstChild.textContent='Reintentar';}});}});}
+</script>
+{%- endif -%}
+{% stylesheet %}
+.tk-complete{display:block;width:100%}
+.tk-complete__list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.tk-complete__list li{display:grid;grid-template-columns:52px 1fr auto;gap:10px;align-items:center;border:1px solid var(--tk-border);border-radius:14px;padding:8px}
+.tk-complete__list img{width:52px;height:52px;object-fit:contain;background:var(--tk-mist);border-radius:10px}
+.tk-complete__list b{display:block;font-size:.875rem;line-height:1.2;color:var(--tk-navy)}
+.tk-complete__list small{color:var(--tk-ink);font-variant-numeric:tabular-nums}
+.tk-complete__add{min-height:44px;padding:0 14px;border-radius:12px;border:1.5px solid var(--tk-navy);background:#fff;color:var(--tk-navy);font-weight:700;font-size:.875rem;cursor:pointer}
+.tk-complete__add.is-done{background:var(--tk-lime);border-color:var(--tk-lime)}
+{% endstylesheet %}
+{% schema %}
+{"name":"Tesky · Llévalo completo","settings":[{"type":"text","id":"title","label":"Título","default":"Llévalo completo"},{"type":"text","id":"add","label":"Botón","default":"Agregar"},{"type":"text","id":"added","label":"Botón (agregado)","default":"Agregado"}],"presets":[{"name":"Tesky · Llévalo completo"}]}
+{% endschema %}

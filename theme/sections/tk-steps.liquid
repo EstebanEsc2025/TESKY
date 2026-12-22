@@ -1,0 +1,28 @@
+{% comment %}
+  Section contract.
+  Pasos numerados (por ejemplo, cómo funciona el crédito). Cada bloque es un paso.
+{% endcomment %}
+<div class="tk-section tk-steps">
+  <div class="tk-wrap">
+    <h2 class="tk-h2">{{ section.settings.title | escape }}</h2>
+    {%- if section.settings.text != blank -%}<p class="tk-sub">{{ section.settings.text | escape }}</p>{%- endif -%}
+    <ol class="tk-steps__list">
+      {%- for block in section.blocks -%}
+        <li {{ block.shopify_attributes }}><span class="tk-steps__n" aria-hidden="true">{{ forloop.index }}</span><div><b>{{ block.settings.title | escape }}</b><p>{{ block.settings.text | escape }}</p></div></li>
+      {%- endfor -%}
+    </ol>
+  </div>
+</div>
+{% stylesheet %}
+.tk-steps__list{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:14px}
+.tk-steps__list li{display:flex;gap:14px;align-items:flex-start}
+.tk-steps__n{flex:none;width:44px;height:44px;display:grid;place-items:center;background:var(--tk-lime);color:var(--tk-navy);font-family:var(--font-heading--family);font-weight:800;font-size:1.25rem;border-radius:14px 14px 14px 3px}
+.tk-steps__list b{font-family:var(--font-heading--family);font-weight:800;font-size:1.0625rem;color:var(--tk-navy)}
+.tk-steps__list p{margin:4px 0 0;color:var(--tk-ink);line-height:1.45}
+@media (min-width:750px){.tk-steps__list{grid-template-columns:repeat(3,1fr);gap:32px}}
+{% endstylesheet %}
+{% schema %}
+{"name":"Tesky · Pasos","max_blocks":6,"settings":[{"type":"text","id":"title","label":"Título","default":"Así de fácil"},{"type":"text","id":"text","label":"Texto"}],
+"blocks":[{"type":"paso","name":"Paso","settings":[{"type":"text","id":"title","label":"Título","default":"Elige tu equipo"},{"type":"textarea","id":"text","label":"Texto","default":"Mira el catálogo y escoge el celular que quieres."}]}],
+"presets":[{"name":"Tesky · Pasos"}]}
+{% endschema %}

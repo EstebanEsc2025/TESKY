@@ -1,0 +1,18 @@
+{% doc %}
+  Cuota y sello de envío gratis dentro de la tarjeta de producto. Usa el producto más cercano.
+  @example
+  {% content_for 'block', type: 'tk-card-cuota', id: 'cuota' %}
+{% enddoc %}
+{%- assign p = closest.product -%}
+{%- if p -%}
+<div class="tk-cardq" {{ block.shopify_attributes }}>
+  {% render 'tk-cuota', product: p, size: 'card' %}
+  {%- if block.settings.show_shipping and p.type == 'Celular' -%}<span class="tk-tag">{% render 'tk-icon', name: 'truck', size: 16 %} {{ block.settings.shipping_text | escape }}</span>{%- endif -%}
+</div>
+{%- endif -%}
+{% stylesheet %}
+.tk-cardq{display:flex;flex-direction:column;align-items:flex-start;gap:4px;width:100%}
+{% endstylesheet %}
+{% schema %}
+{"name":"Tesky · Cuota","settings":[{"type":"checkbox","id":"show_shipping","label":"Mostrar envío gratis en celulares","default":true},{"type":"text","id":"shipping_text","label":"Texto de envío","default":"Envío gratis"}],"presets":[{"name":"Tesky · Cuota"}]}
+{% endschema %}

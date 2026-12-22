@@ -1,0 +1,20 @@
+{% doc %}
+  Promesas de entrega en la página de producto: filas de texto con ícono.
+  @example
+  {% content_for 'block', type: 'tk-delivery', id: 'tk-delivery' %}
+{% enddoc %}
+<ul class="tk-list tk-delivery" {{ block.shopify_attributes }}>
+  {%- if block.settings.row_1 != blank -%}<li>{% render 'tk-icon', name: 'truck', size: 20 %}<span><b>{{ block.settings.row_1 | escape }}</b><small>{{ block.settings.note_1 | escape }}</small></span></li>{%- endif -%}
+  {%- if block.settings.row_2 != blank -%}<li>{% render 'tk-icon', name: 'pin', size: 20 %}<span><b>{{ block.settings.row_2 | escape }}</b><small>{{ block.settings.note_2 | escape }}</small></span></li>{%- endif -%}
+  {%- if block.settings.row_3 != blank -%}<li>{% render 'tk-icon', name: 'cash', size: 20 %}<span><b>{{ block.settings.row_3 | escape }}</b><small>{{ block.settings.note_3 | escape }}</small></span></li>{%- endif -%}
+</ul>
+{% stylesheet %}
+.tk-delivery{border:1px solid var(--tk-border);border-radius:16px;padding:14px}
+{% endstylesheet %}
+{% schema %}
+{"name":"Tesky · Entrega","settings":[
+{"type":"text","id":"row_1","label":"Fila 1","default":"Envío gratis a toda Colombia"},{"type":"text","id":"note_1","label":"Detalle 1","default":"Te confirmamos el tiempo de entrega según tu ciudad."},
+{"type":"text","id":"row_2","label":"Fila 2","default":"Recoge en nuestra tienda de Facatativá"},{"type":"text","id":"note_2","label":"Detalle 2","default":"Sin costo. Te avisamos cuando esté listo."},
+{"type":"text","id":"row_3","label":"Fila 3","default":"Paga a cuotas o contraentrega"},{"type":"text","id":"note_3","label":"Detalle 3","default":"Un asesor te ayuda a elegir por WhatsApp."}],
+"presets":[{"name":"Tesky · Entrega"}]}
+{% endschema %}

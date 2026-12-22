@@ -1,0 +1,59 @@
+{% comment %}
+  Section contract.
+  Formulario "Conoce tu cupo": pre-solicitud de crédito que llega al correo de la tienda. Exige autorización de datos.
+  La cédula solo acepta números (6 a 10 dígitos). No envía nada a terceros.
+{% endcomment %}
+<div class="tk-section tk-section--mist tk-cupo" id="cupo">
+  <div class="tk-wrap tk-cupo__wrap">
+    <h2 class="tk-h2">{{ section.settings.title | escape }}</h2>
+    <p class="tk-sub">{{ section.settings.text | escape }}</p>
+    {%- form 'contact', id: 'tk-cupo-form', class: 'tk-cupo__form' -%}
+      {%- if form.posted_successfully? -%}
+        <p class="tk-cupo__ok" role="status" tabindex="-1">{{ section.settings.success | escape }}</p>
+      {%- else -%}
+        {%- if form.errors -%}<p class="tk-cupo__err" role="alert">{{ section.settings.error | escape }}</p>{%- endif -%}
+        <input type="hidden" name="contact[tags]" value="solicitud-credito">
+        <input type="hidden" name="contact[Asunto]" value="Solicitud de crédito">
+        <label>Nombre completo<input type="text" name="contact[name]" autocomplete="name" required data-msg="Escribe tu nombre completo."></label>
+        <label>Número de cédula<input type="text" name="contact[Cédula]" inputmode="numeric" pattern="[0-9]{6,10}" maxlength="10" required autocomplete="off" data-msg="Escribe tu cédula solo con números (6 a 10 dígitos)."></label>
+        <label>Celular (WhatsApp)<input type="tel" name="contact[phone]" inputmode="tel" pattern="[0-9 +]{10,15}" autocomplete="tel" required data-msg="Escribe un número de celular válido."></label>
+        <label>Correo electrónico<input type="email" name="contact[email]" autocomplete="email" required data-msg="Escribe un correo válido."></label>
+        <label>Ciudad o municipio<input type="text" name="contact[Ciudad]" autocomplete="address-level2" required data-msg="Escribe tu ciudad o municipio."></label>
+        <label>Equipo que te interesa<input type="text" name="contact[Equipo]" value="{{ section.settings.prefill | escape }}"></label>
+        <label>¿Cuánto puedes dar de cuota inicial?<input type="text" name="contact[Cuota inicial]" inputmode="numeric" placeholder="Ejemplo: 100000"></label>
+        <label class="tk-cupo__check"><input type="checkbox" name="contact[Autoriza tratamiento de datos]" value="Sí" required data-msg="Debes autorizar el tratamiento de tus datos para continuar."><span>{{ section.settings.consent | escape }} <a href="{{ shop.privacy_policy.url | default: '/policies/privacy-policy' }}" target="_blank" rel="noopener">{{ section.settings.consent_link | escape }}</a>.</span></label>
+        <button class="tk-btn tk-btn--lime" type="submit">{{ section.settings.btn | escape }}</button>
+        <p class="tk-cupo__note">{{ section.settings.note | escape }}</p>
+      {%- endif -%}
+    {%- endform -%}
+  </div>
+</div>
+<script>
+(function(){var f=document.getElementById('tk-cupo-form');if(!f)return;f.querySelectorAll('[data-msg]').forEach(function(el){el.addEventListener('invalid',function(){el.setCustomValidity(el.dataset.msg)});el.addEventListener('input',function(){el.setCustomValidity('')});el.addEventListener('change',function(){el.setCustomValidity('')})});var ok=f.querySelector('.tk-cupo__ok');if(ok){ok.focus()}})();
+</script>
+{% stylesheet %}
+.tk-cupo__wrap{max-width:640px}
+.tk-cupo__form{margin-top:20px;display:grid;gap:14px;background:#fff;border-radius:var(--tk-radius);padding:18px;border:1px solid var(--tk-border)}
+.tk-cupo__form label{display:grid;gap:6px;font-weight:600;font-size:.9375rem;color:var(--tk-navy)}
+.tk-cupo__form input[type=text],.tk-cupo__form input[type=tel],.tk-cupo__form input[type=email]{min-height:48px;border-radius:12px;border:1.5px solid var(--tk-border);padding:0 14px;font-size:1rem;color:var(--tk-navy);background:#fff;width:100%}
+.tk-cupo__form input:focus-visible{outline:3px solid var(--tk-lime);border-color:var(--tk-navy)}
+.tk-cupo__check{grid-template-columns:24px 1fr;align-items:start;gap:10px!important;font-weight:500!important;font-size:.875rem!important;line-height:1.4}
+.tk-cupo__check input{width:22px;height:22px;accent-color:var(--tk-navy);margin:0}
+.tk-cupo__check a{color:inherit;font-weight:700}
+.tk-cupo__ok{background:var(--tk-lime);color:var(--tk-navy);font-weight:700;padding:16px;border-radius:12px;margin:0}
+.tk-cupo__err{background:#fdecec;color:#a11d22;font-weight:600;padding:12px;border-radius:12px;margin:0}
+.tk-cupo__note{margin:0;font-size:.8125rem;color:var(--tk-ink)}
+{% endstylesheet %}
+{% schema %}
+{"name":"Tesky · Conoce tu cupo","settings":[
+{"type":"text","id":"title","label":"Título","default":"Conoce tu cupo"},
+{"type":"textarea","id":"text","label":"Texto","default":"Déjanos tus datos y un asesor te escribe por WhatsApp para decirte con qué entidad puedes financiar tu celular."},
+{"type":"text","id":"prefill","label":"Equipo prellenado"},
+{"type":"text","id":"consent","label":"Autorización de datos","default":"Autorizo a Tesky a tratar mis datos para estudiar mi solicitud de crédito y contactarme, según la"},
+{"type":"text","id":"consent_link","label":"Texto del enlace","default":"política de tratamiento de datos"},
+{"type":"text","id":"btn","label":"Botón","default":"Enviar solicitud"},
+{"type":"text","id":"note","label":"Nota","default":"Enviar la solicitud no te compromete a nada. La aprobación depende de cada entidad."},
+{"type":"text","id":"success","label":"Mensaje de éxito","default":"Recibimos tu solicitud. Te escribimos por WhatsApp en horario de atención."},
+{"type":"text","id":"error","label":"Mensaje de error","default":"No pudimos enviar tu solicitud. Revisa los datos e inténtalo de nuevo."}],
+"presets":[{"name":"Tesky · Conoce tu cupo"}]}
+{% endschema %}

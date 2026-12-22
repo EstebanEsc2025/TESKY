@@ -1,0 +1,43 @@
+{% doc %}
+  Ficha técnica desde los metacampos tesky.* del producto. No muestra nada si no hay datos.
+  @example
+  {% content_for 'block', type: 'tk-specs', id: 'tk-specs' %}
+{% enddoc %}
+{%- liquid
+  assign p = closest.product
+  assign m = p.metafields.tesky
+  assign has = false
+  if m.memoria.value or m.ram.value or m.pantalla.value or m.bateria.value or m.camara.value or m.red.value
+    assign has = true
+  endif
+-%}
+{%- if has or m.en_la_caja.value -%}
+<div class="tk-specs" {{ block.shopify_attributes }}>
+  {%- if has -%}
+  <h3 class="tk-block-title">{{ block.settings.title | escape }}</h3>
+  <dl class="tk-specs__grid">
+    {%- if m.pantalla.value -%}<div><dt>Pantalla</dt><dd>{{ m.pantalla.value | escape }}</dd></div>{%- endif -%}
+    {%- if m.memoria.value -%}<div><dt>Memoria</dt><dd>{{ m.memoria.value | escape }}</dd></div>{%- endif -%}
+    {%- if m.ram.value -%}<div><dt>RAM</dt><dd>{{ m.ram.value | escape }}</dd></div>{%- endif -%}
+    {%- if m.camara.value -%}<div><dt>Cámara</dt><dd>{{ m.camara.value | escape }}</dd></div>{%- endif -%}
+    {%- if m.bateria.value -%}<div><dt>Batería</dt><dd>{{ m.bateria.value | escape }}</dd></div>{%- endif -%}
+    {%- if m.red.value -%}<div><dt>Red</dt><dd>{{ m.red.value | escape }}</dd></div>{%- endif -%}
+  </dl>
+  {%- endif -%}
+  {%- if m.en_la_caja.value -%}
+    <h3 class="tk-block-title tk-specs__box">{{ block.settings.box_title | escape }}</h3>
+    <ul class="tk-list">{%- for it in m.en_la_caja.value -%}<li>{% render 'tk-icon', name: 'box', size: 18 %}<span>{{ it | escape }}</span></li>{%- endfor -%}</ul>
+  {%- endif -%}
+</div>
+{%- endif -%}
+{% stylesheet %}
+.tk-specs{width:100%}
+.tk-specs__grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0}
+.tk-specs__grid div{background:var(--tk-mist);border-radius:12px;padding:10px 12px}
+.tk-specs__grid dt{font-size:.75rem;color:var(--tk-ink);font-weight:600}
+.tk-specs__grid dd{margin:2px 0 0;font-weight:700;color:var(--tk-navy);font-size:.9375rem}
+.tk-specs__box{margin-top:18px}
+{% endstylesheet %}
+{% schema %}
+{"name":"Tesky · Ficha técnica","settings":[{"type":"text","id":"title","label":"Título","default":"Lo esencial"},{"type":"text","id":"box_title","label":"Título de la caja","default":"Qué trae la caja"}],"presets":[{"name":"Tesky · Ficha técnica"}]}
+{% endschema %}
