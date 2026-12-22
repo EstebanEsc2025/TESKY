@@ -46,7 +46,7 @@
         {%- if a.available and n < 3 -%}{%- unless in_cart contains key -%}
           {%- assign in_cart = in_cart | append: key -%}{%- assign n = n | plus: 1 -%}
           <li>{%- if a.featured_image -%}{{ a.featured_image | image_url: width: 100 | image_tag: loading: 'lazy', alt: '' }}{%- else -%}<span></span>{%- endif -%}<span><b>{{ a.title | escape }}</b><small>{{ a.price | money_without_trailing_zeros }}</small></span>
-          <form method="post" action="{{ routes.cart_add_url }}"><input type="hidden" name="id" value="{{ a.selected_or_first_available_variant.id }}"><input type="hidden" name="quantity" value="1"><button class="tk-cx__add" type="submit">Agregar<span class="tk-visually-hidden"> {{ a.title | escape }}</span></button></form></li>
+          <a class="tk-cx__add tk-focus" href="{{ routes.cart_add_url }}?id={{ a.selected_or_first_available_variant.id }}&quantity=1">Agregar<span class="tk-visually-hidden"> {{ a.title | escape }}</span></a></li>
         {%- endunless -%}{%- endif -%}
       {%- endfor -%}
     {%- endfor -%}

@@ -3,7 +3,8 @@
   "hero": {
    "type": "tk-hero",
    "settings": {
-    "product": "samsung-galaxy-a36-5g-256-gb"
+    "product": "samsung-galaxy-a36-5g-256-gb",
+    "image": "shopify://shop_images/tesky-hero-muestra.png"
    }
   },
   "trust": {

@@ -23,3 +23,4 @@
 .tk-cx__list small{color:var(--tk-ink)}
 .tk-cx__add{min-height:40px;padding:0 12px;border-radius:10px;border:1.5px solid var(--tk-navy);background:#fff;color:var(--tk-navy);font-weight:700;font-size:.8125rem;cursor:pointer}
 .tk-cx .tk-btn{width:100%}
+a.tk-cx__add{display:inline-flex;align-items:center;text-decoration:none}
