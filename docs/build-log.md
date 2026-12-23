@@ -105,3 +105,4 @@ Ruling: se añade un segundo elemento en movimiento (antes solo el video) — lo
 - `config/settings_data.json` (solo en Shopify): `tk_installments_text` pasa a "A cuotas o financiado".
 - Revisado en captura de celular: inicio y página de producto, sin desbordes; la pestaña cabe en una línea.
 - Observado: la tienda ya se llama Tesky y está en pesos (COP). Los productos siguen saliendo "Agotado".
+- Publicado con el sí del dueño ("Publicar Tesky v5"). Comprobado en la tienda en vivo, en pantalla de celular: inicio, producto, crédito y preguntas frecuentes muestran los textos nuevos, sin "con descuento" ni "Paga a cuotas", sin errores de Liquid y sin desborde horizontal.
