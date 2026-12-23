@@ -40,6 +40,21 @@ Estado al 2026-12-22. El tema Tesky ya es el tema publicado en nimbret.com.
 - Revisar en el celular: inicio, listado, producto, carrito, crédito, garantía y contacto.
 - Conectar Google Analytics, píxel de Meta y de TikTok cuando existan las cuentas.
 
-## Recordatorio (2026-12-23)
+## Recordatorios para el dueño (2026-12-23)
 
-El dueño está terminando de configurar la tienda para empezar a vender. Pidió que se le recuerde solicitar una revisión de lo que falte o no sepa configurar: pagos, envío a Colombia, moneda, idioma, nombre de la tienda, WhatsApp, políticas, impuestos y productos reales.
+Cosas que pidió que se le recuerden. Repetirlas al final de cada entrega hasta que estén resueltas.
+
+### 1. Revisión de la configuración de la tienda
+
+Está terminando de configurar la tienda para empezar a vender. Cuando termine, debe pedir la revisión de lo que falte o no sepa configurar: pagos, envío a Colombia, moneda, idioma, nombre de la tienda, WhatsApp, políticas, impuestos y productos reales.
+
+### 2. Material para los 5 videos que faltan
+
+Lo está consiguiendo con la tienda física. Cuando lo tenga, lo envía y se continúa con esos videos (detalle en `docs/marketing/formatos.md`, sección 7).
+
+| Qué enviar | Para cuál video |
+|---|---|
+| 2 o 3 modelos reales con precio de contado y precio normal | 6 · Recomendación por presupuesto, 7 · Gancho de precio |
+| Fotos o video reales de esos equipos (en la mano, la caja, el mostrador) | 6, 7 y 10 · ¿Vale la pena? |
+| Una promoción real para enero: modelo, precio antes y ahora, hasta cuándo y por qué baja | 8 · Bajó de precio |
+| La tienda en pesos y en español | 9 · Cómo se compra (recorrido de "Pide tu cupo") |

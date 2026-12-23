@@ -88,6 +88,20 @@ Así se sabe si lo que funcionó fue el gancho, el tema o el cierre.
 **5 · Cómo decir que tu celular ya no da más (20 s, dramatización)**
 Tres escenas rápidas con la misma persona: "Yo lo cargo tres veces al día, es por si acaso." / "No, no está lento, es que yo soy paciente." / "¿Fotos? No, yo guardo los recuerdos en la mente." Cierre a cámara: "Si te viste ahí, en Tesky lo cambias a cuotas."
 
-## 8. Costo real
+## 8. Costo y cotización (2026-12-23)
 
-El piloto de 15 s descontó unos 76 créditos de Higgsfield, no los 15 de la cotización. Con 1.460 créditos disponibles alcanza, en números gruesos, para unos 18 clips de 15 s. Un video de 35 a 40 s son 3 clips. Cada lote se cotiza con sus referencias antes de generarlo.
+**Corrección.** El piloto costó 15,12 créditos (15 el video y 0,12 la presentadora), igual a la cotización. La cifra de "unos 76" que se dio antes estaba mal: se sacó de la diferencia de saldo, y en ese intervalo la cuenta tuvo otros consumos que no salieron de esta sesión (Kling 4.5 Preview 45, mejora de video 8,95, Seed Audio 3, GPT Image 1,75 y Anime Cast 1,75, el 23 de diciembre entre las 7:19 y las 7:36 a. m. hora Colombia).
+
+**Tarifa.** 1 crédito por segundo de video. Cada clip dura entre 4 y 15 segundos, así que los videos más largos se arman con varios clips.
+
+| Video | Duración | Clips | Créditos |
+|---|---|---|---|
+| 2 · La pregunta que casi nadie hace | 18 s | 9 + 9 | 18 |
+| 3 · ¿Te negaron el crédito? | 20 s | 10 + 10 | 20 |
+| 4 · Se le apagó el celular el 31 | 35 s | 12 + 12 + 11 | 35 |
+| 5 · Cómo decir que tu celular ya no da más | 20 s | 10 + 10 | 20 |
+| **Total** | **93 s** | **9 clips** | **93** |
+
+Saldo al cotizar: 1.455 créditos. Repetir un clip que salga mal cuesta lo mismo, 1 crédito por segundo; en el peor caso (repetir todos una vez) serían 186.
+
+**Riesgo a vigilar.** La voz se genera dentro de cada clip, así que en un video de varios clips puede cambiar el timbre de un clip a otro. Orden propuesto: generar primero el video 2 (18 créditos), comprobar que la voz se mantiene entre sus dos clips y, si pasa, seguir con los otros tres.
