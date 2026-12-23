@@ -48,6 +48,8 @@ Lectura de la tabla:
 - Una sola idea por video y un solo llamado a la acción.
 - Presentadora de marca, nunca clienta; solo afirmaciones aprobadas; ningún precio inventado.
 - Las historias y sketches hechos con IA se publican como dramatización y con la etiqueta de contenido generado con IA.
+- Todo video termina con un llamado a la acción dicho por la persona y repetido en pantalla. Por ahora: "Pide tu cupo en nuestra página".
+- Las formas de pago se dicen así: "a cuotas, financiado o de contado". En los videos no se dice "con descuento".
 - No se generan con IA equipos concretos ni el local: eso debe ser material real.
 
 ## 6. Variaciones para aprender rápido
@@ -126,3 +128,12 @@ Saldo al cotizar: 1.455 créditos. Repetir un clip que salga mal cuesta lo mismo
 - Transcripción: coincide con el guion salvo tres puntos que la máquina oye distinto y hay que escuchar: el nombre "Laura" al inicio del video 4 (transcrito "a la hora"), y la palabra "Tesky", que sale escrita "Teske", "Tesqui" o "Teschi" según el clip.
 - Prompts de edición: uno por video en `docs/marketing/edicion/`, generados con `scripts/ugc/prompts_edicion.py`. Cada entrega nueva lleva el suyo.
 - Herramientas de revisión y montaje: `scripts/ugc/revisar.py` y `scripts/ugc/unir.py`.
+
+## 11. Ajustes pedidos por el dueño (2026-12-23)
+
+- Video 4: el dueño pidió quitar "con descuento" y aclaró que Tesky vende "a cuotas, financiado o de contado". Se volvió a generar el clip final con esa frase y con el llamado a la acción dicho (12 créditos).
+- Llamado a la acción al final de todos los videos: se generó un cierre hablado reutilizable por presentador (4 créditos cada uno): `brand/ugc/clips/cta-presentadora.mp4` ("Pide tu cupo en nuestra página") y `cta-presentador.mp4` ("Entra a nuestra página y pide tu cupo"). Se agregó a los videos 1, 2 y 5. El 3 ya lo traía y el 4 lo trae en su clip nuevo.
+- El piloto pasa a ser el video 1 (`video-01-ojo-antes-de-sacar-a-credito.mp4`); la versión sin cierre queda en `clips/video-01-sin-cta.mp4`.
+- Duraciones finales: video 1, 18,9 s; video 2, 19,1 s; video 3, 18,2 s; video 4, 33,2 s; video 5, 21,8 s.
+- Los prompts de edición tienen ahora una sección de CTA final obligatoria.
+- Costo de este ajuste: 20 créditos. Saldo: 1.342.

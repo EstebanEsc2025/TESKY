@@ -8,10 +8,10 @@ Adjunta al sistema de edición estos dos archivos y pega el prompt completo:
 ## Prompt
 
 ```text
-Edita este video vertical de Tesky para TikTok, Reels y Shorts. Tesky es una tienda de celulares nuevos de Colombia: se pagan a cuotas o de contado con descuento.
+Edita este video vertical de Tesky para TikTok, Reels y Shorts. Tesky es una tienda de celulares nuevos de Colombia: se pagan a cuotas, financiados o de contado.
 
 ARCHIVO
-video-04-se-le-apago-el-31.mp4 · 31,9 segundos · vertical · con voz en español, sin texto ni música.
+video-04-se-le-apago-el-31.mp4 · 33,2 segundos · vertical · con voz en español, sin texto ni música.
 
 QUÉ ES
 - Tipo de anuncio: Historia con bucles (dramatización).
@@ -28,6 +28,7 @@ LO QUE NO SE TOCA
 - No presentes a la persona como clienta o cliente real: es presentadora de la marca.
 - Los únicos números permitidos en pantalla son «31» y «11:58», porque están en el guion.
 - La historia va en tercera persona: no pongas textos como «me pasó» ni «mi experiencia».
+- No escribas «descuento» en ninguna tarjeta.
 
 ESTILO TESKY
 - Colores: azul noche #0B1026, lima #C6FF3D y blanco #FFFFFF. El lima es el único acento.
@@ -44,7 +45,7 @@ REGLAS DE EDICIÓN
 - Zona segura para TikTok y Reels: nada en el 12 % superior, el 22 % inferior ni el 12 % derecho. Subtítulos centrados entre el 60 y el 70 % de la altura.
 - Sonido: la voz siempre al frente. Música instrumental sin letra unos 20 dB por debajo de la voz. Un efecto corto y discreto al entrar cada tarjeta.
 - Máximo un emoji en todo el video. Sin filtros de color ni transiciones llamativas.
-- Cierre: logo de Tesky y una sola acción escrita.
+- El video termina siempre con el CTA final descrito abajo.
 
 MÚSICA
 Empieza con algo de suspenso y poco volumen. En el segundo 23,3, cuando llega la solución, cambia a un tono más ligero y optimista.
@@ -63,9 +64,11 @@ GUION CON TIEMPOS (segundos)
 19,3 – 20,0 · (silencio)  [Mano voltea el celular boca abajo]
 20,3 – 23,1 · Y ahí estaba… equivocada.  [Selfie, dedo arriba y sonrisa]
 23,4 – 24,6 · No hay que pagarlo todo de una.  [Selfie, la mano dice no]
-24,9 – 28,6 · En Tesky lo estrenas a cuotas o de contado con descuento,  [Sentada; primer plano; de pie con el celular]
-29,0 – 29,7 · y te llega a la casa.  [Selfie, asiente]
-30,3 – 31,9 · (silencio)  [Selfie, sonríe y señala con el pulgar]
+25,3 – 26,6 · En Tesky lo estrenas a cuotas,  [Selfie; luego de pie junto a la ventana]
+26,7 – 28,1 · financiado o de contado,  [De pie, cuenta las opciones con los dedos]
+28,2 – 29,1 · y te llega a la casa.  [De pie]
+30,0 – 31,5 · Pide tu cupo en nuestra página.  [Selfie, señala hacia abajo]
+31,5 – 33,2 · (silencio)  [Selfie, sonríe]
 
 TEXTO EN PANTALLA Y TARJETAS (segundos)
 0,0 – 4,1 · Gancho: «Se le apagó el celular el 31 a las 11:58 p. m.». Resalta «11:58». Efecto de sonido de apagado en el segundo 0,9.
@@ -76,9 +79,15 @@ TEXTO EN PANTALLA Y TARJETAS (segundos)
 17,8 – 19,0 · Burbuja de pensamiento: «No tengo para uno nuevo».
 22,3 – 23,1 · Palabra grande en lima: «Equivocada». Efecto de sonido y acercamiento. Es el giro del video.
 23,4 – 24,6 · Titular: «No hay que pagarlo todo de una».
-24,9 – 28,6 · Dos tarjetas que entran con la voz: «A cuotas» (26,2) y «De contado con descuento» (27,4). Sin cifras.
-29,0 – 29,7 · Texto corto: «Te llega a la casa».
-29,7 – 31,9 · Cierre: logo de Tesky y «Pide tu cupo en la web».
+25,3 – 28,1 · Tres tarjetas que entran con la voz: «A cuotas» (26,3), «Financiado» (26,7) y «De contado» (27,4). Sin cifras.
+28,2 – 29,1 · Texto corto: «Te llega a la casa».
+29,7 – 33,2 · CTA final.
+
+CTA FINAL (obligatorio)
+- Empieza cuando la persona dice la frase de cierre y se queda hasta el último cuadro, mínimo 2 segundos.
+- Muestra el logo de Tesky y, debajo, un botón en lima con el texto «Pide tu cupo» y la línea «en la web de Tesky».
+- Una flecha pequeña apunta hacia abajo, hacia el botón o el enlace de la plataforma. Acompaña el gesto de la persona.
+- Es la única acción que se pide en todo el video. No pongas dirección web, teléfono ni WhatsApp: todavía no están definidos.
 
 GANCHOS ALTERNOS PARA VARIANTES
 - Su celular murió 2 minutos antes del feliz año
@@ -92,7 +101,7 @@ EXPORTAR
 
 ## Para publicar
 
-Texto: "Si tu celular lleva meses avisando, no esperes al 31. En Tesky lo estrenas a cuotas o de contado con descuento. Dramatización."
+Texto: "Si tu celular lleva meses avisando, no esperes al 31. En Tesky lo estrenas a cuotas, financiado o de contado. Dramatización."
 
 Etiquetas: #añonuevo #estrenarcelular #celulares #celularesacuotas #colombia #tesky
 

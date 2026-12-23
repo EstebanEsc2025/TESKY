@@ -8,10 +8,10 @@ Adjunta al sistema de edición estos dos archivos y pega el prompt completo:
 ## Prompt
 
 ```text
-Edita este video vertical de Tesky para TikTok, Reels y Shorts. Tesky es una tienda de celulares nuevos de Colombia: se pagan a cuotas o de contado con descuento.
+Edita este video vertical de Tesky para TikTok, Reels y Shorts. Tesky es una tienda de celulares nuevos de Colombia: se pagan a cuotas, financiados o de contado.
 
 ARCHIVO
-video-02-la-pregunta-que-casi-nadie-hace.mp4 · 15,2 segundos · vertical · con voz en español, sin texto ni música.
+video-02-la-pregunta-que-casi-nadie-hace.mp4 · 19,1 segundos · vertical · con voz en español, sin texto ni música.
 
 QUÉ ES
 - Tipo de anuncio: Consejo de asesora.
@@ -42,7 +42,7 @@ REGLAS DE EDICIÓN
 - Zona segura para TikTok y Reels: nada en el 12 % superior, el 22 % inferior ni el 12 % derecho. Subtítulos centrados entre el 60 y el 70 % de la altura.
 - Sonido: la voz siempre al frente. Música instrumental sin letra unos 20 dB por debajo de la voz. Un efecto corto y discreto al entrar cada tarjeta.
 - Máximo un emoji en todo el video. Sin filtros de color ni transiciones llamativas.
-- Cierre: logo de Tesky y una sola acción escrita.
+- El video termina siempre con el CTA final descrito abajo.
 
 MÚSICA
 Ritmo medio, tono de confianza. Sube un poco en el cierre.
@@ -56,7 +56,9 @@ GUION CON TIEMPOS (segundos)
 8,8 – 10,2 · Es cuánto terminas pagando  [Primer plano, se acerca]
 10,3 – 10,9 · en total.  [Selfie, asiente]
 10,9 – 12,5 · (silencio)  [De pie, toma el celular]
-12,5 – 15,0 · En Tesky te lo decimos antes de firmar.  [Selfie, sonríe]
+12,8 – 15,0 · En Tesky te lo decimos antes de firmar.  [Selfie, sonríe]
+15,4 – 17,3 · Pide tu cupo en nuestra página.  [Selfie, señala hacia abajo]
+17,3 – 19,1 · (silencio)  [Selfie, sonríe]
 
 TEXTO EN PANTALLA Y TARJETAS (segundos)
 0,0 – 2,8 · Gancho: «La pregunta que casi nadie hace». Resalta «casi nadie».
@@ -65,7 +67,14 @@ TEXTO EN PANTALLA Y TARJETAS (segundos)
 7,7 – 8,7 · Tarjeta «Cuota» que se tacha.
 8,8 – 10,9 · Tarjeta «Total a pagar» con visto bueno en lima. Es el momento más importante: acercamiento y efecto de sonido.
 10,9 – 12,5 · Tarjeta fija durante el silencio: «Pregunta siempre: ¿cuánto pago en total?»
-12,5 – 15,2 · Cierre: logo de Tesky y «Pide tu cupo en la web».
+12,8 – 15,0 · Solo subtítulos. Resalta «antes de firmar».
+15,2 – 19,1 · CTA final.
+
+CTA FINAL (obligatorio)
+- Empieza cuando la persona dice la frase de cierre y se queda hasta el último cuadro, mínimo 2 segundos.
+- Muestra el logo de Tesky y, debajo, un botón en lima con el texto «Pide tu cupo» y la línea «en la web de Tesky».
+- Una flecha pequeña apunta hacia abajo, hacia el botón o el enlace de la plataforma. Acompaña el gesto de la persona.
+- Es la única acción que se pide en todo el video. No pongas dirección web, teléfono ni WhatsApp: todavía no están definidos.
 
 GANCHOS ALTERNOS PARA VARIANTES
 - Lo que más plata te cuesta al comprar celular

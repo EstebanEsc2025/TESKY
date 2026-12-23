@@ -32,7 +32,13 @@ REGLAS = """REGLAS DE EDICIÓN
 - Zona segura para TikTok y Reels: nada en el 12 % superior, el 22 % inferior ni el 12 % derecho. Subtítulos centrados entre el 60 y el 70 % de la altura.
 - Sonido: la voz siempre al frente. Música instrumental sin letra unos 20 dB por debajo de la voz. Un efecto corto y discreto al entrar cada tarjeta.
 - Máximo un emoji en todo el video. Sin filtros de color ni transiciones llamativas.
-- Cierre: logo de Tesky y una sola acción escrita."""
+- El video termina siempre con el CTA final descrito abajo."""
+
+CTA = """CTA FINAL (obligatorio)
+- Empieza cuando la persona dice la frase de cierre y se queda hasta el último cuadro, mínimo 2 segundos.
+- Muestra el logo de Tesky y, debajo, un botón en lima con el texto «Pide tu cupo» y la línea «en la web de Tesky».
+- Una flecha pequeña apunta hacia abajo, hacia el botón o el enlace de la plataforma. Acompaña el gesto de la persona.
+- Es la única acción que se pide en todo el video. No pongas dirección web, teléfono ni WhatsApp: todavía no están definidos."""
 
 EXPORTAR = """EXPORTAR
 - 1080 × 1920, vertical, H.264 con audio AAC, igual que el piloto editado.
@@ -40,7 +46,33 @@ EXPORTAR = """EXPORTAR
 - Si puedes entregar variantes, exporta también una versión con cada gancho alterno. Solo cambia el texto del gancho; todo lo demás queda igual."""
 
 VIDEOS = [
- dict(n=2, slug="la-pregunta-que-casi-nadie-hace", archivo="video-02-la-pregunta-que-casi-nadie-hace.mp4", dur="15,2",
+ dict(n=1, slug="ojo-antes-de-sacar-a-credito", archivo="video-01-ojo-antes-de-sacar-a-credito.mp4", dur="18,9",
+  tipo="Consejo de asesora", quien="la presentadora de Tesky",
+  idea="Tres preguntas que hay que hacer antes de sacar un celular a crédito: cuota inicial, cuota mensual y total a pagar.",
+  musica="Ritmo medio, tono de confianza. Sube un poco en el cierre.",
+  guion=[("0,2 – 2,0","Ojo antes de sacar un celular a crédito.","Primer plano, gesto de «ojo» con el dedo"),
+         ("2,3 – 3,2","Pregunta tres cosas:","Sentada, muestra el celular"),
+         ("4,0 – 5,3","la cuota inicial,","Selfie, se acomoda el pelo"),
+         ("6,0 – 7,0","cuánto pagas al mes","Dedo sobre la pantalla del celular"),
+         ("7,6 – 8,7","y cuánto pagas en total.","Selfie, palma abierta"),
+         ("9,0 – 10,8","(silencio)","De pie, deja el celular"),
+         ("11,1 – 14,0","En Tesky te lo decimos antes de firmar.","Selfie, sonríe"),
+         ("15,2 – 17,1","Pide tu cupo en nuestra página.","Selfie, señala hacia abajo"),
+         ("17,1 – 18,9","(silencio)","Selfie, sonríe")],
+  pantalla=[("0,0 – 2,0","Gancho: «¡Ojo! antes de sacar un celular a crédito». Resalta «¡Ojo!»."),
+            ("2,3 – 3,2","Tarjeta «3 cosas» con tres renglones vacíos numerados."),
+            ("4,0 – 5,3","Tarjeta «1 · Cuota inicial» con un signo de pregunta en lugar de cifra."),
+            ("6,0 – 7,0","Tarjeta «2 · Cuota al mes» con un signo de pregunta en lugar de cifra."),
+            ("7,6 – 8,7","Tarjeta «3 · Total a pagar» con un signo de pregunta en lugar de cifra."),
+            ("9,0 – 10,8","La tarjeta «3 cosas» vuelve con los tres renglones marcados con visto bueno."),
+            ("11,1 – 14,0","Solo subtítulos. Resalta «antes de firmar»."),
+            ("15,0 – 18,9","CTA final.")],
+  ganchos=["3 preguntas antes de sacar celular a crédito","No firmes un crédito sin preguntar esto"],
+  extra=[],
+  post="Antes de sacar un celular a crédito pregunta tres cosas: cuota inicial, cuota al mes y total a pagar. En Tesky te lo decimos antes de firmar.",
+  tags="#celularesacuotas #credito #celulares #consejos #colombia #tesky"),
+
+ dict(n=2, slug="la-pregunta-que-casi-nadie-hace", archivo="video-02-la-pregunta-que-casi-nadie-hace.mp4", dur="19,1",
   tipo="Consejo de asesora", quien="la presentadora de Tesky",
   idea="Antes de comprar un celular hay que preguntar cuánto se paga en total. El video abre una pregunta y solo la responde a la mitad.",
   musica="Ritmo medio, tono de confianza. Sube un poco en el cierre.",
@@ -52,14 +84,17 @@ VIDEOS = [
          ("8,8 – 10,2","Es cuánto terminas pagando","Primer plano, se acerca"),
          ("10,3 – 10,9","en total.","Selfie, asiente"),
          ("10,9 – 12,5","(silencio)","De pie, toma el celular"),
-         ("12,5 – 15,0","En Tesky te lo decimos antes de firmar.","Selfie, sonríe")],
+         ("12,8 – 15,0","En Tesky te lo decimos antes de firmar.","Selfie, sonríe"),
+         ("15,4 – 17,3","Pide tu cupo en nuestra página.","Selfie, señala hacia abajo"),
+         ("17,3 – 19,1","(silencio)","Selfie, sonríe")],
   pantalla=[("0,0 – 2,8","Gancho: «La pregunta que casi nadie hace». Resalta «casi nadie»."),
             ("4,1 – 6,1","Titular corto: «La que más plata cuesta». Resalta «plata». Acercamiento suave."),
             ("6,4 – 7,5","Tarjeta «Precio» que se tacha."),
             ("7,7 – 8,7","Tarjeta «Cuota» que se tacha."),
             ("8,8 – 10,9","Tarjeta «Total a pagar» con visto bueno en lima. Es el momento más importante: acercamiento y efecto de sonido."),
             ("10,9 – 12,5","Tarjeta fija durante el silencio: «Pregunta siempre: ¿cuánto pago en total?»"),
-            ("12,5 – 15,2","Cierre: logo de Tesky y «Pide tu cupo en la web»." )],
+            ("12,8 – 15,0","Solo subtítulos. Resalta «antes de firmar»."),
+            ("15,2 – 19,1","CTA final.")],
   ganchos=["Lo que más plata te cuesta al comprar celular","Antes de comprar celular, pregunta esto"],
   extra=[],
   post="Antes de sacar un celular a crédito, pregunta cuánto vas a pagar en total. En Tesky te lo decimos antes de firmar.",
@@ -83,13 +118,13 @@ VIDEOS = [
             ("3,9 – 6,2","Tres fichas genéricas que entran una por una: «Entidad 1», «Entidad 2», «Entidad 3», cada una con un ícono distinto. Sin nombres ni logos reales."),
             ("9,8 – 12,0","La ficha «Entidad 1» recibe una equis. La ficha «Entidad 2» recibe un signo de pregunta que cambia a visto bueno en «otra puede». No escribas «aprobado»."),
             ("12,6 – 14,6","Texto sobrio y bien legible: «La decisión es de cada entidad». Sin efecto llamativo: es la frase que da confianza."),
-            ("14,8 – 18,2","Cierre: logo de Tesky y «Pide tu cupo en la web».")],
+            ("15,8 – 18,2","CTA final.")],
   ganchos=["Que te nieguen un crédito no es el final","Si te dijeron que no, mira esto"],
   extra=["No escribas «aprobación segura», «sin importar reportes», «100 %» ni nada que suene a promesa de aprobación."],
   post="¿Te negaron el crédito para el celular? Cada entidad evalúa distinto y la decisión es de cada una. Pide tu cupo en nuestra página y te contamos qué opciones hay.",
   tags="#celularesacuotas #credito #celulares #consejos #colombia #tesky"),
 
- dict(n=4, slug="se-le-apago-el-31", archivo="video-04-se-le-apago-el-31.mp4", dur="31,9",
+ dict(n=4, slug="se-le-apago-el-31", archivo="video-04-se-le-apago-el-31.mp4", dur="33,2",
   tipo="Historia con bucles (dramatización)", quien="la presentadora de Tesky, que cuenta la historia de otra persona",
   idea="A alguien se le apagó el celular justo antes del feliz año. Lo peor no fue eso, sino creer que no podía pagar uno nuevo. Cada frase deja una pregunta abierta hasta el giro del segundo 23.",
   musica="Empieza con algo de suspenso y poco volumen. En el segundo 23,3, cuando llega la solución, cambia a un tono más ligero y optimista.",
@@ -106,9 +141,11 @@ VIDEOS = [
          ("19,3 – 20,0","(silencio)","Mano voltea el celular boca abajo"),
          ("20,3 – 23,1","Y ahí estaba… equivocada.","Selfie, dedo arriba y sonrisa"),
          ("23,4 – 24,6","No hay que pagarlo todo de una.","Selfie, la mano dice no"),
-         ("24,9 – 28,6","En Tesky lo estrenas a cuotas o de contado con descuento,","Sentada; primer plano; de pie con el celular"),
-         ("29,0 – 29,7","y te llega a la casa.","Selfie, asiente"),
-         ("30,3 – 31,9","(silencio)","Selfie, sonríe y señala con el pulgar")],
+         ("25,3 – 26,6","En Tesky lo estrenas a cuotas,","Selfie; luego de pie junto a la ventana"),
+         ("26,7 – 28,1","financiado o de contado,","De pie, cuenta las opciones con los dedos"),
+         ("28,2 – 29,1","y te llega a la casa.","De pie"),
+         ("30,0 – 31,5","Pide tu cupo en nuestra página.","Selfie, señala hacia abajo"),
+         ("31,5 – 33,2","(silencio)","Selfie, sonríe")],
   pantalla=[("0,0 – 4,1","Gancho: «Se le apagó el celular el 31 a las 11:58 p. m.». Resalta «11:58». Efecto de sonido de apagado en el segundo 0,9."),
             ("0,0 – 4,0","Etiqueta pequeña y discreta en una esquina: «Dramatización»."),
             ("5,3 – 6,1","Tarjeta con ícono de batería tachado: «No fue la batería»."),
@@ -117,15 +154,15 @@ VIDEOS = [
             ("17,8 – 19,0","Burbuja de pensamiento: «No tengo para uno nuevo»."),
             ("22,3 – 23,1","Palabra grande en lima: «Equivocada». Efecto de sonido y acercamiento. Es el giro del video."),
             ("23,4 – 24,6","Titular: «No hay que pagarlo todo de una»."),
-            ("24,9 – 28,6","Dos tarjetas que entran con la voz: «A cuotas» (26,2) y «De contado con descuento» (27,4). Sin cifras."),
-            ("29,0 – 29,7","Texto corto: «Te llega a la casa»."),
-            ("29,7 – 31,9","Cierre: logo de Tesky y «Pide tu cupo en la web».")],
+            ("25,3 – 28,1","Tres tarjetas que entran con la voz: «A cuotas» (26,3), «Financiado» (26,7) y «De contado» (27,4). Sin cifras."),
+            ("28,2 – 29,1","Texto corto: «Te llega a la casa»."),
+            ("29,7 – 33,2","CTA final.")],
   ganchos=["Su celular murió 2 minutos antes del feliz año","11:58 p. m. del 31 y el celular se apagó"],
-  extra=["Los únicos números permitidos en pantalla son «31» y «11:58», porque están en el guion.","La historia va en tercera persona: no pongas textos como «me pasó» ni «mi experiencia»."],
-  post="Si tu celular lleva meses avisando, no esperes al 31. En Tesky lo estrenas a cuotas o de contado con descuento. Dramatización.",
+  extra=["Los únicos números permitidos en pantalla son «31» y «11:58», porque están en el guion.","La historia va en tercera persona: no pongas textos como «me pasó» ni «mi experiencia».","No escribas «descuento» en ninguna tarjeta."],
+  post="Si tu celular lleva meses avisando, no esperes al 31. En Tesky lo estrenas a cuotas, financiado o de contado. Dramatización.",
   tags="#añonuevo #estrenarcelular #celulares #celularesacuotas #colombia #tesky"),
 
- dict(n=5, slug="tu-celular-ya-no-da-mas", archivo="video-05-tu-celular-ya-no-da-mas.mp4", dur="18,3",
+ dict(n=5, slug="tu-celular-ya-no-da-mas", archivo="video-05-tu-celular-ya-no-da-mas.mp4", dur="21,8",
   tipo="Sketch de humor (dramatización)", quien="el presentador de Tesky, que actúa un personaje",
   idea="Tres excusas de alguien que no quiere aceptar que su celular ya no da más. El humor está en que lo dice muy serio. Al final sale del personaje y da la solución.",
   musica="Juguetona y ligera, a poco volumen. Se corta medio segundo en cada mirada seria para que el silencio haga el chiste.",
@@ -140,7 +177,9 @@ VIDEOS = [
          ("10,5 – 11,8","(silencio)","De pie, intenta tomarle una foto a la planta"),
          ("11,9 – 13,5","Yo guardo los recuerdos en la mente.","Primer plano, se toca la sien; luego mira la planta orgulloso"),
          ("14,0 – 14,9","(silencio)","Mano deja el celular boca abajo"),
-         ("15,1 – 17,6","Si te viste ahí, en Tesky lo cambias a cuotas.","Selfie, sonríe; luego sentado en el escritorio")],
+         ("15,1 – 17,6","Si te viste ahí, en Tesky lo cambias a cuotas.","Selfie, sonríe; luego sentado en el escritorio"),
+         ("18,1 – 20,6","Entra a nuestra página y pide tu cupo.","Selfie, señala hacia abajo"),
+         ("20,6 – 21,8","(silencio)","Selfie, sonríe")],
   pantalla=[("0,0 – 14,9","Gancho fijo arriba durante todo el sketch: «Cómo decir que tu celular ya no da más, sin decirlo»."),
             ("0,0 – 4,0","Etiqueta pequeña y discreta en una esquina: «Dramatización»."),
             ("0,0 – 5,3","Ficha pequeña: «Excusa 1». Resalta «tres veces» en el subtítulo."),
@@ -148,7 +187,8 @@ VIDEOS = [
             ("7,5 – 8,5","Sin texto nuevo. Solo un efecto de sonido de espera, muy corto. El silencio es el chiste."),
             ("9,3 – 14,9","Ficha pequeña: «Excusa 3». Resalta «en la mente»."),
             ("15,1 – 16,2","El gancho fijo sale. Titular: «¿Te viste ahí?»."),
-            ("16,2 – 18,3","Cierre: logo de Tesky, «Cámbialo a cuotas» y «Pide tu cupo en la web».")],
+            ("16,2 – 17,9","Titular: «Cámbialo a cuotas»."),
+            ("17,9 – 21,8","CTA final.")],
   ganchos=["Excusas de quien necesita celular nuevo","Tu celular ya no da más y lo sabes"],
   extra=["No pongas risas grabadas ni efectos exagerados. El tono es serio y por eso da risa.","No cubras los silencios con texto: déjalos respirar."],
   post="¿Cuál de las tres excusas es la tuya? Si te viste ahí, en Tesky lo cambias a cuotas. Dramatización.",
@@ -157,7 +197,7 @@ VIDEOS = [
 
 def prompt(v):
     p = []
-    p.append(f"Edita este video vertical de Tesky para TikTok, Reels y Shorts. Tesky es una tienda de celulares nuevos de Colombia: se pagan a cuotas o de contado con descuento.")
+    p.append(f"Edita este video vertical de Tesky para TikTok, Reels y Shorts. Tesky es una tienda de celulares nuevos de Colombia: se pagan a cuotas, financiados o de contado.")
     p.append(f"ARCHIVO\n{v['archivo']} · {v['dur']} segundos · vertical · con voz en español, sin texto ni música.")
     p.append(f"QUÉ ES\n- Tipo de anuncio: {v['tipo']}.\n- Quién habla: {v['quien']}.\n- Idea: {v['idea']}\n- Objetivo: que la persona vea el video completo y entre a la web a pedir su cupo.")
     nt = NO_TOCAR + "".join("\n- " + e for e in v["extra"])
@@ -165,6 +205,7 @@ def prompt(v):
     p.append("MÚSICA\n" + v["musica"])
     p.append("GUION CON TIEMPOS (segundos)\n" + "\n".join(f"{t} · {d}  [{s}]" for t, d, s in v["guion"]))
     p.append("TEXTO EN PANTALLA Y TARJETAS (segundos)\n" + "\n".join(f"{t} · {q}" for t, q in v["pantalla"]))
+    p.append(CTA)
     p.append("GANCHOS ALTERNOS PARA VARIANTES\n" + "\n".join(f"- {g}" for g in v["ganchos"]))
     p.append(EXPORTAR)
     return "\n\n".join(p)

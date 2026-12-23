@@ -8,7 +8,7 @@ Adjunta al sistema de edición estos dos archivos y pega el prompt completo:
 ## Prompt
 
 ```text
-Edita este video vertical de Tesky para TikTok, Reels y Shorts. Tesky es una tienda de celulares nuevos de Colombia: se pagan a cuotas o de contado con descuento.
+Edita este video vertical de Tesky para TikTok, Reels y Shorts. Tesky es una tienda de celulares nuevos de Colombia: se pagan a cuotas, financiados o de contado.
 
 ARCHIVO
 video-03-te-negaron-el-credito.mp4 · 18,2 segundos · vertical · con voz en español, sin texto ni música.
@@ -43,7 +43,7 @@ REGLAS DE EDICIÓN
 - Zona segura para TikTok y Reels: nada en el 12 % superior, el 22 % inferior ni el 12 % derecho. Subtítulos centrados entre el 60 y el 70 % de la altura.
 - Sonido: la voz siempre al frente. Música instrumental sin letra unos 20 dB por debajo de la voz. Un efecto corto y discreto al entrar cada tarjeta.
 - Máximo un emoji en todo el video. Sin filtros de color ni transiciones llamativas.
-- Cierre: logo de Tesky y una sola acción escrita.
+- El video termina siempre con el CTA final descrito abajo.
 
 MÚSICA
 Tono tranquilo y cercano, sin dramatismo.
@@ -65,7 +65,13 @@ TEXTO EN PANTALLA Y TARJETAS (segundos)
 3,9 – 6,2 · Tres fichas genéricas que entran una por una: «Entidad 1», «Entidad 2», «Entidad 3», cada una con un ícono distinto. Sin nombres ni logos reales.
 9,8 – 12,0 · La ficha «Entidad 1» recibe una equis. La ficha «Entidad 2» recibe un signo de pregunta que cambia a visto bueno en «otra puede». No escribas «aprobado».
 12,6 – 14,6 · Texto sobrio y bien legible: «La decisión es de cada entidad». Sin efecto llamativo: es la frase que da confianza.
-14,8 – 18,2 · Cierre: logo de Tesky y «Pide tu cupo en la web».
+15,8 – 18,2 · CTA final.
+
+CTA FINAL (obligatorio)
+- Empieza cuando la persona dice la frase de cierre y se queda hasta el último cuadro, mínimo 2 segundos.
+- Muestra el logo de Tesky y, debajo, un botón en lima con el texto «Pide tu cupo» y la línea «en la web de Tesky».
+- Una flecha pequeña apunta hacia abajo, hacia el botón o el enlace de la plataforma. Acompaña el gesto de la persona.
+- Es la única acción que se pide en todo el video. No pongas dirección web, teléfono ni WhatsApp: todavía no están definidos.
 
 GANCHOS ALTERNOS PARA VARIANTES
 - Que te nieguen un crédito no es el final
