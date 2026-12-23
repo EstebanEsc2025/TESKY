@@ -64,7 +64,7 @@ Así se sabe si lo que funcionó fue el gancho, el tema o el cierre.
 | # | Tipo | Duración | Ángulo | Gancho | Estado |
 |---|---|---|---|---|---|
 | 1 | 2 · Consejo | 15 s | Comprar bien | Ojo antes de sacar un celular a crédito | Hecho (piloto) |
-| 2 | 2 · Consejo | 18 s | Comprar bien | La pregunta que casi nadie hace antes de comprar celular | Se puede hacer ya |
+| 2 | 2 · Consejo | 15 s | Comprar bien | La pregunta que casi nadie hace antes de comprar celular | Hecho (hoja en `hojas/video-02.md`) |
 | 3 | 5 · Crédito | 20 s | Comprar bien | ¿Te negaron el crédito? No es el final | Se puede hacer ya |
 | 4 | 9 · Historia | 35 s | Año nuevo | Se le apagó el celular el 31 a las 11:58 | Se puede hacer ya |
 | 5 | 6 · Sketch | 20 s | Año nuevo | Cómo decir que tu celular ya no da más, sin decirlo | Se puede hacer ya |
@@ -105,3 +105,12 @@ Tres escenas rápidas con la misma persona: "Yo lo cargo tres veces al día, es 
 Saldo al cotizar: 1.455 créditos. Repetir un clip que salga mal cuesta lo mismo, 1 crédito por segundo; en el peor caso (repetir todos una vez) serían 186.
 
 **Riesgo a vigilar.** La voz se genera dentro de cada clip, así que en un video de varios clips puede cambiar el timbre de un clip a otro. Orden propuesto: generar primero el video 2 (18 créditos), comprobar que la voz se mantiene entre sus dos clips y, si pasa, seguir con los otros tres.
+
+## 9. Video 2 hecho (2026-12-23)
+
+- Costo: 18 créditos (clips de 8 y 10 segundos).
+- Voz: se le pasó al modelo un recorte de audio del piloto (`brand/ugc/voz-presentadora.mp3`, identificador en Higgsfield `2078a309-8b26-4ba7-b1cc-ad24f73481c3`) como referencia de voz, además de la imagen de la presentadora. No cambia el precio. Tono medio medido: piloto 258 Hz, clip 1 250 Hz, clip 2 254 Hz. Es una medición por máquina; falta el oído del dueño.
+- Texto: la transcripción coincide palabra por palabra con el guion.
+- Recortes en el montaje (sin costo): se quitó el final del clip 1 (un gesto de boca exagerado, sin voz) y una toma del clip 2 donde el dedo dejaba una ranura en la madera (sin voz). El video quedó en 15,2 segundos.
+- Defecto menor que queda: el jean cambia de tono entre tomas (oscuro sentada, azul claro de pie).
+- Aprendizajes para los siguientes: no pedir "labios apretados" (sale un puchero), no pedir dedos que dibujen sobre superficies, y fijar el color del pantalón en el texto.
