@@ -123,5 +123,5 @@ Las dos primeras semanas cada lote pasa por aprobación antes de publicarse. Des
 - Presentadora: `brand/ugc/presentadora.jpg`. Es la identidad que se reutiliza en toda la serie.
 - Revisión: las 8 tomas salieron en el orden planeado, misma persona y ropa en todas, manos correctas, sin textos ni logos inventados.
 - Audio transcrito por máquina: coincide palabra por palabra con el guion y está en español. La marca se transcribió como "Teske": hay que oír cómo pronuncia "Tesky".
-- Costo: 15 créditos el video más la imagen de la presentadora.
+- Costo real: el piloto completo (presentadora y video) descontó unos 76 créditos (de 1.535 a 1.460). La cotización previa de Higgsfield decía 15 por video, así que el presupuesto de la sección 10 queda corto: los 9 videos restantes pueden costar del orden de 600 a 700 créditos. Hay que cotizar cada lote con sus referencias antes de generarlo.
 - Pendiente: gancho escrito, subtítulos y cierre con logo, que se agregan en edición.
