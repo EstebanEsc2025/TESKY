@@ -64,10 +64,10 @@ Así se sabe si lo que funcionó fue el gancho, el tema o el cierre.
 | # | Tipo | Duración | Ángulo | Gancho | Estado |
 |---|---|---|---|---|---|
 | 1 | 2 · Consejo | 15 s | Comprar bien | Ojo antes de sacar un celular a crédito | Hecho (piloto) |
-| 2 | 2 · Consejo | 15 s | Comprar bien | La pregunta que casi nadie hace antes de comprar celular | Hecho (hoja en `hojas/video-02.md`) |
-| 3 | 5 · Crédito | 20 s | Comprar bien | ¿Te negaron el crédito? No es el final | Se puede hacer ya |
-| 4 | 9 · Historia | 35 s | Año nuevo | Se le apagó el celular el 31 a las 11:58 | Se puede hacer ya |
-| 5 | 6 · Sketch | 20 s | Año nuevo | Cómo decir que tu celular ya no da más, sin decirlo | Se puede hacer ya |
+| 2 | 2 · Consejo | 15 s | Comprar bien | La pregunta que casi nadie hace antes de comprar celular | Hecho |
+| 3 | 5 · Crédito | 18 s | Comprar bien | ¿Te negaron el crédito? No es el final | Hecho |
+| 4 | 9 · Historia | 32 s | Año nuevo | Se le apagó el celular el 31 a las 11:58 | Hecho |
+| 5 | 6 · Sketch | 18 s | Año nuevo | Cómo decir que tu celular ya no da más, sin decirlo | Hecho |
 | 6 | 3 · Por presupuesto | 40 s | Comprar bien | No sabes qué celular comprar: 2 opciones según tu bolsillo | Falta: 2 modelos reales con precio y fotos |
 | 7 | 1 · Gancho de precio | 8 s | Año nuevo | [Modelo] de contado: $[precio] | Falta: oferta y foto real |
 | 8 | 4 · Bajó de precio | 25 s | Año nuevo | En enero bajamos el [modelo]: te cuento por qué | Falta: promoción real |
@@ -114,3 +114,15 @@ Saldo al cotizar: 1.455 créditos. Repetir un clip que salga mal cuesta lo mismo
 - Recortes en el montaje (sin costo): se quitó el final del clip 1 (un gesto de boca exagerado, sin voz) y una toma del clip 2 donde el dedo dejaba una ranura en la madera (sin voz). El video quedó en 15,2 segundos.
 - Defecto menor que queda: el jean cambia de tono entre tomas (oscuro sentada, azul claro de pie).
 - Aprendizajes para los siguientes: no pedir "labios apretados" (sale un puchero), no pedir dedos que dibujen sobre superficies, y fijar el color del pantalón en el texto.
+
+## 10. Videos 3, 4 y 5 hechos (2026-12-23)
+
+- Costo: 75,12 créditos (75 de video y 0,12 del segundo presentador). Saldo: 1.362.
+- Segundo presentador: `brand/ugc/presentador.jpg`, con su referencia de voz `brand/ugc/voz-presentador.mp3` (identificador en Higgsfield `69172f0a-4824-4eb6-aabf-f5f82dd95660`; la imagen es el trabajo `e0e856a5-2a39-405f-9b71-41d10c9fc56f`). Hace los videos 3 y 5; la presentadora hace el piloto, el 2 y el 4.
+- Guion del video 3: se cambió "trabajamos con varias" por "trabajamos con más de una", que es lo confirmado.
+- Guion del video 4: la hora se dice "el treinta y uno a las once y cincuenta y ocho".
+- Recortes en el montaje, sin costo: solo se quitaron silencios y tomas sin voz al final de los clips. Duraciones finales: 18,2 s, 31,9 s y 18,3 s.
+- Voz: el timbre medido coincide entre los clips de cada presentador (correlación del espectro de 0,93 a 0,99; entre presentadores distintos da 0,73 a 0,84). En el segundo clip del video 3 el asesor habla con una entonación más alta. Medición por máquina; falta el oído del dueño.
+- Transcripción: coincide con el guion salvo tres puntos que la máquina oye distinto y hay que escuchar: el nombre "Laura" al inicio del video 4 (transcrito "a la hora"), y la palabra "Tesky", que sale escrita "Teske", "Tesqui" o "Teschi" según el clip.
+- Prompts de edición: uno por video en `docs/marketing/edicion/`, generados con `scripts/ugc/prompts_edicion.py`. Cada entrega nueva lleva el suyo.
+- Herramientas de revisión y montaje: `scripts/ugc/revisar.py` y `scripts/ugc/unir.py`.
