@@ -23,7 +23,7 @@
      "type": "item",
      "settings": {
       "icon": "id",
-      "title": "Paga a cuotas",
+      "title": "A cuotas o financiado",
       "text": "Con varias entidades"
      }
     },
@@ -265,7 +265,7 @@
     "q2": {
      "type": "pregunta",
      "settings": {
-      "q": "¿Cómo funciona el pago a cuotas?",
+      "q": "¿Cómo funciona el pago a cuotas o financiado?",
       "a": "<p>Eliges tu equipo y la entidad con la que quieres financiarlo. La aprobación y las condiciones las define cada entidad. Si necesitas ayuda, un asesor te acompaña por WhatsApp.</p>"
      }
     },

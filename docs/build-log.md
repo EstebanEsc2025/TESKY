@@ -96,3 +96,12 @@ Ruling: el video en alta va como archivo del tema y no como video de Archivos �
 - Verificado en la vista previa: la cinta avanzó 116 px en 3 segundos, 4 promesas más su copia para el bucle, sin desborde horizontal; en escritorio sin animación; con movimiento reducido en cuadrícula.
 Ruling: se añade un segundo elemento en movimiento (antes solo el video) — lo pidió el dueño porque la fila no se descubría — costo: algo más de movimiento en la portada; es lento y se pausa al tocar.
 - "Tesky v5" publicado como tema en vivo con el sí del dueño y verificado en nimbret.com: la cinta de confianza avanza sola en celular, también en "Nuestra tienda"; portada y video sin cambios; sin errores ni desborde. Tema de trabajo: `gid://shopify/OnlineStoreTheme/169443885285`. Los temas anteriores quedan como respaldo.
+
+## 2026-12-23 · Textos de formas de pago
+
+- Pedido del dueño: Tesky vende "a cuotas, financiado o de contado". Se cambiaron los textos del tema que enumeran las formas de pago: barra de anuncios, franja de confianza, texto de Hot picks, pestaña de crédito de la página de producto ("A cuotas o financiado"), línea de crédito de las tarjetas, fila de formas de pago de la entrega, pregunta frecuente de inicio, producto y página de preguntas, título de la página de crédito y descripción del pie.
+- Hecho sobre el tema en vivo (Tesky v5) con `theme_bash` y guardado con `theme_commit`: queda como versión guardada, sin publicar hasta que el dueño diga que sí.
+- No se tocó: el titular del inicio ("a cuotas y con envío gratis", pedido expreso del dueño) ni el ahorro que se calcula con los precios reales ("Ahorras $X pagando de contado", "−13 %").
+- `config/settings_data.json` (solo en Shopify): `tk_installments_text` pasa a "A cuotas o financiado".
+- Revisado en captura de celular: inicio y página de producto, sin desbordes; la pestaña cabe en una línea.
+- Observado: la tienda ya se llama Tesky y está en pesos (COP). Los productos siguen saliendo "Agotado".

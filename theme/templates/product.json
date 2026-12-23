@@ -204,7 +204,7 @@
     "q1": {
      "type": "pregunta",
      "settings": {
-      "q": "¿Cómo lo pago a cuotas?",
+      "q": "¿Cómo lo pago a cuotas o financiado?",
       "a": "<p>Escríbenos por WhatsApp o deja tus datos en la página de crédito. Un asesor te dice con qué entidad puedes financiarlo y cuánto te queda la cuota.</p>"
      }
     },

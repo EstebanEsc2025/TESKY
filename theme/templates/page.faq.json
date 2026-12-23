@@ -2,7 +2,7 @@
 "head":{"type":"tk-page-hero","settings":{"title":"Preguntas frecuentes","text":"Lo que más nos preguntan sobre crédito, envíos y garantía."}},
 "faq":{"type":"tk-faq","blocks":{
  "q1":{"type":"pregunta","settings":{"q":"¿Los celulares son nuevos?","a":"<p>Sí. Todos los equipos son nuevos, vienen sellados y tienen garantía.</p>"}},
- "q2":{"type":"pregunta","settings":{"q":"¿Cómo funciona el pago a cuotas?","a":"<p>Eliges tu equipo y la entidad con la que quieres financiarlo. La aprobación y las condiciones las define cada entidad. Un asesor te acompaña por WhatsApp.</p>"}},
+ "q2":{"type":"pregunta","settings":{"q":"¿Cómo funciona el pago a cuotas o financiado?","a":"<p>Eliges tu equipo y la entidad con la que quieres financiarlo. La aprobación y las condiciones las define cada entidad. Un asesor te acompaña por WhatsApp.</p>"}},
  "q3":{"type":"pregunta","settings":{"q":"¿El envío de verdad es gratis?","a":"<p>En todos los celulares, sí: el precio que ves ya incluye el envío a cualquier lugar de Colombia.</p>"}},
  "q4":{"type":"pregunta","settings":{"q":"¿Puedo pagar contraentrega?","a":"<p>En las zonas donde la transportadora lo permite. Te confirmamos antes de despachar.</p>"}},
  "q5":{"type":"pregunta","settings":{"q":"¿Puedo recoger en la tienda?","a":"<p>Claro. Puedes recoger tu pedido en nuestro local de Facatativá.</p>"}},
