@@ -1,0 +1,93 @@
+# Tesky — sistema de tipos de anuncio
+
+Fecha: 2026-12-23 · Reemplaza la lista de 10 videos de `plan.md` (sección 5). Estado: pendiente de aprobación.
+
+## 1. De dónde sale
+
+Cuatro búsquedas de videos que superaron por mucho el promedio de su propia cuenta en los últimos 3 meses (tiendas de celulares y tecnología en español, con prioridad a Colombia), más los dos videos que envió el dueño y la revisión de su versión editada del piloto.
+
+"× N" significa cuántas veces superó ese video el promedio de su cuenta. Es mejor señal que las vistas, porque descuenta el tamaño de la cuenta.
+
+## 2. Lo que enseñan los dos videos del dueño
+
+**Video envolvente (bucles abiertos y cerrados, 56 s).** Cada frase responde una pregunta y abre otra: "mi hermano desapareció dos días" → ¿qué pasó? → "encontramos su carro en el aeropuerto" → ¿por qué ahí? La gente se queda para cerrar el bucle. Regla para Tesky: ningún guion entrega todo en la primera frase; cada línea deja una pregunta pendiente hasta el cierre.
+
+**Competencia (recomendación por presupuesto, 37 s).** Asesora detrás de un mostrador lleno de cajas: "si no sabes qué iPhone comprar, te digo las 2 mejores opciones". Opción de presupuesto bajo, opción de presupuesto alto, tomas de producto intercaladas, entrega al cliente y cierre "escribe a nuestras líneas y te damos un precio especial". Es un formato repetible cada mes con otros modelos.
+
+## 3. La edición del dueño (su versión del piloto)
+
+Lo que hace bien: el gancho escrito aparece en el primer medio segundo; subtítulos animados palabra por palabra con la palabra clave en lima; tarjetas gráficas que convierten la lista en algo que se ve ("3 cosas", casillas que se van marcando, "Cuota inicial $?"); cierre con el logo. Sube el clip a 1080 × 1920.
+
+Lo que le agregaría: una línea de acción en el cierre ("Pide tu cupo en la web"), no solo el logo; y la etiqueta de contenido generado con IA al publicar.
+
+Conclusión de trabajo: yo entrego el clip sin texto más una hoja de edición (gancho, palabras a resaltar, tarjetas y cierre) y su sistema hace la edición.
+
+## 4. Los tipos de anuncio
+
+| # | Tipo | Duración | Qué es | Evidencia | Qué necesita |
+|---|---|---|---|---|---|
+| 1 | Gancho de precio | 6–12 s | Equipo en la mano, precio grande en pantalla, música, sin voz. En bucle | @footcell_import 1,3 M (× 49, 12 s) · @ivoovenezuela 1,1 M y 1,3 M (× 52 y × 181, 5 s) | Precio real y foto o video real del equipo |
+| 2 | Consejo de asesora | 15–20 s | "Ojo antes de…", una persona a cámara con una advertencia útil | @senalphone3 203.800 · piloto ya hecho | Nada más |
+| 3 | Recomendación por presupuesto | 30–45 s | "Las 2 mejores opciones si tienes X". Asesora más tomas de producto | Video que envió el dueño (37 s) · @itsjesusp.20 1,5 M (× 80) · @appleworld_monteria 99.600 (× 42 con 4.200 seguidores) | 2 o 3 modelos reales con precio |
+| 4 | Bajó de precio | 20–40 s | Anuncia una rebaja y explica por qué existe | @liamutech 587.300 (× 130 con 5.400 seguidores) · @viurbi_enmiami 194.500 (× 167) · @jhtechnology 263.600 | Una promoción real |
+| 5 | Condición de crédito | 15–30 s | Una condición concreta de crédito dicha de frente | @marycell53 300.800 (× 44) · @giancarlovende 61.200 (× 2,6) | Condiciones confirmadas con PayJoy o Krediya |
+| 6 | Sketch o POV | 15–45 s | Humor en el mostrador o situaciones que todos reconocen | @shuma_caps 4,6 M (× 1.949) · @xphonecolombia 431.000 (× 44) · @sakphone190 164.100 · @fixcellt80 67.600 (× 21) | Actuación; con IA va rotulado como dramatización |
+| 7 | "¿Vale la pena?" | 45–90 s | Reseña de un equipo con tomas de producto y voz | @iexperion 1,3 M (× 77, 90 s) · @zoytec 44.500 (× 9, 107 s) | Video o fotos reales del equipo |
+| 8 | Cómo se compra | 20–30 s | Recorrido por la página: "pide tu cupo en 1 minuto" | Referencia más débil: @j.h.delacruz777 876.700 (× 56, proceso de compra en tienda) | Tienda en pesos y español |
+| 9 | Historia con bucles | 30–45 s | Historia corta donde cada frase abre la siguiente pregunta | Método del video envolvente | Nada más; va en tercera persona y rotulada como dramatización |
+
+Lectura de la tabla:
+- Los mayores multiplicadores en cuentas pequeñas vienen de precio o rebaja dichos sin rodeos (tipos 1 y 4) y de humor de mostrador (tipo 6).
+- El video corto de solo precio funciona como anuncio pagado y para remarketing; no construye confianza.
+- Los formatos largos (3 y 7) son los que más guardan y comparten, y sirven a quien todavía está decidiendo.
+
+## 5. Reglas comunes
+
+- El gancho está en la primera palabra y en el primer medio segundo de imagen.
+- Cada guion se escribe con bucles: la frase responde algo y deja otra pregunta.
+- Una sola idea por video y un solo llamado a la acción.
+- Presentadora de marca, nunca clienta; solo afirmaciones aprobadas; ningún precio inventado.
+- Las historias y sketches hechos con IA se publican como dramatización y con la etiqueta de contenido generado con IA.
+- No se generan con IA equipos concretos ni el local: eso debe ser material real.
+
+## 6. Variaciones para aprender rápido
+
+De cada video que funcione salen:
+- 3 ganchos distintos para el mismo cuerpo (solo cambia el primer segundo y medio).
+- 1 versión corta de 8 a 10 s para anuncio.
+- 2 cierres: "Pide tu cupo en la web" y "Escríbenos por WhatsApp".
+
+Así se sabe si lo que funcionó fue el gancho, el tema o el cierre.
+
+## 7. Los 10 videos, repartidos por tipo y duración
+
+| # | Tipo | Duración | Ángulo | Gancho | Estado |
+|---|---|---|---|---|---|
+| 1 | 2 · Consejo | 15 s | Comprar bien | Ojo antes de sacar un celular a crédito | Hecho (piloto) |
+| 2 | 2 · Consejo | 18 s | Comprar bien | La pregunta que casi nadie hace antes de comprar celular | Se puede hacer ya |
+| 3 | 5 · Crédito | 20 s | Comprar bien | ¿Te negaron el crédito? No es el final | Se puede hacer ya |
+| 4 | 9 · Historia | 35 s | Año nuevo | Se le apagó el celular el 31 a las 11:58 | Se puede hacer ya |
+| 5 | 6 · Sketch | 20 s | Año nuevo | Cómo decir que tu celular ya no da más, sin decirlo | Se puede hacer ya |
+| 6 | 3 · Por presupuesto | 40 s | Comprar bien | No sabes qué celular comprar: 2 opciones según tu bolsillo | Falta: 2 modelos reales con precio y fotos |
+| 7 | 1 · Gancho de precio | 8 s | Año nuevo | [Modelo] de contado: $[precio] | Falta: oferta y foto real |
+| 8 | 4 · Bajó de precio | 25 s | Año nuevo | En enero bajamos el [modelo]: te cuento por qué | Falta: promoción real |
+| 9 | 8 · Cómo se compra | 25 s | Comprar bien | Pide tu cupo en 1 minuto | Falta: tienda en pesos y español |
+| 10 | 7 · ¿Vale la pena? | 60 s | Comprar bien | ¿Vale la pena el [modelo] en 2027? | Falta: video o fotos reales del equipo |
+
+### Guiones de los que se pueden hacer ya
+
+**2 · La pregunta que casi nadie hace (18 s)**
+"Hay una pregunta que casi nadie hace antes de comprar celular, y es la que más plata cuesta. No es el precio. No es la cuota. Es cuánto terminas pagando en total. En Tesky te lo decimos antes de firmar."
+
+**3 · ¿Te negaron el crédito? (20 s)**
+"¿Te negaron el crédito para el celular? Eso no cierra la puerta. Cada entidad mira cosas distintas, y en Tesky trabajamos con varias. Si una no te aprueba, otra puede. La decisión es de cada entidad. Pide tu cupo en la página."
+
+**4 · Se le apagó el celular el 31 (35 s, dramatización en tercera persona)**
+"A Laura se le apagó el celular el 31 de diciembre a las 11:58. No fue la batería. Llevaba meses avisando: lento, sin espacio, caliente. Lo peor no fue perderse el feliz año. Fue lo que pensó después: 'no tengo para uno nuevo'. Y ahí estaba equivocada. No hay que pagarlo todo de una. En Tesky lo estrenas a cuotas o de contado con descuento, y te llega a la casa."
+
+**5 · Cómo decir que tu celular ya no da más (20 s, dramatización)**
+Tres escenas rápidas con la misma persona: "Yo lo cargo tres veces al día, es por si acaso." / "No, no está lento, es que yo soy paciente." / "¿Fotos? No, yo guardo los recuerdos en la mente." Cierre a cámara: "Si te viste ahí, en Tesky lo cambias a cuotas."
+
+## 8. Costo real
+
+El piloto de 15 s descontó unos 76 créditos de Higgsfield, no los 15 de la cotización. Con 1.460 créditos disponibles alcanza, en números gruesos, para unos 18 clips de 15 s. Un video de 35 a 40 s son 3 clips. Cada lote se cotiza con sus referencias antes de generarlo.

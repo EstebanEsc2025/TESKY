@@ -52,6 +52,8 @@ Llevar personas de Colombia que quieren un celular (de contado o a cuotas) a la 
 
 ## 5. Los 10 videos (2 ángulos × 5 variaciones)
 
+> Esta lista quedó reemplazada por `formatos.md`, que reparte los videos en 9 tipos de anuncio y varias duraciones.
+
 Duración: 15 segundos cada uno. Cierre común en pantalla: "tesky · Pide tu cupo en la web".
 Los que dependen de un dato real están marcados.
 

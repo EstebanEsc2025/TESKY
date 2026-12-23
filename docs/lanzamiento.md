@@ -39,3 +39,7 @@ Estado al 2026-12-22. El tema Tesky ya es el tema publicado en nimbret.com.
 - Enviar una solicitud de prueba en "Conoce tu cupo" y confirmar que llega al correo.
 - Revisar en el celular: inicio, listado, producto, carrito, crédito, garantía y contacto.
 - Conectar Google Analytics, píxel de Meta y de TikTok cuando existan las cuentas.
+
+## Recordatorio (2026-12-23)
+
+El dueño está terminando de configurar la tienda para empezar a vender. Pidió que se le recuerde solicitar una revisión de lo que falte o no sepa configurar: pagos, envío a Colombia, moneda, idioma, nombre de la tienda, WhatsApp, políticas, impuestos y productos reales.
