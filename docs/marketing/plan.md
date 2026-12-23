@@ -116,3 +116,12 @@ Las dos primeras semanas cada lote pasa por aprobación antes de publicarse. Des
 - 10 videos de 15 segundos: 150 créditos.
 - Presentadora y reintentos de clips fallidos: unos 50 créditos.
 - Total estimado: 200 créditos de los 1.535 disponibles. La edición con subtítulos puede sumar algo más; se confirma antes de gastar.
+
+## 11. Piloto (2026-12-23)
+
+- Video: `brand/ugc/piloto-b1-ojo-antes-de-sacar-a-credito.mp4` (guion B1, 15 segundos, 720 × 1280).
+- Presentadora: `brand/ugc/presentadora.jpg`. Es la identidad que se reutiliza en toda la serie.
+- Revisión: las 8 tomas salieron en el orden planeado, misma persona y ropa en todas, manos correctas, sin textos ni logos inventados.
+- Audio transcrito por máquina: coincide palabra por palabra con el guion y está en español. La marca se transcribió como "Teske": hay que oír cómo pronuncia "Tesky".
+- Costo: 15 créditos el video más la imagen de la presentadora.
+- Pendiente: gancho escrito, subtítulos y cierre con logo, que se agregan en edición.
