@@ -45,6 +45,7 @@ Recomendación: empezar con la 1 y pasar a la 2 cuando haya volumen.
 
 ## Decisiones abiertas
 
+- La colección "Home page" de Nimbret sigue publicada y aparece en la lista de categorías. Ocultarla o dejarla.
 - 21 variantes donde otra tienda vende más barato que Tesky (`docs/catalogo/precios.md`).
 - Modelos que no coinciden con lo que se vende en Colombia (ZTE A57 Pro "5G", memorias con RAM ampliada, Camon 50 Pro 5G).
 - La ventana del 5 % al tocar "atrás": se puede apagar si Google o TikTok la objetan.
