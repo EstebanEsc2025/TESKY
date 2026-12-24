@@ -69,10 +69,25 @@
   "tecno-camon-50-pro-5g": "El sitio oficial de Tecno solo tiene el Camon 50 Pro en versión 4G. Hay que confirmar cuál versión vende la tienda; se publicó con los datos encontrados.",
   "motorola-moto-g77": "La lista dice \"+ balón\": no se publicó ningún regalo. La imagen oficial trae en pantalla el fondo de Fórmula 1 de Motorola.",
   "motorola-edge-50-fusion-5g": "Motorola tiene dos versiones del modelo con procesador distinto; conviene confirmar la de 12/512 GB en el equipo físico.",
-  "iphone-18-pro-max": "Los precios de 256 GB (6.350.000) y 512 GB (6.150.000) parecen invertidos. Se publicaron tal como llegaron.",
-  "iphone-14-de-exhibicion": "El de 128 GB aparece dos veces en la lista (1.700.000 y 1.660.000). Se publicó a 1.700.000.",
-  "iphone-15-pro-de-exhibicion": "El de 128 GB (2.680.000) está más caro que el de 256 GB (2.590.000).",
-  "xiaomi-17": "El precio llegó escrito \"3'1900.000\" y la versión 16/512 GB no figura en Colombia (solo 12/512). No se publicó.",
   "infinix-gt-50-pro-5g": "La lista no dice la memoria. Las tiendas venden 12/256 GB."
+ },
+ "colores_fuera": {
+  "_nota": "Colores que la investigación no pudo confirmar a la venta en Colombia; no se ofrecen.",
+  "infinix-note-60-pro": [
+   "Negro",
+   "Plateado",
+   "Titanio",
+   "Azul"
+  ],
+  "infinix-note-edge-5g": [
+   "Verde"
+  ],
+  "zte-blade-v80-max": [
+   "Plateado",
+   "Cian"
+  ],
+  "motorola-edge-60-fusion": [
+   "Rosa"
+  ]
  }
 }

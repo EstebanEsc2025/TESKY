@@ -319,8 +319,8 @@
   "variantes": [
    {
     "variante": "16/512 GB",
-    "precio_tienda": 0,
-    "duda": "DUDA: el precio llegó escrito \"3'1900.000\"",
+    "precio_tienda": 3190000,
+    "duda": null,
     "nota": null
    }
   ]
@@ -1413,14 +1413,14 @@
   "variantes": [
    {
     "variante": "256 GB",
-    "precio_tienda": 6350000,
-    "duda": "DUDA: 256 GB más caro que 512 GB",
+    "precio_tienda": 6150000,
+    "duda": null,
     "nota": null
    },
    {
     "variante": "512 GB",
-    "precio_tienda": 6150000,
-    "duda": "DUDA: 512 GB más barato que 256 GB",
+    "precio_tienda": 6350000,
+    "duda": null,
     "nota": null
    }
   ]
@@ -1565,8 +1565,8 @@
   "variantes": [
    {
     "variante": "128 GB",
-    "precio_tienda": 1700000,
-    "duda": "DUDA: aparece dos veces (1.700.000 y 1.660.000)",
+    "precio_tienda": 1660000,
+    "duda": null,
     "nota": null
    },
    {
@@ -1641,13 +1641,13 @@
   "variantes": [
    {
     "variante": "128 GB",
-    "precio_tienda": 2680000,
-    "duda": "DUDA: 128 GB más caro que 256 GB",
+    "precio_tienda": 2590000,
+    "duda": null,
     "nota": null
    },
    {
     "variante": "256 GB",
-    "precio_tienda": 2590000,
+    "precio_tienda": 2680000,
     "duda": null,
     "nota": null
    },

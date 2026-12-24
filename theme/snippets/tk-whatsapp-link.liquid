@@ -1,0 +1,18 @@
+{% doc %}
+  Enlace a WhatsApp con mensaje prellenado. No muestra nada si el número global está vacío.
+  @param {string} [message] - Mensaje inicial
+  @param {string} [class] - Clases CSS
+  @param {string} [label] - Texto visible
+  @param {boolean} [icon] - Mostrar ícono
+  @example
+  {% render 'tk-whatsapp-link', message: 'Hola', class: 'tk-btn tk-btn--lime', label: 'Escríbenos', icon: true %}
+{% enddoc %}
+{%- liquid
+  assign tk_wa = settings.tk_whatsapp_number | remove: ' ' | remove: '+'
+-%}
+{%- if tk_wa != blank -%}
+<a href="https://wa.me/{{ tk_wa }}?text={{ message | default: 'Hola, quiero más información' | url_encode }}" class="{{ class }}" target="_blank" rel="noopener" data-tk-whatsapp>
+  {%- if icon -%}{% render 'tk-wa-icon', size: 22 %}{%- endif -%}
+  <span>{{ label | default: 'WhatsApp' | escape }}</span>
+</a>
+{%- endif -%}

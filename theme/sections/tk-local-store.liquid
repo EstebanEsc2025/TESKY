@@ -26,7 +26,7 @@
   </div>
 </div>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ElectronicsStore","name":{{ settings.tk_legal_name | default: shop.name | json }},"url":{{ shop.url | json }},"address":{"@type":"PostalAddress","streetAddress":{{ settings.tk_legal_address | json }},"addressLocality":"Facatativá","addressRegion":"Cundinamarca","addressCountry":"CO"}}
+{"@context":"https://schema.org","@type":"ElectronicsStore","name":{{ settings.tk_legal_name | default: shop.name | json }},"url":{{ shop.url | json }},"address":{"@type":"PostalAddress","streetAddress":{{ settings.tk_legal_address | json }},"addressLocality":"Facatativá","addressRegion":"Cundinamarca","addressCountry":"CO"}{% if section.settings.hours != blank %},"openingHours":"Mo-Su 09:00-19:00"{% endif %}{% if settings.tk_whatsapp_number != blank %},"telephone":"+{{ settings.tk_whatsapp_number }}"{% endif %},"email":{{ shop.email | json }}}
 </script>
 {% stylesheet %}
 .tk-local__grid{display:grid;gap:24px}
@@ -48,7 +48,7 @@
 {"type":"text","id":"years_label","label":"Texto bajo el número","default":"años en Facatativá"},
 {"type":"text","id":"title","label":"Título","default":"Una tienda de verdad, con puerta y mostrador"},
 {"type":"textarea","id":"text","label":"Texto","default":"Llevamos 12 años vendiendo celulares en Facatativá. Ahora enviamos a toda Colombia con el mismo trato de siempre."},
-{"type":"text","id":"hours","label":"Horario"},
+{"type":"text","id":"hours","label":"Horario","default":"Lunes a domingo, de 9:00 a. m. a 7:00 p. m."},
 {"type":"text","id":"map_label","label":"Botón del mapa","default":"Cómo llegar"},
 {"type":"url","id":"map_link","label":"Enlace del mapa"},
 {"type":"text","id":"wa_label","label":"Botón de WhatsApp","default":"Escríbenos"},

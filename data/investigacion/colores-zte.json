@@ -1,0 +1,424 @@
+[
+ {
+  "handle": "zte-blade-a35e",
+  "colores": [
+   {
+    "nombre": "Verde",
+    "oficial": "Ice Green",
+    "hex": "#8fdbd0",
+    "imagen": {
+     "archivo": "data/imagenes/colores/zte-blade-a35e--verde.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/6902176131585/6902176131585-001.webp",
+     "ancho": 2000,
+     "alto": 2000
+    }
+   },
+   {
+    "nombre": "Gris",
+    "oficial": "Silvery Gray",
+    "hex": "#9a9a9a",
+    "imagen": null
+   }
+  ],
+  "fuente": "https://www.ztedevices.com/en/products/smartphones/blade/zte-blade-a35e.html",
+  "notas": "Colores de la web oficial global de ZTE (sección \"Stylish Colors\": Ice Green y \"Slivery Gray\", escrito así en la página). Alkosto Colombia vende los mismos dos: Verde (en stock) y Gris (agotado) (https://www.alkosto.com/celular-zte-blade-a35e-64gb-4g-verde-ram-2gb-bateria/p/6902176131585). GSMArena lista además \"Gold\", que no aparece en la web oficial ni en Alkosto y no se incluyó. Sin imagen del gris: Alkosto no enlaza la ficha agotada y las fotos oficiales/GSMArena son de ambiente o de varios colores juntos."
+ },
+ {
+  "handle": "zte-blade-a36",
+  "colores": [
+   {
+    "nombre": "Plateado",
+    "oficial": "Silver",
+    "hex": "#babab8",
+    "imagen": {
+     "archivo": "data/imagenes/colores/zte-blade-a36--plateado.jpg",
+     "url": "https://fdn2.gsmarena.com/vv/pics/zte/zte-nubia-a36-1.jpg",
+     "ancho": 681,
+     "alto": 709
+    }
+   },
+   {
+    "nombre": "Verde",
+    "oficial": "Green",
+    "hex": "#c8eee3",
+    "imagen": null
+   },
+   {
+    "nombre": "Negro",
+    "oficial": "Black",
+    "hex": "#242424",
+    "imagen": null
+   }
+  ],
+  "fuente": "https://www.gsmarena.com/zte_blade_a36-13966.php",
+  "notas": "Lista de colores tomada de GSMArena (Black, Green, Silver) porque el modelo no tiene página oficial ni ficha en Alkosto/Ktronix. No se confirmó cuáles se venden en Colombia. El verde es un verde menta claro según la foto de GSMArena. La imagen del plateado es de GSMArena (marca de agua pequeña \"GSMArena.com\"); verde y negro solo aparecen en una foto de grupo, por eso quedan sin imagen."
+ },
+ {
+  "handle": "zte-blade-a56",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Black",
+    "hex": "#323232",
+    "imagen": null
+   },
+   {
+    "nombre": "Amarillo",
+    "oficial": "Yellow",
+    "hex": "#f4f1d6",
+    "imagen": null
+   }
+  ],
+  "fuente": "https://www.gsmarena.com/zte_blade_a56-13948.php",
+  "notas": "Lista de colores tomada de GSMArena (Black, Yellow): la página oficial de ZTE del Blade A56 no nombra los colores y el modelo no está en Alkosto/Ktronix. El \"Yellow\" es un amarillo crema muy claro en la foto de GSMArena; en Colombia podría anunciarse como dorado (la ficha de Éxito registrada en la investigación anterior lleva \"dorado\" en la URL, pero esa página no se pudo leer). Sin imágenes: la única foto de GSMArena muestra los dos colores juntos."
+ },
+ {
+  "handle": "zte-blade-a57-pro-5g",
+  "colores": [
+   {
+    "nombre": "Plateado",
+    "oficial": "Plateado",
+    "hex": "#d5d1d0",
+    "imagen": {
+     "archivo": "data/imagenes/colores/zte-blade-a57-pro-5g--plateado.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/6902176177316/6902176177316-001.webp",
+     "ancho": 2000,
+     "alto": 2000
+    }
+   },
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#35322b",
+    "imagen": {
+     "archivo": "data/imagenes/colores/zte-blade-a57-pro-5g--negro.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/6902176177323/6902176177323-001.webp",
+     "ancho": 2000,
+     "alto": 2000
+    }
+   },
+   {
+    "nombre": "Naranja",
+    "oficial": "Naranja",
+    "hex": "#f4633a",
+    "imagen": null
+   }
+  ],
+  "fuente": "https://www.alkosto.com/celular-zte-a57-pro-128gb-4g-plateado-ram-4gb-bateria/p/6902176177316",
+  "notas": "Colores del selector de Alkosto (ZTE A57 Pro 4G): Plateado y Negro en stock, Naranja agotado. El modelo no tiene página oficial ni ficha en GSMArena, así que no hay nombre oficial en inglés. El hex del naranja es el de la muestra de Alkosto; no hay foto del naranja (ficha agotada sin enlace)."
+ },
+ {
+  "handle": "zte-nubia-music-2",
+  "colores": [
+   {
+    "nombre": "Blanco Melody Wave",
+    "oficial": "Melody Wave",
+    "hex": "#f2efea",
+    "imagen": {
+     "archivo": "data/imagenes/colores/zte-nubia-music-2--blanco-melody-wave.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/6902176136696/6902176136696-001.webp",
+     "ancho": 2000,
+     "alto": 2000
+    }
+   },
+   {
+    "nombre": "Multicolor Pop Art",
+    "oficial": "POP Art",
+    "hex": "#f5c518",
+    "imagen": null
+   }
+  ],
+  "fuente": "https://www.nubia.com/latam/products/smartphones/nubia/nubia-music-2.html",
+  "notas": "Los dos diseños de la web oficial nubia LATAM: \"Melody Wave\" (blanco con ondas de colores) y \"POP Art\" (bloques amarillo, azul y rojo). GSMArena los lista como \"White\" y \"Yellow/Blue/Red\". En Colombia Alkosto solo publica el Melody (lo llama \"Multicolor\"), hoy agotado. Sin imagen del Pop Art: las fotos oficiales son de ambiente y la de GSMArena muestra los dos juntos. El hex del Pop Art es el amarillo dominante."
+ },
+ {
+  "handle": "zte-blade-v80-max",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Space Black",
+    "hex": "#454545",
+    "imagen": {
+     "archivo": "data/imagenes/colores/zte-blade-v80-max--negro.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/6902176163470/6902176163470-001.webp",
+     "ancho": 1400,
+     "alto": 1400
+    }
+   },
+   {
+    "nombre": "Dorado",
+    "oficial": "Aurellia Gold",
+    "hex": "#f8f5e1",
+    "imagen": {
+     "archivo": "data/imagenes/colores/zte-blade-v80-max--dorado.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/6902176163463/6902176163463-001.webp",
+     "ancho": 1400,
+     "alto": 1400
+    }
+   },
+   {
+    "nombre": "Morado",
+    "oficial": "Stardust Purple",
+    "hex": "#b6b1df",
+    "imagen": {
+     "archivo": "data/imagenes/colores/zte-blade-v80-max--morado.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/6902176163456/6902176163456-001.webp",
+     "ancho": 1400,
+     "alto": 1400
+    }
+   },
+   {
+    "nombre": "Plateado",
+    "oficial": "Stellar Silver",
+    "hex": "#a5a5a5",
+    "imagen": null
+   },
+   {
+    "nombre": "Cian",
+    "oficial": "Sky Cyan",
+    "hex": "#a6ced4",
+    "imagen": null
+   }
+  ],
+  "fuente": "https://www.nubia.com/latam/products/smartphones/nubia/nubia-v80-max.html",
+  "notas": "Cinco colores en la web oficial nubia LATAM (hex tomados de las muestras de color de esa página). En Colombia Alkosto solo vende Negro, Dorado y Morado (https://www.alkosto.com/celular-zte-nubia-v80-max-256gb-4g-negro/p/6902176163470); Plateado y Cian no se encontraron a la venta en Colombia y quedan sin imagen. El \"dorado\" es un crema muy claro."
+ },
+ {
+  "handle": "zte-blade-v80-pro",
+  "colores": [
+   {
+    "nombre": "Dorado",
+    "oficial": "Dorado",
+    "hex": "#f0dccb",
+    "imagen": {
+     "archivo": "data/imagenes/colores/zte-blade-v80-pro--dorado.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/6902176159916/6902176159916-001.webp",
+     "ancho": 2000,
+     "alto": 2000
+    }
+   },
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#2a2d32",
+    "imagen": {
+     "archivo": "data/imagenes/colores/zte-blade-v80-pro--negro.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/6902176159923/6902176159923-001.webp",
+     "ancho": 2000,
+     "alto": 2000
+    }
+   },
+   {
+    "nombre": "Blanco",
+    "oficial": "Blanco",
+    "hex": "#f5f5f5",
+    "imagen": {
+     "archivo": "data/imagenes/colores/zte-blade-v80-pro--blanco.jpg",
+     "url": "https://fdn2.gsmarena.com/vv/pics/zte/zte-blade-nubia-v80-pro.jpg",
+     "ancho": 710,
+     "alto": 651
+    }
+   }
+  ],
+  "fuente": "https://www.nubia.com/pe/products/smartphones/nubia/nubia_v80_pro.html",
+  "notas": "La web oficial de nubia (página de Perú, no hay página de Colombia) dice \"Colores: Dorado, negro, blanco\". En Colombia Alkosto solo vende Dorado y Negro (https://www.alkosto.com/celular-zte-nubia-v80-pro-256gb-4g-dorado/p/6902176159916); el Blanco no se encontró a la venta en Colombia (GSMArena solo lista \"White\"). La imagen del blanco es de GSMArena (marca de agua pequeña)."
+ },
+ {
+  "handle": "zte-nubia-focus-5g",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Galactic Black",
+    "hex": "#1c1c1c",
+    "imagen": {
+     "archivo": "data/imagenes/colores/zte-nubia-focus-5g--negro.jpg",
+     "url": "https://fdn2.gsmarena.com/vv/pics/zte/zte-nubia-focus-5g-1.jpg",
+     "ancho": 550,
+     "alto": 650
+    }
+   },
+   {
+    "nombre": "Dorado",
+    "oficial": "Gold",
+    "hex": "#d9c08f",
+    "imagen": null
+   },
+   {
+    "nombre": "Coral",
+    "oficial": "Coral",
+    "hex": "#f08070",
+    "imagen": null
+   }
+  ],
+  "fuente": "https://www.gsmarena.com/zte_nubia_focus-12849.php",
+  "notas": "DUDOSO: lista tomada de GSMArena (Black, Gold, Coral). La web oficial nubia LATAM (https://www.nubia.com/latam/products/smartphones/nubia/nubia-focus-5g.html) solo nombra \"Galactic Black\", y el modelo no está en Alkosto/Ktronix, así que no se confirmó qué colores se venden en Colombia. No se encontró foto del dorado ni del coral: sus hex son aproximaciones genéricas del nombre, no de una foto. Imagen del negro de GSMArena (marca de agua pequeña)."
+ },
+ {
+  "handle": "zte-nubia-neo-3-5g",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Shadow Black",
+    "hex": "#29292d",
+    "imagen": null
+   },
+   {
+    "nombre": "Plateado",
+    "oficial": "Cyber Silver",
+    "hex": "#b2b3be",
+    "imagen": null
+   },
+   {
+    "nombre": "Dorado",
+    "oficial": "Titanium Gold",
+    "hex": "#ffd800",
+    "imagen": {
+     "archivo": "data/imagenes/colores/zte-nubia-neo-3-5g--dorado.jpg",
+     "url": "https://fdn2.gsmarena.com/vv/pics/zte/zte-nubia-neo-3-5g-1.jpg",
+     "ancho": 528,
+     "alto": 650
+    }
+   }
+  ],
+  "fuente": "https://www.nubia.com/latam/products/smartphones/nubia/nubia-neo-3-5g.html",
+  "notas": "Tres colores de la web oficial nubia LATAM (hex tomados de las muestras de color de esa página); GSMArena lista los mismos. El \"Titanium Gold\" se ve amarillo intenso en las fotos. No se confirmó cuáles se venden hoy en Colombia (la ficha de Alkosto ya no existe). Imagen del dorado de GSMArena (marca de agua pequeña); negro y plateado solo aparecen en una foto de grupo y quedan sin imagen."
+ },
+ {
+  "handle": "zte-nubia-air",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#2a2a2a",
+    "imagen": {
+     "archivo": "data/imagenes/colores/zte-nubia-air--negro.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/6902176160417/6902176160417-001.webp",
+     "ancho": 2000,
+     "alto": 2000
+    }
+   },
+   {
+    "nombre": "Dorado",
+    "oficial": "Dorado",
+    "hex": "#e3d2be",
+    "imagen": {
+     "archivo": "data/imagenes/colores/zte-nubia-air--dorado.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/6902176160424/6902176160424-001.webp",
+     "ancho": 2000,
+     "alto": 2000
+    }
+   }
+  ],
+  "fuente": "https://www.alkosto.com/celular-nubia-air-256gb-5g-negro/p/6902176160417",
+  "notas": "Colores del selector de Alkosto (Negro y Dorado, ambos disponibles); la web oficial nubia LATAM no nombra los colores. GSMArena lista dos colores: \"Titanium Black\" y \"Titanium Desert\", que corresponderían al negro y al dorado (correspondencia no confirmada en una página oficial)."
+ },
+ {
+  "handle": "zte-nubia-neo-5-5g",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#222327",
+    "imagen": {
+     "archivo": "data/imagenes/colores/zte-nubia-neo-5-5g--negro.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/6902176165672/6902176165672-001.webp",
+     "ancho": 2000,
+     "alto": 2000
+    }
+   },
+   {
+    "nombre": "Plateado",
+    "oficial": "Plateado",
+    "hex": "#c0c3c6",
+    "imagen": {
+     "archivo": "data/imagenes/colores/zte-nubia-neo-5-5g--plateado.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/6902176165610/6902176165610-001.webp",
+     "ancho": 2000,
+     "alto": 2000
+    }
+   },
+   {
+    "nombre": "Dorado",
+    "oficial": "Dorado",
+    "hex": "#e6ac0c",
+    "imagen": {
+     "archivo": "data/imagenes/colores/zte-nubia-neo-5-5g--dorado.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/6902176165511/6902176165511-001.webp",
+     "ancho": 2000,
+     "alto": 2000
+    }
+   }
+  ],
+  "fuente": "https://www.alkosto.com/cel5g-nubia-neo5-256gb-ng/p/6902176165672",
+  "notas": "Colores del selector de Alkosto (Negro, Plateado, Dorado, los tres disponibles); la web oficial nubia LATAM no nombra los colores. GSMArena lista \"Black, White, Yellow\": el \"dorado\" de Alkosto es amarillo en la foto y el \"plateado\" sería el \"White\" (correspondencia no confirmada en una página oficial)."
+ },
+ {
+  "handle": "zte-nubia-neo-5-gt-5g",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#24282b",
+    "imagen": {
+     "archivo": "data/imagenes/colores/zte-nubia-neo-5-gt-5g--negro.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/6902176166501/6902176166501-001.webp",
+     "ancho": 2000,
+     "alto": 2000
+    }
+   },
+   {
+    "nombre": "Plateado",
+    "oficial": "Plateado",
+    "hex": "#d1d2d6",
+    "imagen": {
+     "archivo": "data/imagenes/colores/zte-nubia-neo-5-gt-5g--plateado.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/6902176166488/6902176166488-001.webp",
+     "ancho": 2000,
+     "alto": 2000
+    }
+   },
+   {
+    "nombre": "Dorado",
+    "oficial": "Dorado",
+    "hex": "#e8ca36",
+    "imagen": {
+     "archivo": "data/imagenes/colores/zte-nubia-neo-5-gt-5g--dorado.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/6902176166549/6902176166549-001.webp",
+     "ancho": 2000,
+     "alto": 2000
+    }
+   }
+  ],
+  "fuente": "https://www.alkosto.com/celular-nubia-neo-5-gt-512gb-5g-negro/p/6902176166501",
+  "notas": "Colores del selector de Alkosto (Negro, Plateado, Dorado, los tres disponibles); la web oficial nubia LATAM no nombra los colores. GSMArena lista \"Yellow, Gray, White\": el \"dorado\" de Alkosto es amarillo en la foto; la correspondencia de los otros dos nombres no se confirmó en una página oficial."
+ },
+ {
+  "handle": "zte-nubia-focus-2-ultra-5g",
+  "colores": [
+   {
+    "nombre": "Blanco amanecer",
+    "oficial": "Amanecer blanco",
+    "hex": "#e6e8f4",
+    "imagen": {
+     "archivo": "data/imagenes/colores/zte-nubia-focus-2-ultra-5g--blanco-amanecer.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/6902176142000/6902176142000-001.webp",
+     "ancho": 2000,
+     "alto": 2000
+    }
+   },
+   {
+    "nombre": "Verde bosque",
+    "oficial": "Verde Bosque",
+    "hex": "#2e5753",
+    "imagen": {
+     "archivo": "data/imagenes/colores/zte-nubia-focus-2-ultra-5g--verde-bosque.jpg",
+     "url": "https://fdn2.gsmarena.com/vv/pics/zte/zte-nubia-focus2-ultra-5g-1.jpg",
+     "ancho": 546,
+     "alto": 650
+    }
+   }
+  ],
+  "fuente": "https://www.nubia.com/latam/products/smartphones/nubia/nubia-focus-2-ultra-5g.html",
+  "notas": "Colores de la web oficial nubia LATAM (\"Verde Bosque\" y \"Amanecer blanco\"; GSMArena: Forest Green, Sunrise White). Alkosto Colombia vende Blanco (en stock) y Verde (agotado). La imagen del blanco es la principal de Alkosto e incluye los accesorios del kit (funda y correa) junto al celular; la del verde es de GSMArena (marca de agua pequeña)."
+ }
+]

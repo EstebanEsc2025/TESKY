@@ -21,7 +21,7 @@
           "type": "pregunta",
           "settings": {
             "q": "¿Cómo funciona el financiado?",
-            "a": "<p>Una financiera aliada te hace un estudio y, según el resultado, te da las cuotas. Para Android trabajamos con Addi, Alocrédito, PayJoy y Krediya; para iPhone, con Cash 24/7. Un asesor te acompaña por WhatsApp. La aprobación, el cupo y las cuotas los define cada financiera.</p>"
+            "a": "<p>Una financiera aliada te hace un estudio y, según el resultado, te da las cuotas. Para Android trabajamos con Addi, Alo Credit, PayJoy y Krediya; para iPhone, con Cash 24/7. Un asesor te acompaña por WhatsApp. La aprobación, el cupo y las cuotas los define cada financiera.</p>"
           }
         },
         "q3": {
@@ -35,7 +35,7 @@
           "type": "pregunta",
           "settings": {
             "q": "¿Qué medios de pago reciben?",
-            "a": "<p>De contado: tarjeta de crédito, Nequi y Daviplata. Financiado: con Addi, Alocrédito, PayJoy o Krediya si es Android, y con Cash 24/7 si es iPhone.</p>"
+            "a": "<p>De contado: tarjeta de crédito, Nequi y Daviplata. Financiado: con Addi, Alo Credit, PayJoy o Krediya si es Android, y con Cash 24/7 si es iPhone.</p>"
           }
         },
         "q5": {

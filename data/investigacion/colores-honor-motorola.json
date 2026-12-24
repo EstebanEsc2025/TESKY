@@ -1,0 +1,527 @@
+[
+ {
+  "handle": "honor-magic-8-lite-5g",
+  "colores": [
+   {
+    "nombre": "Verde Bosque",
+    "oficial": "Verde Bosque",
+    "hex": "#727e71",
+    "imagen": {
+     "archivo": "data/imagenes/colores/honor-magic-8-lite-5g--verde-bosque.png",
+     "url": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic8-lite/honor-magic8-lite-green-list.png",
+     "ancho": 500,
+     "alto": 500
+    }
+   },
+   {
+    "nombre": "Dorado Amanecer",
+    "oficial": "Dorado Amanecer",
+    "hex": "#e3d2bb",
+    "imagen": {
+     "archivo": "data/imagenes/colores/honor-magic-8-lite-5g--dorado-amanecer.png",
+     "url": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic8-lite/honor-magic8-lite-glod-list.png",
+     "ancho": 500,
+     "alto": 500
+    }
+   },
+   {
+    "nombre": "Negro Medianoche",
+    "oficial": "Negro Medianoche",
+    "hex": "#000000",
+    "imagen": {
+     "archivo": "data/imagenes/colores/honor-magic-8-lite-5g--negro-medianoche.png",
+     "url": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-magic8-lite/honor-magic8-lite-black-list.png",
+     "ancho": 500,
+     "alto": 500
+    }
+   }
+  ],
+  "fuente": "https://www.honor.com/co/phones/honor-magic8-lite/",
+  "notas": "Colores leídos en la página oficial de HONOR Colombia (\"Tres colores\"); el cuarto color global (Rojo Cobrizo) está desactivado en la página de Colombia y no se incluyó. Hex tomados del listado oficial https://www.honor.com/co/phones/."
+ },
+ {
+  "handle": "honor-x7d",
+  "colores": [
+   {
+    "nombre": "Plata Meteoro",
+    "oficial": "Meteoro Estela",
+    "hex": "#a2a1a1",
+    "imagen": {
+     "archivo": "data/imagenes/colores/honor-x7d--plata-meteoro.png",
+     "url": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x7d/honor-x7d-silver-list.png",
+     "ancho": 500,
+     "alto": 500
+    }
+   },
+   {
+    "nombre": "Negro Terciopelo",
+    "oficial": "Negro Terciopelo",
+    "hex": "#000000",
+    "imagen": {
+     "archivo": "data/imagenes/colores/honor-x7d--negro-terciopelo.png",
+     "url": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x7d/honor-x7d-black-list.png",
+     "ancho": 500,
+     "alto": 500
+    }
+   }
+  ],
+  "fuente": "https://www.honor.com/co/phones/honor-x7d/",
+  "notas": "La página del modelo llama al color plateado \"Meteoro Estela\" y el listado oficial de Colombia (https://www.honor.com/co/phones/) lo llama \"Plata Meteoro\"; es el mismo color. Los otros colores globales (Desert Gold, Ocean Cyan) están desactivados en la página de Colombia. Hex tomados del listado oficial."
+ },
+ {
+  "handle": "honor-x6e",
+  "colores": [
+   {
+    "nombre": "Dorado Amanecer",
+    "oficial": "Dorado Amanecer",
+    "hex": "#eadfce",
+    "imagen": {
+     "archivo": "data/imagenes/colores/honor-x6e--dorado-amanecer.png",
+     "url": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x6e/honor-x6e-list-gold.png",
+     "ancho": 500,
+     "alto": 500
+    }
+   },
+   {
+    "nombre": "Negro Medianoche",
+    "oficial": "Negro Medianoche",
+    "hex": "#1c1c1e",
+    "imagen": {
+     "archivo": "data/imagenes/colores/honor-x6e--negro-medianoche.png",
+     "url": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x6e/honor-x6e-list-black.png",
+     "ancho": 500,
+     "alto": 500
+    }
+   }
+  ],
+  "fuente": "https://www.honor.com/co/phones/honor-x6e/",
+  "notas": "Colores leídos en la página oficial de HONOR Colombia. Hex estimados a partir de la foto oficial (la página no los expone)."
+ },
+ {
+  "handle": "honor-x5d",
+  "colores": [
+   {
+    "nombre": "Azul Marea",
+    "oficial": "Azul Marea",
+    "hex": "#c5deeb",
+    "imagen": {
+     "archivo": "data/imagenes/colores/honor-x5d--azul-marea.png",
+     "url": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x5d/honor-x5d-blue-list.png",
+     "ancho": 500,
+     "alto": 500
+    }
+   },
+   {
+    "nombre": "Plata Meteoro",
+    "oficial": "Plata Meteoro",
+    "hex": "#cccccc",
+    "imagen": {
+     "archivo": "data/imagenes/colores/honor-x5d--plata-meteoro.png",
+     "url": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x5d/honor-x5d-silvery-list.png",
+     "ancho": 500,
+     "alto": 500
+    }
+   },
+   {
+    "nombre": "Negro Medianoche",
+    "oficial": "Negro Medianoche",
+    "hex": "#000000",
+    "imagen": {
+     "archivo": "data/imagenes/colores/honor-x5d--negro-medianoche.png",
+     "url": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-x5d/honor-x5d-black-list.png",
+     "ancho": 500,
+     "alto": 500
+    }
+   }
+  ],
+  "fuente": "https://www.honor.com/co/phones/honor-x5d/",
+  "notas": "Colores leídos en la página oficial de HONOR Colombia; hex tomados del listado oficial https://www.honor.com/co/phones/."
+ },
+ {
+  "handle": "honor-play-20a",
+  "colores": [
+   {
+    "nombre": "Negro Medianoche",
+    "oficial": "Negro Medianoche",
+    "hex": "#000000",
+    "imagen": {
+     "archivo": "data/imagenes/colores/honor-play-20a--negro-medianoche.png",
+     "url": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play20-a/latam/honor-play20-a-black-list.png",
+     "ancho": 500,
+     "alto": 500
+    }
+   },
+   {
+    "nombre": "Azul Celeste",
+    "oficial": "Azul Celeste",
+    "hex": "#92b9d4",
+    "imagen": {
+     "archivo": "data/imagenes/colores/honor-play-20a--azul-celeste.png",
+     "url": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play20-a/latam/honor-play20-a-blue-list.png",
+     "ancho": 500,
+     "alto": 500
+    }
+   },
+   {
+    "nombre": "Morado Estrellado",
+    "oficial": "Morado Estrellado",
+    "hex": "#d9bfe4",
+    "imagen": {
+     "archivo": "data/imagenes/colores/honor-play-20a--morado-estrellado.png",
+     "url": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play20-a/latam/honor-play20-a-purple-list.png",
+     "ancho": 500,
+     "alto": 500
+    }
+   }
+  ],
+  "fuente": "https://www.honor.com/co/phones/honor-play20-a/",
+  "notas": "Colores leídos en la página oficial de HONOR Colombia; hex tomados del listado oficial https://www.honor.com/co/phones/."
+ },
+ {
+  "handle": "honor-play-10",
+  "colores": [
+   {
+    "nombre": "Negro Medianoche",
+    "oficial": "Negro Medianoche",
+    "hex": "#000000",
+    "imagen": {
+     "archivo": "data/imagenes/colores/honor-play-10--negro-medianoche.png",
+     "url": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play10/list/honor-play10-black-list.png",
+     "ancho": 500,
+     "alto": 500
+    }
+   },
+   {
+    "nombre": "Azul Cian",
+    "oficial": "Azul Cian",
+    "hex": "#8ad2cd",
+    "imagen": {
+     "archivo": "data/imagenes/colores/honor-play-10--azul-cian.png",
+     "url": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play10/list/honor-play10-green-list.png",
+     "ancho": 500,
+     "alto": 500
+    }
+   },
+   {
+    "nombre": "Morado Estelar",
+    "oficial": "Morado Estelar",
+    "hex": "#dbdeed",
+    "imagen": {
+     "archivo": "data/imagenes/colores/honor-play-10--morado-estelar.png",
+     "url": "https://www-file.honor.com/content/dam/honor/common/product-list/product-series/honor-play10/list/honor-play10-purple-list.png",
+     "ancho": 500,
+     "alto": 500
+    }
+   }
+  ],
+  "fuente": "https://www.honor.com/co/phones/honor-play10/",
+  "notas": "Colores leídos en la página oficial de HONOR Colombia; hex tomados del listado oficial https://www.honor.com/co/phones/. El \"Azul Cian\" es en la foto un verde agua (el archivo oficial se llama 'green')."
+ },
+ {
+  "handle": "motorola-moto-g06",
+  "colores": [
+   {
+    "nombre": "Azul",
+    "oficial": "Azul",
+    "hex": "#1a3256",
+    "imagen": {
+     "archivo": "data/imagenes/colores/motorola-moto-g06--azul.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/840493602653/840493602653-001.webp/celular-motorola-g06-128gb-4g-verde-ram-4gb-bateria?w=1400",
+     "ancho": 1400,
+     "alto": 1400
+    }
+   },
+   {
+    "nombre": "Naranja",
+    "oficial": "Naranja",
+    "hex": "#e1605a",
+    "imagen": {
+     "archivo": "data/imagenes/colores/motorola-moto-g06--naranja.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/840493602660/840493602660-001.webp/celular-motorola-g06-128gb-4g-naranja-ram-4gb-bateria?w=1400",
+     "ancho": 1400,
+     "alto": 1400
+    }
+   },
+   {
+    "nombre": "Verde",
+    "oficial": "Verde",
+    "hex": "#4f7141",
+    "imagen": {
+     "archivo": "data/imagenes/colores/motorola-moto-g06--verde.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/840493602639/840493602639-001.webp/celular-motorola-g06-128gb-4g-azul-ram-4gb-bateria-5200mah-camara-50mpx?w=1400",
+     "ancho": 1400,
+     "alto": 1400
+    }
+   }
+  ],
+  "fuente": "https://www.motorola.com/co/es/p/phones/moto-g/06/pmipmhy42mg",
+  "notas": "Colores leídos en la tienda oficial de Motorola Colombia (variantes en venta y fila 'Color: Azul / Naranja / Verde'). Hex = muestra de color que expone la tienda oficial (son tonos genéricos de la tienda). En la foto el tono real es aprox.: Azul #28454d (azul petróleo oscuro), Naranja #b25033, Verde #5f7e52. Imágenes de Alkosto (fondo blanco, sin texto promocional). OJO: en Alkosto las URL de los colores están cruzadas: el producto 840493602639 (URL '...azul...') muestra el teléfono VERDE y el 840493602653 (URL '...verde...') muestra el AZUL; aquí cada imagen se asignó por el color que realmente se ve. La imagen principal guardada antes en data/imagenes/originales/motorola-moto-g06.jpg es la del 840493602639, o sea el teléfono verde."
+ },
+ {
+  "handle": "motorola-moto-g17",
+  "colores": [
+   {
+    "nombre": "Arándano",
+    "oficial": "Arándano",
+    "hex": "#3A384D",
+    "imagen": {
+     "archivo": "data/imagenes/colores/motorola-moto-g17--arandano.png",
+     "url": "https://p4-ofp.static.pub//fes/cms/2026/08/03/a388vflyjschkfzae83nqbgqsyf6xq075100.png",
+     "ancho": 1000,
+     "alto": 1000
+    }
+   },
+   {
+    "nombre": "Celeste",
+    "oficial": "Celeste",
+    "hex": "#b4d4d4",
+    "imagen": {
+     "archivo": "data/imagenes/colores/motorola-moto-g17--celeste.png",
+     "url": "https://p1-ofp.static.pub//fes/cms/2026/08/03/rob3prpopucd97uk7acmf7urpnpbcy453803.png",
+     "ancho": 1000,
+     "alto": 1000
+    }
+   },
+   {
+    "nombre": "Rosa",
+    "oficial": "Rosa",
+    "hex": "#903f75",
+    "imagen": {
+     "archivo": "data/imagenes/colores/motorola-moto-g17--rosa.png",
+     "url": "https://p1-ofp.static.pub//fes/cms/2026/08/03/kswsc33q6nm4arfbowkvne2fe4pe5a115971.png",
+     "ancho": 1000,
+     "alto": 1000
+    }
+   }
+  ],
+  "fuente": "https://www.motorola.com/co/es/p/phones/moto-g/pmipmjn44mh/pmipmjn44mh",
+  "notas": "Colores leídos en la tienda oficial de Motorola Colombia (variantes en venta y fila 'Color: Arandano / Rosa / Celeste'). Hex = muestra de color que expone la tienda oficial (son tonos genéricos de la tienda). En la foto: Arándano #2c2b3e, Celeste #679ac0 (azul cielo), Rosa #92627b (rosa malva). Las imágenes son las fotos principales oficiales de motorola.com/co (teléfono solo, fondo transparente), pero la pantalla muestra el fondo promocional de Fórmula 1 con el logo F1 y el texto 'Socio Global de Smartphones de la Fórmula 1'; no se encontró versión limpia por color."
+ },
+ {
+  "handle": "motorola-moto-g17-power",
+  "colores": [
+   {
+    "nombre": "Celeste",
+    "oficial": "Celeste",
+    "hex": "#b4d4d4",
+    "imagen": {
+     "archivo": "data/imagenes/colores/motorola-moto-g17-power--celeste.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/840493616766/840493616766-001.webp/celular-motorola-g17-power-256gb-4g-celeste-ram-4gb-bateria-6000mah-camara-50mpx?w=1400",
+     "ancho": 1400,
+     "alto": 1400
+    }
+   },
+   {
+    "nombre": "Arándano",
+    "oficial": "Arándano",
+    "hex": "#3A384D",
+    "imagen": {
+     "archivo": "data/imagenes/colores/motorola-moto-g17-power--arandano.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/840493616728/840493616728-001.webp/celular-motorola-g17-power-256gb-4g-arandano-ram-4gb?w=1400",
+     "ancho": 1400,
+     "alto": 1400
+    }
+   }
+  ],
+  "fuente": "https://www.motorola.com/co/es/p/phones/moto-g/pmipmjn44mm/pmipmjn44mm",
+  "notas": "Colores leídos en la tienda oficial de Motorola Colombia (variantes en venta y fila 'Color: Arandano / Celeste'); Alkosto vende los mismos dos. Hex = muestra de color que expone la tienda oficial (son tonos genéricos de la tienda). En la foto: Celeste #48a0c4 (azul cielo), Arándano #353245. Imágenes de Alkosto (fondo blanco, sin texto)."
+ },
+ {
+  "handle": "motorola-moto-g56-5g",
+  "colores": [
+   {
+    "nombre": "Gris",
+    "oficial": "PANTONE Gray Mist",
+    "hex": "#666d72",
+    "imagen": {
+     "archivo": "data/imagenes/colores/motorola-moto-g56-5g--gris.png",
+     "url": "https://p3-ofp.static.pub//fes/cms/2026/08/12/29i4a03ew3ujf03sbo3910bfhbom1a846478.png",
+     "ancho": 1000,
+     "alto": 1000
+    }
+   },
+   {
+    "nombre": "Verde",
+    "oficial": "PANTONE Dill",
+    "hex": "#4f7141",
+    "imagen": {
+     "archivo": "data/imagenes/colores/motorola-moto-g56-5g--verde.png",
+     "url": "https://p4-ofp.static.pub//fes/cms/2026/08/12/541hfwgp2a5vobejfzbqgmtnfcji97886518.png",
+     "ancho": 1000,
+     "alto": 1000
+    }
+   },
+   {
+    "nombre": "Azul Marino",
+    "oficial": "PANTONE Black Oyster",
+    "hex": "#404247",
+    "imagen": {
+     "archivo": "data/imagenes/colores/motorola-moto-g56-5g--azul-marino.png",
+     "url": "https://p1-ofp.static.pub//fes/cms/2026/08/12/q7wqzax6jq8yrq9ubvpvz7gg5zw2r9018152.png",
+     "ancho": 1000,
+     "alto": 1000
+    }
+   }
+  ],
+  "fuente": "https://www.motorola.com/co/es/p/phones/moto-g/56/pmipmhu41mh",
+  "notas": "DUDOSO EN PARTE: la tienda oficial de Motorola Colombia muestra tres variantes en venta (Gris, Verde y Azul Marino), pero solo la Gris tiene código de producto colombiano (PB800039CO); Verde y Azul Marino aparecen con códigos de Costa Rica (…CR). Además la fila de especificaciones dice 'Color: Azul / Verde / Cobalto / Gris' y la sección de diseño nombra PANTONE Black Oyster, Dazzling Blue y Dill. Los nombres PANTONE del campo 'oficial' se asociaron por el código de cada variante (DI = Dill, BO = Black Oyster) y por el nombre del archivo de la foto (Gray Mist); el Cobalto (Dazzling Blue) no está a la venta en la tienda y no se incluyó. Hex = muestra de color que expone la tienda oficial (son tonos genéricos de la tienda). En la foto: Gris #8d9fa0 (gris claro verdoso), Verde #516443, Azul Marino #2f323a (casi negro). Las imágenes son las fotos principales oficiales de motorola.com/co (teléfono solo, fondo transparente), pero la pantalla muestra el fondo promocional de Fórmula 1 con el logo F1 y el texto 'Socio Global de Smartphones de la Fórmula 1'; no se encontró versión limpia por color."
+ },
+ {
+  "handle": "motorola-moto-g67",
+  "colores": [
+   {
+    "nombre": "Gris",
+    "oficial": "PANTONE Arctic Seal",
+    "hex": "#666d72",
+    "imagen": {
+     "archivo": "data/imagenes/colores/motorola-moto-g67--gris.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/840493610641/840493610641-001.webp/celular-motorola-g67-256gb-5g-gris-ram-8gb-bateria-5200mah-camara-50mpx?w=1400",
+     "ancho": 1400,
+     "alto": 1400
+    }
+   },
+   {
+    "nombre": "Lima",
+    "oficial": "PANTONE Nile",
+    "hex": "#878C6D",
+    "imagen": {
+     "archivo": "data/imagenes/colores/motorola-moto-g67--lima.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/840493610658/840493610658-001.webp/celular-motorola-g67-256gb-5g-lima-ram-8gb-bateria-5200mah?w=1400",
+     "ancho": 1400,
+     "alto": 1400
+    }
+   }
+  ],
+  "fuente": "https://www.motorola.com/co/es/p/phones/moto-g/xt2621-1/pmipmjh43mt",
+  "notas": "Colores leídos en la tienda oficial de Motorola Colombia (variantes en venta y fila 'Color: PANTONE Arctic Seal (Gris) // PANTONE Nile (Lima)'); Alkosto vende los mismos dos. Hex = muestra de color que expone la tienda oficial (son tonos genéricos de la tienda). En la foto: Gris #51515d, Lima #abb288 (verde lima claro). Imágenes de Alkosto (fondo blanco, sin texto)."
+ },
+ {
+  "handle": "motorola-moto-g85-5g",
+  "colores": [
+   {
+    "nombre": "Azul Cobalto",
+    "oficial": "Cobalt Blue",
+    "hex": "#434a83",
+    "imagen": {
+     "archivo": "data/imagenes/colores/motorola-moto-g85-5g--azul-cobalto.jpg",
+     "url": "https://fdn2.gsmarena.com/vv/pics/motorola/motorola-moto-g85-1.jpg",
+     "ancho": 666,
+     "alto": 650
+    }
+   },
+   {
+    "nombre": "Verde Oliva",
+    "oficial": "Olive Green",
+    "hex": "#b8b45d",
+    "imagen": null
+   },
+   {
+    "nombre": "Gris Urbano",
+    "oficial": "Urban Grey",
+    "hex": "#3f4644",
+    "imagen": {
+     "archivo": "data/imagenes/colores/motorola-moto-g85-5g--gris-urbano.png",
+     "url": "https://p4-ofp.static.pub//fes/cms/2025/12/30/2cqzuvldmpsrg3826gv623ifnvhs5i982228.png",
+     "ancho": 1000,
+     "alto": 1000
+    }
+   }
+  ],
+  "fuente": "https://www.motorola.com/pa/es/p/phones/moto-g/85-5g/pmipmgv38ma",
+  "notas": "DUDOSO: el moto g85 5G no tiene página en motorola.com/co ni está en Alkosto/Ktronix. Los colores salen de la página oficial de Motorola Panamá (\"acabado en cuero vegano azul o verde, o el clásico acabado mate en gris\"; en otros idiomas de la misma página: Cobalt Blue, Olive Green, Urban Grey) y de GSMArena (https://www.gsmarena.com/motorola_moto_g85-13144.php: 'Olive Green, Cobalt Blue, Urban Grey, Magenta'). El Magenta solo figura en GSMArena y no se incluyó. No se pudo confirmar cuáles se venden en Colombia. Hex estimados a partir de las fotos. Imagen Gris: foto oficial de Motorola Panamá; imagen Azul: GSMArena (lleva una marca de agua pequeña 'GSMArena.com'; alternativa oficial de Motorola Ecuador con fondo de Fórmula 1: https://p1-ofp.static.pub//fes/cms/2026/08/21/iwhibcy99iiddo39uq7f0j61o3wzhk258541.png). Sin imagen individual para el Verde Oliva."
+ },
+ {
+  "handle": "motorola-moto-g77",
+  "colores": [
+   {
+    "nombre": "Esmeralda",
+    "oficial": "PANTONE Shade Spruce",
+    "hex": "#1B4247",
+    "imagen": {
+     "archivo": "data/imagenes/colores/motorola-moto-g77--esmeralda.png",
+     "url": "https://p2-ofp.static.pub//fes/cms/2026/09/10/mz5jgdd2acvus5kfu9xg5xw3270q9v379612.png",
+     "ancho": 1000,
+     "alto": 1000
+    }
+   },
+   {
+    "nombre": "Café",
+    "oficial": "PANTONE Black Olive (la ficha lo llama Negro)",
+    "hex": "#8d7c70",
+    "imagen": {
+     "archivo": "data/imagenes/colores/motorola-moto-g77--cafe.png",
+     "url": "https://p3-ofp.static.pub//fes/cms/2026/09/10/1vsyak9n8umei7esgrny7nic4suu6c077428.png",
+     "ancho": 1000,
+     "alto": 1000
+    }
+   }
+  ],
+  "fuente": "https://www.motorola.com/co/es/p/phones/moto-g/xt2621-3/pmipmjh43mv",
+  "notas": "DUDA DE NOMBRE: la tienda oficial de Motorola Colombia vende dos variantes, 'Esmeralda' y 'Café', pero la fila de especificaciones de la misma página dice 'Color: PANTONE Black Olive (Negro) // PANTONE Shade Spruce (Esmeralda)'. La foto de la variante 'Café' muestra un teléfono marrón muy oscuro, casi negro, así que 'Café' y 'Negro (Black Olive)' parecen ser el mismo color. Hex = muestra de color que expone la tienda oficial (son tonos genéricos de la tienda). En la foto: Esmeralda #0c5863, Café #332f2a (mucho más oscuro que la muestra #8d7c70 de la tienda). Las imágenes son las fotos principales oficiales de motorola.com/co (teléfono solo, fondo transparente), pero la pantalla muestra el fondo promocional de Fórmula 1 con el logo F1 y el texto 'Socio Global de Smartphones de la Fórmula 1'; no se encontró versión limpia por color."
+ },
+ {
+  "handle": "motorola-edge-50-fusion-5g",
+  "colores": [
+   {
+    "nombre": "Azul Ártico",
+    "oficial": "Marshmallow Blue",
+    "hex": "#b5c2cc",
+    "imagen": null
+   },
+   {
+    "nombre": "Verde Azulado",
+    "oficial": "Forest Blue",
+    "hex": "#174A5B",
+    "imagen": null
+   },
+   {
+    "nombre": "Rosa Fragola",
+    "oficial": "Hot Pink",
+    "hex": "#b03566",
+    "imagen": {
+     "archivo": "data/imagenes/colores/motorola-edge-50-fusion-5g--rosa-fragola.png",
+     "url": "https://p2-ofp.static.pub//fes/cms/2024/04/16/kd6nakmb1itaq4rdcn96rwdtspo2mt496306.png",
+     "ancho": 1000,
+     "alto": 1000
+    }
+   }
+  ],
+  "fuente": "https://www.motorola.com/co/es/p/phones/motorola-edge/50-fusion/pmipmgt37mv",
+  "notas": "DUDOSO EN PARTE: en motorola.com/co el edge 50 fusion está agotado y no muestra variantes en venta. La fila de especificaciones dice 'Color: Azul Ártico / Verde Azulado', y el texto de diseño de la misma página nombra tres: gamuza vegana 'Rosa Fragola', cuero vegano 'Azul Ártico' y PMMA 'Verde Azulado' (la foto principal de la página es la rosa). GSMArena coincide con tres colores: Forest Blue, Marshmallow Blue, Hot Pink (https://www.gsmarena.com/motorola_edge_50_fusion-12871.php). Hex: Verde Azulado tomado de la otra página colombiana del modelo (.../motorola-edge/50-fusion/pmipmgy39md: 'Azul - PMMA [#174A5B]'); Azul Ártico y Rosa Fragola estimados de las fotos. Solo se encontró imagen individual limpia del Rosa Fragola (oficial); sin imagen para Azul Ártico y Verde Azulado."
+ },
+ {
+  "handle": "motorola-edge-60-fusion",
+  "colores": [
+   {
+    "nombre": "Verde",
+    "oficial": "PANTONE Amazonite",
+    "hex": "#4f7141",
+    "imagen": {
+     "archivo": "data/imagenes/colores/motorola-edge-60-fusion--verde.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/840493626628/840493626628-001.webp/celular-motorola-edge-60-fusion-128gb-5g-verde-ram-8gb-bateria-5200mah-camara-50mpx?w=1400",
+     "ancho": 1400,
+     "alto": 1400
+    }
+   },
+   {
+    "nombre": "Azul",
+    "oficial": "PANTONE Slipstream",
+    "hex": "#1a3256",
+    "imagen": {
+     "archivo": "data/imagenes/colores/motorola-edge-60-fusion--azul.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/840493626635/840493626635-001.webp/celular-motorola-edge-60-fusion-128gb-5g-azul-ram-8gb?w=1400",
+     "ancho": 1400,
+     "alto": 1400
+    }
+   },
+   {
+    "nombre": "Rosa",
+    "oficial": "PANTONE Zephyr",
+    "hex": "#c79a98",
+    "imagen": null
+   }
+  ],
+  "fuente": "https://www.motorola.com/co/es/p/phones/motorola-edge/motorola-edge-60-fusion/pmipmhq40my",
+  "notas": "La tienda oficial de Motorola Colombia vende hoy Verde y Azul (8/128 GB); la fila de especificaciones dice 'Color: Azul / Verde / Rosa' y la sección de diseño nombra PANTONE Slipstream, Zephyr y Amazonite. ROSA DUDOSO: está en la ficha oficial pero no hay variante en venta en la tienda; Alkosto vende Verde y Azul y lista 'Rosado' y 'Café' como opciones no disponibles (Café no figura en la ficha oficial y no se incluyó). Los nombres PANTONE se asociaron por el código de variante (AZ = Amazonite, SS = Slipstream) y por descarte (Zephyr = Rosa). Hex = muestra de color que expone la tienda oficial (son tonos genéricos de la tienda). En la foto el tono real es: Verde #74b4b4 (turquesa), Azul #5f6984 (azul grisáceo). Hex del Rosa estimado de una foto de grupo oficial. Imágenes de Alkosto (fondo blanco, sin texto promocional); sin imagen individual del Rosa."
+ }
+]

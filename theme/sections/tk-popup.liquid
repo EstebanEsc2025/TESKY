@@ -1,12 +1,13 @@
 {% comment %}
   Section contract.
   Ventana de bienvenida: pide el correo y, al enviarlo, muestra el código de descuento.
-  Se abre sola una vez (tras unos segundos, al bajar media página o al intentar salir en computador)
-  y no vuelve a salir durante los días configurados. Solo se muestra si está activada y tiene código.
+  Se abre sola una vez, cuando la visita lleva el tiempo configurado en la tienda (cuenta entre páginas).
+  Opcional: si la persona entra por una página y toca "atrás", se muestra antes de dejarla salir, con un botón
+  para confirmar que se va. Siempre tiene una equis para cerrarla. No vuelve a salir durante los días configurados. Solo se muestra si está activada y tiene código.
   El código debe existir en Shopify (Descuentos); aquí solo se muestra.
 {% endcomment %}
 {%- if section.settings.enabled and section.settings.code != blank -%}
-<dialog class="tk-pop" id="tk-pop" aria-labelledby="tk-pop-title" data-delay="{{ section.settings.delay }}" data-days="{{ section.settings.days }}">
+<dialog class="tk-pop" id="tk-pop" aria-labelledby="tk-pop-title" data-delay="{{ section.settings.delay }}" data-days="{{ section.settings.days }}" data-back="{{ section.settings.back_intent }}">
   <button type="button" class="tk-pop__x" data-close aria-label="Cerrar">&times;</button>
   {%- form 'customer', id: 'tk-pop-form', class: 'tk-pop__form' -%}
     <input type="hidden" name="contact[tags]" value="newsletter,bienvenida">
@@ -18,14 +19,14 @@
         <p class="tk-pop__small">{{ section.settings.success_text | escape }}</p>
       </div>
     {%- else -%}
-      <p class="tk-pop__kicker">{{ section.settings.kicker | escape }}</p>
-      <h2 class="tk-pop__title" id="tk-pop-title">{{ section.settings.title | escape }}</h2>
+      <p class="tk-pop__kicker" data-t="{{ section.settings.exit_kicker | escape }}">{{ section.settings.kicker | escape }}</p>
+      <h2 class="tk-pop__title" id="tk-pop-title" data-t="{{ section.settings.exit_title | escape }}">{{ section.settings.title | escape }}</h2>
       <p class="tk-pop__text">{{ section.settings.text | escape }}</p>
       <label class="tk-visually-hidden" for="tk-pop-email">Correo electrónico</label>
       <input id="tk-pop-email" type="email" name="contact[email]" required autocomplete="email" placeholder="tucorreo@ejemplo.com">
       {%- if form.errors -%}<p class="tk-pop__err" role="alert" data-err>{{ section.settings.error | escape }}</p>{%- endif -%}
       <button class="tk-btn tk-btn--lime tk-pop__btn" type="submit">{{ section.settings.btn | escape }}</button>
-      <button type="button" class="tk-pop__no" data-close>{{ section.settings.decline | escape }}</button>
+      <button type="button" class="tk-pop__no" data-no data-t="{{ section.settings.exit_decline | escape }}">{{ section.settings.decline | escape }}</button>
       <p class="tk-pop__small">{{ section.settings.legal | escape }} <a href="{{ shop.privacy_policy.url | default: '/policies/privacy-policy' }}">{{ section.settings.legal_link | escape }}</a>.</p>
     {%- endif -%}
   {%- endform -%}
@@ -34,7 +35,9 @@
 (function(){var d=document.getElementById('tk-pop');if(!d||!d.showModal)return;var K='tk_pop',now=Date.now(),st={};try{st=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
 function save(s){try{localStorage.setItem(K,JSON.stringify({s:s,t:Date.now()}))}catch(e){}}
 function open(){if(d.open||document.querySelector('dialog[open]'))return false;d.showModal();return true}
+var leaving=false;
 d.querySelectorAll('[data-close]').forEach(function(b){b.addEventListener('click',function(){d.close()})});
+var no=d.querySelector('[data-no]');if(no){no.addEventListener('click',function(){var out=d.hasAttribute('data-exit');d.close();if(out){leaving=true;history.back()}})}
 d.addEventListener('click',function(e){if(e.target===d)d.close()});
 d.addEventListener('close',function(){if(!d.querySelector('[data-ok]'))save('closed')});
 var cp=d.querySelector('[data-copy]');if(cp){cp.addEventListener('click',function(){var c=d.querySelector('[data-code]').textContent;var ok=function(){cp.textContent=cp.dataset.done};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(c).then(ok,function(){})}else{var r=document.createRange();r.selectNodeContents(d.querySelector('[data-code]'));var s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand('copy');ok()}catch(e){}}})}
@@ -43,12 +46,13 @@ if(d.querySelector('[data-err]')){open();return}
 if(st.s==='done')return;
 var days=parseInt(d.dataset.days,10)||7;if(st.s==='closed'&&now-st.t<days*864e5)return;
 var p=location.pathname;if(/\/(cart|checkout|account|policies)/.test(p)||/\/pages\/(credito|contacto)/.test(p))return;
-var fired=false;function go(){if(fired)return;if(open()){fired=true;off()}}
-function onScroll(){var h=document.documentElement;if((h.scrollTop+innerHeight)/h.scrollHeight>0.5)go()}
-function onLeave(e){if(e.clientY<=0&&!e.relatedTarget)go()}
-function off(){removeEventListener('scroll',onScroll);document.removeEventListener('mouseout',onLeave);clearTimeout(tm)}
-var tm=setTimeout(go,(parseInt(d.dataset.delay,10)||12)*1000);addEventListener('scroll',onScroll,{passive:true});
-if(matchMedia('(hover:hover) and (pointer:fine)').matches)document.addEventListener('mouseout',onLeave);
+var fired=false,tm;function go(){if(fired)return false;if(open()){fired=true;clearTimeout(tm);return true}return false}
+var t0=now;try{t0=parseInt(sessionStorage.getItem('tk_pop_t0'),10)||now;sessionStorage.setItem('tk_pop_t0',t0)}catch(e){}
+var wait=(parseInt(d.dataset.delay,10)||90)*1000-(now-t0);
+(function arm(ms){tm=setTimeout(function(){if(!go()&&!fired)arm(4000)},Math.max(ms,1500))})(wait);
+if(d.dataset.back==='true'&&history.pushState){var ext=true;try{ext=!document.referrer||new URL(document.referrer).host!==location.host}catch(e){}
+  if(ext&&!(history.state&&history.state.tkPop)){try{history.pushState({tkPop:1},'')}catch(e){}
+    addEventListener('popstate',function(){if(leaving||fired)return;d.setAttribute('data-exit','');d.querySelectorAll('[data-t]').forEach(function(n){if(n.dataset.t)n.textContent=n.dataset.t});if(!go()){d.removeAttribute('data-exit')}})}}
 })();
 </script>
 {%- endif -%}
@@ -86,8 +90,12 @@ if(matchMedia('(hover:hover) and (pointer:fine)').matches)document.addEventListe
 {"type":"text","id":"success_title","label":"Título al enviar","default":"Listo. Este es tu código"},
 {"type":"text","id":"copy","label":"Botón de copiar","default":"Copiar código"},
 {"type":"text","id":"copied","label":"Texto al copiar","default":"Código copiado"},
-{"type":"text","id":"success_text","label":"Texto al enviar","default":"Escríbelo al pagar. Sirve una vez por cliente, en compras por la web."},
-{"type":"range","id":"delay","label":"Segundos antes de abrirse","min":5,"max":60,"step":1,"default":12},
+{"type":"text","id":"success_text","label":"Texto al enviar","default":"Escríbelo al pagar. Sirve una sola vez por cliente, en compras de contado por la web."},
+{"type":"range","id":"delay","label":"Segundos antes de abrirse","min":10,"max":180,"step":10,"default":90},
+{"type":"checkbox","id":"back_intent","label":"Mostrarla al tocar atrás","info":"Solo en la página de entrada y una vez. Google y las plataformas de anuncios pueden penalizar las páginas que dificultan salir.","default":true},
+{"type":"text","id":"exit_kicker","label":"Antetítulo al salir","default":"Antes de irte"},
+{"type":"text","id":"exit_title","label":"Título al salir","default":"¿Seguro que te quieres perder el 5 %?"},
+{"type":"text","id":"exit_decline","label":"Botón para salir","default":"Sí, me pierdo la oferta"},
 {"type":"range","id":"days","label":"Días sin volver a mostrarse tras cerrarla","min":1,"max":30,"step":1,"default":7}],
 "presets":[{"name":"Tesky · Bienvenida"}]}
 {% endschema %}

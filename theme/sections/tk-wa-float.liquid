@@ -1,26 +1,27 @@
 {% comment %}
   Section contract.
   Botón flotante de WhatsApp en todas las páginas. Usa el número global de la tienda (Tesky · WhatsApp).
-  No muestra nada si el número está vacío. En páginas de producto, el mensaje nombra el equipo.
+  No muestra nada si el número está vacío. En páginas de producto, el mensaje termina con el nombre del equipo.
 {% endcomment %}
 {%- liquid
   assign tk_wa = settings.tk_whatsapp_number | remove: ' ' | remove: '+'
-  assign msg = section.settings.message
+  assign msg = section.settings.message | append: ' '
   if template.name == 'product' and product
-    assign msg = section.settings.message_product | append: ' ' | append: product.title
+    assign msg = msg | append: product.title
   endif
 -%}
 {%- if tk_wa != blank and section.settings.enabled -%}
 <a class="tk-waf" href="https://wa.me/{{ tk_wa }}?text={{ msg | url_encode }}" target="_blank" rel="noopener" aria-label="{{ section.settings.label | escape }}">
-  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.2-1.36A9.93 9.93 0 1 0 12.04 2Zm0 1.8a8.12 8.12 0 0 1 6.9 12.4 8.13 8.13 0 0 1-10.9 2.9l-.3-.18-3.05.8.82-2.98-.2-.31A8.12 8.12 0 0 1 12.04 3.8Zm-3.5 4.1c-.2 0-.5.07-.77.36-.26.3-1 1-1 2.4 0 1.42 1.03 2.8 1.18 2.98.14.2 2 3.2 4.96 4.36 2.45.97 2.95.78 3.48.73.54-.05 1.72-.7 1.97-1.38.24-.68.24-1.26.17-1.38-.07-.12-.27-.2-.56-.34-.3-.15-1.73-.85-2-.95-.26-.1-.46-.15-.65.15-.2.3-.75.95-.92 1.14-.17.2-.34.22-.63.08-.3-.15-1.24-.46-2.36-1.46a8.9 8.9 0 0 1-1.64-2.03c-.17-.3-.02-.45.13-.6.13-.13.3-.34.44-.5.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.14-.64-1.6-.9-2.18-.22-.5-.46-.52-.66-.52l-.5-.02Z"/></svg>
+  {% render 'tk-wa-icon', size: 32 %}
   <span class="tk-waf__txt">{{ section.settings.text | escape }}</span>
 </a>
 {%- endif -%}
 {% stylesheet %}
-.tk-waf{position:fixed;right:16px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:29;display:inline-flex;align-items:center;gap:8px;min-width:56px;height:56px;padding:0 14px;border-radius:999px;background:#25D366;color:#0B1026;font-weight:700;font-size:.9375rem;text-decoration:none;box-shadow:0 8px 24px rgba(11,16,38,.28)}
+.tk-waf{position:fixed;right:16px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:29;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-width:58px;height:58px;padding:0 13px;border-radius:999px;background:#25D366;color:#fff;font-weight:700;font-size:.9375rem;text-decoration:none;box-shadow:0 8px 24px rgba(11,16,38,.28)}
+.tk-waf svg{flex:none;display:block}
 .tk-waf:focus-visible{outline:3px solid var(--tk-navy,#0B1026);outline-offset:3px}
-.tk-waf__txt{display:none}
-@media (min-width:750px){.tk-waf{bottom:24px;right:24px;padding:0 20px 0 16px}.tk-waf__txt{display:inline}}
+.tk-waf__txt{display:none;color:#0B1026}
+@media (min-width:750px){.tk-waf{bottom:24px;right:24px;padding:0 20px 0 14px}.tk-waf__txt{display:inline}}
 @media (hover:hover){.tk-waf:hover{filter:brightness(.95)}}
 {% endstylesheet %}
 {% schema %}
@@ -28,7 +29,6 @@
 {"type":"checkbox","id":"enabled","label":"Mostrar el botón","default":true},
 {"type":"text","id":"label","label":"Nombre accesible","default":"Escríbenos por WhatsApp"},
 {"type":"text","id":"text","label":"Texto (solo en computador)","default":"¿Te ayudamos?"},
-{"type":"text","id":"message","label":"Mensaje inicial","default":"Hola, quiero asesoría para comprar un celular."},
-{"type":"text","id":"message_product","label":"Mensaje en producto","default":"Hola, quiero asesoría sobre el"}],
+{"type":"text","id":"message","label":"Mensaje inicial","info":"En un producto se le agrega el nombre del equipo al final.","default":"Hola muy buenos días, equipo Tesky, tengo una duda con:"}],
 "presets":[{"name":"Tesky · WhatsApp flotante"}]}
 {% endschema %}

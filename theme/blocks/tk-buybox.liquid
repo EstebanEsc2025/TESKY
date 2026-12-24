@@ -23,7 +23,6 @@
     assign es_apple = true
     assign ents = block.settings.entities_apple | split: ','
   endif
-  assign chips = block.settings.entities_text | split: ','
   assign ref = p.metafields.tesky.referencia_precio.value
 -%}
 <tk-buybox class="tk-bb" data-mode="contado" {{ block.shopify_attributes }} data-variants='{%- for vv in p.variants -%}{{ vv.id }}:{{ vv.price }}:{{ vv.compare_at_price | default: 0 }}{% unless forloop.last %},{% endunless %}{%- endfor -%}'>
@@ -40,22 +39,21 @@
   <div class="tk-bb__panel" role="tabpanel" id="tk-panel-financiado-{{ block.id }}" aria-labelledby="tk-tab-financiado-{{ block.id }}" data-panel="financiado" hidden>
     <p class="tk-bb__lead">{% if settings.tk_ref_plan_enabled and c > 0 %}Desde {{ c | times: 100 | money_without_trailing_zeros }} al mes{% else %}{{ block.settings.fin_title | escape }}{% endif %}</p>
     <p class="tk-bb__line">{{ block.settings.fin_text | escape }}</p>
-    {%- if es_apple == false and chips.size > 0 -%}<ul class="tk-bb__ents" aria-label="Financieras aliadas">{%- for e in chips -%}{%- assign en = e | strip -%}{%- if en != blank -%}<li>{{ en | escape }}</li>{%- endif -%}{%- endfor -%}</ul>{%- endif -%}
-    {%- if es_apple and block.settings.logo_apple -%}
-      <ul class="tk-bb__logos" aria-label="Entidades"><li>{{ block.settings.logo_apple | image_url: height: 80 | image_tag: loading: 'lazy', alt: ents[0] }}</li></ul>
-    {%- elsif es_apple == false and block.settings.logo_1 or es_apple == false and block.settings.logo_2 or es_apple == false and block.settings.logo_3 -%}
-      <ul class="tk-bb__logos" aria-label="Entidades">
-        {%- for i in (1..3) -%}
+    <ul class="tk-bb__logos" aria-label="Financieras aliadas">
+      {%- if es_apple -%}
+        {%- if block.settings.logo_apple -%}<li class="tk-bb__logo">{{ block.settings.logo_apple | image_url: height: 88 | image_tag: loading: 'lazy', alt: ents[0] }}</li>{%- else -%}<li>{{ ents[0] | strip | escape }}</li>{%- endif -%}
+      {%- else -%}
+        {%- for i in (1..4) -%}
           {%- liquid
             assign lk = 'logo_' | append: i
             assign lg = block.settings[lk]
             assign idx = i | minus: 1
             assign nm = ents[idx] | strip
           -%}
-          {%- if lg -%}<li>{{ lg | image_url: height: 80 | image_tag: loading: 'lazy', alt: nm }}</li>{%- endif -%}
+          {%- if lg -%}<li class="tk-bb__logo">{{ lg | image_url: height: 88 | image_tag: loading: 'lazy', alt: nm }}</li>{%- elsif nm != blank -%}<li>{{ nm | escape }}</li>{%- endif -%}
         {%- endfor -%}
-      </ul>
-    {%- elsif ents.size > 0 -%}<ul class="tk-bb__ents" aria-label="Entidades">{%- for e in ents -%}{%- assign en = e | strip -%}{%- if en != blank -%}<li>{{ en | escape }}</li>{%- endif -%}{%- endfor -%}</ul>{%- endif -%}
+      {%- endif -%}
+    </ul>
     <p class="tk-bb__note">{{ block.settings.fin_note | escape }}</p>
   </div>
 </tk-buybox>
@@ -75,9 +73,8 @@ if(!customElements.get('tk-buybox')){customElements.define('tk-buybox',class ext
 {"type":"header","content":"Financiado (con estudio)"},
 {"type":"text","id":"fin_title","label":"Título de financiado","default":"Llévalo financiado"},
 {"type":"text","id":"fin_text","label":"Texto de financiado","default":"Una financiera aliada te hace el estudio y, según el resultado, te da las cuotas. Un asesor te acompaña por WhatsApp."},
-{"type":"text","id":"entities_text","label":"Financieras Android sin logo (con comas)","default":"Addi, Alocrédito"},
-{"type":"text","id":"entities","label":"Financieras Android con logo (con comas)","default":"PayJoy, Krediya"},
-{"type":"image_picker","id":"logo_1","label":"Logo de la entidad 1"},{"type":"image_picker","id":"logo_2","label":"Logo de la entidad 2"},{"type":"image_picker","id":"logo_3","label":"Logo de la entidad 3"},
+{"type":"text","id":"entities","label":"Financieras Android (con comas, en orden)","default":"Addi, Alo Credit, PayJoy, Krediya"},
+{"type":"image_picker","id":"logo_1","label":"Logo de la entidad 1"},{"type":"image_picker","id":"logo_2","label":"Logo de la entidad 2"},{"type":"image_picker","id":"logo_3","label":"Logo de la entidad 3"},{"type":"image_picker","id":"logo_4","label":"Logo de la entidad 4"},
 {"type":"text","id":"entities_apple","label":"Financieras para iPhone (con comas)","default":"Cash 24/7"},
 {"type":"image_picker","id":"logo_apple","label":"Logo de la entidad para iPhone"},
 {"type":"text","id":"fin_note","label":"Nota de financiado","default":"Estar reportado no te descarta: el estudio define la gama del equipo. La aprobación, el cupo y las cuotas los define cada financiera."}],

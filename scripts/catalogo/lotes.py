@@ -1,45 +1,68 @@
 #!/usr/bin/env python3
 """Parte data/productos.jsonl en lotes compactos de productSet para cargarlos por la API normal.
 
-Uso: python3 scripts/catalogo/lotes.py <carpeta-de-salida> [handle-a-omitir ...]
-Cada lote NN.graphql trae hasta 8 productSet con alias p0..p7 y sus variables en NN.vars.json.
+Uso: python3 scripts/catalogo/lotes.py <carpeta-de-salida> [--solo handle ...] [--max-bytes N]
+Cada lote NN.graphql trae varios productSet con alias p0..pN y sus variables en NN.vars.json
+(colecciones y direcciones de las fotos, para no repetirlas en cada variante).
 """
 import json, os, sys, glob
 
 def main():
-    out = sys.argv[1]; omitir = set(sys.argv[2:])
+    args = sys.argv[1:]; out = args.pop(0); solo, tope = set(), 16000
+    while args:
+        a = args.pop(0)
+        if a == "--solo":
+            while args and not args[0].startswith("--"): solo.add(args.pop(0))
+        elif a == "--max-bytes": tope = int(args.pop(0))
     os.makedirs(out, exist_ok=True)
     for f in glob.glob(os.path.join(out, "[0-9][0-9].*")):
         os.remove(f)
     raiz = os.path.join(os.path.dirname(__file__), "..", "..")
     L = [json.loads(l) for l in open(os.path.join(raiz, "data", "productos.jsonl"))]
-    L = [x for x in L if x["identifier"]["handle"] not in omitir]
+    if solo: L = [x for x in L if x["identifier"]["handle"] in solo]
     q = lambda s: json.dumps(s, ensure_ascii=False)
-    ids = sorted({c for x in L for c in x["input"]["collections"]})
-    C = {c: f"$c{i+1}" for i, c in enumerate(ids)}
-    def prod(i, x):
+    def prod(i, x, V):
+        """V: dict valor -> nombre de variable (se va llenando)."""
+        def var(val, tipo):
+            k = (val, tipo)
+            if k not in V: V[k] = f"$v{len(V)}"
+            return V[k]
         n = x["input"]
-        mf = ",".join(f'{{namespace:$n,key:{q(m["key"])},type:$t,value:{q(m["value"])}}}' for m in n["metafields"])
-        opts = ",".join(f'{{name:{q(v["name"])}}}' for v in n["productOptions"][0]["values"])
-        vs = ",".join('{optionValues:[{optionName:"Memoria",name:%s}],price:%s%s,inventoryPolicy:CONTINUE}' % (
-            q(v["optionValues"][0]["name"]), q(v["price"]), (",compareAtPrice:" + q(v["compareAtPrice"])) if "compareAtPrice" in v else "") for v in n["variants"])
-        cols = ",".join(C[c] for c in n["collections"])
+        mf = ",".join(f'{{namespace:"tesky",key:{q(m["key"])},type:{q(m["type"])},value:{q(m["value"])}}}' for m in n["metafields"])
+        opts = ",".join('{name:%s,values:[%s]}' % (q(o["name"]), ",".join(f'{{name:{q(v["name"])}}}' for v in o["values"])) for o in n["productOptions"])
+        def vv(v):
+            ov = ",".join(f'{{optionName:{q(o["optionName"])},name:{q(o["name"])}}}' for o in v["optionValues"])
+            s = f'{{optionValues:[{ov}],price:{q(v["price"])}'
+            if "compareAtPrice" in v: s += ",compareAtPrice:" + q(v["compareAtPrice"])
+            s += ",inventoryPolicy:CONTINUE"
+            if "file" in v: s += f',file:{{originalSource:{var(v["file"]["originalSource"], "String!")},contentType:IMAGE}}'
+            return s + "}"
+        vs = ",".join(vv(v) for v in n["variants"])
+        cols = ",".join(var(c, "ID!") for c in n["collections"])
         tags = ",".join(q(t) for t in n["tags"])
-        img = f'files:[{{originalSource:{q(n["files"][0]["originalSource"])},contentType:IMAGE}}]' if n.get("files") else "files:[]"
+        files = ",".join(f'{{originalSource:{var(f["originalSource"], "String!")},alt:{q(f["alt"])},contentType:IMAGE}}' for f in n.get("files", []))
         return (f'p{i}:productSet(identifier:{{handle:{q(n["handle"])}}},input:{{title:{q(n["title"])},handle:{q(n["handle"])},vendor:{q(n["vendor"])},'
                 f'productType:{q(n["productType"])},status:ACTIVE,tags:[{tags}],descriptionHtml:{q(n["descriptionHtml"])},metafields:[{mf}],collections:[{cols}],'
-                f'productOptions:[{{name:"Memoria",values:[{opts}]}}],variants:[{vs}],{img}}}){{product{{id}} userErrors{{field message}}}}')
-    N = 8; tot = 0
-    for b in range(0, len(L), N):
-        body = "\n".join(prod(i, x) for i, x in enumerate(L[b:b+N]))
-        used = [v for v in C.values() if v + "," in body or v + "]" in body]
-        doc = "mutation($n:String!,$t:String!," + ",".join(v + ":ID!" for v in used) + "){\n" + body + "\n}"
-        k = b // N + 1
-        open(os.path.join(out, f"{k:02d}.graphql"), "w").write(doc); tot += len(doc)
-        vars_ = {"n": "tesky", "t": "single_line_text_field"}
-        vars_.update({v[1:]: c for c, v in C.items() if v in used})
-        json.dump(vars_, open(os.path.join(out, f"{k:02d}.vars.json"), "w"))
-    print(len(L), "productos en", (len(L) + N - 1) // N, "lotes,", tot, "bytes")
+                f'productOptions:[{opts}],variants:[{vs}],files:[{files}]}}){{product{{id}} userErrors{{field message}}}}')
+    lotes, cur, V = [], [], {}
+    def cerrar():
+        nonlocal cur, V
+        if cur:
+            doc = "mutation(" + ",".join(f"{n}:{t}" for (val, t), n in V.items()) + "){\n" + "\n".join(cur) + "\n}"
+            lotes.append((doc, {n[1:]: val for (val, t), n in V.items()}, len(cur)))
+        cur, V = [], {}
+    for x in L:
+        V2 = dict(V); linea = prod(len(cur), x, V2)
+        if cur and sum(len(c) for c in cur) + len(linea) > tope:
+            cerrar(); V2 = {}; linea = prod(0, x, V2)
+        cur.append(linea); V = V2
+    cerrar()
+    tot = 0
+    for k, (doc, vars_, n) in enumerate(lotes, 1):
+        open(os.path.join(out, f"{k:02d}.graphql"), "w").write(doc)
+        json.dump(vars_, open(os.path.join(out, f"{k:02d}.vars.json"), "w"), ensure_ascii=False)
+        tot += len(doc) + len(json.dumps(vars_))
+    print(len(L), "productos en", len(lotes), "lotes,", tot, "bytes; productos por lote:", [n for _, _, n in lotes])
 
 if __name__ == "__main__":
     main()

@@ -1,0 +1,744 @@
+[
+ {
+  "handle": "xiaomi-redmi-pad-2",
+  "colores": [
+   {
+    "nombre": "Gris grafito",
+    "oficial": "Gris grafito",
+    "hex": "#3c3b40",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-pad-2--gris-grafito.png",
+     "url": "https://i02.appmifile.com/647_item_co/05/06/2025/78723f83533bfa95b256ee58c303764a.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Verde menta",
+    "oficial": "Verde menta",
+    "hex": "#a9c3c9",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-pad-2--verde-menta.png",
+     "url": "https://i02.appmifile.com/591_item_co/05/06/2025/e0d37d0f92f5f698891d914a70ad2c6a.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   }
+  ],
+  "fuente": "https://www.mi.com/co/product/redmi-pad-2/buy/",
+  "notas": "Colores, nombres y hex leídos de la tienda oficial de Xiaomi Colombia (datos de la página de compra, go.buy.mi.com/co/v2/item/productdetail). Las imágenes muestran la tablet por detrás: la vista frontal de la tienda es idéntica en ambos colores."
+ },
+ {
+  "handle": "xiaomi-redmi-a7",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#404145",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-a7--negro.png",
+     "url": "https://i02.appmifile.com/638_item_co/16/07/2026/f806ca736d8731c5133319e6f0a832d8.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Morado orquídea",
+    "oficial": "Orchid Purple",
+    "hex": "#ded8e5",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-a7--morado-orquidea.png",
+     "url": "https://i02.appmifile.com/495_operatorx_operatorx_xm/08/06/2026/82895e2f7a64ec2b7f32a6d3d3e049a4.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Azul cielo",
+    "oficial": "Sky Blue",
+    "hex": "#bed2e3",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-a7--azul-cielo.png",
+     "url": "https://i02.appmifile.com/917_operatorx_operatorx_xm/08/06/2026/5595cd715086dd24c0b302907bfc4719.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   }
+  ],
+  "fuente": "https://www.mi.com/co/product/redmi-a7/buy/",
+  "notas": "Colores, nombres y hex leídos de la tienda oficial de Xiaomi Colombia (datos de la página de compra, go.buy.mi.com/co/v2/item/productdetail). La tienda lista dos colores en inglés (Orchid Purple, Sky Blue); los nombres en español «Morado orquídea» y «Azul cielo» son los de la página del producto en mi.com/co."
+ },
+ {
+  "handle": "xiaomi-redmi-a7-pro",
+  "colores": [
+   {
+    "nombre": "Azul bruma",
+    "oficial": "Azul Bruma",
+    "hex": "#c0d6e3",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-a7-pro--azul-bruma.png",
+     "url": "https://i02.appmifile.com/171_item_co/30/03/2026/f96c3989535aaf688f479c3dc5756e74.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Verde palmera",
+    "oficial": "Verde Palmera",
+    "hex": "#e7f1cf",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-a7-pro--verde-palmera.png",
+     "url": "https://i02.appmifile.com/772_item_co/30/03/2026/f75dc54eefa5c16be08aab992558dcba.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#000000",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-a7-pro--negro.png",
+     "url": "https://i02.appmifile.com/658_item_co/30/03/2026/d0111909a03fc1e4a53cc832fa6f46a0.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Naranja ocaso",
+    "oficial": "Naranja Ocaso",
+    "hex": "#eaa56e",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-a7-pro--naranja-ocaso.png",
+     "url": "https://i02.appmifile.com/687_item_co/14/10/2026/827289fff9fd419d4de49882dc546b50.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   }
+  ],
+  "fuente": "https://www.mi.com/co/product/redmi-a7-pro/buy/",
+  "notas": "Colores, nombres y hex leídos de la tienda oficial de Xiaomi Colombia (datos de la página de compra, go.buy.mi.com/co/v2/item/productdetail)."
+ },
+ {
+  "handle": "xiaomi-redmi-15c",
+  "colores": [
+   {
+    "nombre": "Negro ocaso",
+    "oficial": "Negro Ocaso",
+    "hex": "#404142",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-15c--negro-ocaso.png",
+     "url": "https://i02.appmifile.com/919_item_co/29/08/2025/bd750f5c2ca7ee55e875aa68ded6174d.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Verde menta",
+    "oficial": "Mint Green",
+    "hex": "#b8ccaf",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-15c--verde-menta.png",
+     "url": "https://i02.appmifile.com/538_item_co/29/08/2025/6ad403eb678b31c75de0d24531a91bc5.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Azul luz de luna",
+    "oficial": "Azul Luz de Luna",
+    "hex": "#9ac8f2",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-15c--azul-luz-de-luna.png",
+     "url": "https://i02.appmifile.com/858_item_co/29/08/2025/3f0adffb02688d2ccaa245e028be1f0c.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   }
+  ],
+  "fuente": "https://www.mi.com/co/product/redmi-15c/buy/",
+  "notas": "Colores, nombres y hex leídos de la tienda oficial de Xiaomi Colombia (datos de la página de compra, go.buy.mi.com/co/v2/item/productdetail). La tienda lista «Mint Green» en inglés; se tradujo como «Verde menta»."
+ },
+ {
+  "handle": "xiaomi-redmi-17",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#000000",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-17--negro.png",
+     "url": "https://i02.appmifile.com/37_item_co/03/08/2026/94a611afd480551744881b5f50f59b45.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Azul oscuro",
+    "oficial": "Azul Oscuro",
+    "hex": "#344874",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-17--azul-oscuro.png",
+     "url": "https://i02.appmifile.com/80_item_co/03/08/2026/7b085f5816ce52b8b6bf4c55f96d9d16.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Verde roble",
+    "oficial": "Verde Roble",
+    "hex": "#3f4c41",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-17--verde-roble.png",
+     "url": "https://i02.appmifile.com/122_item_co/03/08/2026/cee4cfa119b4ec3c31ab4e4ffbdd21e4.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Morado loto",
+    "oficial": "Morado Loto",
+    "hex": "#dedcf8",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-17--morado-loto.png",
+     "url": "https://i02.appmifile.com/895_item_co/03/08/2026/d48ad01bcf0203fec12c5cc6a3d3f912.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   }
+  ],
+  "fuente": "https://www.mi.com/co/product/redmi-17/buy/",
+  "notas": "Colores, nombres y hex leídos de la tienda oficial de Xiaomi Colombia (datos de la página de compra, go.buy.mi.com/co/v2/item/productdetail)."
+ },
+ {
+  "handle": "xiaomi-redmi-note-17",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#000000",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-note-17--negro.png",
+     "url": "https://i02.appmifile.com/964_item_co/24/08/2026/d9ad28c505e28491473847126534c0c0.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Verde azulado",
+    "oficial": "Verde Azulado",
+    "hex": "#abcad0",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-note-17--verde-azulado.png",
+     "url": "https://i02.appmifile.com/275_item_co/24/08/2026/ac4886232d38181df6619040e23c68ae.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Morado celestial",
+    "oficial": "Morado Celestial",
+    "hex": "#be97fc",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-note-17--morado-celestial.png",
+     "url": "https://i02.appmifile.com/953_item_co/24/08/2026/edab65eac4a86700d30e2bd67f8c82ef.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   }
+  ],
+  "fuente": "https://www.mi.com/co/product/redmi-note-17/buy/",
+  "notas": "Colores, nombres y hex leídos de la tienda oficial de Xiaomi Colombia (datos de la página de compra, go.buy.mi.com/co/v2/item/productdetail)."
+ },
+ {
+  "handle": "xiaomi-redmi-note-17-pro-5g",
+  "colores": [
+   {
+    "nombre": "Morado",
+    "oficial": "Morado",
+    "hex": "#f6f1f7",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-note-17-pro-5g--morado.png",
+     "url": "https://i02.appmifile.com/420_item_co/14/09/2026/fa915f57e6774cba96f3d4d7cc89d2f2.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Azul cielo",
+    "oficial": "Azul cielo",
+    "hex": "#c3ddf1",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-note-17-pro-5g--azul-cielo.png",
+     "url": "https://i02.appmifile.com/945_item_co/28/09/2026/39c25ab557310febd5fdfe44b99a8d17.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Naranja satinado",
+    "oficial": "Naranja satinado",
+    "hex": "#fbdcbf",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-note-17-pro-5g--naranja-satinado.png",
+     "url": "https://i02.appmifile.com/836_item_co/28/09/2026/4c02fb0b84b5e06b13ddc6fced7d2d14.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#414141",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-note-17-pro-5g--negro.png",
+     "url": "https://i02.appmifile.com/932_item_co/28/09/2026/37acf0bda0590f2f7fcf8bf84db0a1f9.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   }
+  ],
+  "fuente": "https://www.mi.com/co/product/redmi-note-17-pro-5g/buy/",
+  "notas": "Colores, nombres y hex leídos de la tienda oficial de Xiaomi Colombia (datos de la página de compra, go.buy.mi.com/co/v2/item/productdetail)."
+ },
+ {
+  "handle": "xiaomi-redmi-note-17-pro-max-5g",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#444547",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-note-17-pro-max-5g--negro.png",
+     "url": "https://i02.appmifile.com/640_item_co/07/09/2026/e59707780e9f09f3d6958419e597c78e.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Morado",
+    "oficial": "Morado",
+    "hex": "#e8dcef",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-note-17-pro-max-5g--morado.png",
+     "url": "https://i02.appmifile.com/547_item_co/07/09/2026/57857e5cb676b26e7a7c33ae14fb1a4c.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Verde",
+    "oficial": "Verde",
+    "hex": "#cbdabd",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-note-17-pro-max-5g--verde.png",
+     "url": "https://i02.appmifile.com/35_item_co/07/09/2026/d50af1d4fb1c9ae22cf05a5917c65a48.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Rosa nube",
+    "oficial": "Rosa Nube",
+    "hex": "#f1c8b6",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-redmi-note-17-pro-max-5g--rosa-nube.png",
+     "url": "https://i02.appmifile.com/235_item_co/07/09/2026/f47c60c1f376d06cd349c65c51825c91.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   }
+  ],
+  "fuente": "https://www.mi.com/co/product/redmi-note-17-pro-max-5g/buy/",
+  "notas": "Colores, nombres y hex leídos de la tienda oficial de Xiaomi Colombia (datos de la página de compra, go.buy.mi.com/co/v2/item/productdetail)."
+ },
+ {
+  "handle": "xiaomi-poco-x8-pro",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#000000",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-poco-x8-pro--negro.png",
+     "url": "https://i02.appmifile.com/439_item_co/10/03/2026/76cc0c79d3e0ce17474c4353dcf2a7f3.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Blanco",
+    "oficial": "Blanco",
+    "hex": "#ffffff",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-poco-x8-pro--blanco.png",
+     "url": "https://i02.appmifile.com/640_item_co/10/03/2026/35a068443b92096e5f867bfc86bdd9b6.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Verde",
+    "oficial": "Verde",
+    "hex": "#d5f4f3",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-poco-x8-pro--verde.png",
+     "url": "https://i02.appmifile.com/575_item_co/10/03/2026/7b9019255fc19f813c884a8a051da4f3.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Amarillo",
+    "oficial": "Amarillo",
+    "hex": "#f7cf2b",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-poco-x8-pro--amarillo.png",
+     "url": "https://i02.appmifile.com/193_item_co/18/06/2026/e4018f62841df4b7cef3429139f212fc.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   }
+  ],
+  "fuente": "https://www.mi.com/co/product/poco-x8-pro/buy/",
+  "notas": "Colores, nombres y hex leídos de la tienda oficial de Xiaomi Colombia (datos de la página de compra, go.buy.mi.com/co/v2/item/productdetail). La tienda lista el amarillo dos veces: «Amarillo» (8GB + 256GB) y «Yellow» (12 GB + 512 GB, muestra #f8d868); es el mismo color y se dejó una sola entrada."
+ },
+ {
+  "handle": "xiaomi-poco-x8-pro-max",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#000000",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-poco-x8-pro-max--negro.png",
+     "url": "https://i02.appmifile.com/633_item_co/10/03/2026/2269acc959150b8c91f0f4536fff064e.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Blanco",
+    "oficial": "Blanco",
+    "hex": "#ffffff",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-poco-x8-pro-max--blanco.png",
+     "url": "https://i02.appmifile.com/782_item_co/10/03/2026/885a2981e8c14edd3fe4878957bbe6ab.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Azul",
+    "oficial": "Azul",
+    "hex": "#b9cfd7",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-poco-x8-pro-max--azul.png",
+     "url": "https://i02.appmifile.com/38_item_co/10/03/2026/dd445f03c9ff720d24f369f5c4e0f254.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   }
+  ],
+  "fuente": "https://www.mi.com/co/product/poco-x8-pro-max/buy/",
+  "notas": "Colores, nombres y hex leídos de la tienda oficial de Xiaomi Colombia (datos de la página de compra, go.buy.mi.com/co/v2/item/productdetail)."
+ },
+ {
+  "handle": "xiaomi-poco-f8-pro-5g",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#000000",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-poco-f8-pro-5g--negro.png",
+     "url": "https://i02.appmifile.com/568_item_co/24/11/2025/93c78008f6e1d106fc7f44d5aa51fe55.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Azul",
+    "oficial": "Azul",
+    "hex": "#0066ff",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-poco-f8-pro-5g--azul.png",
+     "url": "https://i02.appmifile.com/114_item_co/24/11/2025/a793b2e2aae0b9153825c1f5a22aa380.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Plata titanio",
+    "oficial": "Plata Titanio",
+    "hex": "#babbbd",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-poco-f8-pro-5g--plata-titanio.png",
+     "url": "https://i02.appmifile.com/126_item_co/24/11/2025/ac973c7ea1de44749c2ef991b2d28249.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   }
+  ],
+  "fuente": "https://www.mi.com/co/product/poco-f8-pro/buy/",
+  "notas": "Colores, nombres y hex leídos de la tienda oficial de Xiaomi Colombia (datos de la página de compra, go.buy.mi.com/co/v2/item/productdetail). Dudoso el hex de «Azul»: la tienda usa #0066ff (azul intenso), pero en la foto el equipo es azul hielo muy claro (aprox. #c6eaed)."
+ },
+ {
+  "handle": "xiaomi-poco-f8-ultra-5g",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#000000",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-poco-f8-ultra-5g--negro.png",
+     "url": "https://i02.appmifile.com/161_item_co/24/11/2025/da13a8be49a2d930afc272f032d19f36.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Azul mezclilla",
+    "oficial": "Azul Mezclilla",
+    "hex": "#5c799b",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-poco-f8-ultra-5g--azul-mezclilla.png",
+     "url": "https://i02.appmifile.com/508_item_co/24/11/2025/f205488b308efd4867ab0adff6c938e2.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   }
+  ],
+  "fuente": "https://www.mi.com/co/product/poco-f8-ultra/buy/",
+  "notas": "Colores, nombres y hex leídos de la tienda oficial de Xiaomi Colombia (datos de la página de compra, go.buy.mi.com/co/v2/item/productdetail)."
+ },
+ {
+  "handle": "xiaomi-poco-f9-pro",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#000000",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-poco-f9-pro--negro.png",
+     "url": "https://i02.appmifile.com/344_item_co/28/08/2026/73d6a27aa2f3f4cd6c7613c971b67b07.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Blanco",
+    "oficial": "Blanco",
+    "hex": "#ffffff",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-poco-f9-pro--blanco.png",
+     "url": "https://i02.appmifile.com/645_item_co/21/08/2026/c4bed2178626bd8b09be9ce26a52252a.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Verde aurora",
+    "oficial": "Verde Aurora",
+    "hex": "#738c64",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-poco-f9-pro--verde-aurora.png",
+     "url": "https://i02.appmifile.com/950_item_co/28/08/2026/7bfb396048305906dbd4f691db0b01c4.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   }
+  ],
+  "fuente": "https://www.mi.com/co/product/poco-f9-pro/buy/",
+  "notas": "Colores, nombres y hex leídos de la tienda oficial de Xiaomi Colombia (datos de la página de compra, go.buy.mi.com/co/v2/item/productdetail). Dudoso el hex de «Verde aurora»: la tienda usa #738c64 (verde oliva), pero en la foto el equipo es verde claro (aprox. #d6f4bf)."
+ },
+ {
+  "handle": "xiaomi-poco-f9-ultra",
+  "colores": [
+   {
+    "nombre": "Cereza oscuro",
+    "oficial": "Cereza oscuro",
+    "hex": "#a75966",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-poco-f9-ultra--cereza-oscuro.png",
+     "url": "https://i02.appmifile.com/555_item_co/28/08/2026/4383eed5bfa264d8acd1c7ecdceee7b8.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#000000",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-poco-f9-ultra--negro.png",
+     "url": "https://i02.appmifile.com/86_item_co/21/08/2026/cbf5aa04328ec7d32e358f8380b49262.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   }
+  ],
+  "fuente": "https://www.mi.com/co/product/poco-f9-ultra/buy/",
+  "notas": "Colores, nombres y hex leídos de la tienda oficial de Xiaomi Colombia (datos de la página de compra, go.buy.mi.com/co/v2/item/productdetail)."
+ },
+ {
+  "handle": "xiaomi-17t-pro",
+  "colores": [
+   {
+    "nombre": "Azul oscuro",
+    "oficial": "Azul Oscuro",
+    "hex": "#6d88bf",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-17t-pro--azul-oscuro.png",
+     "url": "https://i02.appmifile.com/667_item_co/26/05/2026/62b9d0e1943798069b380c194a90a5d5.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#3d3c42",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-17t-pro--negro.png",
+     "url": "https://i02.appmifile.com/934_item_co/18/05/2026/a129907f68d038abe65c15a7230cddca.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Violeta oscuro",
+    "oficial": "Violeta Oscuro",
+    "hex": "#a48da4",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-17t-pro--violeta-oscuro.png",
+     "url": "https://i02.appmifile.com/907_item_co/26/05/2026/926e2ac7230f07f32709187178ce4d0f.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   }
+  ],
+  "fuente": "https://www.mi.com/co/product/xiaomi-17t-pro/buy/",
+  "notas": "Colores, nombres y hex leídos de la tienda oficial de Xiaomi Colombia (datos de la página de compra, go.buy.mi.com/co/v2/item/productdetail)."
+ },
+ {
+  "handle": "xiaomi-17t",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#444349",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-17t--negro.png",
+     "url": "https://i02.appmifile.com/966_item_co/18/05/2026/9989f9d73f587953b487152e4c53f03d.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Azul",
+    "oficial": "Azul",
+    "hex": "#cddff0",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-17t--azul.png",
+     "url": "https://i02.appmifile.com/873_item_co/18/05/2026/2e891a8cf3a5beb01504e3d50ef49196.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Violeta",
+    "oficial": "Violeta",
+    "hex": "#e9d2df",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-17t--violeta.png",
+     "url": "https://i02.appmifile.com/956_item_co/18/05/2026/77864e5d3b6734a1e47a27f052a0f08b.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   }
+  ],
+  "fuente": "https://www.mi.com/co/product/xiaomi-17t/buy/",
+  "notas": "Colores, nombres y hex leídos de la tienda oficial de Xiaomi Colombia (datos de la página de compra, go.buy.mi.com/co/v2/item/productdetail). En el selector de la tienda el azul aparece mal escrito («Auzl»); el nombre del artículo dice «Azul»."
+ },
+ {
+  "handle": "xiaomi-17",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#000000",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-17--negro.png",
+     "url": "https://i02.appmifile.com/744_item_co/24/03/2026/5fad3055c092bd1ba4e160854693eb0a.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Verde aventura",
+    "oficial": "Verde Aventura",
+    "hex": "#5a7c74",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-17--verde-aventura.png",
+     "url": "https://i02.appmifile.com/354_item_co/24/03/2026/3a59877ab5bb6dfc1c891ea5c1173248.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Azul hielo",
+    "oficial": "Azul Hielo",
+    "hex": "#d1deea",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-17--azul-hielo.png",
+     "url": "https://i02.appmifile.com/58_item_co/24/03/2026/02be6bc213848981cde54e26e6b9bf31.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   }
+  ],
+  "fuente": "https://www.mi.com/co/product/xiaomi-17/buy/",
+  "notas": "Colores, nombres y hex leídos de la tienda oficial de Xiaomi Colombia (datos de la página de compra, go.buy.mi.com/co/v2/item/productdetail)."
+ },
+ {
+  "handle": "xiaomi-18-pro-max-5g",
+  "colores": [
+   {
+    "nombre": "Rojo velvet",
+    "oficial": "Rojo Velvet",
+    "hex": "#9a2c3c",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-18-pro-max-5g--rojo-velvet.png",
+     "url": "https://i02.appmifile.com/798_operatorx_operatorx_xm/12/11/2026/9e7d73beb076883ebaa28bc68b922360.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Azul cósmico",
+    "oficial": "Azul Cósmico",
+    "hex": "#2b2f8c",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-18-pro-max-5g--azul-cosmico.png",
+     "url": "https://i02.appmifile.com/437_operatorx_operatorx_xm/12/11/2026/88600c05c6e3ad9bc3abaec6ed3783a9.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   },
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#000000",
+    "imagen": {
+     "archivo": "data/imagenes/colores/xiaomi-18-pro-max-5g--negro.png",
+     "url": "https://i02.appmifile.com/85_operatorx_operatorx_xm/12/11/2026/c00b622c7b70c7aa3aa6b149c4ddb8c2.png",
+     "ancho": 1600,
+     "alto": 1600
+    }
+   }
+  ],
+  "fuente": "https://www.mi.com/co/product/xiaomi-18-pro-max/buy/",
+  "notas": "Colores, nombres y hex leídos de la tienda oficial de Xiaomi Colombia (datos de la página de compra, go.buy.mi.com/co/v2/item/productdetail)."
+ }
+]

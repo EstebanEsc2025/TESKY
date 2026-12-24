@@ -1,10 +1,78 @@
-{"sections":{
-"head":{"type":"tk-page-hero","settings":{"title":"12 años atendiendo en Facatativá","text":"Somos una tienda familiar de celulares. Ahora también vendemos en línea, con envío a toda Colombia."}},
-"local":{"type":"tk-local-store","settings":{"title":"Ven a conocernos","text":"Puedes ver los equipos, resolver dudas y recoger tu pedido en el local.","map_link":"https://maps.app.goo.gl/tK3m5J7Usx9P9J7u8"}},
-"trust":{"type":"tk-trust-strip","blocks":{
- "t1":{"type":"item","settings":{"icon":"shield","title":"Equipos nuevos","text":"Sellados y con garantía"}},
- "t2":{"type":"item","settings":{"icon":"id","title":"Crédito","text":"Con varias entidades"}},
- "t3":{"type":"item","settings":{"icon":"truck","title":"Envío gratis","text":"En todos los celulares"}},
- "t4":{"type":"item","settings":{"icon":"chat","title":"Atención humana","text":"Por WhatsApp o en el local"}}},"block_order":["t1","t2","t3","t4"],"settings":{}},
-"best":{"type":"tk-products","settings":{"title":"Lo más vendido","collection":"mas-vendidos","limit":8}}},
-"order":["head","local","trust","best"]}
+{
+  "sections": {
+    "head": {
+      "type": "tk-page-hero",
+      "settings": {
+        "title": "12 años atendiendo en Facatativá",
+        "text": "Somos una tienda familiar de celulares. Ahora también vendemos en línea, con envío a toda Colombia."
+      }
+    },
+    "local": {
+      "type": "tk-local-store",
+      "settings": {
+        "title": "Ven a conocernos",
+        "text": "Puedes ver los equipos, resolver dudas y recoger tu pedido en el local.",
+        "map_link": "https://maps.app.goo.gl/tK3m5J7Usx9P9J7u8",
+        "hours": "Lunes a domingo, de 9:00 a. m. a 7:00 p. m."
+      }
+    },
+    "trust": {
+      "type": "tk-trust-strip",
+      "blocks": {
+        "t1": {
+          "type": "item",
+          "settings": {
+            "icon": "shield",
+            "title": "Equipos nuevos",
+            "text": "Sellados y con garantía"
+          }
+        },
+        "t2": {
+          "type": "item",
+          "settings": {
+            "icon": "id",
+            "title": "Crédito",
+            "text": "Con varias entidades"
+          }
+        },
+        "t3": {
+          "type": "item",
+          "settings": {
+            "icon": "truck",
+            "title": "Envío gratis",
+            "text": "En todos los celulares"
+          }
+        },
+        "t4": {
+          "type": "item",
+          "settings": {
+            "icon": "chat",
+            "title": "Atención humana",
+            "text": "Por WhatsApp o en el local"
+          }
+        }
+      },
+      "block_order": [
+        "t1",
+        "t2",
+        "t3",
+        "t4"
+      ],
+      "settings": {}
+    },
+    "best": {
+      "type": "tk-products",
+      "settings": {
+        "title": "Lo más vendido",
+        "collection": "mas-vendidos",
+        "limit": 8
+      }
+    }
+  },
+  "order": [
+    "head",
+    "local",
+    "trust",
+    "best"
+  ]
+}

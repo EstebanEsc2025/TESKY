@@ -1,0 +1,508 @@
+[
+ {
+  "handle": "samsung-galaxy-a07",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Black",
+    "hex": "#4a4f59",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-a07--negro.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a075mzkhltc/gallery/co-galaxy-a07-sm-a075-564786-sm-a075mzkhltc-549076678",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Verde",
+    "oficial": "Green",
+    "hex": "#304e53",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-a07--verde.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a075mzgdltc/gallery/co-galaxy-a07-sm-a075-564786-sm-a075mzgdltc-549076581",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Morado claro",
+    "oficial": "Light Violet",
+    "hex": "#b6c0d6",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-a07--morado-claro.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a075mlvdltc/gallery/co-galaxy-a07-sm-a075-564786-sm-a075mlvdltc-549076524",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   }
+  ],
+  "fuente": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a07-black-128gb-sm-a075mzkhltc/",
+  "notas": "Colores, nombres y hex leídos en samsung.com/co (selector de la ficha y API de producto de Samsung Colombia). La ficha llama al tercero 'Morado Claro' en el selector y 'violeta claro' en las preguntas frecuentes."
+ },
+ {
+  "handle": "samsung-galaxy-a07s",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Black",
+    "hex": "#4a4f59",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-a07s--negro.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/latin/sm-a077mzkggto/gallery/latin-galaxy-a07s-sm-a077-sm-a077mzkggto-554307723",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Verde",
+    "oficial": "Green",
+    "hex": "#304e53",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-a07s--verde.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/latin/sm-a077mzgdgto/gallery/latin-galaxy-a07s-sm-a077-sm-a077mzgdgto-554307666",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Violeta claro",
+    "oficial": "Light Violet",
+    "hex": "#b6c0d6",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-a07s--violeta-claro.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/latin/sm-a077mlvdgto/gallery/latin-galaxy-a07s-sm-a077-sm-a077mlvdgto-554307628",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   }
+  ],
+  "fuente": "https://www.samsung.com/latin/smartphones/galaxy-a/galaxy-a07s-black-64gb-sm-a077mzkdgto/",
+  "notas": "El A07s no tiene página en samsung.com/co; colores, hex e imágenes tomados de Samsung Latinoamérica (samsung.com/latin), que dice 'disponible en negro, violeta claro y verde'. No se confirmó qué colores llegan a Colombia."
+ },
+ {
+  "handle": "samsung-galaxy-a17",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Black",
+    "hex": "#404145",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-a17--negro.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a175fzkhltc/gallery/co-galaxy-a17-sm-a175-sm-a175fzkhltc-549077317",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Gris",
+    "oficial": "Gray",
+    "hex": "#9b9ca1",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-a17--gris.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a175fzafltc/gallery/co-galaxy-a17-sm-a175-sm-a175fzafltc-549077222",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Azul claro",
+    "oficial": "Light Blue",
+    "hex": "#a4c8e1",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-a17--azul-claro.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a175flbfltc/gallery/co-galaxy-a17-sm-a175-sm-a175flbfltc-549077165",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   }
+  ],
+  "fuente": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a17-black-256gb-sm-a175fzkhltc/",
+  "notas": "Colores y hex leídos en samsung.com/co ('Disponible en negro, gris y azul claro')."
+ },
+ {
+  "handle": "samsung-galaxy-a17-5g",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Black",
+    "hex": "#1f2024",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-a17-5g--negro.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a176bzkqltc/gallery/co-galaxy-a17-5g-sm-a176-564788-sm-a176bzkqltc-549076904",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Gris",
+    "oficial": "Gray",
+    "hex": "#828388",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-a17-5g--gris.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a176bzaqltc/gallery/co-galaxy-a17-5g-sm-a176-564788-sm-a176bzaqltc-549076866",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Azul",
+    "oficial": "Blue",
+    "hex": "#1c2d56",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-a17-5g--azul.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a176bzbqltc/gallery/co-galaxy-a17-5g-sm-a176-564788-sm-a176bzbqltc-549076885",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   }
+  ],
+  "fuente": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a17-5g-black-256gb-sm-a176bzkqltc/",
+  "notas": "Colores leídos en samsung.com/co ('Disponible en negro, gris y azul'). La página no expone el código hex de este modelo: los hex son estimados a partir de la foto oficial de cada color."
+ },
+ {
+  "handle": "samsung-galaxy-a18",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Black",
+    "hex": "#40424b",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-a18--negro.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a185gzkrltc/gallery/co-galaxy-a18-sm-a185-sm-a185gzkrltc-554848289",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Azul claro",
+    "oficial": "Light Blue",
+    "hex": "#a4c8e1",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-a18--azul-claro.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a185glbpltc/gallery/co-galaxy-a18-sm-a185-sm-a185glbpltc-554848232",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Plateado",
+    "oficial": "Silver",
+    "hex": "#c2c7ca",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-a18--plateado.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a185gzspltc/gallery/co-galaxy-a18-sm-a185-sm-a185gzspltc-554848308",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   }
+  ],
+  "fuente": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a18-black-128gb-sm-a185gzkpltc/",
+  "notas": "Colores, nombres y hex leídos en samsung.com/co (API de producto de Samsung Colombia)."
+ },
+ {
+  "handle": "samsung-galaxy-a27",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Black",
+    "hex": "#3e4043",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-a27--negro.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a276bzkqltc/gallery/co-galaxy-a27-5g-sm-a276-sm-a276bzkqltc-553647526",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Azul",
+    "oficial": "Blue",
+    "hex": "#395081",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-a27--azul.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a276bzbqltc/gallery/co-galaxy-a27-5g-sm-a276-sm-a276bzbqltc-553647507",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Rosado claro",
+    "oficial": "Light Pink",
+    "hex": "#f2dee9",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-a27--rosado-claro.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a276bliqltc/gallery/co-galaxy-a27-5g-sm-a276-sm-a276bliqltc-553647488",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   }
+  ],
+  "fuente": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a27-5g-black-256gb-sm-a276bzkqltc/",
+  "notas": "Colores, nombres y hex leídos en samsung.com/co (API de producto de Samsung Colombia). El Rosado claro figuraba agotado en la tienda oficial el 2026-12-24."
+ },
+ {
+  "handle": "samsung-galaxy-a37-5g",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Awesome Charcoal",
+    "hex": "#525257",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-a37-5g--negro.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a376bzajltc/gallery/co-galaxy-a37-5g-sm-a376-sm-a376bzajltc-552008811",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Verde grisáceo",
+    "oficial": "Awesome Graygreen",
+    "hex": "#5c707e",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-a37-5g--verde-grisaceo.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a376bdgjltc/gallery/co-galaxy-a37-5g-sm-a376-sm-a376bdgjltc-552008699",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Lavanda",
+    "oficial": "Awesome Lavender",
+    "hex": "#bcbde2",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-a37-5g--lavanda.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a376blvjltc/gallery/co-galaxy-a37-5g-sm-a376-sm-a376blvjltc-552008737",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Blanco",
+    "oficial": "Awesome White",
+    "hex": "#f3f4f5",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-a37-5g--blanco.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a376bzwjltc/gallery/co-galaxy-a37-5g-sm-a376-sm-a376bzwjltc-552008830",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   }
+  ],
+  "fuente": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-256gb-sm-a376bzakltc/",
+  "notas": "Colores y hex leídos en samsung.com/co. El selector usa los nombres en inglés ('Awesome ...') y el texto de la página los traduce como 'Negro asombroso, Verde grisáceo asombroso, Lavanda asombroso, Blanco asombroso'; aquí se simplifican. En la tienda oficial solo el Lavanda tenía precio y stock el 2026-12-24."
+ },
+ {
+  "handle": "samsung-galaxy-a57-5g",
+  "colores": [
+   {
+    "nombre": "Gris",
+    "oficial": "Awesome Gray",
+    "hex": "#7e7d80",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-a57-5g--gris.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a576bzaeltc/gallery/co-galaxy-a57-5g-sm-a576-sm-a576bzaeltc-551863394",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Azul marino",
+    "oficial": "Awesome Navy",
+    "hex": "#383e4e",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-a57-5g--azul-marino.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a576bdbfltc/gallery/co-galaxy-a57-5g-sm-a576-sm-a576bdbfltc-551863299",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Lila",
+    "oficial": "Awesome Lilac",
+    "hex": "#a7b2e7",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-a57-5g--lila.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a576bzveltc/gallery/co-galaxy-a57-5g-sm-a576-sm-a576bzveltc-551863451",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Azul claro",
+    "oficial": "Awesome Icyblue",
+    "hex": "#c8d8eb",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-a57-5g--azul-claro.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a576blbfltc/gallery/co-galaxy-a57-5g-sm-a576-sm-a576blbfltc-551863356",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   }
+  ],
+  "fuente": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-256gb-sm-a576bzafltc/",
+  "notas": "Colores, nombres y hex leídos en samsung.com/co (API de producto de Samsung Colombia). El Lila figuraba agotado en la tienda oficial el 2026-12-24."
+ },
+ {
+  "handle": "samsung-galaxy-s25-fe",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Jetblack",
+    "hex": "#494a4d",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-s25-fe--negro.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-s731bzkjltc/gallery/co-galaxy-s25-fe-sm-s731-sm-s731bzkjltc-549351815",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Azul marino",
+    "oficial": "Navy",
+    "hex": "#3c5b8a",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-s25-fe--azul-marino.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-s731bdbjltc/gallery/co-galaxy-s25-fe-sm-s731-sm-s731bdbjltc-549351769",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Azul hielo",
+    "oficial": "Icyblue",
+    "hex": "#becae9",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-s25-fe--azul-hielo.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-s731blbkltc/gallery/co-galaxy-s25-fe-sm-s731-566835-sm-s731blbkltc-549444794",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Blanco",
+    "oficial": "White",
+    "hex": "#f5f7f6",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-s25-fe--blanco.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-s731bzwjltc/gallery/co-galaxy-s25-fe-sm-s731-sm-s731bzwjltc-549351838",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   }
+  ],
+  "fuente": "https://www.samsung.com/co/smartphones/galaxy-s/galaxy-s25-fe-jetblack-256gb-sm-s731bzkkltc/",
+  "notas": "Colores, nombres y hex leídos en samsung.com/co (API de producto de Samsung Colombia)."
+ },
+ {
+  "handle": "samsung-galaxy-s25-ultra",
+  "colores": [
+   {
+    "nombre": "Negro titanio",
+    "oficial": "Titanium Black",
+    "hex": "#4a4a4d",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-s25-ultra--negro-titanio.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/2501/gallery/co-galaxy-s25-s938-sm-s938bzkjltc-544701007",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Gris azulado titanio",
+    "oficial": "Titanium Silverblue",
+    "hex": "#8e9fbc",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-s25-ultra--gris-azulado-titanio.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/2501/gallery/co-galaxy-s25-s938-sm-s938bzbjltc-544700822",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Gris titanio",
+    "oficial": "Titanium Gray",
+    "hex": "#b3ab9e",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-s25-ultra--gris-titanio.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/2501/gallery/co-galaxy-s25-s938-sm-s938bztjltc-544701451",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Blanco plata titanio",
+    "oficial": "Titanium Whitesilver",
+    "hex": "#d9d9d6",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-s25-ultra--blanco-plata-titanio.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/2501/gallery/co-galaxy-s25-s938-sm-s938bzsjltc-544701229",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   }
+  ],
+  "fuente": "https://www.samsung.com/co/smartphones/galaxy-s25-ultra/",
+  "notas": "Colores leídos en samsung.com/co ('viene en Gris Azulado Titanio, Gris Titanio, Negro Titanio y Blanco Plata Titanio'); hex de la API de producto de Samsung Colombia. La página colombiana no lista colores exclusivos en línea."
+ },
+ {
+  "handle": "samsung-galaxy-s26-ultra",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Black",
+    "hex": "#494d53",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-s26-ultra--negro.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/s2602/gallery/co-galaxy-s26-ultra-s948-sm-s948bzkjltc-550792254",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Violeta cobalto",
+    "oficial": "Cobalt Violet",
+    "hex": "#686884",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-s26-ultra--violeta-cobalto.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/s2602/gallery/co-galaxy-s26-ultra-s948-sm-s948bzvjltc-550792514",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Azul cielo",
+    "oficial": "Sky Blue",
+    "hex": "#b3cbd9",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-s26-ultra--azul-cielo.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/s2602/gallery/co-galaxy-s26-ultra-s948-sm-s948blbjltc-550792032",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Blanco",
+    "oficial": "White",
+    "hex": "#f3f4f5",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-s26-ultra--blanco.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/s2602/gallery/co-galaxy-s26-ultra-s948-sm-s948bzwjltc-550792700",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   },
+   {
+    "nombre": "Dorado rosado",
+    "oficial": "Pinkgold",
+    "hex": "#ead2c6",
+    "imagen": {
+     "archivo": "data/imagenes/colores/samsung-galaxy-s26-ultra--dorado-rosado.png",
+     "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-s948bzdkltc/gallery/co-galaxy-s26-ultra-s948-583322-sm-s948bzdkltc-551423397",
+     "ancho": 1920,
+     "alto": 1280
+    }
+   }
+  ],
+  "fuente": "https://www.samsung.com/co/smartphones/galaxy-s26-ultra/buy/",
+  "notas": "Colores, nombres y hex leídos en samsung.com/co. Cuatro colores estándar (Violeta cobalto, Negro, Azul cielo, Blanco) más 'Dorado rosado' (Pinkgold), que es exclusivo de Samsung.com y solo aparece en 512 GB. La página menciona otro exclusivo ('plata sombra') 'en ciertas regiones', pero no está en el selector de Colombia y no se incluyó."
+ }
+]

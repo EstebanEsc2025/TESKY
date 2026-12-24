@@ -1,0 +1,627 @@
+[
+ {
+  "handle": "infinix-gt-50-pro-5g",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Abismo Negro (Black Abyss)",
+    "hex": "#26303e",
+    "imagen": {
+     "archivo": "data/imagenes/colores/infinix-gt-50-pro-5g--negro.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/4894947119767/4894947119767-001.webp/celular-infinix-gt50-pro-256gb-5g-abismo-negro-ram-12gb-bateria-6150mah-camara-50mpx?scale.option=fill&w=1000&h=0",
+     "ancho": 1000,
+     "alto": 1000
+    }
+   },
+   {
+    "nombre": "Plateado",
+    "oficial": "Glaciar Plateado (Silver Glacier)",
+    "hex": "#868ea1",
+    "imagen": {
+     "archivo": "data/imagenes/colores/infinix-gt-50-pro-5g--plateado.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/4894947119781/4894947119781-001.webp/celular-infinix-gt50-pro-256gb-5g-glaciar-plateado-ram-12gb-bateria-6150mah-camara-50mpx?scale.option=fill&w=1000&h=0",
+     "ancho": 1000,
+     "alto": 1000
+    }
+   },
+   {
+    "nombre": "Rojo",
+    "oficial": "Llama Roja (Red Blaze)",
+    "hex": "#bc5364",
+    "imagen": {
+     "archivo": "data/imagenes/colores/infinix-gt-50-pro-5g--rojo.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/4894947119804/4894947119804-001.webp/celular-infinix-gt50-pro-256gb-5g-llama-roja-ram-12gb-bateria-6150mah-camara-50mpx?scale.option=fill&w=1000&h=0",
+     "ancho": 1000,
+     "alto": 1000
+    }
+   }
+  ],
+  "fuente": "https://www.alkosto.com/celular-infinix-gt50-pro-256gb-5g-abismo-negro-ram-12gb/p/4894947119767 ; https://www.gsmarena.com/infinix_gt_50_pro_5g-14497.php",
+  "notas": "Tres colores, leídos en el selector de color de la ficha de Alkosto (los mismos tres que lista GSMArena: Black Abyss, Red Blaze, Silver Glacier). 'oficial' = nombre comercial en Alkosto y nombre en inglés de GSMArena. Imágenes de Alkosto; color de la muestra estimado de la foto."
+ },
+ {
+  "handle": "infinix-note-60-pro",
+  "colores": [
+   {
+    "nombre": "Naranja",
+    "oficial": "Naranja Solar (Solar Orange)",
+    "hex": "#f58c4d",
+    "imagen": {
+     "archivo": "data/imagenes/colores/infinix-note-60-pro--naranja.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/4894947114403/4894947114403-001.webp/celular-infinix-note-60-pro-256gb-5g-naranja-solar-ram-8gb-bateria-6000mah-camara-50mpx?scale.option=fill&w=1000&h=0",
+     "ancho": 1000,
+     "alto": 1000
+    }
+   },
+   {
+    "nombre": "Café",
+    "oficial": "Café Moca (Mocha Brown)",
+    "hex": "#423026",
+    "imagen": {
+     "archivo": "data/imagenes/colores/infinix-note-60-pro--cafe.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/4894947114434/4894947114434-001.webp/celular-infinix-note-60-pro-256gb-5g-cafe-moca-ram-8gb-bateria-6000mah-camara-50mpx?scale.option=fill&w=1000&h=0",
+     "ancho": 1000,
+     "alto": 1000
+    }
+   },
+   {
+    "nombre": "Negro",
+    "oficial": "Torino Black",
+    "hex": "#171819",
+    "imagen": null
+   },
+   {
+    "nombre": "Plateado",
+    "oficial": "Frost Silver",
+    "hex": "#c7c7c7",
+    "imagen": null
+   },
+   {
+    "nombre": "Titanio",
+    "oficial": "Mist Titanium",
+    "hex": "#7d7976",
+    "imagen": null
+   },
+   {
+    "nombre": "Azul",
+    "oficial": "Deep Ocean Blue",
+    "hex": "#143884",
+    "imagen": null
+   }
+  ],
+  "fuente": "https://www.alkosto.com/celular-infinix-note-60-pro-256gb-5g-naranja-solar-ram-8gb/p/4894947114403 ; https://www.gsmarena.com/infinix_note_60_pro_5g-14499.php",
+  "notas": "PARCIALMENTE DUDOSO. En Colombia solo se confirmaron dos colores a la venta (Alkosto/Ktronix): Naranja Solar y Café Moca, con imagen. Los otros cuatro (Negro, Plateado, Titanio, Azul) son los que aparecen en la imagen de familia del sitio oficial de Infinix Colombia; sus nombres oficiales se tomaron de GSMArena (Mist Titanium, Deep Ocean Blue, Solar Orange, Mocha Brown, Torino Black, Frost Silver, Pininfarina Black) y la correspondencia tono-nombre es deducida, sin imagen suelta y con color estimado de esa imagen de familia. No se incluyó la edición 'Pininfarina Black'. El sitio oficial carga los datos por JavaScript y no se pudo leer la lista de colores directamente."
+ },
+ {
+  "handle": "infinix-note-edge-5g",
+  "colores": [
+   {
+    "nombre": "Azul",
+    "oficial": "Azul Estelar (Stellar Blue)",
+    "hex": "#1e3078",
+    "imagen": {
+     "archivo": "data/imagenes/colores/infinix-note-edge-5g--azul.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/4894947111181/4894947111181-001.webp/celular-infinix-note-edge-256gb-5g-azul-estelar-ram-8gb-bateria-6150mah-camara-50mpx?scale.option=fill&w=1000&h=0",
+     "ancho": 1000,
+     "alto": 1000
+    }
+   },
+   {
+    "nombre": "Gris titanio",
+    "oficial": "Gris Titanio (Lunar Titanium)",
+    "hex": "#a8a5a4",
+    "imagen": {
+     "archivo": "data/imagenes/colores/infinix-note-edge-5g--gris-titanio.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/4894947111242/4894947111242-001.webp/celular-infinix-note-edge-256gb-5g-gris-titanio-ram-8gb-bateria-6150mah-camara-50mpx?scale.option=fill&w=1000&h=0",
+     "ancho": 1000,
+     "alto": 1000
+    }
+   },
+   {
+    "nombre": "Naranja",
+    "oficial": "Naranja Atardecer (Orange)",
+    "hex": "#ff8642",
+    "imagen": {
+     "archivo": "data/imagenes/colores/infinix-note-edge-5g--naranja.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/4894947119446/4894947119446-001.webp/celular-infinix-note-edge-256gb-5g-naranja-atardecer-ram-8gb-bateria-6150mah-camara-50mpx?scale.option=fill&w=1000&h=0",
+     "ancho": 1000,
+     "alto": 1000
+    }
+   },
+   {
+    "nombre": "Negro",
+    "oficial": "Negro Sombra (Shadow Black)",
+    "hex": "#303133",
+    "imagen": {
+     "archivo": "data/imagenes/colores/infinix-note-edge-5g--negro.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/4894947111150/4894947111150-001.webp/celular-infinix-note-edge-256gb-5g-negro-sombra-ram-8gb-bateria-6150mah-camara-50mpx?scale.option=fill&w=1000&h=0",
+     "ancho": 1000,
+     "alto": 1000
+    }
+   },
+   {
+    "nombre": "Verde",
+    "oficial": "Silk Green",
+    "hex": "#47564a",
+    "imagen": null
+   }
+  ],
+  "fuente": "https://www.alkosto.com/celular-infinix-note-edge-256gb-5g-negro-sombra-ram-8gb/p/4894947111150 ; https://www.gsmarena.com/infinix_note_edge_5g-14421.php",
+  "notas": "Cuatro colores a la venta en Alkosto (selector de color de la ficha): Azul Estelar, Gris Titanio, Naranja Atardecer y Negro Sombra, con imagen de Alkosto. El quinto, Verde (Silk Green), figura en GSMArena (Lunar Titanium, Silk Green, Stellar Blue, Shadow Black, Orange) y en la imagen de familia del sitio oficial de Infinix Colombia, pero no está en Alkosto/Ktronix: sin imagen suelta y con color estimado; confirmar si se consigue en Colombia."
+ },
+ {
+  "handle": "infinix-hot-70",
+  "colores": [
+   {
+    "nombre": "Azul",
+    "oficial": "Azul Buceo (Dive Blue)",
+    "hex": "#314a8a",
+    "imagen": {
+     "archivo": "data/imagenes/colores/infinix-hot-70--azul.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/4894947121685/4894947121685-001.webp/celular-infinix-hot-70-256gb-4g-azul-buceo-ram-4gb-bateria-5600mah-camara-50mpx?scale.option=fill&w=1000&h=0",
+     "ancho": 1000,
+     "alto": 999
+    }
+   },
+   {
+    "nombre": "Plateado",
+    "oficial": "Bailarina Plateada (Silver Dancer)",
+    "hex": "#d3d5d4",
+    "imagen": {
+     "archivo": "data/imagenes/colores/infinix-hot-70--plateado.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/4894947121708/4894947121708-001.webp/celular-infinix-hot-70-256gb-4g-bailarina-plateada-ram-4gb-bateria-5600mah-camara-50mpx?scale.option=fill&w=1000&h=0",
+     "ancho": 1000,
+     "alto": 999
+    }
+   },
+   {
+    "nombre": "Naranja",
+    "oficial": "Termo Naranja (Thermo Orange)",
+    "hex": "#ec894a",
+    "imagen": {
+     "archivo": "data/imagenes/colores/infinix-hot-70--naranja.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/4894947121760/4894947121760-001.webp/celular-infinix-hot-70-256gb-4g-termo-naranja-ram-4gb-bateria-5600mah-camara-50mpx?scale.option=fill&w=1000&h=0",
+     "ancho": 1000,
+     "alto": 999
+    }
+   },
+   {
+    "nombre": "Negro",
+    "oficial": "Pulso Nocturno (Night Pulse)",
+    "hex": "#494949",
+    "imagen": {
+     "archivo": "data/imagenes/colores/infinix-hot-70--negro.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/4894947121661/4894947121661-001.webp/celular-infinix-hot-70-256gb-4g-pulso-nocturno-ram-4gb-bateria-5600mah-camara-50mpx?scale.option=fill&w=1000&h=0",
+     "ancho": 1000,
+     "alto": 999
+    }
+   },
+   {
+    "nombre": "Verde",
+    "oficial": "Green Texture",
+    "hex": "#ceddb8",
+    "imagen": null
+   },
+   {
+    "nombre": "Púrpura",
+    "oficial": "Quiet Violet",
+    "hex": "#c7bde5",
+    "imagen": null
+   }
+  ],
+  "fuente": "https://www.alkosto.com/celular-infinix-hot-70-256gb-4g-azul-buceo-ram-4gb-bateria/p/4894947121685 ; https://www.gsmarena.com/infinix_hot_70-14683.php",
+  "notas": "Seis colores en el selector de la ficha de Alkosto: Azul Buceo, Bailarina Plateada, Termo Naranja y Pulso Nocturno disponibles (con imagen de Alkosto); Verde y Púrpura figuran como 'No disponible' en la versión de 256 GB, sin imagen suelta y con color estimado de la imagen de familia oficial. Nombres en inglés de GSMArena (Night Pulse, Dive Blue, Silver Dancer, Thermo Orange, Green Texture, Quiet Violet)."
+ },
+ {
+  "handle": "infinix-hot-70-pro-5g",
+  "colores": [
+   {
+    "nombre": "Azul",
+    "oficial": "Azul Buceo (Dive Blue)",
+    "hex": "#324a8b",
+    "imagen": {
+     "archivo": "data/imagenes/colores/infinix-hot-70-pro-5g--azul.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/4894947137938/4894947137938-001.webp/celular-infinix-hot70-pro-256gb-5g-azul-buceo-ram-6gb-bateria-5600mah-camara-50mpx?scale.option=fill&w=1000&h=0",
+     "ancho": 1000,
+     "alto": 1000
+    }
+   },
+   {
+    "nombre": "Naranja",
+    "oficial": "Naranjo Profundo (Thermo Orange)",
+    "hex": "#dd8c55",
+    "imagen": {
+     "archivo": "data/imagenes/colores/infinix-hot-70-pro-5g--naranja.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/4894947137945/4894947137945-001.webp/celular-infinix-hot70-pro-256gb-5g-naranjo-profundo-ram-6gb-bateria-5600mah-camara-50mpx?scale.option=fill&w=1000&h=0",
+     "ancho": 1000,
+     "alto": 1000
+    }
+   },
+   {
+    "nombre": "Negro",
+    "oficial": "Pulso Nocturno (Night Pulse)",
+    "hex": "#474749",
+    "imagen": {
+     "archivo": "data/imagenes/colores/infinix-hot-70-pro-5g--negro.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/4894947137921/4894947137921-001.webp/celular-infinix-hot70-pro-256gb-5g-pulso-nocturno-ram-6gb-bateria-5600mah-camara-50mpx?scale.option=fill&w=1000&h=0",
+     "ancho": 1000,
+     "alto": 1000
+    }
+   },
+   {
+    "nombre": "Blanco",
+    "oficial": "Depth Ring White",
+    "hex": "#dddcde",
+    "imagen": null
+   },
+   {
+    "nombre": "Morado",
+    "oficial": "Silk Glow Purple",
+    "hex": "#d8caf0",
+    "imagen": null
+   },
+   {
+    "nombre": "Verde",
+    "oficial": "Mirage Green",
+    "hex": "#9ce2da",
+    "imagen": null
+   }
+  ],
+  "fuente": "https://www.alkosto.com/celular-infinix-hot70-pro-256gb-5g-azul-buceo-ram-6gb/p/4894947137938 ; https://www.gsmarena.com/infinix_hot_70_pro_5g-14806.php",
+  "notas": "Seis colores en el selector de la ficha de Alkosto (que lo publica como 'Hot70 Pro 5G', 256 GB + 6 GB; el nombre oficial es HOT 70 Pro 5G+): Azul Buceo, Naranjo profundo y Pulso Nocturno disponibles (con imagen de Alkosto); Blanco, Morado y Verde figuran como 'No disponible', sin imagen suelta y con color estimado de la imagen de familia oficial. Nombres en inglés de GSMArena (Thermo Orange, Mirage Green, Silk Glow Purple, Depth Ring White, Night Pulse, Dive Blue)."
+ },
+ {
+  "handle": "infinix-smart-20",
+  "colores": [
+   {
+    "nombre": "Negro",
+    "oficial": "Negro Sombra (Shadow Black)",
+    "hex": "#292a2c",
+    "imagen": {
+     "archivo": "data/imagenes/colores/infinix-smart-20--negro.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/4894947116537/4894947116537-001.webp/celular-infinix-smart-20-128gb-4g-negro-sombra-ram-4gb-bateria-5200mah-camara-8mpx?scale.option=fill&w=1000&h=0",
+     "ancho": 1000,
+     "alto": 1000
+    }
+   },
+   {
+    "nombre": "Azul",
+    "oficial": "Azul Cielo (Cloudline Blue)",
+    "hex": "#2f3780",
+    "imagen": {
+     "archivo": "data/imagenes/colores/infinix-smart-20--azul.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/4894947116599/4894947116599-001.webp/celular-infinix-smart-20-128gb-4g-azul-cielo-ram-4gb-bateria-5200mah-camara-8mpx?scale.option=fill&w=1000&h=0",
+     "ancho": 1000,
+     "alto": 1000
+    }
+   },
+   {
+    "nombre": "Gris titanio",
+    "oficial": "Gris Titanio (Polaris Titanium)",
+    "hex": "#b2b1ac",
+    "imagen": {
+     "archivo": "data/imagenes/colores/infinix-smart-20--gris-titanio.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/4894947116568/4894947116568-001.webp/celular-infinix-smart-20-128gb-4g-gris-titanio-ram-4gb-bateria-5200mah-camara-8mpx?scale.option=fill&w=1000&h=0",
+     "ancho": 1000,
+     "alto": 1000
+    }
+   },
+   {
+    "nombre": "Naranja",
+    "oficial": "Naranja Atardecer (Sunlike Orange)",
+    "hex": "#f98c39",
+    "imagen": {
+     "archivo": "data/imagenes/colores/infinix-smart-20--naranja.jpg",
+     "url": "https://cdn.dam.alkosto.com/products/4894947116629/4894947116629-001.webp/celular-infinix-smart-20-128gb-4g-naranja-atardecer-ram-4gb-bateria-5200mah-camara-8mpx?scale.option=fill&w=1000&h=0",
+     "ancho": 1000,
+     "alto": 1000
+    }
+   }
+  ],
+  "fuente": "https://www.alkosto.com/celular-infinix-smart-20-128gb-4g-negro-sombra-ram-4gb/p/4894947116537 ; https://www.gsmarena.com/infinix_smart_20-14502.php",
+  "notas": "Cuatro colores a la venta en Alkosto (Negro Sombra, Azul Cielo, Gris Titanio, Naranja atardecer), tomados del buscador de alkosto.com porque la ficha no trae selector de color; coinciden con los cuatro de GSMArena (Shadow Black, Cloudline Blue, Polaris Titanium, Sunlike Orange). Imágenes de Alkosto; color de la muestra estimado de la foto."
+ },
+ {
+  "handle": "tecno-spark-go-3",
+  "colores": [
+   {
+    "nombre": "Negro tinta",
+    "oficial": "Negro tinta",
+    "hex": "#282f38",
+    "imagen": {
+     "archivo": "data/imagenes/colores/tecno-spark-go-3--negro-tinta.png",
+     "url": "https://d13pvy8xd75yde.cloudfront.net/global/sparkgo3-pop20/800%2A800/KN3-%E9%BB%91%E8%89%B2.png",
+     "ancho": 800,
+     "alto": 800
+    }
+   },
+   {
+    "nombre": "Gris titanio",
+    "oficial": "Gris titanio",
+    "hex": "#b9bac0",
+    "imagen": {
+     "archivo": "data/imagenes/colores/tecno-spark-go-3--gris-titanio.png",
+     "url": "https://d13pvy8xd75yde.cloudfront.net/global/sparkgo3-pop20/800%2A800/KN3-%E9%92%9B%E8%89%B2.png",
+     "ancho": 800,
+     "alto": 800
+    }
+   },
+   {
+    "nombre": "Púrpura aurora",
+    "oficial": "Púrpura aurora",
+    "hex": "#f1eaf8",
+    "imagen": {
+     "archivo": "data/imagenes/colores/tecno-spark-go-3--purpura-aurora.png",
+     "url": "https://d13pvy8xd75yde.cloudfront.net/global/sparkgo3-pop20/800%2A800/KN3-%E6%B7%A1%E7%B4%AB%E8%89%B2.png",
+     "ancho": 800,
+     "alto": 800
+    }
+   },
+   {
+    "nombre": "Azul galaxia",
+    "oficial": "Azul galaxia",
+    "hex": "#2f50a9",
+    "imagen": {
+     "archivo": "data/imagenes/colores/tecno-spark-go-3--azul-galaxia.png",
+     "url": "https://d13pvy8xd75yde.cloudfront.net/global/sparkgo3-pop20/800%2A800/KN3-%E6%B7%B1%E8%93%9D%E8%89%B2.png",
+     "ancho": 800,
+     "alto": 800
+    }
+   }
+  ],
+  "fuente": "https://www.tecno.com/co/phones/tech-specs/techspecs/spark-go-3/",
+  "notas": "Colores, códigos de color e imágenes del sitio oficial de TECNO Colombia. En esa página los textos alternativos de las dos últimas imágenes están cruzados (la imagen lila dice 'Azul galaxia' y la azul 'Púrpura aurora'); se asignaron por el orden de las muestras de color y se verificó a la vista. Alkosto vende los cuatro (Negro, Titanium, Púrpura, Azul)."
+ },
+ {
+  "handle": "tecno-spark-50",
+  "colores": [
+   {
+    "nombre": "Azul halo",
+    "oficial": "Azul halo",
+    "hex": "#048ce3",
+    "imagen": {
+     "archivo": "data/imagenes/colores/tecno-spark-50--azul-halo.png",
+     "url": "https://d13pvy8xd75yde.cloudfront.net/global/spark50_kn4_kn4n/800%2A800/halo-blue.png",
+     "ancho": 800,
+     "alto": 800
+    }
+   },
+   {
+    "nombre": "Gris titanio",
+    "oficial": "Gris titanio",
+    "hex": "#d8d9da",
+    "imagen": {
+     "archivo": "data/imagenes/colores/tecno-spark-50--gris-titanio.png",
+     "url": "https://d13pvy8xd75yde.cloudfront.net/global/spark50_kn4_kn4n/800%2A800/Titanium-Grey.png",
+     "ancho": 800,
+     "alto": 800
+    }
+   },
+   {
+    "nombre": "Negro tinta",
+    "oficial": "Negro tinta",
+    "hex": "#6c6c6c",
+    "imagen": {
+     "archivo": "data/imagenes/colores/tecno-spark-50--negro-tinta.png",
+     "url": "https://d13pvy8xd75yde.cloudfront.net/global/spark50_kn4_kn4n/800%2A800/ink-black.png",
+     "ancho": 800,
+     "alto": 800
+    }
+   },
+   {
+    "nombre": "Púrpura aurora",
+    "oficial": "Púrpura aurora",
+    "hex": "#ab9bdb",
+    "imagen": {
+     "archivo": "data/imagenes/colores/tecno-spark-50--purpura-aurora.png",
+     "url": "https://d13pvy8xd75yde.cloudfront.net/global/spark50_kn4_kn4n/800%2A800/aurora-puple.png",
+     "ancho": 800,
+     "alto": 800
+    }
+   }
+  ],
+  "fuente": "https://www.tecno.com/co/phones/tech-specs/techspecs/spark-50/",
+  "notas": "Colores, códigos de color e imágenes del sitio oficial de TECNO Colombia. Alkosto vende los cuatro (Azul, Titanium, Negro, Púrpura)."
+ },
+ {
+  "handle": "tecno-spark-50-5g",
+  "colores": [
+   {
+    "nombre": "Púrpura de fantasía",
+    "oficial": "Fantasy Purple",
+    "hex": "#705599",
+    "imagen": {
+     "archivo": "data/imagenes/colores/tecno-spark-50-5g--purpura-de-fantasia.png",
+     "url": "https://d13pvy8xd75yde.cloudfront.net/global/spark-50-5g_kn8/800%2A800/KN8-%E7%BB%AE%E5%A2%83%E7%B4%AB.png",
+     "ancho": 800,
+     "alto": 800
+    }
+   },
+   {
+    "nombre": "Oro champán",
+    "oficial": "Champagne Gold",
+    "hex": "#d6d2c3",
+    "imagen": {
+     "archivo": "data/imagenes/colores/tecno-spark-50-5g--oro-champan.png",
+     "url": "https://d13pvy8xd75yde.cloudfront.net/global/spark-50-5g_kn8/800%2A800/KN8-%E9%A6%99%E6%A7%9F%E8%89%B2.png",
+     "ancho": 800,
+     "alto": 800
+    }
+   },
+   {
+    "nombre": "Verde menta",
+    "oficial": "Mint Green",
+    "hex": "#8eb994",
+    "imagen": {
+     "archivo": "data/imagenes/colores/tecno-spark-50-5g--verde-menta.png",
+     "url": "https://d13pvy8xd75yde.cloudfront.net/global/spark-50-5g_kn8/800%2A800/KN8-%E9%A3%8E%E6%BD%AE%E7%BB%BFpng.png",
+     "ancho": 800,
+     "alto": 800
+    }
+   },
+   {
+    "nombre": "Gris titanio",
+    "oficial": "Titanium Grey",
+    "hex": "#97958f",
+    "imagen": {
+     "archivo": "data/imagenes/colores/tecno-spark-50-5g--gris-titanio.png",
+     "url": "https://d13pvy8xd75yde.cloudfront.net/global/spark-50-5g_kn8/800%2A800/KN8-%E9%92%9B%E8%89%B2.png",
+     "ancho": 800,
+     "alto": 800
+    }
+   },
+   {
+    "nombre": "Negro tinta",
+    "oficial": "Ink Black",
+    "hex": "#2a2a2c",
+    "imagen": {
+     "archivo": "data/imagenes/colores/tecno-spark-50-5g--negro-tinta.png",
+     "url": "https://d13pvy8xd75yde.cloudfront.net/global/spark-50-5g_kn8/800%2A800/KN8-%E5%A2%A8%E9%BB%91.png",
+     "ancho": 800,
+     "alto": 800
+    }
+   }
+  ],
+  "fuente": "https://www.tecno.com/co/phones/tech-specs/techspecs/spark-50-5g/",
+  "notas": "Colores, códigos de color e imágenes del sitio oficial de TECNO Colombia (cinco colores). En Alkosto hoy solo hay existencias de Dorado (Oro champán), Negro y Titanium (Gris titanio)."
+ },
+ {
+  "handle": "tecno-pova-slim-5g",
+  "colores": [
+   {
+    "nombre": "Azul cielo",
+    "oficial": "Sky Blue",
+    "hex": "#a8c1dd",
+    "imagen": {
+     "archivo": "data/imagenes/colores/tecno-pova-slim-5g--azul-cielo.png",
+     "url": "https://d13pvy8xd75yde.cloudfront.net/global/phones/km9/%E8%93%9D%E8%89%B2.png",
+     "ancho": 800,
+     "alto": 800
+    }
+   },
+   {
+    "nombre": "Blanco delgado",
+    "oficial": "Slim White",
+    "hex": "#e4e4e6",
+    "imagen": {
+     "archivo": "data/imagenes/colores/tecno-pova-slim-5g--blanco-delgado.png",
+     "url": "https://d13pvy8xd75yde.cloudfront.net/global/phones/km9/%E7%99%BD%E8%89%B2.png",
+     "ancho": 800,
+     "alto": 800
+    }
+   },
+   {
+    "nombre": "Negro elegante",
+    "oficial": "Cool Black",
+    "hex": "#191a1a",
+    "imagen": {
+     "archivo": "data/imagenes/colores/tecno-pova-slim-5g--negro-elegante.png",
+     "url": "https://d13pvy8xd75yde.cloudfront.net/global/phones/km9/%E9%BB%91%E8%89%B2.png",
+     "ancho": 800,
+     "alto": 800
+    }
+   }
+  ],
+  "fuente": "https://www.tecno.com/co/phones/tech-specs/techspecs/pova-slim-5g/",
+  "notas": "Colores, códigos de color e imágenes del sitio oficial de TECNO Colombia. Los nombres en español son los que publica TECNO ('Blanco delgado' = Slim White, 'Negro elegante' = Cool Black). No está en Alkosto ni Ktronix."
+ },
+ {
+  "handle": "tecno-pova-curve-2-5g",
+  "colores": [
+   {
+    "nombre": "Púrpura místico",
+    "oficial": "Púrpura místico",
+    "hex": "#8e92c1",
+    "imagen": {
+     "archivo": "data/imagenes/colores/tecno-pova-curve-2-5g--purpura-mistico.png",
+     "url": "https://d13pvy8xd75yde.cloudfront.net/ph/3.png",
+     "ancho": 800,
+     "alto": 800
+    }
+   },
+   {
+    "nombre": "Plata fundida",
+    "oficial": "Plata fundida",
+    "hex": "#a8abb3",
+    "imagen": {
+     "archivo": "data/imagenes/colores/tecno-pova-curve-2-5g--plata-fundida.png",
+     "url": "https://d13pvy8xd75yde.cloudfront.net/ph/2.png",
+     "ancho": 800,
+     "alto": 800
+    }
+   },
+   {
+    "nombre": "Titanio tormenta",
+    "oficial": "Titanio tormenta",
+    "hex": "#686868",
+    "imagen": {
+     "archivo": "data/imagenes/colores/tecno-pova-curve-2-5g--titanio-tormenta.png",
+     "url": "https://d13pvy8xd75yde.cloudfront.net/ph/1.png",
+     "ancho": 800,
+     "alto": 800
+    }
+   }
+  ],
+  "fuente": "https://www.tecno.com/co/phones/tech-specs/techspecs/pova-curve-2-5g/",
+  "notas": "Colores, códigos de color e imágenes del sitio oficial de TECNO Colombia. La página no rotula cada imagen (las muestras traen nombres de otro modelo); los nombres se asignaron por el orden de la lista 'Púrpura místico / Plata fundida / Titanio tormenta' y se verificaron a la vista. Alkosto los vende como Púrpura, Gris y Titanium."
+ },
+ {
+  "handle": "tecno-camon-50-pro-5g",
+  "colores": [
+   {
+    "nombre": "Negro sombra lunar",
+    "oficial": "Moonshadow Black",
+    "hex": "#383838",
+    "imagen": {
+     "archivo": "data/imagenes/colores/tecno-camon-50-pro-5g--negro-sombra-lunar.png",
+     "url": "https://d13pvy8xd75yde.cloudfront.net/camon/CN7C-%E6%9C%88%E5%BD%B1%E9%BB%91.png",
+     "ancho": 800,
+     "alto": 800
+    }
+   },
+   {
+    "nombre": "Titanio nebulosa",
+    "oficial": "Nebula Titanium",
+    "hex": "#c9c7c4",
+    "imagen": {
+     "archivo": "data/imagenes/colores/tecno-camon-50-pro-5g--titanio-nebulosa.png",
+     "url": "https://d13pvy8xd75yde.cloudfront.net/camon/CN7C-%E6%98%9F%E6%B2%B3%E9%92%9B.png",
+     "ancho": 800,
+     "alto": 800
+    }
+   },
+   {
+    "nombre": "Verde ciprés",
+    "oficial": "Cypress Green",
+    "hex": "#4c7267",
+    "imagen": null
+   },
+   {
+    "nombre": "Púrpura niebla",
+    "oficial": "Misty Purple",
+    "hex": "#c0bed3",
+    "imagen": null
+   }
+  ],
+  "fuente": "https://www.gsmarena.com/tecno_camon_50_pro_5g-14538.php",
+  "notas": "DUDOSO. El modelo 5G (CN7c) no tiene página en el sitio de TECNO Colombia ni se vende en Alkosto/Ktronix: la lista de colores sale de GSMArena (Moonshadow Black, Cypress Green, Nebula Titanium, Misty Purple) y los nombres en español son traducción ('Negro sombra lunar' y 'Titanio nebulosa' son los nombres que TECNO Colombia usa para esos mismos tonos en el CAMON 50 Pro 4G). Imágenes de negro y titanio del CDN oficial de TECNO (archivos CN7C); sin imagen suelta para verde y púrpura (su color es estimado de una foto de GSMArena). Si Tesky vende en realidad el CAMON 50 Pro 4G, sus colores oficiales en Colombia son: Negro sombra lunar, Verde malaquita, Titanio nebulosa, Verde abeto, Lavanda niebla y Azul etéreo (https://www.tecno.com/co/phones/tech-specs/techspecs/camon-50-pro/)."
+ },
+ {
+  "handle": "tecno-pova-8-pro-lamborghini",
+  "colores": [
+   {
+    "nombre": "Negro clásico",
+    "oficial": "Negro clásico",
+    "hex": "#393a3d",
+    "imagen": {
+     "archivo": "data/imagenes/colores/tecno-pova-8-pro-lamborghini--negro-clasico.png",
+     "url": "https://d13pvy8xd75yde.cloudfront.net/global/phones/pova-8-pro-5g-tonini-lamborghini-limited-edition/pova-8-pro-5g-tonini-lamborghini-limited-edition.png",
+     "ancho": 800,
+     "alto": 800
+    }
+   }
+  ],
+  "fuente": "https://www.tecno.com/co/phones/tech-specs/techspecs/pova-8-pro-5g-tonino-lamborghini-limited-edition/",
+  "notas": "Edición limitada con un único color, según el sitio oficial de TECNO Colombia."
+ }
+]

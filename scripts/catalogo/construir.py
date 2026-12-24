@@ -49,7 +49,7 @@ def main():
     cat = json.load(open(os.path.join(RAIZ, "data", "catalogo.json")))
     inv = {}
     for f in glob.glob(os.path.join(RAIZ, "data", "investigacion", "*.json")):
-        if os.path.basename(f) == "grupos.json":
+        if os.path.basename(f) == "grupos.json" or os.path.basename(f).startswith("colores-"):
             continue
         for o in json.load(open(f)):
             inv[o["handle"]] = o
@@ -58,6 +58,10 @@ def main():
     fx = os.path.join(RAIZ, "data", "colecciones.json")
     if os.path.exists(fx):
         extra = json.load(open(fx))
+    colores = {}
+    fc = os.path.join(RAIZ, "data", "colores.json")
+    if os.path.exists(fc):
+        colores = json.load(open(fc))
     productos, filas, pend, caros = [], [], [], []
     for p in cat:
         r = inv.get(p["handle"], {})
@@ -109,6 +113,9 @@ def main():
             m = re.match(r"^(?:5G · )?(\d+ GB) RAM · (\d+ GB)$", variantes[0]["etiqueta"])
             if m:
                 add("ram", m.group(1)); add("memoria", m.group(2))
+        cs = colores.get(p["handle"], [])
+        if cs:
+            add("colores", json.dumps({c["nombre"]: c["hex"] for c in cs if c["hex"]}, ensure_ascii=False), "json")
         if tiendas:
             add("referencia_precio", f"Precio en otras tiendas consultado el {FECHA_REF} ({', '.join(sorted(tiendas))}).")
         tags = [re.sub(r"[^a-z0-9]+", "-", vendor.lower())]
@@ -121,7 +128,7 @@ def main():
         if vendor == "Apple" and not exhib and extra.get("iphone"): cols.append(extra["iphone"])
         ahorro = max([(v["ref"] - v["web"]) / v["ref"] for v in variantes if v["ref"]] or [0])
         productos.append(dict(handle=p["handle"], titulo=titulo, vendor=vendor, tipo=p["tipo"], exhib=exhib, tags=tags, html=html, metafields=mf,
-                              variantes=variantes, imagen=tiene_img, colecciones=cols, ahorro=round(ahorro, 4), encontrado=bool(r.get("encontrado", False))))
+                              variantes=variantes, colores=cs, imagen=tiene_img, colecciones=cols, ahorro=round(ahorro, 4), encontrado=bool(r.get("encontrado", False))))
     # Recomendaciones de la semana: variadas por marca, con Apple primero. De cada marca, los de mayor
     # ahorro verificado frente a otras tiendas (2 de Apple, 2 de Samsung, 1 de cada una de las demás).
     cupo = [("Apple", 2), ("Samsung", 2), ("Xiaomi", 1), ("Motorola", 1), ("Honor", 1), ("ZTE", 1)]
@@ -130,17 +137,30 @@ def main():
         top += sorted([x for x in productos if x["vendor"] == marca and x["ahorro"] > 0 and x["imagen"] and not x["exhib"]], key=lambda x: -x["ahorro"])[:n]
     for x in top:
         x["colecciones"].append(COL["mas-vendidos"])
-    base = f"https://raw.githubusercontent.com/EstebanEsc2025/TESKY/{sha}/data/imagenes/web/"
+    base = f"https://raw.githubusercontent.com/EstebanEsc2025/TESKY/{sha}/data/imagenes/"
     with open(os.path.join(RAIZ, "data", "productos.jsonl"), "w") as f:
         for x in productos:
+            cs = x["colores"]
+            opciones, variantes, files = [], [], []
+            if x["imagen"]:
+                files.append(dict(originalSource=base + "web/" + x["handle"] + ".jpg", alt=x["titulo"], contentType="IMAGE"))
+            for c in cs:
+                if c["imagen"]:
+                    files.append(dict(originalSource=base + "c/" + c["imagen"], alt=f"{x['titulo']} {c['nombre']}", contentType="IMAGE"))
+            if cs:
+                opciones.append(dict(name="Color", values=[dict(name=c["nombre"]) for c in cs]))
+            opciones.append(dict(name="Memoria", values=[dict(name=v["etiqueta"]) for v in x["variantes"]]))
+            for c in (cs or [None]):
+                for v in x["variantes"]:
+                    ov = ([dict(optionName="Color", name=c["nombre"])] if c else []) + [dict(optionName="Memoria", name=v["etiqueta"])]
+                    var = dict(optionValues=ov, price=str(v["web"]), **({"compareAtPrice": str(v["ref"])} if v["ref"] else {}),
+                               inventoryPolicy="CONTINUE", inventoryItem=dict(tracked=False, requiresShipping=True))
+                    if c and c["imagen"]:
+                        var["file"] = dict(originalSource=base + "c/" + c["imagen"], contentType="IMAGE")
+                    variantes.append(var)
             inp = dict(title=x["titulo"], handle=x["handle"], vendor=x["vendor"], productType=x["tipo"], status="ACTIVE", tags=x["tags"],
                        descriptionHtml=x["html"], metafields=x["metafields"], collections=x["colecciones"],
-                       productOptions=[dict(name="Memoria", values=[dict(name=v["etiqueta"]) for v in x["variantes"]])],
-                       variants=[dict(optionValues=[dict(optionName="Memoria", name=v["etiqueta"])], price=str(v["web"]),
-                                      **({"compareAtPrice": str(v["ref"])} if v["ref"] else {}),
-                                      inventoryPolicy="CONTINUE", inventoryItem=dict(tracked=False, requiresShipping=True)) for v in x["variantes"]])
-            if x["imagen"]:
-                inp["files"] = [dict(originalSource=base + x["handle"] + ".jpg", alt=x["titulo"], contentType="IMAGE")]
+                       productOptions=opciones, variants=variantes, files=files)
             f.write(json.dumps(dict(identifier=dict(handle=x["handle"]), input=inp), ensure_ascii=False) + "\n")
     json.dump(productos, open(os.path.join(RAIZ, "data", "productos.json"), "w"), ensure_ascii=False, indent=1)
     os.makedirs(os.path.join(RAIZ, "docs", "catalogo"), exist_ok=True)

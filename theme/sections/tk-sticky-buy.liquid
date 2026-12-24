@@ -1,7 +1,7 @@
 {% comment %}
   Section contract.
   Barra fija de compra en móvil. Aparece solo cuando el botón principal sale de la pantalla y lo refleja:
-  mismo texto, mismo estado y misma acción (De contado, A cuotas o Financiado).
+  mismo texto, mismo estado y misma acción (De contado o Financiado).
 {% endcomment %}
 {%- liquid
   assign v = product.selected_or_first_available_variant
@@ -12,7 +12,6 @@
     <span class="tk-sbuy__name">{{ product.title | escape }}</span>
     <span class="tk-sbuy__price" data-mirror>{{ v.price | money_without_trailing_zeros }}</span>
   </div>
-  {% render 'tk-whatsapp-link', message: wa_msg, class: 'tk-sbuy__wa tk-focus', label: 'WhatsApp', icon: true %}
   <button type="button" class="tk-btn tk-btn--lime tk-sbuy__btn" data-go>{{ section.settings.buy | escape }}</button>
 </tk-sticky-buy>
 <script>

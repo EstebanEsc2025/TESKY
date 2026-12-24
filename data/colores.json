@@ -1,0 +1,1832 @@
+{
+ "iphone-13": [
+  {
+   "nombre": "Verde",
+   "hex": "#394c38",
+   "imagen": "iphone-13--verde.jpg"
+  },
+  {
+   "nombre": "Rosa",
+   "hex": "#faddd7",
+   "imagen": "iphone-13--rosa.jpg"
+  },
+  {
+   "nombre": "Azul",
+   "hex": "#276787",
+   "imagen": "iphone-13--azul.jpg"
+  },
+  {
+   "nombre": "Medianoche",
+   "hex": "#232a31",
+   "imagen": "iphone-13--medianoche.jpg"
+  },
+  {
+   "nombre": "Blanco estelar",
+   "hex": "#faf6f2",
+   "imagen": "iphone-13--blanco-estelar.jpg"
+  },
+  {
+   "nombre": "Rojo",
+   "hex": "#bf0013",
+   "imagen": "iphone-13--rojo.jpg"
+  }
+ ],
+ "iphone-14": [
+  {
+   "nombre": "Azul",
+   "hex": "#a0b4c7",
+   "imagen": "iphone-14--azul.jpg"
+  },
+  {
+   "nombre": "Morado",
+   "hex": "#e6ddeb",
+   "imagen": "iphone-14--morado.jpg"
+  },
+  {
+   "nombre": "Amarillo",
+   "hex": "#f9e479",
+   "imagen": "iphone-14--amarillo.jpg"
+  },
+  {
+   "nombre": "Medianoche",
+   "hex": "#222930",
+   "imagen": "iphone-14--medianoche.jpg"
+  },
+  {
+   "nombre": "Blanco estelar",
+   "hex": "#faf6f2",
+   "imagen": "iphone-14--blanco-estelar.jpg"
+  },
+  {
+   "nombre": "Rojo",
+   "hex": "#fc0324",
+   "imagen": "iphone-14--rojo.jpg"
+  }
+ ],
+ "iphone-15": [
+  {
+   "nombre": "Rosa",
+   "hex": "#e3c8ca",
+   "imagen": "iphone-15--rosa.jpg"
+  },
+  {
+   "nombre": "Amarillo",
+   "hex": "#e6e0c1",
+   "imagen": "iphone-15--amarillo.jpg"
+  },
+  {
+   "nombre": "Verde",
+   "hex": "#cad4c5",
+   "imagen": "iphone-15--verde.jpg"
+  },
+  {
+   "nombre": "Azul",
+   "hex": "#ced5d9",
+   "imagen": "iphone-15--azul.jpg"
+  },
+  {
+   "nombre": "Negro",
+   "hex": "#35393b",
+   "imagen": "iphone-15--negro.jpg"
+  }
+ ],
+ "iphone-16": [
+  {
+   "nombre": "Ultramarino",
+   "hex": "#9aadf6",
+   "imagen": "iphone-16--ultramarino.jpg"
+  },
+  {
+   "nombre": "Verde azulado",
+   "hex": "#b0d4d2",
+   "imagen": "iphone-16--verde-azulado.jpg"
+  },
+  {
+   "nombre": "Rosa",
+   "hex": "#f2adda",
+   "imagen": "iphone-16--rosa.jpg"
+  },
+  {
+   "nombre": "Blanco",
+   "hex": "#fafafa",
+   "imagen": "iphone-16--blanco.jpg"
+  },
+  {
+   "nombre": "Negro",
+   "hex": "#3c4042",
+   "imagen": "iphone-16--negro.jpg"
+  }
+ ],
+ "iphone-17": [
+  {
+   "nombre": "Lavanda",
+   "hex": "#dfceea",
+   "imagen": "iphone-17--lavanda.jpg"
+  },
+  {
+   "nombre": "Salvia",
+   "hex": "#a9b689",
+   "imagen": "iphone-17--salvia.jpg"
+  },
+  {
+   "nombre": "Azul neblina",
+   "hex": "#96aed1",
+   "imagen": "iphone-17--azul-neblina.jpg"
+  },
+  {
+   "nombre": "Blanco",
+   "hex": "#f5f5f5",
+   "imagen": "iphone-17--blanco.jpg"
+  },
+  {
+   "nombre": "Negro",
+   "hex": "#353839",
+   "imagen": "iphone-17--negro.jpg"
+  }
+ ],
+ "iphone-17-pro": [
+  {
+   "nombre": "Naranja cósmico",
+   "hex": "#f77e2d",
+   "imagen": "iphone-17-pro--naranja-cosmico.jpg"
+  },
+  {
+   "nombre": "Azul profundo",
+   "hex": "#32374a",
+   "imagen": "iphone-17-pro--azul-profundo.jpg"
+  },
+  {
+   "nombre": "Plata",
+   "hex": "#f5f5f5",
+   "imagen": "iphone-17-pro--plata.jpg"
+  }
+ ],
+ "iphone-17-pro-max": [
+  {
+   "nombre": "Naranja cósmico",
+   "hex": "#f77e2d",
+   "imagen": "iphone-17-pro-max--naranja-cosmico.jpg"
+  },
+  {
+   "nombre": "Azul profundo",
+   "hex": "#32374a",
+   "imagen": "iphone-17-pro-max--azul-profundo.jpg"
+  },
+  {
+   "nombre": "Plata",
+   "hex": "#f5f5f5",
+   "imagen": "iphone-17-pro-max--plata.jpg"
+  }
+ ],
+ "iphone-18-pro": [
+  {
+   "nombre": "Borgoña",
+   "hex": "#4d1821",
+   "imagen": "iphone-18-pro--borgona.jpg"
+  },
+  {
+   "nombre": "Glaciar",
+   "hex": "#e8f2ff",
+   "imagen": "iphone-18-pro--glaciar.jpg"
+  },
+  {
+   "nombre": "Plata",
+   "hex": "#f7f7f7",
+   "imagen": "iphone-18-pro--plata.jpg"
+  },
+  {
+   "nombre": "Negro",
+   "hex": "#3c3c3c",
+   "imagen": "iphone-18-pro--negro.jpg"
+  }
+ ],
+ "iphone-18-pro-max": [
+  {
+   "nombre": "Borgoña",
+   "hex": "#4d1821",
+   "imagen": "iphone-18-pro-max--borgona.jpg"
+  },
+  {
+   "nombre": "Glaciar",
+   "hex": "#e8f2ff",
+   "imagen": "iphone-18-pro-max--glaciar.jpg"
+  },
+  {
+   "nombre": "Plata",
+   "hex": "#f7f7f7",
+   "imagen": "iphone-18-pro-max--plata.jpg"
+  },
+  {
+   "nombre": "Negro",
+   "hex": "#3c3c3c",
+   "imagen": "iphone-18-pro-max--negro.jpg"
+  }
+ ],
+ "iphone-duo": [
+  {
+   "nombre": "Blanco estrella",
+   "hex": "#fafafa",
+   "imagen": "iphone-duo--blanco-estrella.jpg"
+  },
+  {
+   "nombre": "Cielo nocturno",
+   "hex": "#3c4042",
+   "imagen": "iphone-duo--cielo-nocturno.jpg"
+  }
+ ],
+ "iphone-12-de-exhibicion": [
+  {
+   "nombre": "Morado",
+   "hex": "#b7afe6",
+   "imagen": "iphone-12-de-exhibicion--morado.jpg"
+  },
+  {
+   "nombre": "Azul",
+   "hex": "#023b63",
+   "imagen": "iphone-12-de-exhibicion--azul.jpg"
+  },
+  {
+   "nombre": "Verde",
+   "hex": "#d8efd5",
+   "imagen": "iphone-12-de-exhibicion--verde.jpg"
+  },
+  {
+   "nombre": "Rojo",
+   "hex": "#d82e2e",
+   "imagen": "iphone-12-de-exhibicion--rojo.jpg"
+  },
+  {
+   "nombre": "Blanco",
+   "hex": "#f6f2ef",
+   "imagen": "iphone-12-de-exhibicion--blanco.jpg"
+  },
+  {
+   "nombre": "Negro",
+   "hex": "#25212b",
+   "imagen": "iphone-12-de-exhibicion--negro.jpg"
+  }
+ ],
+ "iphone-12-pro-de-exhibicion": [
+  {
+   "nombre": "Azul pacífico",
+   "hex": "#2d4e5c",
+   "imagen": "iphone-12-pro-de-exhibicion--azul-pacifico.jpg"
+  },
+  {
+   "nombre": "Oro",
+   "hex": "#fcebd3",
+   "imagen": "iphone-12-pro-de-exhibicion--oro.jpg"
+  },
+  {
+   "nombre": "Grafito",
+   "hex": "#52514d",
+   "imagen": "iphone-12-pro-de-exhibicion--grafito.jpg"
+  },
+  {
+   "nombre": "Plata",
+   "hex": "#e3e4df",
+   "imagen": "iphone-12-pro-de-exhibicion--plata.jpg"
+  }
+ ],
+ "iphone-12-pro-max-de-exhibicion": [
+  {
+   "nombre": "Azul pacífico",
+   "hex": "#2d4e5c",
+   "imagen": "iphone-12-pro-max-de-exhibicion--azul-pacifico.jpg"
+  },
+  {
+   "nombre": "Oro",
+   "hex": "#fcebd3",
+   "imagen": "iphone-12-pro-max-de-exhibicion--oro.jpg"
+  },
+  {
+   "nombre": "Grafito",
+   "hex": "#52514d",
+   "imagen": "iphone-12-pro-max-de-exhibicion--grafito.jpg"
+  },
+  {
+   "nombre": "Plata",
+   "hex": "#e3e4df",
+   "imagen": "iphone-12-pro-max-de-exhibicion--plata.jpg"
+  }
+ ],
+ "iphone-13-de-exhibicion": [
+  {
+   "nombre": "Verde",
+   "hex": "#394c38",
+   "imagen": "iphone-13-de-exhibicion--verde.jpg"
+  },
+  {
+   "nombre": "Rosa",
+   "hex": "#faddd7",
+   "imagen": "iphone-13-de-exhibicion--rosa.jpg"
+  },
+  {
+   "nombre": "Azul",
+   "hex": "#276787",
+   "imagen": "iphone-13-de-exhibicion--azul.jpg"
+  },
+  {
+   "nombre": "Medianoche",
+   "hex": "#232a31",
+   "imagen": "iphone-13-de-exhibicion--medianoche.jpg"
+  },
+  {
+   "nombre": "Blanco estelar",
+   "hex": "#faf6f2",
+   "imagen": "iphone-13-de-exhibicion--blanco-estelar.jpg"
+  },
+  {
+   "nombre": "Rojo",
+   "hex": "#bf0013",
+   "imagen": "iphone-13-de-exhibicion--rojo.jpg"
+  }
+ ],
+ "iphone-13-pro-de-exhibicion": [
+  {
+   "nombre": "Verde alpino",
+   "hex": "#576856",
+   "imagen": "iphone-13-pro-de-exhibicion--verde-alpino.jpg"
+  },
+  {
+   "nombre": "Plata",
+   "hex": "#f1f2ed",
+   "imagen": "iphone-13-pro-de-exhibicion--plata.jpg"
+  },
+  {
+   "nombre": "Oro",
+   "hex": "#fae7cf",
+   "imagen": "iphone-13-pro-de-exhibicion--oro.jpg"
+  },
+  {
+   "nombre": "Grafito",
+   "hex": "#54524f",
+   "imagen": "iphone-13-pro-de-exhibicion--grafito.jpg"
+  },
+  {
+   "nombre": "Azul Sierra",
+   "hex": "#a7c1d9",
+   "imagen": "iphone-13-pro-de-exhibicion--azul-sierra.jpg"
+  }
+ ],
+ "iphone-13-pro-max-de-exhibicion": [
+  {
+   "nombre": "Verde alpino",
+   "hex": "#576856",
+   "imagen": "iphone-13-pro-max-de-exhibicion--verde-alpino.jpg"
+  },
+  {
+   "nombre": "Plata",
+   "hex": "#f1f2ed",
+   "imagen": "iphone-13-pro-max-de-exhibicion--plata.jpg"
+  },
+  {
+   "nombre": "Oro",
+   "hex": "#fae7cf",
+   "imagen": "iphone-13-pro-max-de-exhibicion--oro.jpg"
+  },
+  {
+   "nombre": "Grafito",
+   "hex": "#54524f",
+   "imagen": "iphone-13-pro-max-de-exhibicion--grafito.jpg"
+  },
+  {
+   "nombre": "Azul Sierra",
+   "hex": "#a7c1d9",
+   "imagen": "iphone-13-pro-max-de-exhibicion--azul-sierra.jpg"
+  }
+ ],
+ "iphone-14-de-exhibicion": [
+  {
+   "nombre": "Azul",
+   "hex": "#a0b4c7",
+   "imagen": "iphone-14-de-exhibicion--azul.jpg"
+  },
+  {
+   "nombre": "Morado",
+   "hex": "#e6ddeb",
+   "imagen": "iphone-14-de-exhibicion--morado.jpg"
+  },
+  {
+   "nombre": "Amarillo",
+   "hex": "#f9e479",
+   "imagen": "iphone-14-de-exhibicion--amarillo.jpg"
+  },
+  {
+   "nombre": "Medianoche",
+   "hex": "#222930",
+   "imagen": "iphone-14-de-exhibicion--medianoche.jpg"
+  },
+  {
+   "nombre": "Blanco estelar",
+   "hex": "#faf6f2",
+   "imagen": "iphone-14-de-exhibicion--blanco-estelar.jpg"
+  },
+  {
+   "nombre": "Rojo",
+   "hex": "#fc0324",
+   "imagen": "iphone-14-de-exhibicion--rojo.jpg"
+  }
+ ],
+ "iphone-14-pro-de-exhibicion": [
+  {
+   "nombre": "Morado oscuro",
+   "hex": "#594f63",
+   "imagen": "iphone-14-pro-de-exhibicion--morado-oscuro.jpg"
+  },
+  {
+   "nombre": "Oro",
+   "hex": "#f4e8ce",
+   "imagen": "iphone-14-pro-de-exhibicion--oro.jpg"
+  },
+  {
+   "nombre": "Plata",
+   "hex": "#f0f2f2",
+   "imagen": "iphone-14-pro-de-exhibicion--plata.jpg"
+  },
+  {
+   "nombre": "Negro espacial",
+   "hex": "#403e3d",
+   "imagen": "iphone-14-pro-de-exhibicion--negro-espacial.jpg"
+  }
+ ],
+ "iphone-14-pro-max-de-exhibicion": [
+  {
+   "nombre": "Morado oscuro",
+   "hex": "#594f63",
+   "imagen": "iphone-14-pro-max-de-exhibicion--morado-oscuro.jpg"
+  },
+  {
+   "nombre": "Oro",
+   "hex": "#f4e8ce",
+   "imagen": "iphone-14-pro-max-de-exhibicion--oro.jpg"
+  },
+  {
+   "nombre": "Plata",
+   "hex": "#f0f2f2",
+   "imagen": "iphone-14-pro-max-de-exhibicion--plata.jpg"
+  },
+  {
+   "nombre": "Negro espacial",
+   "hex": "#403e3d",
+   "imagen": "iphone-14-pro-max-de-exhibicion--negro-espacial.jpg"
+  }
+ ],
+ "iphone-15-de-exhibicion": [
+  {
+   "nombre": "Rosa",
+   "hex": "#e3c8ca",
+   "imagen": "iphone-15-de-exhibicion--rosa.jpg"
+  },
+  {
+   "nombre": "Amarillo",
+   "hex": "#e6e0c1",
+   "imagen": "iphone-15-de-exhibicion--amarillo.jpg"
+  },
+  {
+   "nombre": "Verde",
+   "hex": "#cad4c5",
+   "imagen": "iphone-15-de-exhibicion--verde.jpg"
+  },
+  {
+   "nombre": "Azul",
+   "hex": "#ced5d9",
+   "imagen": "iphone-15-de-exhibicion--azul.jpg"
+  },
+  {
+   "nombre": "Negro",
+   "hex": "#35393b",
+   "imagen": "iphone-15-de-exhibicion--negro.jpg"
+  }
+ ],
+ "iphone-15-pro-de-exhibicion": [
+  {
+   "nombre": "Titanio natural",
+   "hex": "#837f7d",
+   "imagen": "iphone-15-pro-de-exhibicion--titanio-natural.jpg"
+  },
+  {
+   "nombre": "Titanio azul",
+   "hex": "#2f4452",
+   "imagen": "iphone-15-pro-de-exhibicion--titanio-azul.jpg"
+  },
+  {
+   "nombre": "Titanio blanco",
+   "hex": "#dddddd",
+   "imagen": "iphone-15-pro-de-exhibicion--titanio-blanco.jpg"
+  },
+  {
+   "nombre": "Titanio negro",
+   "hex": "#1b1b1b",
+   "imagen": "iphone-15-pro-de-exhibicion--titanio-negro.jpg"
+  }
+ ],
+ "iphone-15-pro-max-de-exhibicion": [
+  {
+   "nombre": "Titanio natural",
+   "hex": "#837f7d",
+   "imagen": "iphone-15-pro-max-de-exhibicion--titanio-natural.jpg"
+  },
+  {
+   "nombre": "Titanio azul",
+   "hex": "#2f4452",
+   "imagen": "iphone-15-pro-max-de-exhibicion--titanio-azul.jpg"
+  },
+  {
+   "nombre": "Titanio blanco",
+   "hex": "#dddddd",
+   "imagen": "iphone-15-pro-max-de-exhibicion--titanio-blanco.jpg"
+  },
+  {
+   "nombre": "Titanio negro",
+   "hex": "#1b1b1b",
+   "imagen": "iphone-15-pro-max-de-exhibicion--titanio-negro.jpg"
+  }
+ ],
+ "iphone-16-pro-de-exhibicion": [
+  {
+   "nombre": "Titanio del desierto",
+   "hex": "#bfa48f",
+   "imagen": "iphone-16-pro-de-exhibicion--titanio-del-desierto.jpg"
+  },
+  {
+   "nombre": "Titanio natural",
+   "hex": "#c2bcb2",
+   "imagen": "iphone-16-pro-de-exhibicion--titanio-natural.jpg"
+  },
+  {
+   "nombre": "Titanio blanco",
+   "hex": "#f2f1ed",
+   "imagen": "iphone-16-pro-de-exhibicion--titanio-blanco.jpg"
+  },
+  {
+   "nombre": "Titanio negro",
+   "hex": "#3c3c3d",
+   "imagen": "iphone-16-pro-de-exhibicion--titanio-negro.jpg"
+  }
+ ],
+ "iphone-16-pro-max-de-exhibicion": [
+  {
+   "nombre": "Titanio del desierto",
+   "hex": "#bfa48f",
+   "imagen": "iphone-16-pro-max-de-exhibicion--titanio-del-desierto.jpg"
+  },
+  {
+   "nombre": "Titanio natural",
+   "hex": "#c2bcb2",
+   "imagen": "iphone-16-pro-max-de-exhibicion--titanio-natural.jpg"
+  },
+  {
+   "nombre": "Titanio blanco",
+   "hex": "#f2f1ed",
+   "imagen": "iphone-16-pro-max-de-exhibicion--titanio-blanco.jpg"
+  },
+  {
+   "nombre": "Titanio negro",
+   "hex": "#3c3c3d",
+   "imagen": "iphone-16-pro-max-de-exhibicion--titanio-negro.jpg"
+  }
+ ],
+ "iphone-17-pro-max-de-exhibicion": [
+  {
+   "nombre": "Naranja cósmico",
+   "hex": "#f77e2d",
+   "imagen": "iphone-17-pro-max-de-exhibicion--naranja-cosmico.jpg"
+  },
+  {
+   "nombre": "Azul profundo",
+   "hex": "#32374a",
+   "imagen": "iphone-17-pro-max-de-exhibicion--azul-profundo.jpg"
+  },
+  {
+   "nombre": "Plata",
+   "hex": "#f5f5f5",
+   "imagen": "iphone-17-pro-max-de-exhibicion--plata.jpg"
+  }
+ ],
+ "honor-magic-8-lite-5g": [
+  {
+   "nombre": "Verde Bosque",
+   "hex": "#727e71",
+   "imagen": "honor-magic-8-lite-5g--verde-bosque.jpg"
+  },
+  {
+   "nombre": "Dorado Amanecer",
+   "hex": "#e3d2bb",
+   "imagen": "honor-magic-8-lite-5g--dorado-amanecer.jpg"
+  },
+  {
+   "nombre": "Negro Medianoche",
+   "hex": "#000000",
+   "imagen": "honor-magic-8-lite-5g--negro-medianoche.jpg"
+  }
+ ],
+ "honor-x7d": [
+  {
+   "nombre": "Plata Meteoro",
+   "hex": "#a2a1a1",
+   "imagen": "honor-x7d--plata-meteoro.jpg"
+  },
+  {
+   "nombre": "Negro Terciopelo",
+   "hex": "#000000",
+   "imagen": "honor-x7d--negro-terciopelo.jpg"
+  }
+ ],
+ "honor-x6e": [
+  {
+   "nombre": "Dorado Amanecer",
+   "hex": "#eadfce",
+   "imagen": "honor-x6e--dorado-amanecer.jpg"
+  },
+  {
+   "nombre": "Negro Medianoche",
+   "hex": "#1c1c1e",
+   "imagen": "honor-x6e--negro-medianoche.jpg"
+  }
+ ],
+ "honor-x5d": [
+  {
+   "nombre": "Azul Marea",
+   "hex": "#c5deeb",
+   "imagen": "honor-x5d--azul-marea.jpg"
+  },
+  {
+   "nombre": "Plata Meteoro",
+   "hex": "#cccccc",
+   "imagen": "honor-x5d--plata-meteoro.jpg"
+  },
+  {
+   "nombre": "Negro Medianoche",
+   "hex": "#000000",
+   "imagen": "honor-x5d--negro-medianoche.jpg"
+  }
+ ],
+ "honor-play-20a": [
+  {
+   "nombre": "Negro Medianoche",
+   "hex": "#000000",
+   "imagen": "honor-play-20a--negro-medianoche.jpg"
+  },
+  {
+   "nombre": "Azul Celeste",
+   "hex": "#92b9d4",
+   "imagen": "honor-play-20a--azul-celeste.jpg"
+  },
+  {
+   "nombre": "Morado Estrellado",
+   "hex": "#d9bfe4",
+   "imagen": "honor-play-20a--morado-estrellado.jpg"
+  }
+ ],
+ "honor-play-10": [
+  {
+   "nombre": "Negro Medianoche",
+   "hex": "#000000",
+   "imagen": "honor-play-10--negro-medianoche.jpg"
+  },
+  {
+   "nombre": "Azul Cian",
+   "hex": "#8ad2cd",
+   "imagen": "honor-play-10--azul-cian.jpg"
+  },
+  {
+   "nombre": "Morado Estelar",
+   "hex": "#dbdeed",
+   "imagen": "honor-play-10--morado-estelar.jpg"
+  }
+ ],
+ "motorola-moto-g06": [
+  {
+   "nombre": "Azul",
+   "hex": "#1a3256",
+   "imagen": "motorola-moto-g06--azul.jpg"
+  },
+  {
+   "nombre": "Naranja",
+   "hex": "#e1605a",
+   "imagen": "motorola-moto-g06--naranja.jpg"
+  },
+  {
+   "nombre": "Verde",
+   "hex": "#4f7141",
+   "imagen": "motorola-moto-g06--verde.jpg"
+  }
+ ],
+ "motorola-moto-g17": [
+  {
+   "nombre": "Arándano",
+   "hex": "#3A384D",
+   "imagen": "motorola-moto-g17--arandano.jpg"
+  },
+  {
+   "nombre": "Celeste",
+   "hex": "#b4d4d4",
+   "imagen": "motorola-moto-g17--celeste.jpg"
+  },
+  {
+   "nombre": "Rosa",
+   "hex": "#903f75",
+   "imagen": "motorola-moto-g17--rosa.jpg"
+  }
+ ],
+ "motorola-moto-g17-power": [
+  {
+   "nombre": "Celeste",
+   "hex": "#b4d4d4",
+   "imagen": "motorola-moto-g17-power--celeste.jpg"
+  },
+  {
+   "nombre": "Arándano",
+   "hex": "#3A384D",
+   "imagen": "motorola-moto-g17-power--arandano.jpg"
+  }
+ ],
+ "motorola-moto-g56-5g": [
+  {
+   "nombre": "Gris",
+   "hex": "#666d72",
+   "imagen": "motorola-moto-g56-5g--gris.jpg"
+  },
+  {
+   "nombre": "Verde",
+   "hex": "#4f7141",
+   "imagen": "motorola-moto-g56-5g--verde.jpg"
+  },
+  {
+   "nombre": "Azul Marino",
+   "hex": "#404247",
+   "imagen": "motorola-moto-g56-5g--azul-marino.jpg"
+  }
+ ],
+ "motorola-moto-g67": [
+  {
+   "nombre": "Gris",
+   "hex": "#666d72",
+   "imagen": "motorola-moto-g67--gris.jpg"
+  },
+  {
+   "nombre": "Lima",
+   "hex": "#878C6D",
+   "imagen": "motorola-moto-g67--lima.jpg"
+  }
+ ],
+ "motorola-moto-g85-5g": [
+  {
+   "nombre": "Azul Cobalto",
+   "hex": "#434a83",
+   "imagen": null
+  },
+  {
+   "nombre": "Verde Oliva",
+   "hex": "#b8b45d",
+   "imagen": null
+  },
+  {
+   "nombre": "Gris Urbano",
+   "hex": "#3f4644",
+   "imagen": "motorola-moto-g85-5g--gris-urbano.jpg"
+  }
+ ],
+ "motorola-moto-g77": [
+  {
+   "nombre": "Esmeralda",
+   "hex": "#1B4247",
+   "imagen": "motorola-moto-g77--esmeralda.jpg"
+  },
+  {
+   "nombre": "Café",
+   "hex": "#8d7c70",
+   "imagen": "motorola-moto-g77--cafe.jpg"
+  }
+ ],
+ "motorola-edge-50-fusion-5g": [
+  {
+   "nombre": "Azul Ártico",
+   "hex": "#b5c2cc",
+   "imagen": null
+  },
+  {
+   "nombre": "Verde Azulado",
+   "hex": "#174A5B",
+   "imagen": null
+  },
+  {
+   "nombre": "Rosa Fragola",
+   "hex": "#b03566",
+   "imagen": "motorola-edge-50-fusion-5g--rosa-fragola.jpg"
+  }
+ ],
+ "motorola-edge-60-fusion": [
+  {
+   "nombre": "Verde",
+   "hex": "#4f7141",
+   "imagen": "motorola-edge-60-fusion--verde.jpg"
+  },
+  {
+   "nombre": "Azul",
+   "hex": "#1a3256",
+   "imagen": "motorola-edge-60-fusion--azul.jpg"
+  }
+ ],
+ "infinix-gt-50-pro-5g": [
+  {
+   "nombre": "Negro",
+   "hex": "#26303e",
+   "imagen": "infinix-gt-50-pro-5g--negro.jpg"
+  },
+  {
+   "nombre": "Plateado",
+   "hex": "#868ea1",
+   "imagen": "infinix-gt-50-pro-5g--plateado.jpg"
+  },
+  {
+   "nombre": "Rojo",
+   "hex": "#bc5364",
+   "imagen": "infinix-gt-50-pro-5g--rojo.jpg"
+  }
+ ],
+ "infinix-note-60-pro": [
+  {
+   "nombre": "Naranja",
+   "hex": "#f58c4d",
+   "imagen": "infinix-note-60-pro--naranja.jpg"
+  },
+  {
+   "nombre": "Café",
+   "hex": "#423026",
+   "imagen": "infinix-note-60-pro--cafe.jpg"
+  }
+ ],
+ "infinix-note-edge-5g": [
+  {
+   "nombre": "Azul",
+   "hex": "#1e3078",
+   "imagen": "infinix-note-edge-5g--azul.jpg"
+  },
+  {
+   "nombre": "Gris titanio",
+   "hex": "#a8a5a4",
+   "imagen": "infinix-note-edge-5g--gris-titanio.jpg"
+  },
+  {
+   "nombre": "Naranja",
+   "hex": "#ff8642",
+   "imagen": "infinix-note-edge-5g--naranja.jpg"
+  },
+  {
+   "nombre": "Negro",
+   "hex": "#303133",
+   "imagen": "infinix-note-edge-5g--negro.jpg"
+  }
+ ],
+ "infinix-hot-70": [
+  {
+   "nombre": "Azul",
+   "hex": "#314a8a",
+   "imagen": "infinix-hot-70--azul.jpg"
+  },
+  {
+   "nombre": "Plateado",
+   "hex": "#d3d5d4",
+   "imagen": "infinix-hot-70--plateado.jpg"
+  },
+  {
+   "nombre": "Naranja",
+   "hex": "#ec894a",
+   "imagen": "infinix-hot-70--naranja.jpg"
+  },
+  {
+   "nombre": "Negro",
+   "hex": "#494949",
+   "imagen": "infinix-hot-70--negro.jpg"
+  },
+  {
+   "nombre": "Verde",
+   "hex": "#ceddb8",
+   "imagen": null
+  },
+  {
+   "nombre": "Púrpura",
+   "hex": "#c7bde5",
+   "imagen": null
+  }
+ ],
+ "infinix-hot-70-pro-5g": [
+  {
+   "nombre": "Azul",
+   "hex": "#324a8b",
+   "imagen": "infinix-hot-70-pro-5g--azul.jpg"
+  },
+  {
+   "nombre": "Naranja",
+   "hex": "#dd8c55",
+   "imagen": "infinix-hot-70-pro-5g--naranja.jpg"
+  },
+  {
+   "nombre": "Negro",
+   "hex": "#474749",
+   "imagen": "infinix-hot-70-pro-5g--negro.jpg"
+  },
+  {
+   "nombre": "Blanco",
+   "hex": "#dddcde",
+   "imagen": null
+  },
+  {
+   "nombre": "Morado",
+   "hex": "#d8caf0",
+   "imagen": null
+  },
+  {
+   "nombre": "Verde",
+   "hex": "#9ce2da",
+   "imagen": null
+  }
+ ],
+ "infinix-smart-20": [
+  {
+   "nombre": "Negro",
+   "hex": "#292a2c",
+   "imagen": "infinix-smart-20--negro.jpg"
+  },
+  {
+   "nombre": "Azul",
+   "hex": "#2f3780",
+   "imagen": "infinix-smart-20--azul.jpg"
+  },
+  {
+   "nombre": "Gris titanio",
+   "hex": "#b2b1ac",
+   "imagen": "infinix-smart-20--gris-titanio.jpg"
+  },
+  {
+   "nombre": "Naranja",
+   "hex": "#f98c39",
+   "imagen": "infinix-smart-20--naranja.jpg"
+  }
+ ],
+ "tecno-spark-go-3": [
+  {
+   "nombre": "Negro tinta",
+   "hex": "#282f38",
+   "imagen": "tecno-spark-go-3--negro-tinta.jpg"
+  },
+  {
+   "nombre": "Gris titanio",
+   "hex": "#b9bac0",
+   "imagen": "tecno-spark-go-3--gris-titanio.jpg"
+  },
+  {
+   "nombre": "Púrpura aurora",
+   "hex": "#f1eaf8",
+   "imagen": "tecno-spark-go-3--purpura-aurora.jpg"
+  },
+  {
+   "nombre": "Azul galaxia",
+   "hex": "#2f50a9",
+   "imagen": "tecno-spark-go-3--azul-galaxia.jpg"
+  }
+ ],
+ "tecno-spark-50": [
+  {
+   "nombre": "Azul halo",
+   "hex": "#048ce3",
+   "imagen": "tecno-spark-50--azul-halo.jpg"
+  },
+  {
+   "nombre": "Gris titanio",
+   "hex": "#d8d9da",
+   "imagen": "tecno-spark-50--gris-titanio.jpg"
+  },
+  {
+   "nombre": "Negro tinta",
+   "hex": "#6c6c6c",
+   "imagen": "tecno-spark-50--negro-tinta.jpg"
+  },
+  {
+   "nombre": "Púrpura aurora",
+   "hex": "#ab9bdb",
+   "imagen": "tecno-spark-50--purpura-aurora.jpg"
+  }
+ ],
+ "tecno-spark-50-5g": [
+  {
+   "nombre": "Púrpura de fantasía",
+   "hex": "#705599",
+   "imagen": "tecno-spark-50-5g--purpura-de-fantasia.jpg"
+  },
+  {
+   "nombre": "Oro champán",
+   "hex": "#d6d2c3",
+   "imagen": "tecno-spark-50-5g--oro-champan.jpg"
+  },
+  {
+   "nombre": "Verde menta",
+   "hex": "#8eb994",
+   "imagen": "tecno-spark-50-5g--verde-menta.jpg"
+  },
+  {
+   "nombre": "Gris titanio",
+   "hex": "#97958f",
+   "imagen": "tecno-spark-50-5g--gris-titanio.jpg"
+  },
+  {
+   "nombre": "Negro tinta",
+   "hex": "#2a2a2c",
+   "imagen": "tecno-spark-50-5g--negro-tinta.jpg"
+  }
+ ],
+ "tecno-pova-slim-5g": [
+  {
+   "nombre": "Azul cielo",
+   "hex": "#a8c1dd",
+   "imagen": "tecno-pova-slim-5g--azul-cielo.jpg"
+  },
+  {
+   "nombre": "Blanco delgado",
+   "hex": "#e4e4e6",
+   "imagen": "tecno-pova-slim-5g--blanco-delgado.jpg"
+  },
+  {
+   "nombre": "Negro elegante",
+   "hex": "#191a1a",
+   "imagen": "tecno-pova-slim-5g--negro-elegante.jpg"
+  }
+ ],
+ "tecno-pova-curve-2-5g": [
+  {
+   "nombre": "Púrpura místico",
+   "hex": "#8e92c1",
+   "imagen": "tecno-pova-curve-2-5g--purpura-mistico.jpg"
+  },
+  {
+   "nombre": "Plata fundida",
+   "hex": "#a8abb3",
+   "imagen": "tecno-pova-curve-2-5g--plata-fundida.jpg"
+  },
+  {
+   "nombre": "Titanio tormenta",
+   "hex": "#686868",
+   "imagen": "tecno-pova-curve-2-5g--titanio-tormenta.jpg"
+  }
+ ],
+ "tecno-camon-50-pro-5g": [
+  {
+   "nombre": "Negro sombra lunar",
+   "hex": "#383838",
+   "imagen": "tecno-camon-50-pro-5g--negro-sombra-lunar.jpg"
+  },
+  {
+   "nombre": "Titanio nebulosa",
+   "hex": "#c9c7c4",
+   "imagen": "tecno-camon-50-pro-5g--titanio-nebulosa.jpg"
+  },
+  {
+   "nombre": "Verde ciprés",
+   "hex": "#4c7267",
+   "imagen": null
+  },
+  {
+   "nombre": "Púrpura niebla",
+   "hex": "#c0bed3",
+   "imagen": null
+  }
+ ],
+ "tecno-pova-8-pro-lamborghini": [
+  {
+   "nombre": "Negro clásico",
+   "hex": "#393a3d",
+   "imagen": "tecno-pova-8-pro-lamborghini--negro-clasico.jpg"
+  }
+ ],
+ "samsung-galaxy-a07": [
+  {
+   "nombre": "Negro",
+   "hex": "#4a4f59",
+   "imagen": "samsung-galaxy-a07--negro.jpg"
+  },
+  {
+   "nombre": "Verde",
+   "hex": "#304e53",
+   "imagen": "samsung-galaxy-a07--verde.jpg"
+  },
+  {
+   "nombre": "Morado claro",
+   "hex": "#b6c0d6",
+   "imagen": "samsung-galaxy-a07--morado-claro.jpg"
+  }
+ ],
+ "samsung-galaxy-a07s": [
+  {
+   "nombre": "Negro",
+   "hex": "#4a4f59",
+   "imagen": "samsung-galaxy-a07s--negro.jpg"
+  },
+  {
+   "nombre": "Verde",
+   "hex": "#304e53",
+   "imagen": "samsung-galaxy-a07s--verde.jpg"
+  },
+  {
+   "nombre": "Violeta claro",
+   "hex": "#b6c0d6",
+   "imagen": "samsung-galaxy-a07s--violeta-claro.jpg"
+  }
+ ],
+ "samsung-galaxy-a17": [
+  {
+   "nombre": "Negro",
+   "hex": "#404145",
+   "imagen": "samsung-galaxy-a17--negro.jpg"
+  },
+  {
+   "nombre": "Gris",
+   "hex": "#9b9ca1",
+   "imagen": "samsung-galaxy-a17--gris.jpg"
+  },
+  {
+   "nombre": "Azul claro",
+   "hex": "#a4c8e1",
+   "imagen": "samsung-galaxy-a17--azul-claro.jpg"
+  }
+ ],
+ "samsung-galaxy-a17-5g": [
+  {
+   "nombre": "Negro",
+   "hex": "#1f2024",
+   "imagen": "samsung-galaxy-a17-5g--negro.jpg"
+  },
+  {
+   "nombre": "Gris",
+   "hex": "#828388",
+   "imagen": "samsung-galaxy-a17-5g--gris.jpg"
+  },
+  {
+   "nombre": "Azul",
+   "hex": "#1c2d56",
+   "imagen": "samsung-galaxy-a17-5g--azul.jpg"
+  }
+ ],
+ "samsung-galaxy-a18": [
+  {
+   "nombre": "Negro",
+   "hex": "#40424b",
+   "imagen": "samsung-galaxy-a18--negro.jpg"
+  },
+  {
+   "nombre": "Azul claro",
+   "hex": "#a4c8e1",
+   "imagen": "samsung-galaxy-a18--azul-claro.jpg"
+  },
+  {
+   "nombre": "Plateado",
+   "hex": "#c2c7ca",
+   "imagen": "samsung-galaxy-a18--plateado.jpg"
+  }
+ ],
+ "samsung-galaxy-a27": [
+  {
+   "nombre": "Negro",
+   "hex": "#3e4043",
+   "imagen": "samsung-galaxy-a27--negro.jpg"
+  },
+  {
+   "nombre": "Azul",
+   "hex": "#395081",
+   "imagen": "samsung-galaxy-a27--azul.jpg"
+  },
+  {
+   "nombre": "Rosado claro",
+   "hex": "#f2dee9",
+   "imagen": "samsung-galaxy-a27--rosado-claro.jpg"
+  }
+ ],
+ "samsung-galaxy-a37-5g": [
+  {
+   "nombre": "Negro",
+   "hex": "#525257",
+   "imagen": "samsung-galaxy-a37-5g--negro.jpg"
+  },
+  {
+   "nombre": "Verde grisáceo",
+   "hex": "#5c707e",
+   "imagen": "samsung-galaxy-a37-5g--verde-grisaceo.jpg"
+  },
+  {
+   "nombre": "Lavanda",
+   "hex": "#bcbde2",
+   "imagen": "samsung-galaxy-a37-5g--lavanda.jpg"
+  },
+  {
+   "nombre": "Blanco",
+   "hex": "#f3f4f5",
+   "imagen": "samsung-galaxy-a37-5g--blanco.jpg"
+  }
+ ],
+ "samsung-galaxy-a57-5g": [
+  {
+   "nombre": "Gris",
+   "hex": "#7e7d80",
+   "imagen": "samsung-galaxy-a57-5g--gris.jpg"
+  },
+  {
+   "nombre": "Azul marino",
+   "hex": "#383e4e",
+   "imagen": "samsung-galaxy-a57-5g--azul-marino.jpg"
+  },
+  {
+   "nombre": "Lila",
+   "hex": "#a7b2e7",
+   "imagen": "samsung-galaxy-a57-5g--lila.jpg"
+  },
+  {
+   "nombre": "Azul claro",
+   "hex": "#c8d8eb",
+   "imagen": "samsung-galaxy-a57-5g--azul-claro.jpg"
+  }
+ ],
+ "samsung-galaxy-s25-fe": [
+  {
+   "nombre": "Negro",
+   "hex": "#494a4d",
+   "imagen": "samsung-galaxy-s25-fe--negro.jpg"
+  },
+  {
+   "nombre": "Azul marino",
+   "hex": "#3c5b8a",
+   "imagen": "samsung-galaxy-s25-fe--azul-marino.jpg"
+  },
+  {
+   "nombre": "Azul hielo",
+   "hex": "#becae9",
+   "imagen": "samsung-galaxy-s25-fe--azul-hielo.jpg"
+  },
+  {
+   "nombre": "Blanco",
+   "hex": "#f5f7f6",
+   "imagen": "samsung-galaxy-s25-fe--blanco.jpg"
+  }
+ ],
+ "samsung-galaxy-s25-ultra": [
+  {
+   "nombre": "Negro titanio",
+   "hex": "#4a4a4d",
+   "imagen": "samsung-galaxy-s25-ultra--negro-titanio.jpg"
+  },
+  {
+   "nombre": "Gris azulado titanio",
+   "hex": "#8e9fbc",
+   "imagen": "samsung-galaxy-s25-ultra--gris-azulado-titanio.jpg"
+  },
+  {
+   "nombre": "Gris titanio",
+   "hex": "#b3ab9e",
+   "imagen": "samsung-galaxy-s25-ultra--gris-titanio.jpg"
+  },
+  {
+   "nombre": "Blanco plata titanio",
+   "hex": "#d9d9d6",
+   "imagen": "samsung-galaxy-s25-ultra--blanco-plata-titanio.jpg"
+  }
+ ],
+ "samsung-galaxy-s26-ultra": [
+  {
+   "nombre": "Negro",
+   "hex": "#494d53",
+   "imagen": "samsung-galaxy-s26-ultra--negro.jpg"
+  },
+  {
+   "nombre": "Violeta cobalto",
+   "hex": "#686884",
+   "imagen": "samsung-galaxy-s26-ultra--violeta-cobalto.jpg"
+  },
+  {
+   "nombre": "Azul cielo",
+   "hex": "#b3cbd9",
+   "imagen": "samsung-galaxy-s26-ultra--azul-cielo.jpg"
+  },
+  {
+   "nombre": "Blanco",
+   "hex": "#f3f4f5",
+   "imagen": "samsung-galaxy-s26-ultra--blanco.jpg"
+  },
+  {
+   "nombre": "Dorado rosado",
+   "hex": "#ead2c6",
+   "imagen": "samsung-galaxy-s26-ultra--dorado-rosado.jpg"
+  }
+ ],
+ "xiaomi-redmi-pad-2": [
+  {
+   "nombre": "Gris grafito",
+   "hex": "#3c3b40",
+   "imagen": "xiaomi-redmi-pad-2--gris-grafito.jpg"
+  },
+  {
+   "nombre": "Verde menta",
+   "hex": "#a9c3c9",
+   "imagen": "xiaomi-redmi-pad-2--verde-menta.jpg"
+  }
+ ],
+ "xiaomi-redmi-a7": [
+  {
+   "nombre": "Negro",
+   "hex": "#404145",
+   "imagen": "xiaomi-redmi-a7--negro.jpg"
+  },
+  {
+   "nombre": "Morado orquídea",
+   "hex": "#ded8e5",
+   "imagen": "xiaomi-redmi-a7--morado-orquidea.jpg"
+  },
+  {
+   "nombre": "Azul cielo",
+   "hex": "#bed2e3",
+   "imagen": "xiaomi-redmi-a7--azul-cielo.jpg"
+  }
+ ],
+ "xiaomi-redmi-a7-pro": [
+  {
+   "nombre": "Azul bruma",
+   "hex": "#c0d6e3",
+   "imagen": "xiaomi-redmi-a7-pro--azul-bruma.jpg"
+  },
+  {
+   "nombre": "Verde palmera",
+   "hex": "#e7f1cf",
+   "imagen": "xiaomi-redmi-a7-pro--verde-palmera.jpg"
+  },
+  {
+   "nombre": "Negro",
+   "hex": "#000000",
+   "imagen": "xiaomi-redmi-a7-pro--negro.jpg"
+  },
+  {
+   "nombre": "Naranja ocaso",
+   "hex": "#eaa56e",
+   "imagen": "xiaomi-redmi-a7-pro--naranja-ocaso.jpg"
+  }
+ ],
+ "xiaomi-redmi-15c": [
+  {
+   "nombre": "Negro ocaso",
+   "hex": "#404142",
+   "imagen": "xiaomi-redmi-15c--negro-ocaso.jpg"
+  },
+  {
+   "nombre": "Verde menta",
+   "hex": "#b8ccaf",
+   "imagen": "xiaomi-redmi-15c--verde-menta.jpg"
+  },
+  {
+   "nombre": "Azul luz de luna",
+   "hex": "#9ac8f2",
+   "imagen": "xiaomi-redmi-15c--azul-luz-de-luna.jpg"
+  }
+ ],
+ "xiaomi-redmi-17": [
+  {
+   "nombre": "Negro",
+   "hex": "#000000",
+   "imagen": "xiaomi-redmi-17--negro.jpg"
+  },
+  {
+   "nombre": "Azul oscuro",
+   "hex": "#344874",
+   "imagen": "xiaomi-redmi-17--azul-oscuro.jpg"
+  },
+  {
+   "nombre": "Verde roble",
+   "hex": "#3f4c41",
+   "imagen": "xiaomi-redmi-17--verde-roble.jpg"
+  },
+  {
+   "nombre": "Morado loto",
+   "hex": "#dedcf8",
+   "imagen": "xiaomi-redmi-17--morado-loto.jpg"
+  }
+ ],
+ "xiaomi-redmi-note-17": [
+  {
+   "nombre": "Negro",
+   "hex": "#000000",
+   "imagen": "xiaomi-redmi-note-17--negro.jpg"
+  },
+  {
+   "nombre": "Verde azulado",
+   "hex": "#abcad0",
+   "imagen": "xiaomi-redmi-note-17--verde-azulado.jpg"
+  },
+  {
+   "nombre": "Morado celestial",
+   "hex": "#be97fc",
+   "imagen": "xiaomi-redmi-note-17--morado-celestial.jpg"
+  }
+ ],
+ "xiaomi-redmi-note-17-pro-5g": [
+  {
+   "nombre": "Morado",
+   "hex": "#f6f1f7",
+   "imagen": "xiaomi-redmi-note-17-pro-5g--morado.jpg"
+  },
+  {
+   "nombre": "Azul cielo",
+   "hex": "#c3ddf1",
+   "imagen": "xiaomi-redmi-note-17-pro-5g--azul-cielo.jpg"
+  },
+  {
+   "nombre": "Naranja satinado",
+   "hex": "#fbdcbf",
+   "imagen": "xiaomi-redmi-note-17-pro-5g--naranja-satinado.jpg"
+  },
+  {
+   "nombre": "Negro",
+   "hex": "#414141",
+   "imagen": "xiaomi-redmi-note-17-pro-5g--negro.jpg"
+  }
+ ],
+ "xiaomi-redmi-note-17-pro-max-5g": [
+  {
+   "nombre": "Negro",
+   "hex": "#444547",
+   "imagen": "xiaomi-redmi-note-17-pro-max-5g--negro.jpg"
+  },
+  {
+   "nombre": "Morado",
+   "hex": "#e8dcef",
+   "imagen": "xiaomi-redmi-note-17-pro-max-5g--morado.jpg"
+  },
+  {
+   "nombre": "Verde",
+   "hex": "#cbdabd",
+   "imagen": "xiaomi-redmi-note-17-pro-max-5g--verde.jpg"
+  },
+  {
+   "nombre": "Rosa nube",
+   "hex": "#f1c8b6",
+   "imagen": "xiaomi-redmi-note-17-pro-max-5g--rosa-nube.jpg"
+  }
+ ],
+ "xiaomi-poco-x8-pro": [
+  {
+   "nombre": "Negro",
+   "hex": "#000000",
+   "imagen": "xiaomi-poco-x8-pro--negro.jpg"
+  },
+  {
+   "nombre": "Blanco",
+   "hex": "#ffffff",
+   "imagen": "xiaomi-poco-x8-pro--blanco.jpg"
+  },
+  {
+   "nombre": "Verde",
+   "hex": "#d5f4f3",
+   "imagen": "xiaomi-poco-x8-pro--verde.jpg"
+  },
+  {
+   "nombre": "Amarillo",
+   "hex": "#f7cf2b",
+   "imagen": "xiaomi-poco-x8-pro--amarillo.jpg"
+  }
+ ],
+ "xiaomi-poco-x8-pro-max": [
+  {
+   "nombre": "Negro",
+   "hex": "#000000",
+   "imagen": "xiaomi-poco-x8-pro-max--negro.jpg"
+  },
+  {
+   "nombre": "Blanco",
+   "hex": "#ffffff",
+   "imagen": "xiaomi-poco-x8-pro-max--blanco.jpg"
+  },
+  {
+   "nombre": "Azul",
+   "hex": "#b9cfd7",
+   "imagen": "xiaomi-poco-x8-pro-max--azul.jpg"
+  }
+ ],
+ "xiaomi-poco-f8-pro-5g": [
+  {
+   "nombre": "Negro",
+   "hex": "#000000",
+   "imagen": "xiaomi-poco-f8-pro-5g--negro.jpg"
+  },
+  {
+   "nombre": "Azul",
+   "hex": "#0066ff",
+   "imagen": "xiaomi-poco-f8-pro-5g--azul.jpg"
+  },
+  {
+   "nombre": "Plata titanio",
+   "hex": "#babbbd",
+   "imagen": "xiaomi-poco-f8-pro-5g--plata-titanio.jpg"
+  }
+ ],
+ "xiaomi-poco-f8-ultra-5g": [
+  {
+   "nombre": "Negro",
+   "hex": "#000000",
+   "imagen": "xiaomi-poco-f8-ultra-5g--negro.jpg"
+  },
+  {
+   "nombre": "Azul mezclilla",
+   "hex": "#5c799b",
+   "imagen": "xiaomi-poco-f8-ultra-5g--azul-mezclilla.jpg"
+  }
+ ],
+ "xiaomi-poco-f9-pro": [
+  {
+   "nombre": "Negro",
+   "hex": "#000000",
+   "imagen": "xiaomi-poco-f9-pro--negro.jpg"
+  },
+  {
+   "nombre": "Blanco",
+   "hex": "#ffffff",
+   "imagen": "xiaomi-poco-f9-pro--blanco.jpg"
+  },
+  {
+   "nombre": "Verde aurora",
+   "hex": "#738c64",
+   "imagen": "xiaomi-poco-f9-pro--verde-aurora.jpg"
+  }
+ ],
+ "xiaomi-poco-f9-ultra": [
+  {
+   "nombre": "Cereza oscuro",
+   "hex": "#a75966",
+   "imagen": "xiaomi-poco-f9-ultra--cereza-oscuro.jpg"
+  },
+  {
+   "nombre": "Negro",
+   "hex": "#000000",
+   "imagen": "xiaomi-poco-f9-ultra--negro.jpg"
+  }
+ ],
+ "xiaomi-17t-pro": [
+  {
+   "nombre": "Azul oscuro",
+   "hex": "#6d88bf",
+   "imagen": "xiaomi-17t-pro--azul-oscuro.jpg"
+  },
+  {
+   "nombre": "Negro",
+   "hex": "#3d3c42",
+   "imagen": "xiaomi-17t-pro--negro.jpg"
+  },
+  {
+   "nombre": "Violeta oscuro",
+   "hex": "#a48da4",
+   "imagen": "xiaomi-17t-pro--violeta-oscuro.jpg"
+  }
+ ],
+ "xiaomi-17t": [
+  {
+   "nombre": "Negro",
+   "hex": "#444349",
+   "imagen": "xiaomi-17t--negro.jpg"
+  },
+  {
+   "nombre": "Azul",
+   "hex": "#cddff0",
+   "imagen": "xiaomi-17t--azul.jpg"
+  },
+  {
+   "nombre": "Violeta",
+   "hex": "#e9d2df",
+   "imagen": "xiaomi-17t--violeta.jpg"
+  }
+ ],
+ "xiaomi-17": [
+  {
+   "nombre": "Negro",
+   "hex": "#000000",
+   "imagen": "xiaomi-17--negro.jpg"
+  },
+  {
+   "nombre": "Verde aventura",
+   "hex": "#5a7c74",
+   "imagen": "xiaomi-17--verde-aventura.jpg"
+  },
+  {
+   "nombre": "Azul hielo",
+   "hex": "#d1deea",
+   "imagen": "xiaomi-17--azul-hielo.jpg"
+  }
+ ],
+ "xiaomi-18-pro-max-5g": [
+  {
+   "nombre": "Rojo velvet",
+   "hex": "#9a2c3c",
+   "imagen": "xiaomi-18-pro-max-5g--rojo-velvet.jpg"
+  },
+  {
+   "nombre": "Azul cósmico",
+   "hex": "#2b2f8c",
+   "imagen": "xiaomi-18-pro-max-5g--azul-cosmico.jpg"
+  },
+  {
+   "nombre": "Negro",
+   "hex": "#000000",
+   "imagen": "xiaomi-18-pro-max-5g--negro.jpg"
+  }
+ ],
+ "zte-blade-a35e": [
+  {
+   "nombre": "Verde",
+   "hex": "#8fdbd0",
+   "imagen": "zte-blade-a35e--verde.jpg"
+  },
+  {
+   "nombre": "Gris",
+   "hex": "#9a9a9a",
+   "imagen": null
+  }
+ ],
+ "zte-blade-a36": [
+  {
+   "nombre": "Plateado",
+   "hex": "#babab8",
+   "imagen": null
+  },
+  {
+   "nombre": "Verde",
+   "hex": "#c8eee3",
+   "imagen": null
+  },
+  {
+   "nombre": "Negro",
+   "hex": "#242424",
+   "imagen": null
+  }
+ ],
+ "zte-blade-a56": [
+  {
+   "nombre": "Negro",
+   "hex": "#323232",
+   "imagen": null
+  },
+  {
+   "nombre": "Amarillo",
+   "hex": "#f4f1d6",
+   "imagen": null
+  }
+ ],
+ "zte-blade-a57-pro-5g": [
+  {
+   "nombre": "Plateado",
+   "hex": "#d5d1d0",
+   "imagen": "zte-blade-a57-pro-5g--plateado.jpg"
+  },
+  {
+   "nombre": "Negro",
+   "hex": "#35322b",
+   "imagen": "zte-blade-a57-pro-5g--negro.jpg"
+  },
+  {
+   "nombre": "Naranja",
+   "hex": "#f4633a",
+   "imagen": null
+  }
+ ],
+ "zte-nubia-music-2": [
+  {
+   "nombre": "Blanco Melody Wave",
+   "hex": "#f2efea",
+   "imagen": "zte-nubia-music-2--blanco-melody-wave.jpg"
+  },
+  {
+   "nombre": "Multicolor Pop Art",
+   "hex": "#f5c518",
+   "imagen": null
+  }
+ ],
+ "zte-blade-v80-max": [
+  {
+   "nombre": "Negro",
+   "hex": "#454545",
+   "imagen": "zte-blade-v80-max--negro.jpg"
+  },
+  {
+   "nombre": "Dorado",
+   "hex": "#f8f5e1",
+   "imagen": "zte-blade-v80-max--dorado.jpg"
+  },
+  {
+   "nombre": "Morado",
+   "hex": "#b6b1df",
+   "imagen": "zte-blade-v80-max--morado.jpg"
+  }
+ ],
+ "zte-blade-v80-pro": [
+  {
+   "nombre": "Dorado",
+   "hex": "#f0dccb",
+   "imagen": "zte-blade-v80-pro--dorado.jpg"
+  },
+  {
+   "nombre": "Negro",
+   "hex": "#2a2d32",
+   "imagen": "zte-blade-v80-pro--negro.jpg"
+  },
+  {
+   "nombre": "Blanco",
+   "hex": "#f5f5f5",
+   "imagen": null
+  }
+ ],
+ "zte-nubia-focus-5g": [
+  {
+   "nombre": "Negro",
+   "hex": "#1c1c1c",
+   "imagen": null
+  },
+  {
+   "nombre": "Dorado",
+   "hex": "#d9c08f",
+   "imagen": null
+  },
+  {
+   "nombre": "Coral",
+   "hex": "#f08070",
+   "imagen": null
+  }
+ ],
+ "zte-nubia-neo-3-5g": [
+  {
+   "nombre": "Negro",
+   "hex": "#29292d",
+   "imagen": null
+  },
+  {
+   "nombre": "Plateado",
+   "hex": "#b2b3be",
+   "imagen": null
+  },
+  {
+   "nombre": "Dorado",
+   "hex": "#ffd800",
+   "imagen": null
+  }
+ ],
+ "zte-nubia-air": [
+  {
+   "nombre": "Negro",
+   "hex": "#2a2a2a",
+   "imagen": "zte-nubia-air--negro.jpg"
+  },
+  {
+   "nombre": "Dorado",
+   "hex": "#e3d2be",
+   "imagen": "zte-nubia-air--dorado.jpg"
+  }
+ ],
+ "zte-nubia-neo-5-5g": [
+  {
+   "nombre": "Negro",
+   "hex": "#222327",
+   "imagen": "zte-nubia-neo-5-5g--negro.jpg"
+  },
+  {
+   "nombre": "Plateado",
+   "hex": "#c0c3c6",
+   "imagen": "zte-nubia-neo-5-5g--plateado.jpg"
+  },
+  {
+   "nombre": "Dorado",
+   "hex": "#e6ac0c",
+   "imagen": "zte-nubia-neo-5-5g--dorado.jpg"
+  }
+ ],
+ "zte-nubia-neo-5-gt-5g": [
+  {
+   "nombre": "Negro",
+   "hex": "#24282b",
+   "imagen": "zte-nubia-neo-5-gt-5g--negro.jpg"
+  },
+  {
+   "nombre": "Plateado",
+   "hex": "#d1d2d6",
+   "imagen": "zte-nubia-neo-5-gt-5g--plateado.jpg"
+  },
+  {
+   "nombre": "Dorado",
+   "hex": "#e8ca36",
+   "imagen": "zte-nubia-neo-5-gt-5g--dorado.jpg"
+  }
+ ],
+ "zte-nubia-focus-2-ultra-5g": [
+  {
+   "nombre": "Blanco amanecer",
+   "hex": "#e6e8f4",
+   "imagen": "zte-nubia-focus-2-ultra-5g--blanco-amanecer.jpg"
+  },
+  {
+   "nombre": "Verde bosque",
+   "hex": "#2e5753",
+   "imagen": null
+  }
+ ]
+}

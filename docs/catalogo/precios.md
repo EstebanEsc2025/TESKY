@@ -29,6 +29,7 @@ Generado por `scripts/catalogo/construir.py`. Envío incluido = flete base de $1
 | POCO F9 Ultra | 16 GB RAM · 512 GB | $3.300.000 | $50.000 | $3.350.000 | $3.999.900 | [Xiaomi Colombia (mi.com/co)](https://www.mi.com/co/product/poco-f9-ultra/buy/) |  |
 | Xiaomi 17T Pro | 12 GB RAM · 512 GB | $2.900.000 | $45.000 | $2.945.000 | $4.299.900 | [Xiaomi Colombia (mi.com/co)](https://www.mi.com/co/product/xiaomi-17t-pro/buy/) |  |
 | Xiaomi 17T | 12 GB RAM · 512 GB | $2.500.000 | $40.000 | $2.540.000 | $3.499.900 | [Xiaomi Colombia (mi.com/co)](https://www.mi.com/co/product/xiaomi-17t/buy/) |  |
+| Xiaomi 17 | 16 GB RAM · 512 GB | $3.190.000 | $50.000 | $3.240.000 |  |  |  |
 | Xiaomi 18 Pro Max 5G | 12 GB RAM · 512 GB | $6.150.000 | $80.000 | $6.230.000 |  |  |  |
 | Samsung Galaxy A07 | 64 GB | $460.000 | $20.000 | $480.000 |  |  |  |
 | Samsung Galaxy A07 | 4 GB RAM · 128 GB | $540.000 | $25.000 | $565.000 |  |  |  |
@@ -107,8 +108,8 @@ Generado por `scripts/catalogo/construir.py`. Envío incluido = flete base de $1
 | iPhone 17 Pro Max | 512 GB | $5.300.000 | $70.000 | $5.370.000 |  |  |  |
 | iPhone 18 Pro | 256 GB | $4.900.000 | $65.000 | $4.965.000 | $5.399.010 | [Alkosto](https://www.alkosto.com/iphone-18-pro-256gb-5g-negro-camara-48mpx/p/195951415024) |  |
 | iPhone 18 Pro | 512 GB | $5.400.000 | $70.000 | $5.470.000 | $6.299.010 | [Alkosto](https://www.alkosto.com/iphone-18-pro-512gb-5g-negro-camara-48mpx/p/195951415062) |  |
-| iPhone 18 Pro Max | 256 GB | $6.350.000 | $80.000 | $6.430.000 |  |  | 256 GB más caro que 512 GB |
-| iPhone 18 Pro Max | 512 GB | $6.150.000 | $80.000 | $6.230.000 | $6.849.010 | [Alkosto](https://www.alkosto.com/iphone-18-pro-max-512gb-5g-azul-camara-48mpx/p/195951409450) | 512 GB más barato que 256 GB |
+| iPhone 18 Pro Max | 256 GB | $6.150.000 | $80.000 | $6.230.000 |  |  |  |
+| iPhone 18 Pro Max | 512 GB | $6.350.000 | $80.000 | $6.430.000 | $6.849.010 | [Alkosto](https://www.alkosto.com/iphone-18-pro-max-512gb-5g-azul-camara-48mpx/p/195951409450) |  |
 | iPhone Duo | 512 GB | $8.650.000 | $105.000 | $8.755.000 | $9.999.010 | [Alkosto](https://www.alkosto.com/iphone-duo-512gb-5g-azul-camara-48mpx/p/195951406534) |  |
 | iPhone 12 (de exhibición) | 64 GB | $1.350.000 | $30.000 | $1.380.000 |  |  |  |
 | iPhone 12 (de exhibición) | 128 GB | $1.450.000 | $30.000 | $1.480.000 |  |  |  |
@@ -119,14 +120,14 @@ Generado por `scripts/catalogo/construir.py`. Envío incluido = flete base de $1
 | iPhone 13 (de exhibición) | 128 GB | $1.570.000 | $35.000 | $1.605.000 |  |  |  |
 | iPhone 13 Pro (de exhibición) | 128 GB | $1.920.000 | $35.000 | $1.955.000 |  |  |  |
 | iPhone 13 Pro Max (de exhibición) | 128 GB | $2.120.000 | $40.000 | $2.160.000 |  |  |  |
-| iPhone 14 (de exhibición) | 128 GB | $1.700.000 | $35.000 | $1.735.000 |  |  | aparece dos veces (1.700.000 y 1.660.000) |
+| iPhone 14 (de exhibición) | 128 GB | $1.660.000 | $35.000 | $1.695.000 |  |  |  |
 | iPhone 14 (de exhibición) | 256 GB | $1.720.000 | $35.000 | $1.755.000 |  |  |  |
 | iPhone 14 Pro (de exhibición) | 256 GB | $2.230.000 | $40.000 | $2.270.000 |  |  |  |
 | iPhone 14 Pro Max (de exhibición) | 128 GB | $2.340.000 | $40.000 | $2.380.000 |  |  |  |
 | iPhone 14 Pro Max (de exhibición) | 256 GB | $2.440.000 | $40.000 | $2.480.000 |  |  |  |
 | iPhone 15 (de exhibición) | 128 GB | $2.020.000 | $40.000 | $2.060.000 |  |  |  |
-| iPhone 15 Pro (de exhibición) | 128 GB | $2.680.000 | $45.000 | $2.725.000 |  |  | 128 GB más caro que 256 GB |
-| iPhone 15 Pro (de exhibición) | 256 GB | $2.590.000 | $45.000 | $2.635.000 |  |  |  |
+| iPhone 15 Pro (de exhibición) | 128 GB | $2.590.000 | $45.000 | $2.635.000 |  |  |  |
+| iPhone 15 Pro (de exhibición) | 256 GB | $2.680.000 | $45.000 | $2.725.000 |  |  |  |
 | iPhone 15 Pro (de exhibición) | 256 GB · solo SIM física | $2.450.000 | $40.000 | $2.490.000 |  |  |  |
 | iPhone 15 Pro (de exhibición) | 512 GB | $2.690.000 | $45.000 | $2.735.000 |  |  |  |
 | iPhone 15 Pro (de exhibición) | 1 TB | $2.780.000 | $45.000 | $2.825.000 |  |  |  |
@@ -153,10 +154,10 @@ No se muestra ahorro en estos. Sirve para revisar el precio con el proveedor.
 | Motorola Moto G06 | 4 GB RAM · 256 GB | $575.000 | $519.050 | [Alkosto](https://www.alkosto.com/celular-motorola-g06-256gb-4g-naranja-ram-4gb-bateria/p/840493602615) |
 | Motorola Moto G56 5G | 8 GB RAM · 256 GB | $895.000 | $809.900 | [Motorola Colombia (tienda oficial)](https://www.motorola.com/co/es/p/phones/moto-g/56/pmipmhu41mh) |
 | Honor Play 10 | 64 GB | $440.000 | $399.050 | [Alkosto](https://www.alkosto.com/celular-honor-play-10-64gb-4g-negro-ram-3gb-bateria/p/6936520877225) |
-| iPhone 18 Pro Max | 256 GB | $6.430.000 | $5.899.010 | [Alkosto](https://www.alkosto.com/iphone-18-pro-max-256gb-5g-negro-camara-48mpx/p/195951409382) |
 | Xiaomi Redmi Pad 2 (tablet) | 4 GB RAM · 128 GB | $755.000 | $699.900 | [Xiaomi Colombia (mi.com/co)](https://www.mi.com/co/product/redmi-pad-2/buy/) |
 | Samsung Galaxy A17 | 8 GB RAM · 256 GB | $915.000 | $849.050 | [Alkosto](https://www.alkosto.com/celular-samsung-galaxy-a17-256gb-4g-negro-ram-8gb-bateria/p/8806097667063) |
 | ZTE Nubia Focus 2 Ultra 5G | 256 GB · 20 GB RAM (incluye ampliada) | $855.000 | $799.900 | [Alkosto](https://www.alkosto.com/celular-nubia-focus-2-ultra-256gb-5g-blanco-ram-8gb/p/6902176142000) |
+| iPhone 18 Pro Max | 256 GB | $6.230.000 | $5.899.010 | [Alkosto](https://www.alkosto.com/iphone-18-pro-max-256gb-5g-negro-camara-48mpx/p/195951409382) |
 | ZTE Nubia Air | 256 GB · 20 GB RAM (incluye ampliada) | $935.000 | $889.900 | [Mercado Libre (Tienda Oficial ZTE)](https://www.mercadolibre.com.co/zte-nubia-air-256gb-dorado-20gb-ram-5g-812-virtuales/up/MCOU3713312982) |
 | Samsung Galaxy A07 | 4 GB RAM · 128 GB | $565.000 | $549.050 | [Alkosto](https://www.alkosto.com/celular-samsung-galaxy-a07-128gb-4g-negro-ram-4gb-bateria/p/8806097661498) |
 | Infinix Note Edge 5G | 256 GB · 16 GB RAM (incluye ampliada) | $1.025.000 | $999.050 | [Alkosto](https://www.alkosto.com/celular-infinix-note-edge-256gb-5g-negro-sombra-ram-8gb/p/4894947111150) |
@@ -182,8 +183,4 @@ No se muestra ahorro en estos. Sirve para revisar el precio con el proveedor.
 - **tecno-camon-50-pro-5g**: El sitio oficial de Tecno solo tiene el Camon 50 Pro en versión 4G. Hay que confirmar cuál versión vende la tienda; se publicó con los datos encontrados.
 - **motorola-moto-g77**: La lista dice "+ balón": no se publicó ningún regalo. La imagen oficial trae en pantalla el fondo de Fórmula 1 de Motorola.
 - **motorola-edge-50-fusion-5g**: Motorola tiene dos versiones del modelo con procesador distinto; conviene confirmar la de 12/512 GB en el equipo físico.
-- **iphone-18-pro-max**: Los precios de 256 GB (6.350.000) y 512 GB (6.150.000) parecen invertidos. Se publicaron tal como llegaron.
-- **iphone-14-de-exhibicion**: El de 128 GB aparece dos veces en la lista (1.700.000 y 1.660.000). Se publicó a 1.700.000.
-- **iphone-15-pro-de-exhibicion**: El de 128 GB (2.680.000) está más caro que el de 256 GB (2.590.000).
-- **xiaomi-17**: El precio llegó escrito "3'1900.000" y la versión 16/512 GB no figura en Colombia (solo 12/512). No se publicó.
 - **infinix-gt-50-pro-5g**: La lista no dice la memoria. Las tiendas venden 12/256 GB.

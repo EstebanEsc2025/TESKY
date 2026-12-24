@@ -79,16 +79,18 @@
             "visible": true,
             "name": "Addi",
             "text": "Financiado para Android. La financiera te da las cuotas según tu estudio.",
-            "mode": "asesor"
+            "mode": "asesor",
+            "logo": "shopify://shop_images/tesky-ficha-addi.png"
           }
         },
         "p5": {
           "type": "metodo",
           "settings": {
             "visible": true,
-            "name": "Alocrédito",
+            "name": "Alo Credit",
             "text": "Financiado para Android. La financiera te da las cuotas según tu estudio.",
-            "mode": "asesor"
+            "mode": "asesor",
+            "logo": "shopify://shop_images/tesky-ficha-alocredit.png"
           }
         },
         "p6": {
@@ -98,7 +100,7 @@
             "name": "PayJoy",
             "text": "Financiado para Android. La financiera te da las cuotas según tu estudio.",
             "mode": "asesor",
-            "logo": "shopify://shop_images/tesky-payjoy.png"
+            "logo": "shopify://shop_images/tesky-ficha-payjoy.png"
           }
         },
         "p7": {
@@ -108,7 +110,7 @@
             "name": "Krediya",
             "text": "Financiado para Android. La financiera te da las cuotas según tu estudio.",
             "mode": "asesor",
-            "logo": "shopify://shop_images/tesky-krediya.png"
+            "logo": "shopify://shop_images/tesky-ficha-krediya.png"
           }
         },
         "p8": {
@@ -117,7 +119,8 @@
             "visible": true,
             "name": "Cash 24/7",
             "text": "Financiado para iPhone. La financiera te da las cuotas según tu estudio.",
-            "mode": "asesor"
+            "mode": "asesor",
+            "logo": "shopify://shop_images/tesky-ficha-cash247.png"
           }
         }
       },
@@ -178,7 +181,7 @@
           "type": "pregunta",
           "settings": {
             "q": "¿Cómo funciona el financiado?",
-            "a": "<p>Una financiera aliada te hace un estudio y, según el resultado, te da las cuotas. Para Android trabajamos con Addi, Alocrédito, PayJoy y Krediya; para iPhone, con Cash 24/7. Un asesor te acompaña por WhatsApp. La aprobación, el cupo y las cuotas los define cada financiera.</p>"
+            "a": "<p>Una financiera aliada te hace un estudio y, según el resultado, te da las cuotas. Para Android trabajamos con Addi, Alo Credit, PayJoy y Krediya; para iPhone, con Cash 24/7. Un asesor te acompaña por WhatsApp. La aprobación, el cupo y las cuotas los define cada financiera.</p>"
           }
         }
       },

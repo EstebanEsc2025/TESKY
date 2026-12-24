@@ -150,8 +150,13 @@
             "buybox": {
               "type": "tk-buybox",
               "settings": {
-                "logo_1": "shopify://shop_images/tesky-payjoy.png",
-                "logo_2": "shopify://shop_images/tesky-krediya.png"
+                "logo_1": "shopify://shop_images/tesky-ficha-addi.png",
+                "logo_2": "shopify://shop_images/tesky-ficha-alocredit.png",
+                "entities": "Addi, Alo Credit, PayJoy, Krediya",
+                "logo_3": "shopify://shop_images/tesky-ficha-payjoy.png",
+                "logo_4": "shopify://shop_images/tesky-ficha-krediya.png",
+                "entities_apple": "Cash 24/7",
+                "logo_apple": "shopify://shop_images/tesky-ficha-cash247.png"
               }
             },
             "actions": {
@@ -200,7 +205,7 @@
           "type": "pregunta",
           "settings": {
             "q": "¿Cómo lo saco financiado?",
-            "a": "<p>Pide tu estudio en esta página. Una financiera aliada te lo hace y, según el resultado, te da las cuotas; un asesor te acompaña por WhatsApp. En Android trabajamos con Addi, Alocrédito, PayJoy y Krediya, y en iPhone con Cash 24/7.</p>"
+            "a": "<p>Pide tu estudio en esta página. Una financiera aliada te lo hace y, según el resultado, te da las cuotas; un asesor te acompaña por WhatsApp. En Android trabajamos con Addi, Alo Credit, PayJoy y Krediya, y en iPhone con Cash 24/7.</p>"
           }
         },
         "q2": {

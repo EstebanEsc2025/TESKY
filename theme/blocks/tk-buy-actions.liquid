@@ -1,6 +1,9 @@
 {% doc %}
-  Botón principal de la página de producto. De contado: "Comprar ahora" (va al pago con la variante y
-  cantidad elegidas; se desactiva si está agotado). Financiado: abre WhatsApp con el equipo elegido (o el formulario si no hay número configurado).
+  Botón principal de la página de producto.
+  De contado: "Comprar ahora" (va al pago con la variante y cantidad elegidas; se desactiva si está agotado).
+  Financiado: abre aquí mismo un formulario corto. Al enviarlo, los datos llegan al correo de la tienda
+  y se abre WhatsApp con el mensaje ya escrito (equipo elegido y datos del cliente).
+  Sin número de WhatsApp configurado, lleva al formulario de la página de crédito.
   @example
   {% content_for 'block', type: 'tk-buy-actions', id: 'tk-actions' %}
 {% enddoc %}
@@ -9,32 +12,122 @@
   assign v = p.selected_or_first_available_variant
   assign credit = block.settings.link | default: '/pages/credito'
   assign notify_msg = block.settings.notify_message | append: ' ' | append: p.title
+  assign tk_wa = settings.tk_whatsapp_number | remove: ' ' | remove: '+'
 -%}
 <tk-buy-actions class="tk-act{% unless v.available %} is-out{% endunless %}" data-mode="contado" {{ block.shopify_attributes }}
   data-variants='{%- for vv in p.variants -%}{{ vv.id }}:{% if vv.available %}1{% else %}0{% endif %}{% unless forloop.last %},{% endunless %}{%- endfor -%}'
-  data-variant="{{ v.id }}" data-credit="{{ credit }}" data-equipo="{{ p.title | escape }}" data-wa="{{ settings.tk_whatsapp_number | remove: ' ' | remove: '+' }}" data-wa-msg="{{ block.settings.fin_message | escape }}" data-vt='{%- for vv in p.variants -%}{{ vv.id }}:{{ vv.title | url_encode }}{% unless forloop.last %},{% endunless %}{%- endfor -%}'
-  data-buy="{{ block.settings.label | escape }}" data-out="{{ block.settings.sold_out | escape }}" data-cupo="{{ block.settings.credit_label | escape }}"
-  data-sub-buy="{{ block.settings.sub | escape }}" data-sub-cupo="{{ block.settings.credit_sub | escape }}" data-cuotas-pay="{{ block.settings.cuotas_checkout }}" data-cupo-pay="{{ block.settings.credit_label_pay | escape }}" data-sub-cupo-pay="{{ block.settings.credit_sub_pay | escape }}" data-fin="{{ block.settings.fin_label | escape }}" data-sub-fin="{{ block.settings.fin_sub | escape }}">
+  data-variant="{{ v.id }}" data-credit="{{ credit }}" data-equipo="{{ p.title | escape }}" data-wa="{{ tk_wa }}" data-wa-msg="{{ block.settings.fin_message | escape }}" data-vt='{%- for vv in p.variants -%}{{ vv.id }}:{{ vv.title | url_encode }}{% unless forloop.last %},{% endunless %}{%- endfor -%}'
+  data-buy="{{ block.settings.label | escape }}" data-out="{{ block.settings.sold_out | escape }}"
+  data-sub-buy="{{ block.settings.sub | escape }}" data-fin="{{ block.settings.fin_label | escape }}" data-sub-fin="{{ block.settings.fin_sub | escape }}">
   <button type="button" class="tk-act__main" data-main {% unless v.available %}disabled{% endunless %}>{% if v.available %}{{ block.settings.label | escape }}{% else %}{{ block.settings.sold_out | escape }}{% endif %}</button>
   <span class="tk-act__sub" data-sub>{{ block.settings.sub | escape }}</span>
   {% render 'tk-whatsapp-link', message: notify_msg, class: 'tk-btn tk-btn--ghost tk-act__notify', label: block.settings.notify %}
 </tk-buy-actions>
+{%- if tk_wa != blank -%}
+<dialog class="tk-fin" id="tk-fin" aria-labelledby="tk-fin-title">
+  <button type="button" class="tk-fin__x" data-fin-close aria-label="Cerrar">&times;</button>
+  {%- form 'contact', id: 'tk-fin-form', class: 'tk-fin__form' -%}
+    {%- if form.posted_successfully? -%}
+      <div class="tk-fin__ok" data-fin-ok>
+        <h2 class="tk-fin__title" id="tk-fin-title" tabindex="-1">{{ block.settings.ok_title | escape }}</h2>
+        <p>{{ block.settings.ok_text | escape }}</p>
+        <a class="tk-btn tk-btn--lime tk-fin__btn" data-fin-wa href="https://wa.me/{{ tk_wa }}?text={{ block.settings.fin_message | append: ' ' | append: p.title | append: '.' | url_encode }}" target="_blank" rel="noopener">{% render 'tk-wa-icon', size: 22 %}<span>{{ block.settings.ok_btn | escape }}</span></a>
+        <p class="tk-fin__note">{{ block.settings.ok_note | escape }} +{{ tk_wa | slice: 0, 2 }} {{ tk_wa | slice: 2, 3 }} {{ tk_wa | slice: 5, 3 }} {{ tk_wa | slice: 8, 4 }}</p>
+      </div>
+    {%- else -%}
+      <h2 class="tk-fin__title" id="tk-fin-title">{{ block.settings.form_title | escape }}</h2>
+      <p class="tk-fin__equipo"><span>{{ block.settings.form_for | escape }}</span> <b data-fin-equipo>{{ p.title | escape }}</b></p>
+      {%- if form.errors -%}<p class="tk-fin__err" role="alert" data-fin-err>{{ block.settings.form_error | escape }}</p>{%- endif -%}
+      <input type="hidden" name="contact[tags]" value="financiacion">
+      <input type="hidden" name="contact[Asunto]" value="Cotización de financiación">
+      <input type="hidden" name="contact[Equipo]" value="{{ p.title | escape }}" data-fin-equipo-input>
+      <label>Nombre completo<input type="text" name="contact[name]" autocomplete="name" required data-k="Nombre" data-msg="Escribe tu nombre completo."></label>
+      <label>Número de cédula<input type="text" name="contact[Cédula]" inputmode="numeric" pattern="[0-9]{6,10}" maxlength="10" required autocomplete="off" data-k="Cédula" data-msg="Escribe tu cédula solo con números (6 a 10 dígitos)."></label>
+      <label>Celular (WhatsApp)<input type="tel" name="contact[phone]" inputmode="tel" pattern="[0-9 +]{10,15}" autocomplete="tel" required data-k="Celular" data-msg="Escribe un número de celular válido."></label>
+      <label>Correo electrónico<input type="email" name="contact[email]" autocomplete="email" required data-k="Correo" data-msg="Escribe un correo válido."></label>
+      <label>Ciudad o municipio<input type="text" name="contact[Ciudad]" autocomplete="address-level2" required data-k="Ciudad" data-msg="Escribe tu ciudad o municipio."></label>
+      <label>Cuota inicial que puedes dar (opcional)<input type="text" name="contact[Cuota inicial]" inputmode="numeric" placeholder="Ejemplo: 100000" data-k="Cuota inicial"></label>
+      <label class="tk-fin__check"><input type="checkbox" name="contact[Autoriza tratamiento de datos]" value="Sí" required data-msg="Debes autorizar el tratamiento de tus datos para continuar."><span>{{ block.settings.consent | escape }} <a href="{{ shop.privacy_policy.url | default: '/policies/privacy-policy' }}" target="_blank" rel="noopener">{{ block.settings.consent_link | escape }}</a>.</span></label>
+      <button class="tk-btn tk-btn--lime tk-fin__btn" type="submit">{% render 'tk-wa-icon', size: 22 %}<span>{{ block.settings.form_btn | escape }}</span></button>
+      <p class="tk-fin__note">{{ block.settings.form_note | escape }}</p>
+    {%- endif -%}
+  {%- endform -%}
+</dialog>
+{%- endif -%}
 <script>
-if(!customElements.get('tk-buy-actions')){customElements.define('tk-buy-actions',class extends HTMLElement{connectedCallback(){this.a={};(this.dataset.variants||'').split(',').filter(Boolean).forEach(s=>{const[i,o]=s.split(':');this.a[i]=o==='1'});this.b=this.querySelector('[data-main]');this.s=this.querySelector('[data-sub]');this.ok=!this.b.disabled;const cur=()=>{const i=document.querySelector('main form[action*="/cart/add"] [name="id"]');return (i&&i.value)||this.dataset.variant};this.b.addEventListener('click',()=>{const root=(window.Shopify&&Shopify.routes?Shopify.routes.root:'/');const viaPago=this.dataset.mode==='cuotas'&&this.dataset.cuotasPay==='true';if(this.dataset.mode==='financiado'&&this.dataset.wa){let vt='';(this.dataset.vt||'').split(',').forEach(x=>{const k=x.split(':');if(k[0]===String(cur()))vt=decodeURIComponent((k[1]||'').replace(/\+/g,' '))});const txt=this.dataset.waMsg+' '+this.dataset.equipo+(vt&&vt!=='Default Title'?' ('+vt+')':'')+'.';const u='https://wa.me/'+this.dataset.wa+'?text='+encodeURIComponent(txt);if(!window.open(u,'_blank','noopener')){window.location.href=u}return}if(this.dataset.mode!=='contado'&&!viaPago){window.location.href=this.dataset.credit+'?equipo='+encodeURIComponent(this.dataset.equipo)+'&modo='+this.dataset.mode+'#cupo';return}const q=parseInt((document.querySelector('main [name="quantity"]')||{}).value,10)||1;window.location.href=root+'cart/'+cur()+':'+q});this.paint=()=>{const m=this.dataset.mode;if(m==='cuotas'&&this.dataset.cuotasPay==='true'){this.b.disabled=!this.ok;this.b.textContent=this.ok?this.dataset.cupoPay:this.dataset.out;this.s.textContent=this.dataset.subCupoPay}else if(m==='cuotas'){this.b.disabled=false;this.b.textContent=this.dataset.cupo;this.s.textContent=this.dataset.subCupo}else if(m==='financiado'){this.b.disabled=false;this.b.textContent=this.dataset.fin;this.s.textContent=this.dataset.subFin}else{this.b.disabled=!this.ok;this.b.textContent=this.ok?this.dataset.buy:this.dataset.out;this.s.textContent=this.dataset.subBuy}this.classList.toggle('is-out',!this.ok)};document.addEventListener('tk:mode',e=>{this.dataset.mode=e.detail.mode;this.paint()});document.addEventListener('change',()=>{const id=cur();if(id in this.a){this.ok=this.a[id];this.paint()}})}})}
+if(!customElements.get('tk-buy-actions')){customElements.define('tk-buy-actions',class extends HTMLElement{connectedCallback(){
+this.a={};(this.dataset.variants||'').split(',').filter(Boolean).forEach(s=>{const[i,o]=s.split(':');this.a[i]=o==='1'});
+this.t={};(this.dataset.vt||'').split(',').filter(Boolean).forEach(s=>{const k=s.split(':');this.t[k[0]]=decodeURIComponent((k[1]||'').replace(/\+/g,' '))});
+this.b=this.querySelector('[data-main]');this.s=this.querySelector('[data-sub]');this.ok=!this.b.disabled;
+const cur=()=>{const i=document.querySelector('main form[action*="/cart/add"] [name="id"]');return (i&&i.value)||this.dataset.variant};
+const equipo=()=>{const vt=this.t[String(cur())];return this.dataset.equipo+(vt&&vt!=='Default Title'?' ('+vt+')':'')};
+const wa=t=>'https://wa.me/'+this.dataset.wa+'?text='+encodeURIComponent(t);
+const dlg=document.getElementById('tk-fin');const K='tk_fin';
+this.b.addEventListener('click',()=>{
+  if(this.dataset.mode==='financiado'){
+    if(dlg&&dlg.showModal){const e=equipo();dlg.querySelectorAll('[data-fin-equipo]').forEach(n=>n.textContent=e);const h=dlg.querySelector('[data-fin-equipo-input]');if(h)h.value=e;if(!dlg.open)dlg.showModal();return}
+    window.location.href=this.dataset.credit+'?equipo='+encodeURIComponent(equipo())+'&modo=financiado#cupo';return}
+  const root=(window.Shopify&&Shopify.routes?Shopify.routes.root:'/');const q=parseInt((document.querySelector('main [name="quantity"]')||{}).value,10)||1;window.location.href=root+'cart/'+cur()+':'+q});
+this.paint=()=>{if(this.dataset.mode==='financiado'){this.b.disabled=false;this.b.textContent=this.dataset.fin;this.s.textContent=this.dataset.subFin}else{this.b.disabled=!this.ok;this.b.textContent=this.ok?this.dataset.buy:this.dataset.out;this.s.textContent=this.dataset.subBuy}this.classList.toggle('is-out',!this.ok)};
+document.addEventListener('tk:mode',e=>{this.dataset.mode=e.detail.mode;this.paint()});
+document.addEventListener('change',()=>{const id=cur();if(id in this.a){this.ok=this.a[id];this.paint()}});
+if(!dlg||!dlg.showModal)return;
+dlg.querySelectorAll('[data-fin-close]').forEach(x=>x.addEventListener('click',()=>dlg.close()));
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+const f=dlg.querySelector('form');
+if(f){f.querySelectorAll('[data-msg]').forEach(el=>{el.addEventListener('invalid',()=>el.setCustomValidity(el.dataset.msg));['input','change'].forEach(ev=>el.addEventListener(ev,()=>el.setCustomValidity('')))});
+  f.addEventListener('submit',()=>{const L=[];f.querySelectorAll('[data-k]').forEach(i=>{const val=(i.value||'').trim();if(val)L.push(i.dataset.k+': '+val)});
+    const eq=(dlg.querySelector('[data-fin-equipo-input]')||{}).value||equipo();
+    const u=wa(this.dataset.waMsg+' '+eq+'.\n\nMis datos:\n'+L.join('\n'));
+    try{sessionStorage.setItem(K,u)}catch(e){}
+    try{const w=window.open(u,'_blank');if(w)w.opener=null}catch(e){}})}
+const ok=dlg.querySelector('[data-fin-ok]');
+if(ok){let u=null;try{u=sessionStorage.getItem(K)}catch(e){}const a=ok.querySelector('[data-fin-wa]');if(u&&a)a.href=u;dlg.showModal();const h=ok.querySelector('h2');if(h)h.focus()}
+else if(dlg.querySelector('[data-fin-err]')){dlg.showModal()}
+}})}
 </script>
+{% stylesheet %}
+.tk-fin{border:0;padding:0;border-radius:20px;background:#fff;color:var(--tk-navy,#0B1026);width:min(480px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;box-shadow:0 24px 60px rgba(11,16,38,.45)}
+.tk-fin::backdrop{background:rgba(11,16,38,.62)}
+.tk-fin__form{display:grid;gap:12px;padding:28px 20px 20px;margin:0}
+.tk-fin__x{position:absolute;top:6px;right:6px;width:44px;height:44px;border:0;border-radius:999px;background:#fff;color:var(--tk-navy,#0B1026);font-size:1.75rem;line-height:1;cursor:pointer}
+.tk-fin__x:focus-visible{outline:3px solid var(--tk-navy,#0B1026);outline-offset:2px}
+.tk-fin__title{margin:0;padding-right:40px;font-family:var(--font-heading--family,inherit);font-weight:800;font-size:1.5rem;line-height:1.15;color:var(--tk-navy,#0B1026)}
+.tk-fin__title:focus{outline:0}
+.tk-fin__equipo{margin:0;padding:10px 12px;border-radius:12px;background:var(--tk-mist,#F3F5FA);font-size:.9375rem;line-height:1.35}
+.tk-fin__form label{display:grid;gap:6px;font-weight:600;font-size:.9375rem}
+.tk-fin__form input[type=text],.tk-fin__form input[type=tel],.tk-fin__form input[type=email]{min-height:48px;border-radius:12px;border:1.5px solid var(--tk-border,#D9DEEA);padding:0 14px;font-size:1rem;color:var(--tk-navy,#0B1026);background:#fff;width:100%}
+.tk-fin__form input:focus-visible{outline:3px solid var(--tk-lime,#C6FF3D);border-color:var(--tk-navy,#0B1026)}
+.tk-fin__check{grid-template-columns:24px 1fr;align-items:start;gap:10px!important;font-weight:500!important;font-size:.8125rem!important;line-height:1.4}
+.tk-fin__check input{width:22px;height:22px;accent-color:var(--tk-navy,#0B1026);margin:0}
+.tk-fin__check a{color:inherit;font-weight:700}
+.tk-fin__btn{width:100%;min-height:54px;display:inline-flex;align-items:center;justify-content:center;gap:10px}
+.tk-fin__note{margin:0;font-size:.8125rem;color:var(--tk-ink,#4A5170)}
+.tk-fin__err{margin:0;background:#fdecec;color:#a11d22;font-weight:600;padding:12px;border-radius:12px}
+.tk-fin__ok{display:grid;gap:12px}
+.tk-fin__ok p{margin:0}
+{% endstylesheet %}
 {% schema %}
 {"name":"Tesky · Botón principal","settings":[
 {"type":"text","id":"label","label":"Botón de contado","default":"Comprar ahora"},
 {"type":"text","id":"sold_out","label":"Botón agotado","default":"Agotado"},
 {"type":"text","id":"sub","label":"Texto bajo el botón (contado)","default":"Pago seguro con tarjeta de crédito, Nequi o Daviplata."},
-{"type":"text","id":"credit_label","label":"Botón de cuotas","default":"Quiero pagarlo a cuotas"},
-{"type":"text","id":"credit_sub","label":"Texto bajo el botón (cuotas)","default":"Te escribimos por WhatsApp para hacerlo con tu aliado."},
-{"type":"checkbox","id":"cuotas_checkout","label":"A cuotas se paga en el checkout","info":"Actívalo cuando Addi o Alocrédito ya aparezcan como medio de pago al finalizar la compra.","default":false},
-{"type":"text","id":"credit_label_pay","label":"Botón de cuotas (en el checkout)","default":"Comprar a cuotas"},
-{"type":"text","id":"credit_sub_pay","label":"Texto bajo el botón (cuotas en el checkout)","default":"Elige Addi o Alocrédito en el último paso de la compra."},
+{"type":"header","content":"Financiado"},
 {"type":"text","id":"fin_label","label":"Botón de financiado","default":"Cotiza tu financiación"},
-{"type":"text","id":"fin_message","label":"Mensaje de WhatsApp (financiado)","default":"Hola, quiero cotizar la financiación del"},
-{"type":"text","id":"fin_sub","label":"Texto bajo el botón (financiado)","default":"Te atiende un asesor por WhatsApp. No te compromete a nada."},
+{"type":"text","id":"fin_sub","label":"Texto bajo el botón (financiado)","default":"Llenas tus datos y te atiende un asesor por WhatsApp. No te compromete a nada."},
+{"type":"text","id":"fin_message","label":"Inicio del mensaje de WhatsApp","default":"Hola, quiero cotizar la financiación del"},
+{"type":"text","id":"form_title","label":"Título del formulario","default":"Cotiza tu financiación"},
+{"type":"text","id":"form_for","label":"Texto antes del equipo","default":"Equipo:"},
+{"type":"text","id":"form_btn","label":"Botón del formulario","default":"Enviar y abrir WhatsApp"},
+{"type":"text","id":"form_note","label":"Nota del formulario","default":"Se abre WhatsApp con tu mensaje listo: solo tienes que enviarlo. La aprobación, el cupo y las cuotas los define la financiera."},
+{"type":"text","id":"form_error","label":"Mensaje de error","default":"No pudimos enviar tus datos. Revísalos e inténtalo de nuevo."},
+{"type":"text","id":"consent","label":"Autorización de datos","default":"Autorizo a Tesky a tratar mis datos para estudiar mi solicitud, compartirlos con la financiera aliada que haga el estudio y contactarme, según la"},
+{"type":"text","id":"consent_link","label":"Texto del enlace","default":"política de tratamiento de datos"},
+{"type":"text","id":"ok_title","label":"Título al enviar","default":"Recibimos tus datos"},
+{"type":"text","id":"ok_text","label":"Texto al enviar","default":"Solo falta que envíes el mensaje por WhatsApp para que un asesor empiece tu estudio."},
+{"type":"text","id":"ok_btn","label":"Botón al enviar","default":"Abrir WhatsApp"},
+{"type":"text","id":"ok_note","label":"Nota al enviar","default":"Si no se abre, escríbenos al"},
+{"type":"header","content":"Otros"},
 {"type":"url","id":"link","label":"Página de crédito"},
 {"type":"text","id":"notify","label":"Botón de aviso","default":"Avísame cuando llegue"},
 {"type":"text","id":"notify_message","label":"Mensaje de aviso","default":"Hola, avísenme cuando llegue el"}],

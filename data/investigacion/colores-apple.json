@@ -1,0 +1,1398 @@
+[
+ {
+  "handle": "iphone-13",
+  "colores": [
+   {
+    "nombre": "Verde",
+    "oficial": "Verde",
+    "hex": "#394c38",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-13--verde.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone13_green__e9rhd84kj3yq_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Rosa",
+    "oficial": "Rosa",
+    "hex": "#faddd7",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-13--rosa.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone13_pink__e3vv1er86eqa_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Azul",
+    "oficial": "Azul",
+    "hex": "#276787",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-13--azul.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone13_blue__dn52e83eu5yu_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Medianoche",
+    "oficial": "Medianoche",
+    "hex": "#232a31",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-13--medianoche.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone13_midnight__dc2w8cyhc9iu_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Blanco estelar",
+    "oficial": "Blanco estelar",
+    "hex": "#faf6f2",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-13--blanco-estelar.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone13_starlight__135hisvufoim_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Rojo",
+    "oficial": "(PRODUCT)RED",
+    "hex": "#bf0013",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-13--rojo.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone13_product_red__gmrn6xy6l4ya_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   }
+  ],
+  "fuente": "https://www.apple.com/co/iphone/compare/",
+  "notas": "Colores, nombres en español y tonos (hex) leídos del comparador oficial de Apple Colombia (fila «Acabado» y su hoja de estilos); imágenes del mismo comparador (vista posterior y frontal, fondo blanco, 612×760). El rojo es el acabado (PRODUCT)RED, que el comparador nombra «Product Red»."
+ },
+ {
+  "handle": "iphone-14",
+  "colores": [
+   {
+    "nombre": "Azul",
+    "oficial": "Azul",
+    "hex": "#a0b4c7",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-14--azul.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone14_blue__c9pjeddi2qye_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Morado",
+    "oficial": "Morado",
+    "hex": "#e6ddeb",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-14--morado.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone14_purple__cjajxy1iclg2_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Amarillo",
+    "oficial": "Amarillo",
+    "hex": "#f9e479",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-14--amarillo.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone14_yellow__fvyq7k2nn4ya_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Medianoche",
+    "oficial": "Medianoche",
+    "hex": "#222930",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-14--medianoche.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone14_midnight__bvwj36frtody_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Blanco estelar",
+    "oficial": "Blanco estelar",
+    "hex": "#faf6f2",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-14--blanco-estelar.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone14_starlight__f6rbukewn0mu_large_2x.jpg",
+     "ancho": 492,
+     "alto": 650
+    }
+   },
+   {
+    "nombre": "Rojo",
+    "oficial": "(PRODUCT)RED",
+    "hex": "#fc0324",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-14--rojo.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone14_red__bu1vzrxdbf7m_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   }
+  ],
+  "fuente": "https://www.apple.com/co/iphone/compare/",
+  "notas": "Colores, nombres en español y tonos (hex) leídos del comparador oficial de Apple Colombia (fila «Acabado» y su hoja de estilos); imágenes del mismo comparador (vista posterior y frontal, fondo blanco). El rojo es el acabado (PRODUCT)RED, que el comparador nombra «Product Red». Las imágenes de este modelo miden 492×650 px (lado corto algo menor a 500 px); es el tamaño máximo que publica el comparador."
+ },
+ {
+  "handle": "iphone-15",
+  "colores": [
+   {
+    "nombre": "Rosa",
+    "oficial": "Rosa",
+    "hex": "#e3c8ca",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-15--rosa.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone15_pink__d2gop48s2aye_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Amarillo",
+    "oficial": "Amarillo",
+    "hex": "#e6e0c1",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-15--amarillo.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone15_yellow__bqka09cyvqia_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Verde",
+    "oficial": "Verde",
+    "hex": "#cad4c5",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-15--verde.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone15_green__f6r83449uoyi_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Azul",
+    "oficial": "Azul",
+    "hex": "#ced5d9",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-15--azul.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone15_blue__cq4qefddyl8i_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#35393b",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-15--negro.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone15_black__eer8kwdkdjyq_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   }
+  ],
+  "fuente": "https://www.apple.com/co/iphone/compare/",
+  "notas": "Colores, nombres en español y tonos (hex) leídos del comparador oficial de Apple Colombia (fila «Acabado» y su hoja de estilos); imágenes del mismo comparador (vista posterior y frontal, fondo blanco, 612×760)."
+ },
+ {
+  "handle": "iphone-16",
+  "colores": [
+   {
+    "nombre": "Ultramarino",
+    "oficial": "Color ultramarino",
+    "hex": "#9aadf6",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-16--ultramarino.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone16_ultramarine__sr260qois4am_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Verde azulado",
+    "oficial": "Verde azulado",
+    "hex": "#b0d4d2",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-16--verde-azulado.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone16_teal__fkzqehm57iai_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Rosa",
+    "oficial": "Rosa",
+    "hex": "#f2adda",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-16--rosa.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone16_pink__fzr1z22a7m2q_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Blanco",
+    "oficial": "Blanco",
+    "hex": "#fafafa",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-16--blanco.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone16_white__dcn5vobxo7ki_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#3c4042",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-16--negro.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone16_black__bedc0hlw316q_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   }
+  ],
+  "fuente": "https://www.apple.com/co/iphone/compare/",
+  "notas": "Colores, nombres en español y tonos (hex) leídos del comparador oficial de Apple Colombia (fila «Acabado» y su hoja de estilos); imágenes del mismo comparador (vista posterior y frontal, fondo blanco, 612×760)."
+ },
+ {
+  "handle": "iphone-17",
+  "colores": [
+   {
+    "nombre": "Lavanda",
+    "oficial": "Color lavanda",
+    "hex": "#dfceea",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-17--lavanda.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone17_lavender__etuerbkei0ya_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Salvia",
+    "oficial": "Color salvia",
+    "hex": "#a9b689",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-17--salvia.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone17_sage__edsxj53vsn0i_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Azul neblina",
+    "oficial": "Azul neblina",
+    "hex": "#96aed1",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-17--azul-neblina.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone17_mist_blue__fjf0c9euujee_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Blanco",
+    "oficial": "Blanco",
+    "hex": "#f5f5f5",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-17--blanco.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone17_white__cddjqf5mzlaq_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#353839",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-17--negro.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone17_black__epmfmcpap0sy_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   }
+  ],
+  "fuente": "https://www.apple.com/co/iphone/compare/",
+  "notas": "Colores, nombres en español y tonos (hex) leídos del comparador oficial de Apple Colombia (fila «Acabado» y su hoja de estilos); imágenes del mismo comparador (vista posterior y frontal, fondo blanco, 612×760)."
+ },
+ {
+  "handle": "iphone-17-pro",
+  "colores": [
+   {
+    "nombre": "Naranja cósmico",
+    "oficial": "Naranja cósmico",
+    "hex": "#f77e2d",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-17-pro--naranja-cosmico.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone17_pro_cosmic_orange__dm1qripnvq82_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Azul profundo",
+    "oficial": "Azul profundo",
+    "hex": "#32374a",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-17-pro--azul-profundo.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone17_pro_deep_blue__dz8sfcp4h742_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Plata",
+    "oficial": "Color plata",
+    "hex": "#f5f5f5",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-17-pro--plata.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone17_pro_silver__c7bbt5uwieye_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   }
+  ],
+  "fuente": "https://www.apple.com/co/iphone/compare/",
+  "notas": "Colores, nombres en español y tonos (hex) leídos del comparador oficial de Apple Colombia (fila «Acabado» y su hoja de estilos); imágenes del mismo comparador (vista posterior y frontal, fondo blanco, 612×760)."
+ },
+ {
+  "handle": "iphone-17-pro-max",
+  "colores": [
+   {
+    "nombre": "Naranja cósmico",
+    "oficial": "Naranja cósmico",
+    "hex": "#f77e2d",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-17-pro-max--naranja-cosmico.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone17_pro_max_cosmic_orange__d7yolstz8cmu_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Azul profundo",
+    "oficial": "Azul profundo",
+    "hex": "#32374a",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-17-pro-max--azul-profundo.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone17_pro_max_deep_blue__frgcd836v866_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Plata",
+    "oficial": "Color plata",
+    "hex": "#f5f5f5",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-17-pro-max--plata.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone17_pro_max_silver__dtw5i9e8osmu_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   }
+  ],
+  "fuente": "https://www.apple.com/co/iphone/compare/",
+  "notas": "Colores, nombres en español y tonos (hex) leídos del comparador oficial de Apple Colombia (fila «Acabado» y su hoja de estilos); imágenes del mismo comparador (vista posterior y frontal, fondo blanco, 612×760)."
+ },
+ {
+  "handle": "iphone-18-pro",
+  "colores": [
+   {
+    "nombre": "Borgoña",
+    "oficial": "Borgoña",
+    "hex": "#4d1821",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-18-pro--borgona.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone_18_pro_burgundy__mdv9ns7r6oa6_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Glaciar",
+    "oficial": "Glaciar",
+    "hex": "#e8f2ff",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-18-pro--glaciar.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone_18_pro_glacier__f830jkql73iy_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Plata",
+    "oficial": "Color plata",
+    "hex": "#f7f7f7",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-18-pro--plata.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone_18_pro_silver__w26x0ab2ln6a_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#3c3c3c",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-18-pro--negro.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone_18_pro_black__f7t3q1k8wfiq_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   }
+  ],
+  "fuente": "https://www.apple.com/co/iphone/compare/",
+  "notas": "Colores, nombres en español y tonos (hex) leídos del comparador oficial de Apple Colombia (fila «Acabado» y su hoja de estilos); imágenes del mismo comparador (vista posterior y frontal, fondo blanco, 612×760)."
+ },
+ {
+  "handle": "iphone-18-pro-max",
+  "colores": [
+   {
+    "nombre": "Borgoña",
+    "oficial": "Borgoña",
+    "hex": "#4d1821",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-18-pro-max--borgona.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone_18_pro_max_burgundy__dcz67l4005oy_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Glaciar",
+    "oficial": "Glaciar",
+    "hex": "#e8f2ff",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-18-pro-max--glaciar.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone_18_pro_max_glacier__f6f28qwmryuu_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Plata",
+    "oficial": "Color plata",
+    "hex": "#f7f7f7",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-18-pro-max--plata.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone_18_pro_max_silver__bkvexz4dqd36_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#3c3c3c",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-18-pro-max--negro.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone_18_pro_max_black__s6eln189sr2u_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   }
+  ],
+  "fuente": "https://www.apple.com/co/iphone/compare/",
+  "notas": "Colores, nombres en español y tonos (hex) leídos del comparador oficial de Apple Colombia (fila «Acabado» y su hoja de estilos); imágenes del mismo comparador (vista posterior y frontal, fondo blanco, 612×760)."
+ },
+ {
+  "handle": "iphone-duo",
+  "colores": [
+   {
+    "nombre": "Blanco estrella",
+    "oficial": "Blanco estrella",
+    "hex": "#fafafa",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-duo--blanco-estrella.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone_duo_star_white__f2s3n9ds95ay_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Cielo nocturno",
+    "oficial": "Cielo nocturno",
+    "hex": "#3c4042",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-duo--cielo-nocturno.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone_duo_night_sky__l4khpo7rqpeu_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   }
+  ],
+  "fuente": "https://www.apple.com/co/iphone/compare/",
+  "notas": "Colores, nombres en español y tonos (hex) leídos del comparador oficial de Apple Colombia (fila «Acabado» y su hoja de estilos); imágenes del mismo comparador (vista posterior y frontal, fondo blanco, 612×760). La imagen muestra el equipo plegable abierto a 90°, no la vista posterior + frontal. El tono que publica Apple para «Cielo nocturno» (#3c4042) es un gris oscuro; en la foto el equipo se ve azul marino oscuro."
+ },
+ {
+  "handle": "iphone-12-de-exhibicion",
+  "colores": [
+   {
+    "nombre": "Morado",
+    "oficial": "Morado",
+    "hex": "#b7afe6",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-12-de-exhibicion--morado.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone12_purple__dgt75n0isaeu_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Azul",
+    "oficial": "Azul",
+    "hex": "#023b63",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-12-de-exhibicion--azul.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone12_blue__ffk87fz4nuqi_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Verde",
+    "oficial": "Verde",
+    "hex": "#d8efd5",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-12-de-exhibicion--verde.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone12_green__cua80qomesgi_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Rojo",
+    "oficial": "(PRODUCT)RED",
+    "hex": "#d82e2e",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-12-de-exhibicion--rojo.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone12_red__3fpikxvolteu_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Blanco",
+    "oficial": "Blanco",
+    "hex": "#f6f2ef",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-12-de-exhibicion--blanco.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone12_white__bkv9u0pios6a_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#25212b",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-12-de-exhibicion--negro.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone12_black__gj93q2eeofma_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   }
+  ],
+  "fuente": "https://www.apple.com/co/iphone/compare/",
+  "notas": "Colores, nombres en español y tonos (hex) leídos del comparador oficial de Apple Colombia (fila «Acabado» y su hoja de estilos); imágenes del mismo comparador (vista posterior y frontal, fondo blanco, 612×760). El rojo es el acabado (PRODUCT)RED, que el comparador nombra «Product Red». Unidad de exhibición: se usan los colores oficiales del modelo; la disponibilidad real depende de las unidades que tenga la tienda."
+ },
+ {
+  "handle": "iphone-12-pro-de-exhibicion",
+  "colores": [
+   {
+    "nombre": "Azul pacífico",
+    "oficial": "Azul pacífico",
+    "hex": "#2d4e5c",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-12-pro-de-exhibicion--azul-pacifico.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone12_pro_pacific_blue__gniw0xbrh7ue_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Oro",
+    "oficial": "Color oro",
+    "hex": "#fcebd3",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-12-pro-de-exhibicion--oro.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone12_pro_gold__b8fkcnuqh8vm_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Grafito",
+    "oficial": "Color grafito",
+    "hex": "#52514d",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-12-pro-de-exhibicion--grafito.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone12_pro_graphite__exopjoz6u2ye_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Plata",
+    "oficial": "Color plata",
+    "hex": "#e3e4df",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-12-pro-de-exhibicion--plata.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone12_pro_silver__fdy4rgvkd26a_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   }
+  ],
+  "fuente": "https://www.apple.com/co/iphone/compare/",
+  "notas": "Colores, nombres en español y tonos (hex) leídos del comparador oficial de Apple Colombia (fila «Acabado» y su hoja de estilos); imágenes del mismo comparador (vista posterior y frontal, fondo blanco, 612×760). Unidad de exhibición: se usan los colores oficiales del modelo; la disponibilidad real depende de las unidades que tenga la tienda."
+ },
+ {
+  "handle": "iphone-12-pro-max-de-exhibicion",
+  "colores": [
+   {
+    "nombre": "Azul pacífico",
+    "oficial": "Azul pacífico",
+    "hex": "#2d4e5c",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-12-pro-max-de-exhibicion--azul-pacifico.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone12_pro_max_pacific_blue__i251ea884ei6_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Oro",
+    "oficial": "Color oro",
+    "hex": "#fcebd3",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-12-pro-max-de-exhibicion--oro.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone12_pro_max_gold__bknb963nzyqa_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Grafito",
+    "oficial": "Color grafito",
+    "hex": "#52514d",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-12-pro-max-de-exhibicion--grafito.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone12_pro_max_graphite__b6j4sfia3yaa_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Plata",
+    "oficial": "Color plata",
+    "hex": "#e3e4df",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-12-pro-max-de-exhibicion--plata.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone12_pro_max_silver__1mkvn3uvleqi_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   }
+  ],
+  "fuente": "https://www.apple.com/co/iphone/compare/",
+  "notas": "Colores, nombres en español y tonos (hex) leídos del comparador oficial de Apple Colombia (fila «Acabado» y su hoja de estilos); imágenes del mismo comparador (vista posterior y frontal, fondo blanco, 612×760). Unidad de exhibición: se usan los colores oficiales del modelo; la disponibilidad real depende de las unidades que tenga la tienda."
+ },
+ {
+  "handle": "iphone-13-de-exhibicion",
+  "colores": [
+   {
+    "nombre": "Verde",
+    "oficial": "Verde",
+    "hex": "#394c38",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-13-de-exhibicion--verde.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone13_green__e9rhd84kj3yq_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Rosa",
+    "oficial": "Rosa",
+    "hex": "#faddd7",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-13-de-exhibicion--rosa.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone13_pink__e3vv1er86eqa_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Azul",
+    "oficial": "Azul",
+    "hex": "#276787",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-13-de-exhibicion--azul.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone13_blue__dn52e83eu5yu_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Medianoche",
+    "oficial": "Medianoche",
+    "hex": "#232a31",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-13-de-exhibicion--medianoche.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone13_midnight__dc2w8cyhc9iu_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Blanco estelar",
+    "oficial": "Blanco estelar",
+    "hex": "#faf6f2",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-13-de-exhibicion--blanco-estelar.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone13_starlight__135hisvufoim_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Rojo",
+    "oficial": "(PRODUCT)RED",
+    "hex": "#bf0013",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-13-de-exhibicion--rojo.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone13_product_red__gmrn6xy6l4ya_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   }
+  ],
+  "fuente": "https://www.apple.com/co/iphone/compare/",
+  "notas": "Colores, nombres en español y tonos (hex) leídos del comparador oficial de Apple Colombia (fila «Acabado» y su hoja de estilos); imágenes del mismo comparador (vista posterior y frontal, fondo blanco, 612×760). El rojo es el acabado (PRODUCT)RED, que el comparador nombra «Product Red». Unidad de exhibición: se usan los colores oficiales del modelo; la disponibilidad real depende de las unidades que tenga la tienda."
+ },
+ {
+  "handle": "iphone-13-pro-de-exhibicion",
+  "colores": [
+   {
+    "nombre": "Verde alpino",
+    "oficial": "Verde alpino",
+    "hex": "#576856",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-13-pro-de-exhibicion--verde-alpino.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone13_pro_alpine_green__d3ggyu8riw66_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Plata",
+    "oficial": "Color plata",
+    "hex": "#f1f2ed",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-13-pro-de-exhibicion--plata.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone13_pro_silver__dzq8ol0di7ee_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Oro",
+    "oficial": "Color oro",
+    "hex": "#fae7cf",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-13-pro-de-exhibicion--oro.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone13_pro_gold__ea2j8y7hska6_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Grafito",
+    "oficial": "Color grafito",
+    "hex": "#54524f",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-13-pro-de-exhibicion--grafito.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone13_pro_graphite__1v1ipyvu1eae_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Azul Sierra",
+    "oficial": "Azul Sierra",
+    "hex": "#a7c1d9",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-13-pro-de-exhibicion--azul-sierra.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone13_pro_sierra_blue__q5g805k09uym_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   }
+  ],
+  "fuente": "https://www.apple.com/co/iphone/compare/",
+  "notas": "Colores, nombres en español y tonos (hex) leídos del comparador oficial de Apple Colombia (fila «Acabado» y su hoja de estilos); imágenes del mismo comparador (vista posterior y frontal, fondo blanco, 612×760). Unidad de exhibición: se usan los colores oficiales del modelo; la disponibilidad real depende de las unidades que tenga la tienda."
+ },
+ {
+  "handle": "iphone-13-pro-max-de-exhibicion",
+  "colores": [
+   {
+    "nombre": "Verde alpino",
+    "oficial": "Verde alpino",
+    "hex": "#576856",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-13-pro-max-de-exhibicion--verde-alpino.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone13_pro_max_alpine_green__erdqy93lc18i_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Plata",
+    "oficial": "Color plata",
+    "hex": "#f1f2ed",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-13-pro-max-de-exhibicion--plata.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone13_pro_max_silver__dbfz7im067e6_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Oro",
+    "oficial": "Color oro",
+    "hex": "#fae7cf",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-13-pro-max-de-exhibicion--oro.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone13_pro_max_gold__dpkma79ndo8y_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Grafito",
+    "oficial": "Color grafito",
+    "hex": "#54524f",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-13-pro-max-de-exhibicion--grafito.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone13_pro_max_graphite__e0rjnrin6ncm_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Azul Sierra",
+    "oficial": "Azul Sierra",
+    "hex": "#a7c1d9",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-13-pro-max-de-exhibicion--azul-sierra.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone13_pro_max_sierra_blue__ccdnnwrapdau_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   }
+  ],
+  "fuente": "https://www.apple.com/co/iphone/compare/",
+  "notas": "Colores, nombres en español y tonos (hex) leídos del comparador oficial de Apple Colombia (fila «Acabado» y su hoja de estilos); imágenes del mismo comparador (vista posterior y frontal, fondo blanco, 612×760). Unidad de exhibición: se usan los colores oficiales del modelo; la disponibilidad real depende de las unidades que tenga la tienda."
+ },
+ {
+  "handle": "iphone-14-de-exhibicion",
+  "colores": [
+   {
+    "nombre": "Azul",
+    "oficial": "Azul",
+    "hex": "#a0b4c7",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-14-de-exhibicion--azul.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone14_blue__c9pjeddi2qye_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Morado",
+    "oficial": "Morado",
+    "hex": "#e6ddeb",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-14-de-exhibicion--morado.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone14_purple__cjajxy1iclg2_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Amarillo",
+    "oficial": "Amarillo",
+    "hex": "#f9e479",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-14-de-exhibicion--amarillo.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone14_yellow__fvyq7k2nn4ya_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Medianoche",
+    "oficial": "Medianoche",
+    "hex": "#222930",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-14-de-exhibicion--medianoche.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone14_midnight__bvwj36frtody_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Blanco estelar",
+    "oficial": "Blanco estelar",
+    "hex": "#faf6f2",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-14-de-exhibicion--blanco-estelar.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone14_starlight__f6rbukewn0mu_large_2x.jpg",
+     "ancho": 492,
+     "alto": 650
+    }
+   },
+   {
+    "nombre": "Rojo",
+    "oficial": "(PRODUCT)RED",
+    "hex": "#fc0324",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-14-de-exhibicion--rojo.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone14_red__bu1vzrxdbf7m_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   }
+  ],
+  "fuente": "https://www.apple.com/co/iphone/compare/",
+  "notas": "Colores, nombres en español y tonos (hex) leídos del comparador oficial de Apple Colombia (fila «Acabado» y su hoja de estilos); imágenes del mismo comparador (vista posterior y frontal, fondo blanco). El rojo es el acabado (PRODUCT)RED, que el comparador nombra «Product Red». Unidad de exhibición: se usan los colores oficiales del modelo; la disponibilidad real depende de las unidades que tenga la tienda. Las imágenes de este modelo miden 492×650 px (lado corto algo menor a 500 px); es el tamaño máximo que publica el comparador."
+ },
+ {
+  "handle": "iphone-14-pro-de-exhibicion",
+  "colores": [
+   {
+    "nombre": "Morado oscuro",
+    "oficial": "Morado oscuro",
+    "hex": "#594f63",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-14-pro-de-exhibicion--morado-oscuro.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone14_pro_deep_purple__p5fjz0npooiq_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Oro",
+    "oficial": "Color oro",
+    "hex": "#f4e8ce",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-14-pro-de-exhibicion--oro.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone14_pro_gold__cqyq3tm1zuxe_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Plata",
+    "oficial": "Color plata",
+    "hex": "#f0f2f2",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-14-pro-de-exhibicion--plata.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone14_pro_silver__knexgp9cr5m6_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Negro espacial",
+    "oficial": "Negro espacial",
+    "hex": "#403e3d",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-14-pro-de-exhibicion--negro-espacial.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone14_pro_space_black__dym2kqku7n6u_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   }
+  ],
+  "fuente": "https://www.apple.com/co/iphone/compare/",
+  "notas": "Colores, nombres en español y tonos (hex) leídos del comparador oficial de Apple Colombia (fila «Acabado» y su hoja de estilos); imágenes del mismo comparador (vista posterior y frontal, fondo blanco, 612×760). Unidad de exhibición: se usan los colores oficiales del modelo; la disponibilidad real depende de las unidades que tenga la tienda."
+ },
+ {
+  "handle": "iphone-14-pro-max-de-exhibicion",
+  "colores": [
+   {
+    "nombre": "Morado oscuro",
+    "oficial": "Morado oscuro",
+    "hex": "#594f63",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-14-pro-max-de-exhibicion--morado-oscuro.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone14_pro_max_deep_purple__r2k8f3zaymi6_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Oro",
+    "oficial": "Color oro",
+    "hex": "#f4e8ce",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-14-pro-max-de-exhibicion--oro.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone14_pro_max_gold__ssb2j2q92mi6_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Plata",
+    "oficial": "Color plata",
+    "hex": "#f0f2f2",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-14-pro-max-de-exhibicion--plata.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone14_pro_max_silver__esuba240yvqu_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Negro espacial",
+    "oficial": "Negro espacial",
+    "hex": "#403e3d",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-14-pro-max-de-exhibicion--negro-espacial.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone14_pro_max_space_black__dve23pjslceq_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   }
+  ],
+  "fuente": "https://www.apple.com/co/iphone/compare/",
+  "notas": "Colores, nombres en español y tonos (hex) leídos del comparador oficial de Apple Colombia (fila «Acabado» y su hoja de estilos); imágenes del mismo comparador (vista posterior y frontal, fondo blanco, 612×760). Unidad de exhibición: se usan los colores oficiales del modelo; la disponibilidad real depende de las unidades que tenga la tienda."
+ },
+ {
+  "handle": "iphone-15-de-exhibicion",
+  "colores": [
+   {
+    "nombre": "Rosa",
+    "oficial": "Rosa",
+    "hex": "#e3c8ca",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-15-de-exhibicion--rosa.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone15_pink__d2gop48s2aye_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Amarillo",
+    "oficial": "Amarillo",
+    "hex": "#e6e0c1",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-15-de-exhibicion--amarillo.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone15_yellow__bqka09cyvqia_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Verde",
+    "oficial": "Verde",
+    "hex": "#cad4c5",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-15-de-exhibicion--verde.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone15_green__f6r83449uoyi_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Azul",
+    "oficial": "Azul",
+    "hex": "#ced5d9",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-15-de-exhibicion--azul.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone15_blue__cq4qefddyl8i_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Negro",
+    "oficial": "Negro",
+    "hex": "#35393b",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-15-de-exhibicion--negro.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone15_black__eer8kwdkdjyq_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   }
+  ],
+  "fuente": "https://www.apple.com/co/iphone/compare/",
+  "notas": "Colores, nombres en español y tonos (hex) leídos del comparador oficial de Apple Colombia (fila «Acabado» y su hoja de estilos); imágenes del mismo comparador (vista posterior y frontal, fondo blanco, 612×760). Unidad de exhibición: se usan los colores oficiales del modelo; la disponibilidad real depende de las unidades que tenga la tienda."
+ },
+ {
+  "handle": "iphone-15-pro-de-exhibicion",
+  "colores": [
+   {
+    "nombre": "Titanio natural",
+    "oficial": "Titanio natural",
+    "hex": "#837f7d",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-15-pro-de-exhibicion--titanio-natural.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone15_pro_natural_titanium__scqfo7q20n2i_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Titanio azul",
+    "oficial": "Titanio azul",
+    "hex": "#2f4452",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-15-pro-de-exhibicion--titanio-azul.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone15_pro_blue_titanium__bima7n6vpb0i_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Titanio blanco",
+    "oficial": "Titanio blanco",
+    "hex": "#dddddd",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-15-pro-de-exhibicion--titanio-blanco.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone15_pro_white_titanium__gnb53137x2um_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Titanio negro",
+    "oficial": "Titanio negro",
+    "hex": "#1b1b1b",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-15-pro-de-exhibicion--titanio-negro.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone15_pro_black_titanium__etz96gq8ruoi_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   }
+  ],
+  "fuente": "https://www.apple.com/co/iphone/compare/",
+  "notas": "Colores, nombres en español y tonos (hex) leídos del comparador oficial de Apple Colombia (fila «Acabado» y su hoja de estilos); imágenes del mismo comparador (vista posterior y frontal, fondo blanco, 612×760). Unidad de exhibición: se usan los colores oficiales del modelo; la disponibilidad real depende de las unidades que tenga la tienda."
+ },
+ {
+  "handle": "iphone-15-pro-max-de-exhibicion",
+  "colores": [
+   {
+    "nombre": "Titanio natural",
+    "oficial": "Titanio natural",
+    "hex": "#837f7d",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-15-pro-max-de-exhibicion--titanio-natural.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone15_pro_max_natural_titanium__byvhspupwiuq_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Titanio azul",
+    "oficial": "Titanio azul",
+    "hex": "#2f4452",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-15-pro-max-de-exhibicion--titanio-azul.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone15_pro_max_blue_titanium__c8xeminnbm82_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Titanio blanco",
+    "oficial": "Titanio blanco",
+    "hex": "#dddddd",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-15-pro-max-de-exhibicion--titanio-blanco.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone15_pro_max_white_titanium__citdiqo2e0gi_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Titanio negro",
+    "oficial": "Titanio negro",
+    "hex": "#1b1b1b",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-15-pro-max-de-exhibicion--titanio-negro.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone15_pro_max_black_titanium__djidfm1dcmie_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   }
+  ],
+  "fuente": "https://www.apple.com/co/iphone/compare/",
+  "notas": "Colores, nombres en español y tonos (hex) leídos del comparador oficial de Apple Colombia (fila «Acabado» y su hoja de estilos); imágenes del mismo comparador (vista posterior y frontal, fondo blanco, 612×760). Unidad de exhibición: se usan los colores oficiales del modelo; la disponibilidad real depende de las unidades que tenga la tienda."
+ },
+ {
+  "handle": "iphone-16-pro-de-exhibicion",
+  "colores": [
+   {
+    "nombre": "Titanio del desierto",
+    "oficial": "Titanio del desierto",
+    "hex": "#bfa48f",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-16-pro-de-exhibicion--titanio-del-desierto.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone16_pro_desert_titanium__ftixjyyve6qi_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Titanio natural",
+    "oficial": "Titanio natural",
+    "hex": "#c2bcb2",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-16-pro-de-exhibicion--titanio-natural.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone16_pro_natural_titanium__b58sfb3hvv36_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Titanio blanco",
+    "oficial": "Titanio blanco",
+    "hex": "#f2f1ed",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-16-pro-de-exhibicion--titanio-blanco.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone16_pro_white_titanium__mjfjda73w72q_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Titanio negro",
+    "oficial": "Titanio negro",
+    "hex": "#3c3c3d",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-16-pro-de-exhibicion--titanio-negro.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone16_pro_black_titanium__c7t71uah5qky_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   }
+  ],
+  "fuente": "https://www.apple.com/co/iphone/compare/",
+  "notas": "Colores, nombres en español y tonos (hex) leídos del comparador oficial de Apple Colombia (fila «Acabado» y su hoja de estilos); imágenes del mismo comparador (vista posterior y frontal, fondo blanco, 612×760). Unidad de exhibición: se usan los colores oficiales del modelo; la disponibilidad real depende de las unidades que tenga la tienda."
+ },
+ {
+  "handle": "iphone-16-pro-max-de-exhibicion",
+  "colores": [
+   {
+    "nombre": "Titanio del desierto",
+    "oficial": "Titanio del desierto",
+    "hex": "#bfa48f",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-16-pro-max-de-exhibicion--titanio-del-desierto.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone16_pro_max_desert_titanium__f8058hcu01ua_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Titanio natural",
+    "oficial": "Titanio natural",
+    "hex": "#c2bcb2",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-16-pro-max-de-exhibicion--titanio-natural.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone16_pro_max_natural_titanium__finz5cbww0mm_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Titanio blanco",
+    "oficial": "Titanio blanco",
+    "hex": "#f2f1ed",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-16-pro-max-de-exhibicion--titanio-blanco.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone16_pro_max_white_titanium__nrwzujp5v762_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Titanio negro",
+    "oficial": "Titanio negro",
+    "hex": "#3c3c3d",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-16-pro-max-de-exhibicion--titanio-negro.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone16_pro_max_black_titanium__evlilxt8g2mq_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   }
+  ],
+  "fuente": "https://www.apple.com/co/iphone/compare/",
+  "notas": "Colores, nombres en español y tonos (hex) leídos del comparador oficial de Apple Colombia (fila «Acabado» y su hoja de estilos); imágenes del mismo comparador (vista posterior y frontal, fondo blanco, 612×760). Unidad de exhibición: se usan los colores oficiales del modelo; la disponibilidad real depende de las unidades que tenga la tienda."
+ },
+ {
+  "handle": "iphone-17-pro-max-de-exhibicion",
+  "colores": [
+   {
+    "nombre": "Naranja cósmico",
+    "oficial": "Naranja cósmico",
+    "hex": "#f77e2d",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-17-pro-max-de-exhibicion--naranja-cosmico.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone17_pro_max_cosmic_orange__d7yolstz8cmu_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Azul profundo",
+    "oficial": "Azul profundo",
+    "hex": "#32374a",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-17-pro-max-de-exhibicion--azul-profundo.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone17_pro_max_deep_blue__frgcd836v866_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   },
+   {
+    "nombre": "Plata",
+    "oficial": "Color plata",
+    "hex": "#f5f5f5",
+    "imagen": {
+     "archivo": "data/imagenes/colores/iphone-17-pro-max-de-exhibicion--plata.jpg",
+     "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone17_pro_max_silver__dtw5i9e8osmu_large_2x.jpg",
+     "ancho": 612,
+     "alto": 760
+    }
+   }
+  ],
+  "fuente": "https://www.apple.com/co/iphone/compare/",
+  "notas": "Colores, nombres en español y tonos (hex) leídos del comparador oficial de Apple Colombia (fila «Acabado» y su hoja de estilos); imágenes del mismo comparador (vista posterior y frontal, fondo blanco, 612×760). Unidad de exhibición: se usan los colores oficiales del modelo; la disponibilidad real depende de las unidades que tenga la tienda."
+ }
+]

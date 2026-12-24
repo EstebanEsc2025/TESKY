@@ -34,6 +34,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "Wi-Fi"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Gris grafito\": \"#3c3b40\", \"Verde menta\": \"#a9c3c9\"}"
    }
   ],
   "variantes": [
@@ -54,6 +60,18 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Gris grafito",
+    "hex": "#3c3b40",
+    "imagen": "xiaomi-redmi-pad-2--gris-grafito.jpg"
+   },
+   {
+    "nombre": "Verde menta",
+    "hex": "#a9c3c9",
+    "imagen": "xiaomi-redmi-pad-2--verde-menta.jpg"
    }
   ],
   "imagen": true,
@@ -109,6 +127,12 @@
     "key": "memoria",
     "type": "single_line_text_field",
     "value": "64 GB"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#404145\", \"Morado orquídea\": \"#ded8e5\", \"Azul cielo\": \"#bed2e3\"}"
    }
   ],
   "variantes": [
@@ -120,6 +144,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#404145",
+    "imagen": "xiaomi-redmi-a7--negro.jpg"
+   },
+   {
+    "nombre": "Morado orquídea",
+    "hex": "#ded8e5",
+    "imagen": "xiaomi-redmi-a7--morado-orquidea.jpg"
+   },
+   {
+    "nombre": "Azul cielo",
+    "hex": "#bed2e3",
+    "imagen": "xiaomi-redmi-a7--azul-cielo.jpg"
    }
   ],
   "imagen": true,
@@ -163,6 +204,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "4G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Azul bruma\": \"#c0d6e3\", \"Verde palmera\": \"#e7f1cf\", \"Negro\": \"#000000\", \"Naranja ocaso\": \"#eaa56e\"}"
    }
   ],
   "variantes": [
@@ -183,6 +230,28 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Azul bruma",
+    "hex": "#c0d6e3",
+    "imagen": "xiaomi-redmi-a7-pro--azul-bruma.jpg"
+   },
+   {
+    "nombre": "Verde palmera",
+    "hex": "#e7f1cf",
+    "imagen": "xiaomi-redmi-a7-pro--verde-palmera.jpg"
+   },
+   {
+    "nombre": "Negro",
+    "hex": "#000000",
+    "imagen": "xiaomi-redmi-a7-pro--negro.jpg"
+   },
+   {
+    "nombre": "Naranja ocaso",
+    "hex": "#eaa56e",
+    "imagen": "xiaomi-redmi-a7-pro--naranja-ocaso.jpg"
    }
   ],
   "imagen": true,
@@ -226,6 +295,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "4G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro ocaso\": \"#404142\", \"Verde menta\": \"#b8ccaf\", \"Azul luz de luna\": \"#9ac8f2\"}"
    }
   ],
   "variantes": [
@@ -237,6 +312,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro ocaso",
+    "hex": "#404142",
+    "imagen": "xiaomi-redmi-15c--negro-ocaso.jpg"
+   },
+   {
+    "nombre": "Verde menta",
+    "hex": "#b8ccaf",
+    "imagen": "xiaomi-redmi-15c--verde-menta.jpg"
+   },
+   {
+    "nombre": "Azul luz de luna",
+    "hex": "#9ac8f2",
+    "imagen": "xiaomi-redmi-15c--azul-luz-de-luna.jpg"
    }
   ],
   "imagen": true,
@@ -280,6 +372,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "4G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#000000\", \"Azul oscuro\": \"#344874\", \"Verde roble\": \"#3f4c41\", \"Morado loto\": \"#dedcf8\"}"
    },
    {
     "namespace": "tesky",
@@ -331,6 +429,28 @@
     "duda": null
    }
   ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#000000",
+    "imagen": "xiaomi-redmi-17--negro.jpg"
+   },
+   {
+    "nombre": "Azul oscuro",
+    "hex": "#344874",
+    "imagen": "xiaomi-redmi-17--azul-oscuro.jpg"
+   },
+   {
+    "nombre": "Verde roble",
+    "hex": "#3f4c41",
+    "imagen": "xiaomi-redmi-17--verde-roble.jpg"
+   },
+   {
+    "nombre": "Morado loto",
+    "hex": "#dedcf8",
+    "imagen": "xiaomi-redmi-17--morado-loto.jpg"
+   }
+  ],
   "imagen": true,
   "colecciones": [
    "gid://shopify/Collection/531690651877",
@@ -373,6 +493,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "4G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#000000\", \"Verde azulado\": \"#abcad0\", \"Morado celestial\": \"#be97fc\"}"
    },
    {
     "namespace": "tesky",
@@ -431,6 +557,23 @@
     "duda": null
    }
   ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#000000",
+    "imagen": "xiaomi-redmi-note-17--negro.jpg"
+   },
+   {
+    "nombre": "Verde azulado",
+    "hex": "#abcad0",
+    "imagen": "xiaomi-redmi-note-17--verde-azulado.jpg"
+   },
+   {
+    "nombre": "Morado celestial",
+    "hex": "#be97fc",
+    "imagen": "xiaomi-redmi-note-17--morado-celestial.jpg"
+   }
+  ],
   "imagen": true,
   "colecciones": [
    "gid://shopify/Collection/531690651877",
@@ -477,6 +620,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Morado\": \"#f6f1f7\", \"Azul cielo\": \"#c3ddf1\", \"Naranja satinado\": \"#fbdcbf\", \"Negro\": \"#414141\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Xiaomi Colombia)."
@@ -507,6 +656,28 @@
      "nota": "Algunos colores agotados."
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Morado",
+    "hex": "#f6f1f7",
+    "imagen": "xiaomi-redmi-note-17-pro-5g--morado.jpg"
+   },
+   {
+    "nombre": "Azul cielo",
+    "hex": "#c3ddf1",
+    "imagen": "xiaomi-redmi-note-17-pro-5g--azul-cielo.jpg"
+   },
+   {
+    "nombre": "Naranja satinado",
+    "hex": "#fbdcbf",
+    "imagen": "xiaomi-redmi-note-17-pro-5g--naranja-satinado.jpg"
+   },
+   {
+    "nombre": "Negro",
+    "hex": "#414141",
+    "imagen": "xiaomi-redmi-note-17-pro-5g--negro.jpg"
    }
   ],
   "imagen": true,
@@ -555,6 +726,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#444547\", \"Morado\": \"#e8dcef\", \"Verde\": \"#cbdabd\", \"Rosa nube\": \"#f1c8b6\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Xiaomi Colombia)."
@@ -585,6 +762,28 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#444547",
+    "imagen": "xiaomi-redmi-note-17-pro-max-5g--negro.jpg"
+   },
+   {
+    "nombre": "Morado",
+    "hex": "#e8dcef",
+    "imagen": "xiaomi-redmi-note-17-pro-max-5g--morado.jpg"
+   },
+   {
+    "nombre": "Verde",
+    "hex": "#cbdabd",
+    "imagen": "xiaomi-redmi-note-17-pro-max-5g--verde.jpg"
+   },
+   {
+    "nombre": "Rosa nube",
+    "hex": "#f1c8b6",
+    "imagen": "xiaomi-redmi-note-17-pro-max-5g--rosa-nube.jpg"
    }
   ],
   "imagen": true,
@@ -633,6 +832,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#000000\", \"Blanco\": \"#ffffff\", \"Verde\": \"#d5f4f3\", \"Amarillo\": \"#f7cf2b\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Xiaomi Colombia)."
@@ -663,6 +868,28 @@
      "nota": "El catálogo no indica RAM; se tomó la versión 8 GB + 512 GB."
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#000000",
+    "imagen": "xiaomi-poco-x8-pro--negro.jpg"
+   },
+   {
+    "nombre": "Blanco",
+    "hex": "#ffffff",
+    "imagen": "xiaomi-poco-x8-pro--blanco.jpg"
+   },
+   {
+    "nombre": "Verde",
+    "hex": "#d5f4f3",
+    "imagen": "xiaomi-poco-x8-pro--verde.jpg"
+   },
+   {
+    "nombre": "Amarillo",
+    "hex": "#f7cf2b",
+    "imagen": "xiaomi-poco-x8-pro--amarillo.jpg"
    }
   ],
   "imagen": true,
@@ -720,6 +947,12 @@
     "key": "memoria",
     "type": "single_line_text_field",
     "value": "512 GB"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#000000\", \"Blanco\": \"#ffffff\", \"Azul\": \"#b9cfd7\"}"
    }
   ],
   "variantes": [
@@ -731,6 +964,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#000000",
+    "imagen": "xiaomi-poco-x8-pro-max--negro.jpg"
+   },
+   {
+    "nombre": "Blanco",
+    "hex": "#ffffff",
+    "imagen": "xiaomi-poco-x8-pro-max--blanco.jpg"
+   },
+   {
+    "nombre": "Azul",
+    "hex": "#b9cfd7",
+    "imagen": "xiaomi-poco-x8-pro-max--azul.jpg"
    }
   ],
   "imagen": true,
@@ -790,6 +1040,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#000000\", \"Azul\": \"#0066ff\", \"Plata titanio\": \"#babbbd\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Xiaomi Colombia)."
@@ -811,6 +1067,23 @@
      "nota": "Algunos colores agotados."
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#000000",
+    "imagen": "xiaomi-poco-f8-pro-5g--negro.jpg"
+   },
+   {
+    "nombre": "Azul",
+    "hex": "#0066ff",
+    "imagen": "xiaomi-poco-f8-pro-5g--azul.jpg"
+   },
+   {
+    "nombre": "Plata titanio",
+    "hex": "#babbbd",
+    "imagen": "xiaomi-poco-f8-pro-5g--plata-titanio.jpg"
    }
   ],
   "imagen": true,
@@ -871,6 +1144,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#000000\", \"Azul mezclilla\": \"#5c799b\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Xiaomi Colombia)."
@@ -892,6 +1171,18 @@
      "nota": null
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#000000",
+    "imagen": "xiaomi-poco-f8-ultra-5g--negro.jpg"
+   },
+   {
+    "nombre": "Azul mezclilla",
+    "hex": "#5c799b",
+    "imagen": "xiaomi-poco-f8-ultra-5g--azul-mezclilla.jpg"
    }
   ],
   "imagen": true,
@@ -952,6 +1243,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#000000\", \"Blanco\": \"#ffffff\", \"Verde aurora\": \"#738c64\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Xiaomi Colombia)."
@@ -973,6 +1270,23 @@
      "nota": null
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#000000",
+    "imagen": "xiaomi-poco-f9-pro--negro.jpg"
+   },
+   {
+    "nombre": "Blanco",
+    "hex": "#ffffff",
+    "imagen": "xiaomi-poco-f9-pro--blanco.jpg"
+   },
+   {
+    "nombre": "Verde aurora",
+    "hex": "#738c64",
+    "imagen": "xiaomi-poco-f9-pro--verde-aurora.jpg"
    }
   ],
   "imagen": true,
@@ -1033,6 +1347,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Cereza oscuro\": \"#a75966\", \"Negro\": \"#000000\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Xiaomi Colombia)."
@@ -1054,6 +1374,18 @@
      "nota": "Algunos colores agotados."
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Cereza oscuro",
+    "hex": "#a75966",
+    "imagen": "xiaomi-poco-f9-ultra--cereza-oscuro.jpg"
+   },
+   {
+    "nombre": "Negro",
+    "hex": "#000000",
+    "imagen": "xiaomi-poco-f9-ultra--negro.jpg"
    }
   ],
   "imagen": true,
@@ -1114,6 +1446,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Azul oscuro\": \"#6d88bf\", \"Negro\": \"#3d3c42\", \"Violeta oscuro\": \"#a48da4\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Xiaomi Colombia)."
@@ -1135,6 +1473,23 @@
      "nota": null
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Azul oscuro",
+    "hex": "#6d88bf",
+    "imagen": "xiaomi-17t-pro--azul-oscuro.jpg"
+   },
+   {
+    "nombre": "Negro",
+    "hex": "#3d3c42",
+    "imagen": "xiaomi-17t-pro--negro.jpg"
+   },
+   {
+    "nombre": "Violeta oscuro",
+    "hex": "#a48da4",
+    "imagen": "xiaomi-17t-pro--violeta-oscuro.jpg"
    }
   ],
   "imagen": true,
@@ -1196,6 +1551,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#444349\", \"Azul\": \"#cddff0\", \"Violeta\": \"#e9d2df\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Xiaomi Colombia)."
@@ -1219,12 +1580,119 @@
     "duda": null
    }
   ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#444349",
+    "imagen": "xiaomi-17t--negro.jpg"
+   },
+   {
+    "nombre": "Azul",
+    "hex": "#cddff0",
+    "imagen": "xiaomi-17t--azul.jpg"
+   },
+   {
+    "nombre": "Violeta",
+    "hex": "#e9d2df",
+    "imagen": "xiaomi-17t--violeta.jpg"
+   }
+  ],
   "imagen": true,
   "colecciones": [
    "gid://shopify/Collection/531690651877",
    "gid://shopify/Collection/531690815717"
   ],
   "ahorro": 0.2743,
+  "encontrado": true
+ },
+ {
+  "handle": "xiaomi-17",
+  "titulo": "Xiaomi 17",
+  "vendor": "Xiaomi",
+  "tipo": "Celular",
+  "exhib": false,
+  "tags": [
+   "xiaomi",
+   "5g"
+  ],
+  "html": "<p>Celular 5G con pantalla OLED de 6,3 pulgadas a 120 Hz, procesador Snapdragon 8 Elite Gen 5 y batería de 6.330 mAh con carga de 100 W por cable y 50 W inalámbrica. Tiene cámara principal de 50 MP, cámara frontal de 50 MP, resistencia IP68 y sistema Xiaomi HyperOS 3.</p>",
+  "metafields": [
+   {
+    "namespace": "tesky",
+    "key": "pantalla",
+    "type": "single_line_text_field",
+    "value": "6,3 pulgadas OLED, 120 Hz"
+   },
+   {
+    "namespace": "tesky",
+    "key": "bateria",
+    "type": "single_line_text_field",
+    "value": "6.330 mAh"
+   },
+   {
+    "namespace": "tesky",
+    "key": "camara",
+    "type": "single_line_text_field",
+    "value": "50 MP"
+   },
+   {
+    "namespace": "tesky",
+    "key": "red",
+    "type": "single_line_text_field",
+    "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "ram",
+    "type": "single_line_text_field",
+    "value": "16 GB"
+   },
+   {
+    "namespace": "tesky",
+    "key": "memoria",
+    "type": "single_line_text_field",
+    "value": "512 GB"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#000000\", \"Verde aventura\": \"#5a7c74\", \"Azul hielo\": \"#d1deea\"}"
+   }
+  ],
+  "variantes": [
+   {
+    "etiqueta": "16 GB RAM · 512 GB",
+    "tienda": 3190000,
+    "envio": 50000,
+    "web": 3240000,
+    "ref": null,
+    "fuente": null,
+    "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#000000",
+    "imagen": "xiaomi-17--negro.jpg"
+   },
+   {
+    "nombre": "Verde aventura",
+    "hex": "#5a7c74",
+    "imagen": "xiaomi-17--verde-aventura.jpg"
+   },
+   {
+    "nombre": "Azul hielo",
+    "hex": "#d1deea",
+    "imagen": "xiaomi-17--azul-hielo.jpg"
+   }
+  ],
+  "imagen": true,
+  "colecciones": [
+   "gid://shopify/Collection/531690651877"
+  ],
+  "ahorro": 0,
   "encontrado": true
  },
  {
@@ -1274,6 +1742,12 @@
     "key": "memoria",
     "type": "single_line_text_field",
     "value": "512 GB"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Rojo velvet\": \"#9a2c3c\", \"Azul cósmico\": \"#2b2f8c\", \"Negro\": \"#000000\"}"
    }
   ],
   "variantes": [
@@ -1285,6 +1759,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Rojo velvet",
+    "hex": "#9a2c3c",
+    "imagen": "xiaomi-18-pro-max-5g--rojo-velvet.jpg"
+   },
+   {
+    "nombre": "Azul cósmico",
+    "hex": "#2b2f8c",
+    "imagen": "xiaomi-18-pro-max-5g--azul-cosmico.jpg"
+   },
+   {
+    "nombre": "Negro",
+    "hex": "#000000",
+    "imagen": "xiaomi-18-pro-max-5g--negro.jpg"
    }
   ],
   "imagen": true,
@@ -1328,6 +1819,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "4G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#4a4f59\", \"Verde\": \"#304e53\", \"Morado claro\": \"#b6c0d6\"}"
    }
   ],
   "variantes": [
@@ -1357,6 +1854,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#4a4f59",
+    "imagen": "samsung-galaxy-a07--negro.jpg"
+   },
+   {
+    "nombre": "Verde",
+    "hex": "#304e53",
+    "imagen": "samsung-galaxy-a07--verde.jpg"
+   },
+   {
+    "nombre": "Morado claro",
+    "hex": "#b6c0d6",
+    "imagen": "samsung-galaxy-a07--morado-claro.jpg"
    }
   ],
   "imagen": true,
@@ -1412,6 +1926,12 @@
     "key": "memoria",
     "type": "single_line_text_field",
     "value": "64 GB"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#4a4f59\", \"Verde\": \"#304e53\", \"Violeta claro\": \"#b6c0d6\"}"
    }
   ],
   "variantes": [
@@ -1423,6 +1943,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#4a4f59",
+    "imagen": "samsung-galaxy-a07s--negro.jpg"
+   },
+   {
+    "nombre": "Verde",
+    "hex": "#304e53",
+    "imagen": "samsung-galaxy-a07s--verde.jpg"
+   },
+   {
+    "nombre": "Violeta claro",
+    "hex": "#b6c0d6",
+    "imagen": "samsung-galaxy-a07s--violeta-claro.jpg"
    }
   ],
   "imagen": true,
@@ -1466,6 +2003,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "4G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#404145\", \"Gris\": \"#9b9ca1\", \"Azul claro\": \"#a4c8e1\"}"
    }
   ],
   "variantes": [
@@ -1486,6 +2029,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#404145",
+    "imagen": "samsung-galaxy-a17--negro.jpg"
+   },
+   {
+    "nombre": "Gris",
+    "hex": "#9b9ca1",
+    "imagen": "samsung-galaxy-a17--gris.jpg"
+   },
+   {
+    "nombre": "Azul claro",
+    "hex": "#a4c8e1",
+    "imagen": "samsung-galaxy-a17--azul-claro.jpg"
    }
   ],
   "imagen": true,
@@ -1542,6 +2102,12 @@
     "key": "memoria",
     "type": "single_line_text_field",
     "value": "256 GB"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#1f2024\", \"Gris\": \"#828388\", \"Azul\": \"#1c2d56\"}"
    }
   ],
   "variantes": [
@@ -1553,6 +2119,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#1f2024",
+    "imagen": "samsung-galaxy-a17-5g--negro.jpg"
+   },
+   {
+    "nombre": "Gris",
+    "hex": "#828388",
+    "imagen": "samsung-galaxy-a17-5g--gris.jpg"
+   },
+   {
+    "nombre": "Azul",
+    "hex": "#1c2d56",
+    "imagen": "samsung-galaxy-a17-5g--azul.jpg"
    }
   ],
   "imagen": true,
@@ -1596,6 +2179,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "4G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#40424b\", \"Azul claro\": \"#a4c8e1\", \"Plateado\": \"#c2c7ca\"}"
    }
   ],
   "variantes": [
@@ -1607,6 +2196,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#40424b",
+    "imagen": "samsung-galaxy-a18--negro.jpg"
+   },
+   {
+    "nombre": "Azul claro",
+    "hex": "#a4c8e1",
+    "imagen": "samsung-galaxy-a18--azul-claro.jpg"
+   },
+   {
+    "nombre": "Plateado",
+    "hex": "#c2c7ca",
+    "imagen": "samsung-galaxy-a18--plateado.jpg"
    }
   ],
   "imagen": true,
@@ -1663,6 +2269,12 @@
     "key": "memoria",
     "type": "single_line_text_field",
     "value": "256 GB"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#3e4043\", \"Azul\": \"#395081\", \"Rosado claro\": \"#f2dee9\"}"
    }
   ],
   "variantes": [
@@ -1674,6 +2286,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#3e4043",
+    "imagen": "samsung-galaxy-a27--negro.jpg"
+   },
+   {
+    "nombre": "Azul",
+    "hex": "#395081",
+    "imagen": "samsung-galaxy-a27--azul.jpg"
+   },
+   {
+    "nombre": "Rosado claro",
+    "hex": "#f2dee9",
+    "imagen": "samsung-galaxy-a27--rosado-claro.jpg"
    }
   ],
   "imagen": true,
@@ -1721,6 +2350,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#525257\", \"Verde grisáceo\": \"#5c707e\", \"Lavanda\": \"#bcbde2\", \"Blanco\": \"#f3f4f5\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Alkosto)."
@@ -1751,6 +2386,28 @@
      "nota": "Precio tachado: $2.299.990."
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#525257",
+    "imagen": "samsung-galaxy-a37-5g--negro.jpg"
+   },
+   {
+    "nombre": "Verde grisáceo",
+    "hex": "#5c707e",
+    "imagen": "samsung-galaxy-a37-5g--verde-grisaceo.jpg"
+   },
+   {
+    "nombre": "Lavanda",
+    "hex": "#bcbde2",
+    "imagen": "samsung-galaxy-a37-5g--lavanda.jpg"
+   },
+   {
+    "nombre": "Blanco",
+    "hex": "#f3f4f5",
+    "imagen": "samsung-galaxy-a37-5g--blanco.jpg"
    }
   ],
   "imagen": true,
@@ -1812,6 +2469,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Gris\": \"#7e7d80\", \"Azul marino\": \"#383e4e\", \"Lila\": \"#a7b2e7\", \"Azul claro\": \"#c8d8eb\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Alkosto)."
@@ -1833,6 +2496,28 @@
      "nota": "Precio tachado: $2.799.990."
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Gris",
+    "hex": "#7e7d80",
+    "imagen": "samsung-galaxy-a57-5g--gris.jpg"
+   },
+   {
+    "nombre": "Azul marino",
+    "hex": "#383e4e",
+    "imagen": "samsung-galaxy-a57-5g--azul-marino.jpg"
+   },
+   {
+    "nombre": "Lila",
+    "hex": "#a7b2e7",
+    "imagen": "samsung-galaxy-a57-5g--lila.jpg"
+   },
+   {
+    "nombre": "Azul claro",
+    "hex": "#c8d8eb",
+    "imagen": "samsung-galaxy-a57-5g--azul-claro.jpg"
    }
   ],
   "imagen": true,
@@ -1878,6 +2563,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#494a4d\", \"Azul marino\": \"#3c5b8a\", \"Azul hielo\": \"#becae9\", \"Blanco\": \"#f5f7f6\"}"
    }
   ],
   "variantes": [
@@ -1898,6 +2589,28 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#494a4d",
+    "imagen": "samsung-galaxy-s25-fe--negro.jpg"
+   },
+   {
+    "nombre": "Azul marino",
+    "hex": "#3c5b8a",
+    "imagen": "samsung-galaxy-s25-fe--azul-marino.jpg"
+   },
+   {
+    "nombre": "Azul hielo",
+    "hex": "#becae9",
+    "imagen": "samsung-galaxy-s25-fe--azul-hielo.jpg"
+   },
+   {
+    "nombre": "Blanco",
+    "hex": "#f5f7f6",
+    "imagen": "samsung-galaxy-s25-fe--blanco.jpg"
    }
   ],
   "imagen": true,
@@ -1945,6 +2658,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro titanio\": \"#4a4a4d\", \"Gris azulado titanio\": \"#8e9fbc\", \"Gris titanio\": \"#b3ab9e\", \"Blanco plata titanio\": \"#d9d9d6\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Alkosto)."
@@ -1975,6 +2694,28 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro titanio",
+    "hex": "#4a4a4d",
+    "imagen": "samsung-galaxy-s25-ultra--negro-titanio.jpg"
+   },
+   {
+    "nombre": "Gris azulado titanio",
+    "hex": "#8e9fbc",
+    "imagen": "samsung-galaxy-s25-ultra--gris-azulado-titanio.jpg"
+   },
+   {
+    "nombre": "Gris titanio",
+    "hex": "#b3ab9e",
+    "imagen": "samsung-galaxy-s25-ultra--gris-titanio.jpg"
+   },
+   {
+    "nombre": "Blanco plata titanio",
+    "hex": "#d9d9d6",
+    "imagen": "samsung-galaxy-s25-ultra--blanco-plata-titanio.jpg"
    }
   ],
   "imagen": true,
@@ -2023,6 +2764,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#494d53\", \"Violeta cobalto\": \"#686884\", \"Azul cielo\": \"#b3cbd9\", \"Blanco\": \"#f3f4f5\", \"Dorado rosado\": \"#ead2c6\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Alkosto)."
@@ -2060,6 +2807,33 @@
      "nota": "Precio tachado: $7.999.990. Mismo precio en Ktronix."
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#494d53",
+    "imagen": "samsung-galaxy-s26-ultra--negro.jpg"
+   },
+   {
+    "nombre": "Violeta cobalto",
+    "hex": "#686884",
+    "imagen": "samsung-galaxy-s26-ultra--violeta-cobalto.jpg"
+   },
+   {
+    "nombre": "Azul cielo",
+    "hex": "#b3cbd9",
+    "imagen": "samsung-galaxy-s26-ultra--azul-cielo.jpg"
+   },
+   {
+    "nombre": "Blanco",
+    "hex": "#f3f4f5",
+    "imagen": "samsung-galaxy-s26-ultra--blanco.jpg"
+   },
+   {
+    "nombre": "Dorado rosado",
+    "hex": "#ead2c6",
+    "imagen": "samsung-galaxy-s26-ultra--dorado-rosado.jpg"
    }
   ],
   "imagen": true,
@@ -2109,6 +2883,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#26303e\", \"Plateado\": \"#868ea1\", \"Rojo\": \"#bc5364\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Alkosto)."
@@ -2130,6 +2910,23 @@
      "nota": "Ficha de la tienda: 12 GB RAM + 256 GB. Mismo precio en todos los colores. El catálogo no indica memoria; esta es la versión de 12 GB + 256 GB."
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#26303e",
+    "imagen": "infinix-gt-50-pro-5g--negro.jpg"
+   },
+   {
+    "nombre": "Plateado",
+    "hex": "#868ea1",
+    "imagen": "infinix-gt-50-pro-5g--plateado.jpg"
+   },
+   {
+    "nombre": "Rojo",
+    "hex": "#bc5364",
+    "imagen": "infinix-gt-50-pro-5g--rojo.jpg"
    }
   ],
   "imagen": true,
@@ -2178,6 +2975,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Naranja\": \"#f58c4d\", \"Café\": \"#423026\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Alkosto)."
@@ -2199,6 +3002,18 @@
      "nota": "Ficha de la tienda: 8 GB RAM + 256 GB. Precio igual en los colores disponibles (2 de 5 colores con existencias). El sitio oficial describe esta versión como 8 GB de RAM + 8 GB de RAM extendida + 256 GB; el '16/256' del catálogo corresponde a esa suma."
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Naranja",
+    "hex": "#f58c4d",
+    "imagen": "infinix-note-60-pro--naranja.jpg"
+   },
+   {
+    "nombre": "Café",
+    "hex": "#423026",
+    "imagen": "infinix-note-60-pro--cafe.jpg"
    }
   ],
   "imagen": true,
@@ -2244,6 +3059,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Azul\": \"#1e3078\", \"Gris titanio\": \"#a8a5a4\", \"Naranja\": \"#ff8642\", \"Negro\": \"#303133\"}"
    }
   ],
   "variantes": [
@@ -2255,6 +3076,28 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Azul",
+    "hex": "#1e3078",
+    "imagen": "infinix-note-edge-5g--azul.jpg"
+   },
+   {
+    "nombre": "Gris titanio",
+    "hex": "#a8a5a4",
+    "imagen": "infinix-note-edge-5g--gris-titanio.jpg"
+   },
+   {
+    "nombre": "Naranja",
+    "hex": "#ff8642",
+    "imagen": "infinix-note-edge-5g--naranja.jpg"
+   },
+   {
+    "nombre": "Negro",
+    "hex": "#303133",
+    "imagen": "infinix-note-edge-5g--negro.jpg"
    }
   ],
   "imagen": true,
@@ -2298,6 +3141,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "4G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Azul\": \"#314a8a\", \"Plateado\": \"#d3d5d4\", \"Naranja\": \"#ec894a\", \"Negro\": \"#494949\", \"Verde\": \"#ceddb8\", \"Púrpura\": \"#c7bde5\"}"
    }
   ],
   "variantes": [
@@ -2318,6 +3167,38 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Azul",
+    "hex": "#314a8a",
+    "imagen": "infinix-hot-70--azul.jpg"
+   },
+   {
+    "nombre": "Plateado",
+    "hex": "#d3d5d4",
+    "imagen": "infinix-hot-70--plateado.jpg"
+   },
+   {
+    "nombre": "Naranja",
+    "hex": "#ec894a",
+    "imagen": "infinix-hot-70--naranja.jpg"
+   },
+   {
+    "nombre": "Negro",
+    "hex": "#494949",
+    "imagen": "infinix-hot-70--negro.jpg"
+   },
+   {
+    "nombre": "Verde",
+    "hex": "#ceddb8",
+    "imagen": null
+   },
+   {
+    "nombre": "Púrpura",
+    "hex": "#c7bde5",
+    "imagen": null
    }
   ],
   "imagen": true,
@@ -2362,6 +3243,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Azul\": \"#324a8b\", \"Naranja\": \"#dd8c55\", \"Negro\": \"#474749\", \"Blanco\": \"#dddcde\", \"Morado\": \"#d8caf0\", \"Verde\": \"#9ce2da\"}"
    }
   ],
   "variantes": [
@@ -2373,6 +3260,38 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Azul",
+    "hex": "#324a8b",
+    "imagen": "infinix-hot-70-pro-5g--azul.jpg"
+   },
+   {
+    "nombre": "Naranja",
+    "hex": "#dd8c55",
+    "imagen": "infinix-hot-70-pro-5g--naranja.jpg"
+   },
+   {
+    "nombre": "Negro",
+    "hex": "#474749",
+    "imagen": "infinix-hot-70-pro-5g--negro.jpg"
+   },
+   {
+    "nombre": "Blanco",
+    "hex": "#dddcde",
+    "imagen": null
+   },
+   {
+    "nombre": "Morado",
+    "hex": "#d8caf0",
+    "imagen": null
+   },
+   {
+    "nombre": "Verde",
+    "hex": "#9ce2da",
+    "imagen": null
    }
   ],
   "imagen": true,
@@ -2419,6 +3338,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#292a2c\", \"Azul\": \"#2f3780\", \"Gris titanio\": \"#b2b1ac\", \"Naranja\": \"#f98c39\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Alkosto)."
@@ -2458,6 +3383,28 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#292a2c",
+    "imagen": "infinix-smart-20--negro.jpg"
+   },
+   {
+    "nombre": "Azul",
+    "hex": "#2f3780",
+    "imagen": "infinix-smart-20--azul.jpg"
+   },
+   {
+    "nombre": "Gris titanio",
+    "hex": "#b2b1ac",
+    "imagen": "infinix-smart-20--gris-titanio.jpg"
+   },
+   {
+    "nombre": "Naranja",
+    "hex": "#f98c39",
+    "imagen": "infinix-smart-20--naranja.jpg"
    }
   ],
   "imagen": true,
@@ -2505,6 +3452,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro tinta\": \"#282f38\", \"Gris titanio\": \"#b9bac0\", \"Púrpura aurora\": \"#f1eaf8\", \"Azul galaxia\": \"#2f50a9\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Alkosto)."
@@ -2535,6 +3488,28 @@
      "nota": "Ficha de la tienda: 4 GB RAM + 128 GB. Mismo precio en todos los colores."
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro tinta",
+    "hex": "#282f38",
+    "imagen": "tecno-spark-go-3--negro-tinta.jpg"
+   },
+   {
+    "nombre": "Gris titanio",
+    "hex": "#b9bac0",
+    "imagen": "tecno-spark-go-3--gris-titanio.jpg"
+   },
+   {
+    "nombre": "Púrpura aurora",
+    "hex": "#f1eaf8",
+    "imagen": "tecno-spark-go-3--purpura-aurora.jpg"
+   },
+   {
+    "nombre": "Azul galaxia",
+    "hex": "#2f50a9",
+    "imagen": "tecno-spark-go-3--azul-galaxia.jpg"
    }
   ],
   "imagen": true,
@@ -2591,6 +3566,12 @@
     "key": "memoria",
     "type": "single_line_text_field",
     "value": "256 GB"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Azul halo\": \"#048ce3\", \"Gris titanio\": \"#d8d9da\", \"Negro tinta\": \"#6c6c6c\", \"Púrpura aurora\": \"#ab9bdb\"}"
    }
   ],
   "variantes": [
@@ -2602,6 +3583,28 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Azul halo",
+    "hex": "#048ce3",
+    "imagen": "tecno-spark-50--azul-halo.jpg"
+   },
+   {
+    "nombre": "Gris titanio",
+    "hex": "#d8d9da",
+    "imagen": "tecno-spark-50--gris-titanio.jpg"
+   },
+   {
+    "nombre": "Negro tinta",
+    "hex": "#6c6c6c",
+    "imagen": "tecno-spark-50--negro-tinta.jpg"
+   },
+   {
+    "nombre": "Púrpura aurora",
+    "hex": "#ab9bdb",
+    "imagen": "tecno-spark-50--purpura-aurora.jpg"
    }
   ],
   "imagen": true,
@@ -2661,6 +3664,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Púrpura de fantasía\": \"#705599\", \"Oro champán\": \"#d6d2c3\", \"Verde menta\": \"#8eb994\", \"Gris titanio\": \"#97958f\", \"Negro tinta\": \"#2a2a2c\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Alkosto)."
@@ -2682,6 +3691,33 @@
      "nota": "Ficha de la tienda: 8 GB RAM + 256 GB. Precio igual en los colores disponibles (3 de 5 colores con existencias). El sitio oficial lo describe como 256 GB + 24 GB (8 GB de RAM + 16 GB de RAM extendida)."
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Púrpura de fantasía",
+    "hex": "#705599",
+    "imagen": "tecno-spark-50-5g--purpura-de-fantasia.jpg"
+   },
+   {
+    "nombre": "Oro champán",
+    "hex": "#d6d2c3",
+    "imagen": "tecno-spark-50-5g--oro-champan.jpg"
+   },
+   {
+    "nombre": "Verde menta",
+    "hex": "#8eb994",
+    "imagen": "tecno-spark-50-5g--verde-menta.jpg"
+   },
+   {
+    "nombre": "Gris titanio",
+    "hex": "#97958f",
+    "imagen": "tecno-spark-50-5g--gris-titanio.jpg"
+   },
+   {
+    "nombre": "Negro tinta",
+    "hex": "#2a2a2c",
+    "imagen": "tecno-spark-50-5g--negro-tinta.jpg"
    }
   ],
   "imagen": true,
@@ -2727,6 +3763,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Azul cielo\": \"#a8c1dd\", \"Blanco delgado\": \"#e4e4e6\", \"Negro elegante\": \"#191a1a\"}"
    }
   ],
   "variantes": [
@@ -2738,6 +3780,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Azul cielo",
+    "hex": "#a8c1dd",
+    "imagen": "tecno-pova-slim-5g--azul-cielo.jpg"
+   },
+   {
+    "nombre": "Blanco delgado",
+    "hex": "#e4e4e6",
+    "imagen": "tecno-pova-slim-5g--blanco-delgado.jpg"
+   },
+   {
+    "nombre": "Negro elegante",
+    "hex": "#191a1a",
+    "imagen": "tecno-pova-slim-5g--negro-elegante.jpg"
    }
   ],
   "imagen": true,
@@ -2782,6 +3841,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Púrpura místico\": \"#8e92c1\", \"Plata fundida\": \"#a8abb3\", \"Titanio tormenta\": \"#686868\"}"
    }
   ],
   "variantes": [
@@ -2793,6 +3858,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Púrpura místico",
+    "hex": "#8e92c1",
+    "imagen": "tecno-pova-curve-2-5g--purpura-mistico.jpg"
+   },
+   {
+    "nombre": "Plata fundida",
+    "hex": "#a8abb3",
+    "imagen": "tecno-pova-curve-2-5g--plata-fundida.jpg"
+   },
+   {
+    "nombre": "Titanio tormenta",
+    "hex": "#686868",
+    "imagen": "tecno-pova-curve-2-5g--titanio-tormenta.jpg"
    }
   ],
   "imagen": true,
@@ -2849,6 +3931,12 @@
     "key": "memoria",
     "type": "single_line_text_field",
     "value": "256 GB"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro sombra lunar\": \"#383838\", \"Titanio nebulosa\": \"#c9c7c4\", \"Verde ciprés\": \"#4c7267\", \"Púrpura niebla\": \"#c0bed3\"}"
    }
   ],
   "variantes": [
@@ -2860,6 +3948,28 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro sombra lunar",
+    "hex": "#383838",
+    "imagen": "tecno-camon-50-pro-5g--negro-sombra-lunar.jpg"
+   },
+   {
+    "nombre": "Titanio nebulosa",
+    "hex": "#c9c7c4",
+    "imagen": "tecno-camon-50-pro-5g--titanio-nebulosa.jpg"
+   },
+   {
+    "nombre": "Verde ciprés",
+    "hex": "#4c7267",
+    "imagen": null
+   },
+   {
+    "nombre": "Púrpura niebla",
+    "hex": "#c0bed3",
+    "imagen": null
    }
   ],
   "imagen": true,
@@ -2904,6 +4014,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro clásico\": \"#393a3d\"}"
    }
   ],
   "variantes": [
@@ -2915,6 +4031,13 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro clásico",
+    "hex": "#393a3d",
+    "imagen": "tecno-pova-8-pro-lamborghini--negro-clasico.jpg"
    }
   ],
   "imagen": true,
@@ -2971,6 +4094,12 @@
     "key": "memoria",
     "type": "single_line_text_field",
     "value": "256 GB"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Verde Bosque\": \"#727e71\", \"Dorado Amanecer\": \"#e3d2bb\", \"Negro Medianoche\": \"#000000\"}"
    }
   ],
   "variantes": [
@@ -2982,6 +4111,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Verde Bosque",
+    "hex": "#727e71",
+    "imagen": "honor-magic-8-lite-5g--verde-bosque.jpg"
+   },
+   {
+    "nombre": "Dorado Amanecer",
+    "hex": "#e3d2bb",
+    "imagen": "honor-magic-8-lite-5g--dorado-amanecer.jpg"
+   },
+   {
+    "nombre": "Negro Medianoche",
+    "hex": "#000000",
+    "imagen": "honor-magic-8-lite-5g--negro-medianoche.jpg"
    }
   ],
   "imagen": true,
@@ -3037,6 +4183,12 @@
     "key": "memoria",
     "type": "single_line_text_field",
     "value": "256 GB"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Plata Meteoro\": \"#a2a1a1\", \"Negro Terciopelo\": \"#000000\"}"
    }
   ],
   "variantes": [
@@ -3048,6 +4200,18 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Plata Meteoro",
+    "hex": "#a2a1a1",
+    "imagen": "honor-x7d--plata-meteoro.jpg"
+   },
+   {
+    "nombre": "Negro Terciopelo",
+    "hex": "#000000",
+    "imagen": "honor-x7d--negro-terciopelo.jpg"
    }
   ],
   "imagen": true,
@@ -3106,6 +4270,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Dorado Amanecer\": \"#eadfce\", \"Negro Medianoche\": \"#1c1c1e\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Alkosto)."
@@ -3127,6 +4297,18 @@
      "nota": "En stock. Mismo precio en Ktronix y Alkomprar."
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Dorado Amanecer",
+    "hex": "#eadfce",
+    "imagen": "honor-x6e--dorado-amanecer.jpg"
+   },
+   {
+    "nombre": "Negro Medianoche",
+    "hex": "#1c1c1e",
+    "imagen": "honor-x6e--negro-medianoche.jpg"
    }
   ],
   "imagen": true,
@@ -3184,6 +4366,12 @@
     "key": "memoria",
     "type": "single_line_text_field",
     "value": "256 GB"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Azul Marea\": \"#c5deeb\", \"Plata Meteoro\": \"#cccccc\", \"Negro Medianoche\": \"#000000\"}"
    }
   ],
   "variantes": [
@@ -3195,6 +4383,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Azul Marea",
+    "hex": "#c5deeb",
+    "imagen": "honor-x5d--azul-marea.jpg"
+   },
+   {
+    "nombre": "Plata Meteoro",
+    "hex": "#cccccc",
+    "imagen": "honor-x5d--plata-meteoro.jpg"
+   },
+   {
+    "nombre": "Negro Medianoche",
+    "hex": "#000000",
+    "imagen": "honor-x5d--negro-medianoche.jpg"
    }
   ],
   "imagen": true,
@@ -3250,6 +4455,12 @@
     "key": "memoria",
     "type": "single_line_text_field",
     "value": "64 GB"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro Medianoche\": \"#000000\", \"Azul Celeste\": \"#92b9d4\", \"Morado Estrellado\": \"#d9bfe4\"}"
    }
   ],
   "variantes": [
@@ -3261,6 +4472,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro Medianoche",
+    "hex": "#000000",
+    "imagen": "honor-play-20a--negro-medianoche.jpg"
+   },
+   {
+    "nombre": "Azul Celeste",
+    "hex": "#92b9d4",
+    "imagen": "honor-play-20a--azul-celeste.jpg"
+   },
+   {
+    "nombre": "Morado Estrellado",
+    "hex": "#d9bfe4",
+    "imagen": "honor-play-20a--morado-estrellado.jpg"
    }
   ],
   "imagen": true,
@@ -3304,6 +4532,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "4G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro Medianoche\": \"#000000\", \"Azul Cian\": \"#8ad2cd\", \"Morado Estelar\": \"#dbdeed\"}"
    }
   ],
   "variantes": [
@@ -3324,6 +4558,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro Medianoche",
+    "hex": "#000000",
+    "imagen": "honor-play-10--negro-medianoche.jpg"
+   },
+   {
+    "nombre": "Azul Cian",
+    "hex": "#8ad2cd",
+    "imagen": "honor-play-10--azul-cian.jpg"
+   },
+   {
+    "nombre": "Morado Estelar",
+    "hex": "#dbdeed",
+    "imagen": "honor-play-10--morado-estelar.jpg"
    }
   ],
   "imagen": true,
@@ -3367,6 +4618,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "4G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Azul\": \"#1a3256\", \"Naranja\": \"#e1605a\", \"Verde\": \"#4f7141\"}"
    }
   ],
   "variantes": [
@@ -3387,6 +4644,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Azul",
+    "hex": "#1a3256",
+    "imagen": "motorola-moto-g06--azul.jpg"
+   },
+   {
+    "nombre": "Naranja",
+    "hex": "#e1605a",
+    "imagen": "motorola-moto-g06--naranja.jpg"
+   },
+   {
+    "nombre": "Verde",
+    "hex": "#4f7141",
+    "imagen": "motorola-moto-g06--verde.jpg"
    }
   ],
   "imagen": true,
@@ -3445,6 +4719,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Arándano\": \"#3A384D\", \"Celeste\": \"#b4d4d4\", \"Rosa\": \"#903f75\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Motorola Colombia)."
@@ -3466,6 +4746,23 @@
      "nota": "Disponible; única configuración (4/256 GB) en la tienda oficial."
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Arándano",
+    "hex": "#3A384D",
+    "imagen": "motorola-moto-g17--arandano.jpg"
+   },
+   {
+    "nombre": "Celeste",
+    "hex": "#b4d4d4",
+    "imagen": "motorola-moto-g17--celeste.jpg"
+   },
+   {
+    "nombre": "Rosa",
+    "hex": "#903f75",
+    "imagen": "motorola-moto-g17--rosa.jpg"
    }
   ],
   "imagen": true,
@@ -3525,6 +4822,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Celeste\": \"#b4d4d4\", \"Arándano\": \"#3A384D\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Alkosto)."
@@ -3546,6 +4849,18 @@
      "nota": "En stock. Mismo precio en Ktronix y Alkomprar."
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Celeste",
+    "hex": "#b4d4d4",
+    "imagen": "motorola-moto-g17-power--celeste.jpg"
+   },
+   {
+    "nombre": "Arándano",
+    "hex": "#3A384D",
+    "imagen": "motorola-moto-g17-power--arandano.jpg"
    }
   ],
   "imagen": true,
@@ -3603,6 +4918,12 @@
     "key": "memoria",
     "type": "single_line_text_field",
     "value": "256 GB"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Gris\": \"#666d72\", \"Verde\": \"#4f7141\", \"Azul Marino\": \"#404247\"}"
    }
   ],
   "variantes": [
@@ -3614,6 +4935,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Gris",
+    "hex": "#666d72",
+    "imagen": "motorola-moto-g56-5g--gris.jpg"
+   },
+   {
+    "nombre": "Verde",
+    "hex": "#4f7141",
+    "imagen": "motorola-moto-g56-5g--verde.jpg"
+   },
+   {
+    "nombre": "Azul Marino",
+    "hex": "#404247",
+    "imagen": "motorola-moto-g56-5g--azul-marino.jpg"
    }
   ],
   "imagen": true,
@@ -3673,6 +5011,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Gris\": \"#666d72\", \"Lima\": \"#878C6D\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Falabella)."
@@ -3694,6 +5038,18 @@
      "nota": "Precio internet, vendido por Falabella."
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Gris",
+    "hex": "#666d72",
+    "imagen": "motorola-moto-g67--gris.jpg"
+   },
+   {
+    "nombre": "Lima",
+    "hex": "#878C6D",
+    "imagen": "motorola-moto-g67--lima.jpg"
    }
   ],
   "imagen": true,
@@ -3751,6 +5107,12 @@
     "key": "memoria",
     "type": "single_line_text_field",
     "value": "256 GB"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Azul Cobalto\": \"#434a83\", \"Verde Oliva\": \"#b8b45d\", \"Gris Urbano\": \"#3f4644\"}"
    }
   ],
   "variantes": [
@@ -3762,6 +5124,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Azul Cobalto",
+    "hex": "#434a83",
+    "imagen": null
+   },
+   {
+    "nombre": "Verde Oliva",
+    "hex": "#b8b45d",
+    "imagen": null
+   },
+   {
+    "nombre": "Gris Urbano",
+    "hex": "#3f4644",
+    "imagen": "motorola-moto-g85-5g--gris-urbano.jpg"
    }
   ],
   "imagen": true,
@@ -3821,6 +5200,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Esmeralda\": \"#1B4247\", \"Café\": \"#8d7c70\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Motorola Colombia)."
@@ -3842,6 +5227,18 @@
      "nota": "Disponible; única configuración (8/256 GB)."
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Esmeralda",
+    "hex": "#1B4247",
+    "imagen": "motorola-moto-g77--esmeralda.jpg"
+   },
+   {
+    "nombre": "Café",
+    "hex": "#8d7c70",
+    "imagen": "motorola-moto-g77--cafe.jpg"
    }
   ],
   "imagen": true,
@@ -3888,6 +5285,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Azul Ártico\": \"#b5c2cc\", \"Verde Azulado\": \"#174A5B\", \"Rosa Fragola\": \"#b03566\"}"
    }
   ],
   "variantes": [
@@ -3908,6 +5311,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Azul Ártico",
+    "hex": "#b5c2cc",
+    "imagen": null
+   },
+   {
+    "nombre": "Verde Azulado",
+    "hex": "#174A5B",
+    "imagen": null
+   },
+   {
+    "nombre": "Rosa Fragola",
+    "hex": "#b03566",
+    "imagen": "motorola-edge-50-fusion-5g--rosa-fragola.jpg"
    }
   ],
   "imagen": true,
@@ -3955,6 +5375,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Verde\": \"#4f7141\", \"Azul\": \"#1a3256\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Falabella)."
@@ -3985,6 +5411,18 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Verde",
+    "hex": "#4f7141",
+    "imagen": "motorola-edge-60-fusion--verde.jpg"
+   },
+   {
+    "nombre": "Azul",
+    "hex": "#1a3256",
+    "imagen": "motorola-edge-60-fusion--azul.jpg"
    }
   ],
   "imagen": true,
@@ -4029,6 +5467,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "4G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Verde\": \"#8fdbd0\", \"Gris\": \"#9a9a9a\"}"
    }
   ],
   "variantes": [
@@ -4040,6 +5484,18 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Verde",
+    "hex": "#8fdbd0",
+    "imagen": "zte-blade-a35e--verde.jpg"
+   },
+   {
+    "nombre": "Gris",
+    "hex": "#9a9a9a",
+    "imagen": null
    }
   ],
   "imagen": true,
@@ -4083,6 +5539,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "4G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Plateado\": \"#babab8\", \"Verde\": \"#c8eee3\", \"Negro\": \"#242424\"}"
    }
   ],
   "variantes": [
@@ -4094,6 +5556,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Plateado",
+    "hex": "#babab8",
+    "imagen": null
+   },
+   {
+    "nombre": "Verde",
+    "hex": "#c8eee3",
+    "imagen": null
+   },
+   {
+    "nombre": "Negro",
+    "hex": "#242424",
+    "imagen": null
    }
   ],
   "imagen": true,
@@ -4149,6 +5628,12 @@
     "key": "memoria",
     "type": "single_line_text_field",
     "value": "128 GB"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#323232\", \"Amarillo\": \"#f4f1d6\"}"
    }
   ],
   "variantes": [
@@ -4160,6 +5645,18 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#323232",
+    "imagen": null
+   },
+   {
+    "nombre": "Amarillo",
+    "hex": "#f4f1d6",
+    "imagen": null
    }
   ],
   "imagen": true,
@@ -4203,6 +5700,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "4G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Plateado\": \"#d5d1d0\", \"Negro\": \"#35322b\", \"Naranja\": \"#f4633a\"}"
    }
   ],
   "variantes": [
@@ -4214,6 +5717,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Plateado",
+    "hex": "#d5d1d0",
+    "imagen": "zte-blade-a57-pro-5g--plateado.jpg"
+   },
+   {
+    "nombre": "Negro",
+    "hex": "#35322b",
+    "imagen": "zte-blade-a57-pro-5g--negro.jpg"
+   },
+   {
+    "nombre": "Naranja",
+    "hex": "#f4633a",
+    "imagen": null
    }
   ],
   "imagen": true,
@@ -4257,6 +5777,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "4G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Blanco Melody Wave\": \"#f2efea\", \"Multicolor Pop Art\": \"#f5c518\"}"
    }
   ],
   "variantes": [
@@ -4268,6 +5794,18 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Blanco Melody Wave",
+    "hex": "#f2efea",
+    "imagen": "zte-nubia-music-2--blanco-melody-wave.jpg"
+   },
+   {
+    "nombre": "Multicolor Pop Art",
+    "hex": "#f5c518",
+    "imagen": null
    }
   ],
   "imagen": true,
@@ -4314,6 +5852,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#454545\", \"Dorado\": \"#f8f5e1\", \"Morado\": \"#b6b1df\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Mercado Libre)."
@@ -4335,6 +5879,23 @@
      "nota": "256 GB, color negro. Precio leído hoy en la portada de la Tienda Oficial ZTE en Mercado Libre (https://www.mercadolibre.com.co/tienda/zte); la ficha individual pide iniciar sesión y no se abrió."
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#454545",
+    "imagen": "zte-blade-v80-max--negro.jpg"
+   },
+   {
+    "nombre": "Dorado",
+    "hex": "#f8f5e1",
+    "imagen": "zte-blade-v80-max--dorado.jpg"
+   },
+   {
+    "nombre": "Morado",
+    "hex": "#b6b1df",
+    "imagen": "zte-blade-v80-max--morado.jpg"
    }
   ],
   "imagen": true,
@@ -4379,6 +5940,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "4G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Dorado\": \"#f0dccb\", \"Negro\": \"#2a2d32\", \"Blanco\": \"#f5f5f5\"}"
    }
   ],
   "variantes": [
@@ -4390,6 +5957,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Dorado",
+    "hex": "#f0dccb",
+    "imagen": "zte-blade-v80-pro--dorado.jpg"
+   },
+   {
+    "nombre": "Negro",
+    "hex": "#2a2d32",
+    "imagen": "zte-blade-v80-pro--negro.jpg"
+   },
+   {
+    "nombre": "Blanco",
+    "hex": "#f5f5f5",
+    "imagen": null
    }
   ],
   "imagen": true,
@@ -4434,6 +6018,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#1c1c1c\", \"Dorado\": \"#d9c08f\", \"Coral\": \"#f08070\"}"
    }
   ],
   "variantes": [
@@ -4445,6 +6035,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#1c1c1c",
+    "imagen": null
+   },
+   {
+    "nombre": "Dorado",
+    "hex": "#d9c08f",
+    "imagen": null
+   },
+   {
+    "nombre": "Coral",
+    "hex": "#f08070",
+    "imagen": null
    }
   ],
   "imagen": true,
@@ -4489,6 +6096,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#29292d\", \"Plateado\": \"#b2b3be\", \"Dorado\": \"#ffd800\"}"
    }
   ],
   "variantes": [
@@ -4500,6 +6113,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#29292d",
+    "imagen": null
+   },
+   {
+    "nombre": "Plateado",
+    "hex": "#b2b3be",
+    "imagen": null
+   },
+   {
+    "nombre": "Dorado",
+    "hex": "#ffd800",
+    "imagen": null
    }
   ],
   "imagen": true,
@@ -4544,6 +6174,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#2a2a2a\", \"Dorado\": \"#e3d2be\"}"
    }
   ],
   "variantes": [
@@ -4555,6 +6191,18 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#2a2a2a",
+    "imagen": "zte-nubia-air--negro.jpg"
+   },
+   {
+    "nombre": "Dorado",
+    "hex": "#e3d2be",
+    "imagen": "zte-nubia-air--dorado.jpg"
    }
   ],
   "imagen": true,
@@ -4602,6 +6250,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#222327\", \"Plateado\": \"#c0c3c6\", \"Dorado\": \"#e6ac0c\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Mercado Libre)."
@@ -4623,6 +6277,23 @@
      "nota": "256 GB + 8 GB de RAM, color negro (el plateado figura al mismo precio). Precio leído hoy en la portada de la Tienda Oficial ZTE en Mercado Libre (https://www.mercadolibre.com.co/tienda/zte); la ficha individual pide iniciar sesión y no se abrió."
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#222327",
+    "imagen": "zte-nubia-neo-5-5g--negro.jpg"
+   },
+   {
+    "nombre": "Plateado",
+    "hex": "#c0c3c6",
+    "imagen": "zte-nubia-neo-5-5g--plateado.jpg"
+   },
+   {
+    "nombre": "Dorado",
+    "hex": "#e6ac0c",
+    "imagen": "zte-nubia-neo-5-5g--dorado.jpg"
    }
   ],
   "imagen": true,
@@ -4683,6 +6354,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Negro\": \"#24282b\", \"Plateado\": \"#d1d2d6\", \"Dorado\": \"#e8ca36\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Alkosto)."
@@ -4704,6 +6381,23 @@
      "nota": "512 GB + 12 GB de RAM, color negro, en stock."
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Negro",
+    "hex": "#24282b",
+    "imagen": "zte-nubia-neo-5-gt-5g--negro.jpg"
+   },
+   {
+    "nombre": "Plateado",
+    "hex": "#d1d2d6",
+    "imagen": "zte-nubia-neo-5-gt-5g--plateado.jpg"
+   },
+   {
+    "nombre": "Dorado",
+    "hex": "#e8ca36",
+    "imagen": "zte-nubia-neo-5-gt-5g--dorado.jpg"
    }
   ],
   "imagen": true,
@@ -4750,6 +6444,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Blanco amanecer\": \"#e6e8f4\", \"Verde bosque\": \"#2e5753\"}"
    }
   ],
   "variantes": [
@@ -4761,6 +6461,18 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Blanco amanecer",
+    "hex": "#e6e8f4",
+    "imagen": "zte-nubia-focus-2-ultra-5g--blanco-amanecer.jpg"
+   },
+   {
+    "nombre": "Verde bosque",
+    "hex": "#2e5753",
+    "imagen": null
    }
   ],
   "imagen": true,
@@ -4805,6 +6517,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Verde\": \"#394c38\", \"Rosa\": \"#faddd7\", \"Azul\": \"#276787\", \"Medianoche\": \"#232a31\", \"Blanco estelar\": \"#faf6f2\", \"Rojo\": \"#bf0013\"}"
    }
   ],
   "variantes": [
@@ -4816,6 +6534,38 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Verde",
+    "hex": "#394c38",
+    "imagen": "iphone-13--verde.jpg"
+   },
+   {
+    "nombre": "Rosa",
+    "hex": "#faddd7",
+    "imagen": "iphone-13--rosa.jpg"
+   },
+   {
+    "nombre": "Azul",
+    "hex": "#276787",
+    "imagen": "iphone-13--azul.jpg"
+   },
+   {
+    "nombre": "Medianoche",
+    "hex": "#232a31",
+    "imagen": "iphone-13--medianoche.jpg"
+   },
+   {
+    "nombre": "Blanco estelar",
+    "hex": "#faf6f2",
+    "imagen": "iphone-13--blanco-estelar.jpg"
+   },
+   {
+    "nombre": "Rojo",
+    "hex": "#bf0013",
+    "imagen": "iphone-13--rojo.jpg"
    }
   ],
   "imagen": true,
@@ -4861,6 +6611,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Azul\": \"#a0b4c7\", \"Morado\": \"#e6ddeb\", \"Amarillo\": \"#f9e479\", \"Medianoche\": \"#222930\", \"Blanco estelar\": \"#faf6f2\", \"Rojo\": \"#fc0324\"}"
    }
   ],
   "variantes": [
@@ -4872,6 +6628,38 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Azul",
+    "hex": "#a0b4c7",
+    "imagen": "iphone-14--azul.jpg"
+   },
+   {
+    "nombre": "Morado",
+    "hex": "#e6ddeb",
+    "imagen": "iphone-14--morado.jpg"
+   },
+   {
+    "nombre": "Amarillo",
+    "hex": "#f9e479",
+    "imagen": "iphone-14--amarillo.jpg"
+   },
+   {
+    "nombre": "Medianoche",
+    "hex": "#222930",
+    "imagen": "iphone-14--medianoche.jpg"
+   },
+   {
+    "nombre": "Blanco estelar",
+    "hex": "#faf6f2",
+    "imagen": "iphone-14--blanco-estelar.jpg"
+   },
+   {
+    "nombre": "Rojo",
+    "hex": "#fc0324",
+    "imagen": "iphone-14--rojo.jpg"
    }
   ],
   "imagen": true,
@@ -4920,6 +6708,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Rosa\": \"#e3c8ca\", \"Amarillo\": \"#e6e0c1\", \"Verde\": \"#cad4c5\", \"Azul\": \"#ced5d9\", \"Negro\": \"#35393b\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Alkosto)."
@@ -4941,6 +6735,33 @@
      "nota": "En stock (Negro y Azul). Precio de oferta para cualquier medio de pago; precio tachado 4.599.010; con Tarjeta Alkosto 3.099.010 (vigencia 19 al 25-12-2026)."
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Rosa",
+    "hex": "#e3c8ca",
+    "imagen": "iphone-15--rosa.jpg"
+   },
+   {
+    "nombre": "Amarillo",
+    "hex": "#e6e0c1",
+    "imagen": "iphone-15--amarillo.jpg"
+   },
+   {
+    "nombre": "Verde",
+    "hex": "#cad4c5",
+    "imagen": "iphone-15--verde.jpg"
+   },
+   {
+    "nombre": "Azul",
+    "hex": "#ced5d9",
+    "imagen": "iphone-15--azul.jpg"
+   },
+   {
+    "nombre": "Negro",
+    "hex": "#35393b",
+    "imagen": "iphone-15--negro.jpg"
    }
   ],
   "imagen": true,
@@ -4990,6 +6811,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Ultramarino\": \"#9aadf6\", \"Verde azulado\": \"#b0d4d2\", \"Rosa\": \"#f2adda\", \"Blanco\": \"#fafafa\", \"Negro\": \"#3c4042\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Alkosto)."
@@ -5011,6 +6838,33 @@
      "nota": "En stock (Negro y Blanco). Precio de oferta para cualquier medio de pago; tachado 4.649.010; con Tarjeta Alkosto 3.549.010 (vigencia 19 al 25-12-2026)."
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Ultramarino",
+    "hex": "#9aadf6",
+    "imagen": "iphone-16--ultramarino.jpg"
+   },
+   {
+    "nombre": "Verde azulado",
+    "hex": "#b0d4d2",
+    "imagen": "iphone-16--verde-azulado.jpg"
+   },
+   {
+    "nombre": "Rosa",
+    "hex": "#f2adda",
+    "imagen": "iphone-16--rosa.jpg"
+   },
+   {
+    "nombre": "Blanco",
+    "hex": "#fafafa",
+    "imagen": "iphone-16--blanco.jpg"
+   },
+   {
+    "nombre": "Negro",
+    "hex": "#3c4042",
+    "imagen": "iphone-16--negro.jpg"
    }
   ],
   "imagen": true,
@@ -5060,6 +6914,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Lavanda\": \"#dfceea\", \"Salvia\": \"#a9b689\", \"Azul neblina\": \"#96aed1\", \"Blanco\": \"#f5f5f5\", \"Negro\": \"#353839\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Falabella)."
@@ -5081,6 +6941,33 @@
      "nota": "Vendido por Homecenter dentro de falabella.com.co (no por Falabella directamente); disponible, color Azul; tachado 5.949.900. Alkosto, Ktronix y Alkomprar hoy solo listan el iPhone 17 de 512 GB (5.119.010)."
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Lavanda",
+    "hex": "#dfceea",
+    "imagen": "iphone-17--lavanda.jpg"
+   },
+   {
+    "nombre": "Salvia",
+    "hex": "#a9b689",
+    "imagen": "iphone-17--salvia.jpg"
+   },
+   {
+    "nombre": "Azul neblina",
+    "hex": "#96aed1",
+    "imagen": "iphone-17--azul-neblina.jpg"
+   },
+   {
+    "nombre": "Blanco",
+    "hex": "#f5f5f5",
+    "imagen": "iphone-17--blanco.jpg"
+   },
+   {
+    "nombre": "Negro",
+    "hex": "#353839",
+    "imagen": "iphone-17--negro.jpg"
    }
   ],
   "imagen": true,
@@ -5131,6 +7018,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Naranja cósmico\": \"#f77e2d\", \"Azul profundo\": \"#32374a\", \"Plata\": \"#f5f5f5\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Mercado Libre)."
@@ -5152,6 +7045,23 @@
      "nota": "Precio leído en la portada de la tienda oficial de Apple en Mercado Libre (color Naranja cósmico, 20 % OFF, tachado 6.318.900). La ficha del producto (https://www.mercadolibre.com.co/apple-iphone-17-pro-256-gb-naranja-cosmico-distribuidor-autorizado/p/MCO1055308774) pide iniciar sesión y no se pudo abrir. No aparece iPhone 17 Pro en Alkosto, Ktronix, Alkomprar ni Falabella."
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Naranja cósmico",
+    "hex": "#f77e2d",
+    "imagen": "iphone-17-pro--naranja-cosmico.jpg"
+   },
+   {
+    "nombre": "Azul profundo",
+    "hex": "#32374a",
+    "imagen": "iphone-17-pro--azul-profundo.jpg"
+   },
+   {
+    "nombre": "Plata",
+    "hex": "#f5f5f5",
+    "imagen": "iphone-17-pro--plata.jpg"
    }
   ],
   "imagen": true,
@@ -5201,6 +7111,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Naranja cósmico\": \"#f77e2d\", \"Azul profundo\": \"#32374a\", \"Plata\": \"#f5f5f5\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Falabella)."
@@ -5231,6 +7147,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Naranja cósmico",
+    "hex": "#f77e2d",
+    "imagen": "iphone-17-pro-max--naranja-cosmico.jpg"
+   },
+   {
+    "nombre": "Azul profundo",
+    "hex": "#32374a",
+    "imagen": "iphone-17-pro-max--azul-profundo.jpg"
+   },
+   {
+    "nombre": "Plata",
+    "hex": "#f5f5f5",
+    "imagen": "iphone-17-pro-max--plata.jpg"
    }
   ],
   "imagen": true,
@@ -5280,6 +7213,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Borgoña\": \"#4d1821\", \"Glaciar\": \"#e8f2ff\", \"Plata\": \"#f7f7f7\", \"Negro\": \"#3c3c3c\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Alkosto)."
@@ -5317,6 +7256,28 @@
      "nota": "En stock. Precio de oferta para cualquier medio de pago; tachado 6.479.010; con Tarjeta Alkosto 6.099.010."
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Borgoña",
+    "hex": "#4d1821",
+    "imagen": "iphone-18-pro--borgona.jpg"
+   },
+   {
+    "nombre": "Glaciar",
+    "hex": "#e8f2ff",
+    "imagen": "iphone-18-pro--glaciar.jpg"
+   },
+   {
+    "nombre": "Plata",
+    "hex": "#f7f7f7",
+    "imagen": "iphone-18-pro--plata.jpg"
+   },
+   {
+    "nombre": "Negro",
+    "hex": "#3c3c3c",
+    "imagen": "iphone-18-pro--negro.jpg"
    }
   ],
   "imagen": true,
@@ -5367,6 +7328,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Borgoña\": \"#4d1821\", \"Glaciar\": \"#e8f2ff\", \"Plata\": \"#f7f7f7\", \"Negro\": \"#3c3c3c\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Alkosto)."
@@ -5375,18 +7342,18 @@
   "variantes": [
    {
     "etiqueta": "256 GB",
-    "tienda": 6350000,
-    "envio": 80000,
-    "web": 6430000,
-    "ref": null,
-    "fuente": null,
-    "duda": "DUDA: 256 GB más caro que 512 GB"
-   },
-   {
-    "etiqueta": "512 GB",
     "tienda": 6150000,
     "envio": 80000,
     "web": 6230000,
+    "ref": null,
+    "fuente": null,
+    "duda": null
+   },
+   {
+    "etiqueta": "512 GB",
+    "tienda": 6350000,
+    "envio": 80000,
+    "web": 6430000,
     "ref": 6849010,
     "fuente": {
      "variante": "512 GB",
@@ -5396,7 +7363,29 @@
      "fecha": "2026-12-24",
      "nota": "En stock (Azul y Borgoña). Precio de oferta para cualquier medio de pago; tachado 7.049.010; con Tarjeta Alkosto 6.649.010."
     },
-    "duda": "DUDA: 512 GB más barato que 256 GB"
+    "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Borgoña",
+    "hex": "#4d1821",
+    "imagen": "iphone-18-pro-max--borgona.jpg"
+   },
+   {
+    "nombre": "Glaciar",
+    "hex": "#e8f2ff",
+    "imagen": "iphone-18-pro-max--glaciar.jpg"
+   },
+   {
+    "nombre": "Plata",
+    "hex": "#f7f7f7",
+    "imagen": "iphone-18-pro-max--plata.jpg"
+   },
+   {
+    "nombre": "Negro",
+    "hex": "#3c3c3c",
+    "imagen": "iphone-18-pro-max--negro.jpg"
    }
   ],
   "imagen": true,
@@ -5405,7 +7394,7 @@
    "gid://shopify/Collection/531690815717",
    "gid://shopify/Collection/531858948325"
   ],
-  "ahorro": 0.0904,
+  "ahorro": 0.0612,
   "encontrado": true
  },
  {
@@ -5446,6 +7435,12 @@
    },
    {
     "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Blanco estrella\": \"#fafafa\", \"Cielo nocturno\": \"#3c4042\"}"
+   },
+   {
+    "namespace": "tesky",
     "key": "referencia_precio",
     "type": "single_line_text_field",
     "value": "Precio en otras tiendas consultado el 24 de diciembre de 2026 (Alkosto)."
@@ -5467,6 +7462,18 @@
      "nota": "En stock (Azul y Blanco). Sin descuento; con Tarjeta Alkosto 9.799.010 (vigencia 19 al 25-12-2026)."
     },
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Blanco estrella",
+    "hex": "#fafafa",
+    "imagen": "iphone-duo--blanco-estrella.jpg"
+   },
+   {
+    "nombre": "Cielo nocturno",
+    "hex": "#3c4042",
+    "imagen": "iphone-duo--cielo-nocturno.jpg"
    }
   ],
   "imagen": true,
@@ -5514,6 +7521,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Morado\": \"#b7afe6\", \"Azul\": \"#023b63\", \"Verde\": \"#d8efd5\", \"Rojo\": \"#d82e2e\", \"Blanco\": \"#f6f2ef\", \"Negro\": \"#25212b\"}"
    }
   ],
   "variantes": [
@@ -5534,6 +7547,38 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Morado",
+    "hex": "#b7afe6",
+    "imagen": "iphone-12-de-exhibicion--morado.jpg"
+   },
+   {
+    "nombre": "Azul",
+    "hex": "#023b63",
+    "imagen": "iphone-12-de-exhibicion--azul.jpg"
+   },
+   {
+    "nombre": "Verde",
+    "hex": "#d8efd5",
+    "imagen": "iphone-12-de-exhibicion--verde.jpg"
+   },
+   {
+    "nombre": "Rojo",
+    "hex": "#d82e2e",
+    "imagen": "iphone-12-de-exhibicion--rojo.jpg"
+   },
+   {
+    "nombre": "Blanco",
+    "hex": "#f6f2ef",
+    "imagen": "iphone-12-de-exhibicion--blanco.jpg"
+   },
+   {
+    "nombre": "Negro",
+    "hex": "#25212b",
+    "imagen": "iphone-12-de-exhibicion--negro.jpg"
    }
   ],
   "imagen": true,
@@ -5580,6 +7625,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Azul pacífico\": \"#2d4e5c\", \"Oro\": \"#fcebd3\", \"Grafito\": \"#52514d\", \"Plata\": \"#e3e4df\"}"
    }
   ],
   "variantes": [
@@ -5600,6 +7651,28 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Azul pacífico",
+    "hex": "#2d4e5c",
+    "imagen": "iphone-12-pro-de-exhibicion--azul-pacifico.jpg"
+   },
+   {
+    "nombre": "Oro",
+    "hex": "#fcebd3",
+    "imagen": "iphone-12-pro-de-exhibicion--oro.jpg"
+   },
+   {
+    "nombre": "Grafito",
+    "hex": "#52514d",
+    "imagen": "iphone-12-pro-de-exhibicion--grafito.jpg"
+   },
+   {
+    "nombre": "Plata",
+    "hex": "#e3e4df",
+    "imagen": "iphone-12-pro-de-exhibicion--plata.jpg"
    }
   ],
   "imagen": true,
@@ -5646,6 +7719,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Azul pacífico\": \"#2d4e5c\", \"Oro\": \"#fcebd3\", \"Grafito\": \"#52514d\", \"Plata\": \"#e3e4df\"}"
    }
   ],
   "variantes": [
@@ -5666,6 +7745,28 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Azul pacífico",
+    "hex": "#2d4e5c",
+    "imagen": "iphone-12-pro-max-de-exhibicion--azul-pacifico.jpg"
+   },
+   {
+    "nombre": "Oro",
+    "hex": "#fcebd3",
+    "imagen": "iphone-12-pro-max-de-exhibicion--oro.jpg"
+   },
+   {
+    "nombre": "Grafito",
+    "hex": "#52514d",
+    "imagen": "iphone-12-pro-max-de-exhibicion--grafito.jpg"
+   },
+   {
+    "nombre": "Plata",
+    "hex": "#e3e4df",
+    "imagen": "iphone-12-pro-max-de-exhibicion--plata.jpg"
    }
   ],
   "imagen": true,
@@ -5712,6 +7813,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Verde\": \"#394c38\", \"Rosa\": \"#faddd7\", \"Azul\": \"#276787\", \"Medianoche\": \"#232a31\", \"Blanco estelar\": \"#faf6f2\", \"Rojo\": \"#bf0013\"}"
    }
   ],
   "variantes": [
@@ -5723,6 +7830,38 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Verde",
+    "hex": "#394c38",
+    "imagen": "iphone-13-de-exhibicion--verde.jpg"
+   },
+   {
+    "nombre": "Rosa",
+    "hex": "#faddd7",
+    "imagen": "iphone-13-de-exhibicion--rosa.jpg"
+   },
+   {
+    "nombre": "Azul",
+    "hex": "#276787",
+    "imagen": "iphone-13-de-exhibicion--azul.jpg"
+   },
+   {
+    "nombre": "Medianoche",
+    "hex": "#232a31",
+    "imagen": "iphone-13-de-exhibicion--medianoche.jpg"
+   },
+   {
+    "nombre": "Blanco estelar",
+    "hex": "#faf6f2",
+    "imagen": "iphone-13-de-exhibicion--blanco-estelar.jpg"
+   },
+   {
+    "nombre": "Rojo",
+    "hex": "#bf0013",
+    "imagen": "iphone-13-de-exhibicion--rojo.jpg"
    }
   ],
   "imagen": true,
@@ -5769,6 +7908,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Verde alpino\": \"#576856\", \"Plata\": \"#f1f2ed\", \"Oro\": \"#fae7cf\", \"Grafito\": \"#54524f\", \"Azul Sierra\": \"#a7c1d9\"}"
    }
   ],
   "variantes": [
@@ -5780,6 +7925,33 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Verde alpino",
+    "hex": "#576856",
+    "imagen": "iphone-13-pro-de-exhibicion--verde-alpino.jpg"
+   },
+   {
+    "nombre": "Plata",
+    "hex": "#f1f2ed",
+    "imagen": "iphone-13-pro-de-exhibicion--plata.jpg"
+   },
+   {
+    "nombre": "Oro",
+    "hex": "#fae7cf",
+    "imagen": "iphone-13-pro-de-exhibicion--oro.jpg"
+   },
+   {
+    "nombre": "Grafito",
+    "hex": "#54524f",
+    "imagen": "iphone-13-pro-de-exhibicion--grafito.jpg"
+   },
+   {
+    "nombre": "Azul Sierra",
+    "hex": "#a7c1d9",
+    "imagen": "iphone-13-pro-de-exhibicion--azul-sierra.jpg"
    }
   ],
   "imagen": true,
@@ -5826,6 +7998,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Verde alpino\": \"#576856\", \"Plata\": \"#f1f2ed\", \"Oro\": \"#fae7cf\", \"Grafito\": \"#54524f\", \"Azul Sierra\": \"#a7c1d9\"}"
    }
   ],
   "variantes": [
@@ -5837,6 +8015,33 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Verde alpino",
+    "hex": "#576856",
+    "imagen": "iphone-13-pro-max-de-exhibicion--verde-alpino.jpg"
+   },
+   {
+    "nombre": "Plata",
+    "hex": "#f1f2ed",
+    "imagen": "iphone-13-pro-max-de-exhibicion--plata.jpg"
+   },
+   {
+    "nombre": "Oro",
+    "hex": "#fae7cf",
+    "imagen": "iphone-13-pro-max-de-exhibicion--oro.jpg"
+   },
+   {
+    "nombre": "Grafito",
+    "hex": "#54524f",
+    "imagen": "iphone-13-pro-max-de-exhibicion--grafito.jpg"
+   },
+   {
+    "nombre": "Azul Sierra",
+    "hex": "#a7c1d9",
+    "imagen": "iphone-13-pro-max-de-exhibicion--azul-sierra.jpg"
    }
   ],
   "imagen": true,
@@ -5883,17 +8088,23 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Azul\": \"#a0b4c7\", \"Morado\": \"#e6ddeb\", \"Amarillo\": \"#f9e479\", \"Medianoche\": \"#222930\", \"Blanco estelar\": \"#faf6f2\", \"Rojo\": \"#fc0324\"}"
    }
   ],
   "variantes": [
    {
     "etiqueta": "128 GB",
-    "tienda": 1700000,
+    "tienda": 1660000,
     "envio": 35000,
-    "web": 1735000,
+    "web": 1695000,
     "ref": null,
     "fuente": null,
-    "duda": "DUDA: aparece dos veces (1.700.000 y 1.660.000)"
+    "duda": null
    },
    {
     "etiqueta": "256 GB",
@@ -5903,6 +8114,38 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Azul",
+    "hex": "#a0b4c7",
+    "imagen": "iphone-14-de-exhibicion--azul.jpg"
+   },
+   {
+    "nombre": "Morado",
+    "hex": "#e6ddeb",
+    "imagen": "iphone-14-de-exhibicion--morado.jpg"
+   },
+   {
+    "nombre": "Amarillo",
+    "hex": "#f9e479",
+    "imagen": "iphone-14-de-exhibicion--amarillo.jpg"
+   },
+   {
+    "nombre": "Medianoche",
+    "hex": "#222930",
+    "imagen": "iphone-14-de-exhibicion--medianoche.jpg"
+   },
+   {
+    "nombre": "Blanco estelar",
+    "hex": "#faf6f2",
+    "imagen": "iphone-14-de-exhibicion--blanco-estelar.jpg"
+   },
+   {
+    "nombre": "Rojo",
+    "hex": "#fc0324",
+    "imagen": "iphone-14-de-exhibicion--rojo.jpg"
    }
   ],
   "imagen": true,
@@ -5949,6 +8192,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Morado oscuro\": \"#594f63\", \"Oro\": \"#f4e8ce\", \"Plata\": \"#f0f2f2\", \"Negro espacial\": \"#403e3d\"}"
    }
   ],
   "variantes": [
@@ -5960,6 +8209,28 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Morado oscuro",
+    "hex": "#594f63",
+    "imagen": "iphone-14-pro-de-exhibicion--morado-oscuro.jpg"
+   },
+   {
+    "nombre": "Oro",
+    "hex": "#f4e8ce",
+    "imagen": "iphone-14-pro-de-exhibicion--oro.jpg"
+   },
+   {
+    "nombre": "Plata",
+    "hex": "#f0f2f2",
+    "imagen": "iphone-14-pro-de-exhibicion--plata.jpg"
+   },
+   {
+    "nombre": "Negro espacial",
+    "hex": "#403e3d",
+    "imagen": "iphone-14-pro-de-exhibicion--negro-espacial.jpg"
    }
   ],
   "imagen": true,
@@ -6006,6 +8277,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Morado oscuro\": \"#594f63\", \"Oro\": \"#f4e8ce\", \"Plata\": \"#f0f2f2\", \"Negro espacial\": \"#403e3d\"}"
    }
   ],
   "variantes": [
@@ -6026,6 +8303,28 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Morado oscuro",
+    "hex": "#594f63",
+    "imagen": "iphone-14-pro-max-de-exhibicion--morado-oscuro.jpg"
+   },
+   {
+    "nombre": "Oro",
+    "hex": "#f4e8ce",
+    "imagen": "iphone-14-pro-max-de-exhibicion--oro.jpg"
+   },
+   {
+    "nombre": "Plata",
+    "hex": "#f0f2f2",
+    "imagen": "iphone-14-pro-max-de-exhibicion--plata.jpg"
+   },
+   {
+    "nombre": "Negro espacial",
+    "hex": "#403e3d",
+    "imagen": "iphone-14-pro-max-de-exhibicion--negro-espacial.jpg"
    }
   ],
   "imagen": true,
@@ -6072,6 +8371,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Rosa\": \"#e3c8ca\", \"Amarillo\": \"#e6e0c1\", \"Verde\": \"#cad4c5\", \"Azul\": \"#ced5d9\", \"Negro\": \"#35393b\"}"
    }
   ],
   "variantes": [
@@ -6083,6 +8388,33 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Rosa",
+    "hex": "#e3c8ca",
+    "imagen": "iphone-15-de-exhibicion--rosa.jpg"
+   },
+   {
+    "nombre": "Amarillo",
+    "hex": "#e6e0c1",
+    "imagen": "iphone-15-de-exhibicion--amarillo.jpg"
+   },
+   {
+    "nombre": "Verde",
+    "hex": "#cad4c5",
+    "imagen": "iphone-15-de-exhibicion--verde.jpg"
+   },
+   {
+    "nombre": "Azul",
+    "hex": "#ced5d9",
+    "imagen": "iphone-15-de-exhibicion--azul.jpg"
+   },
+   {
+    "nombre": "Negro",
+    "hex": "#35393b",
+    "imagen": "iphone-15-de-exhibicion--negro.jpg"
    }
   ],
   "imagen": true,
@@ -6129,23 +8461,29 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Titanio natural\": \"#837f7d\", \"Titanio azul\": \"#2f4452\", \"Titanio blanco\": \"#dddddd\", \"Titanio negro\": \"#1b1b1b\"}"
    }
   ],
   "variantes": [
    {
     "etiqueta": "128 GB",
-    "tienda": 2680000,
-    "envio": 45000,
-    "web": 2725000,
-    "ref": null,
-    "fuente": null,
-    "duda": "DUDA: 128 GB más caro que 256 GB"
-   },
-   {
-    "etiqueta": "256 GB",
     "tienda": 2590000,
     "envio": 45000,
     "web": 2635000,
+    "ref": null,
+    "fuente": null,
+    "duda": null
+   },
+   {
+    "etiqueta": "256 GB",
+    "tienda": 2680000,
+    "envio": 45000,
+    "web": 2725000,
     "ref": null,
     "fuente": null,
     "duda": null
@@ -6176,6 +8514,28 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Titanio natural",
+    "hex": "#837f7d",
+    "imagen": "iphone-15-pro-de-exhibicion--titanio-natural.jpg"
+   },
+   {
+    "nombre": "Titanio azul",
+    "hex": "#2f4452",
+    "imagen": "iphone-15-pro-de-exhibicion--titanio-azul.jpg"
+   },
+   {
+    "nombre": "Titanio blanco",
+    "hex": "#dddddd",
+    "imagen": "iphone-15-pro-de-exhibicion--titanio-blanco.jpg"
+   },
+   {
+    "nombre": "Titanio negro",
+    "hex": "#1b1b1b",
+    "imagen": "iphone-15-pro-de-exhibicion--titanio-negro.jpg"
    }
   ],
   "imagen": true,
@@ -6222,6 +8582,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Titanio natural\": \"#837f7d\", \"Titanio azul\": \"#2f4452\", \"Titanio blanco\": \"#dddddd\", \"Titanio negro\": \"#1b1b1b\"}"
    }
   ],
   "variantes": [
@@ -6251,6 +8617,28 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Titanio natural",
+    "hex": "#837f7d",
+    "imagen": "iphone-15-pro-max-de-exhibicion--titanio-natural.jpg"
+   },
+   {
+    "nombre": "Titanio azul",
+    "hex": "#2f4452",
+    "imagen": "iphone-15-pro-max-de-exhibicion--titanio-azul.jpg"
+   },
+   {
+    "nombre": "Titanio blanco",
+    "hex": "#dddddd",
+    "imagen": "iphone-15-pro-max-de-exhibicion--titanio-blanco.jpg"
+   },
+   {
+    "nombre": "Titanio negro",
+    "hex": "#1b1b1b",
+    "imagen": "iphone-15-pro-max-de-exhibicion--titanio-negro.jpg"
    }
   ],
   "imagen": true,
@@ -6297,6 +8685,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Titanio del desierto\": \"#bfa48f\", \"Titanio natural\": \"#c2bcb2\", \"Titanio blanco\": \"#f2f1ed\", \"Titanio negro\": \"#3c3c3d\"}"
    }
   ],
   "variantes": [
@@ -6317,6 +8711,28 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Titanio del desierto",
+    "hex": "#bfa48f",
+    "imagen": "iphone-16-pro-de-exhibicion--titanio-del-desierto.jpg"
+   },
+   {
+    "nombre": "Titanio natural",
+    "hex": "#c2bcb2",
+    "imagen": "iphone-16-pro-de-exhibicion--titanio-natural.jpg"
+   },
+   {
+    "nombre": "Titanio blanco",
+    "hex": "#f2f1ed",
+    "imagen": "iphone-16-pro-de-exhibicion--titanio-blanco.jpg"
+   },
+   {
+    "nombre": "Titanio negro",
+    "hex": "#3c3c3d",
+    "imagen": "iphone-16-pro-de-exhibicion--titanio-negro.jpg"
    }
   ],
   "imagen": true,
@@ -6363,6 +8779,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Titanio del desierto\": \"#bfa48f\", \"Titanio natural\": \"#c2bcb2\", \"Titanio blanco\": \"#f2f1ed\", \"Titanio negro\": \"#3c3c3d\"}"
    }
   ],
   "variantes": [
@@ -6374,6 +8796,28 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Titanio del desierto",
+    "hex": "#bfa48f",
+    "imagen": "iphone-16-pro-max-de-exhibicion--titanio-del-desierto.jpg"
+   },
+   {
+    "nombre": "Titanio natural",
+    "hex": "#c2bcb2",
+    "imagen": "iphone-16-pro-max-de-exhibicion--titanio-natural.jpg"
+   },
+   {
+    "nombre": "Titanio blanco",
+    "hex": "#f2f1ed",
+    "imagen": "iphone-16-pro-max-de-exhibicion--titanio-blanco.jpg"
+   },
+   {
+    "nombre": "Titanio negro",
+    "hex": "#3c3c3d",
+    "imagen": "iphone-16-pro-max-de-exhibicion--titanio-negro.jpg"
    }
   ],
   "imagen": true,
@@ -6420,6 +8864,12 @@
     "key": "red",
     "type": "single_line_text_field",
     "value": "5G"
+   },
+   {
+    "namespace": "tesky",
+    "key": "colores",
+    "type": "json",
+    "value": "{\"Naranja cósmico\": \"#f77e2d\", \"Azul profundo\": \"#32374a\", \"Plata\": \"#f5f5f5\"}"
    }
   ],
   "variantes": [
@@ -6431,6 +8881,23 @@
     "ref": null,
     "fuente": null,
     "duda": null
+   }
+  ],
+  "colores": [
+   {
+    "nombre": "Naranja cósmico",
+    "hex": "#f77e2d",
+    "imagen": "iphone-17-pro-max-de-exhibicion--naranja-cosmico.jpg"
+   },
+   {
+    "nombre": "Azul profundo",
+    "hex": "#32374a",
+    "imagen": "iphone-17-pro-max-de-exhibicion--azul-profundo.jpg"
+   },
+   {
+    "nombre": "Plata",
+    "hex": "#f5f5f5",
+    "imagen": "iphone-17-pro-max-de-exhibicion--plata.jpg"
    }
   ],
   "imagen": true,
