@@ -18,7 +18,7 @@
 - **Activar los medios de pago** (tarjeta de crédito, Nequi, Daviplata). Es la causa más probable de que todo salga "Agotado": la tienda devuelve "agotado" incluso en productos sin control de existencias.
 - **Envío:** dejar solo la tarifa de $0 (hoy hay otra de $14.951).
 - **Recogida en tienda:** activarla. La dirección del local ya quedó puesta en la ubicación.
-- **Políticas:** reemplazar las de Nimbret (en inglés) por las de Tesky.
+- **Políticas:** pegar las seis de `docs/politicas-para-pegar.html` (botón Copiar en cada una) en Configuración → Políticas. La conexión no tiene permiso para guardarlas.
 - **Existencias:** decidir si se lleva control. Hoy la tienda vende aunque no haya equipo.
 
 Ya resueltos: zona horaria (Bogotá), correo (infotesky@gmail.com), dominio (teskycell.com), dirección del local.
@@ -40,12 +40,14 @@ Recomendación: empezar con la 1 y pasar a la 2 cuando haya volumen.
 |---|---|---|
 | 1 | Videos 6 a 10 | Hechos (129 créditos). Falta que el dueño los oiga, los pase por su sistema de edición y confirme los precios antes de publicar |
 | 2 | Píxel personalizado de TikTok con los eventos de formulario y WhatsApp | Cuando haya identificador del píxel |
-| 3 | Actualizar `docs/politicas.md` a la tienda de hoy | Pendiente |
+| 3 | Políticas actualizadas a la tienda de hoy | Hecho el texto; páginas Garantía y Contacto ya actualizadas en la tienda. Falta que el dueño pegue las seis políticas |
 | 4 | Correos automáticos (bienvenida, carrito abandonado) | Textos en `docs/emails.md`; se activan en el administrador |
 | 5 | Reseñas y ajustes de buscadores | Aplazado |
 
 ## Decisiones abiertas
 
+- Dos páginas viejas de Nimbret siguen publicadas: `/pages/customer-stories` (reseñas de la almohada) y `/pages/contact` (en inglés). Ocultarlas o dejarlas.
+- Corrección guardada en el tema y sin publicar: la respuesta "¿Tiene garantía?" de las páginas de producto decía "Todos los equipos son nuevos".
 - 21 variantes donde otra tienda vende más barato que Tesky (`docs/catalogo/precios.md`).
 - Modelos que no coinciden con lo que se vende en Colombia (ZTE A57 Pro "5G", memorias con RAM ampliada, Camon 50 Pro 5G).
 - La ventana del 5 % al tocar "atrás": se puede apagar si Google o TikTok la objetan.

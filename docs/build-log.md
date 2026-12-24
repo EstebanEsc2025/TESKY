@@ -170,3 +170,12 @@ Pedido del dueño en 18 puntos. Hecho:
 - **Publicado Tesky v9** (id 169524330725) con autorización del dueño. Después se corrigió y publicó el enlace "Tienda" de la barra inferior, que apuntaba a una página inexistente. Comprobado en vivo: inicio, cuatro productos, formulario, logos, barra inferior, páginas principales, sin errores de Liquid ni desbordes.
 - **Regla de despliegue aplicada:** después de cada subida por URL se ejecutó `rebase` en `theme_bash` y se revisó el archivo antes de publicar. Las etiquetas de ajuste tipo `url` no admiten valor por defecto: Shopify rechaza el archivo en silencio.
 - Las pruebas automáticas seguidas hicieron que la tienda respondiera 429 unos minutos; conviene espaciarlas.
+
+## 2026-12-24 · Videos 6 a 10 y políticas
+
+- Videos 6 a 10 hechos (detalle en `docs/marketing/formatos.md`, sección 13). 129 créditos; saldo 1.213.
+- Políticas reescritas en `docs/politicas.md`: solo celulares y tabletas, equipos nuevos y de exhibición con su garantía legal (un año y tres meses si no se indica otra, artículo 8 de la Ley 1480), de contado o financiado con las cinco financieras, precio de otras tiendas como referencia con fecha, color sujeto a confirmación, código de bienvenida, datos que pide el formulario de financiación y su paso por WhatsApp, datos de contacto reales. Se quitaron accesorios y contraentrega.
+- `shopPolicyUpdate` sigue denegado (falta el permiso `write_legal_policies`). Se dejó `docs/politicas-para-pegar.html` con un botón Copiar por política.
+- Páginas Garantía y Contacto actualizadas en la tienda (`pageUpdate`) y comprobadas en vivo.
+- Corrección guardada en el tema en vivo y pendiente de publicar: la respuesta "¿Tiene garantía?" del producto decía "Todos los equipos son nuevos".
+- Observado: siguen publicadas dos páginas de Nimbret (`customer-stories` y `contact`). No se tocaron.
