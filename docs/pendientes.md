@@ -4,7 +4,7 @@
 
 | # | Qué falta | Para qué |
 |---|---|---|
-| 1 | Garantía en meses, equipos nuevos y de exhibición | Mostrarla en cada producto |
+| 1 | Volver a pegar la política de reembolso (ya dice 12 y 6 meses) desde `docs/politicas-para-pegar.html` | La conexión no puede guardar políticas |
 | 2 | Estado de los iPhone de exhibición (batería, caja, accesorios, detalles) y qué colores hay de cada uno | Describirlos con honestidad y no ofrecer colores que no hay |
 | 3 | Cuenta de Instagram de Tesky | Ponerla en la web y conectar publicación y anuncios |
 | 4 | Terminar TikTok Ads cuando estén los 10 videos: cuenta de anuncios, medio de pago, píxel (pasos en `docs/marketing/tiktok-ads.md`) | Pautar |

@@ -1,5 +1,6 @@
 {% doc %}
-  Promesa Tesky: lista corta de garantías del producto.
+  Promesa Tesky: lista corta de garantías del producto. La garantía en meses sale de los ajustes del bloque
+  (una para nuevos y otra para la etiqueta "exhibicion"); el metacampo tesky.garantia_meses la reemplaza en un producto.
   @example
   {% content_for 'block', type: 'tk-promise', id: 'tk-promise' %}
 {% enddoc %}
@@ -13,7 +14,16 @@
       {%- if i == 1 and p.tags contains 'exhibicion' -%}{%- assign txt = block.settings.item_1_exhibition -%}{%- endif -%}
       {%- if txt != blank -%}<li>{% render 'tk-icon', name: 'check', size: 20 %}<span>{{ txt | escape }}</span></li>{%- endif -%}
     {%- endfor -%}
-    {%- if p.metafields.tesky.garantia_meses.value -%}<li>{% render 'tk-icon', name: 'shield', size: 20 %}<span>Garantía de {{ p.metafields.tesky.garantia_meses.value }} meses</span></li>{%- endif -%}
+    {%- liquid
+      assign gar = block.settings.warranty
+      if p.tags contains 'exhibicion'
+        assign gar = block.settings.warranty_exhibition
+      endif
+      if p.metafields.tesky.garantia_meses.value
+        assign gar = 'Garantía de ' | append: p.metafields.tesky.garantia_meses.value | append: ' meses'
+      endif
+    -%}
+    {%- if gar != blank -%}<li>{% render 'tk-icon', name: 'shield', size: 20 %}<span>{{ gar | escape }}</span></li>{%- endif -%}
   </ul>
 </div>
 {% stylesheet %}
@@ -26,6 +36,8 @@
 {"type":"text","id":"item_2","label":"Punto 2","default":"IMEI registrado y homologado"},
 {"type":"text","id":"item_3","label":"Punto 3","default":"Envío asegurado hasta tu puerta"},
 {"type":"text","id":"item_4","label":"Punto 4","default":"Atención de una tienda real, por WhatsApp o en el local"},
-{"type":"text","id":"item_5","label":"Punto 5"}],
+{"type":"text","id":"item_5","label":"Punto 5"},
+{"type":"text","id":"warranty","label":"Garantía (equipos nuevos)","default":"Garantía de 12 meses"},
+{"type":"text","id":"warranty_exhibition","label":"Garantía (equipos de exhibición)","default":"Garantía de 6 meses"}],
 "presets":[{"name":"Tesky · Promesa"}]}
 {% endschema %}

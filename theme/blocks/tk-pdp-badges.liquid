@@ -1,5 +1,5 @@
 {% doc %}
-  Sellos cortos bajo el título del producto: estado y red. Los productos con la etiqueta "exhibicion" muestran otro estado.
+  Sellos cortos bajo el título del producto: estado, red y garantía. Los productos con la etiqueta "exhibicion" muestran otro estado.
   @example
   {% content_for 'block', type: 'tk-pdp-badges', id: 'tk-badges' %}
 {% enddoc %}
@@ -7,7 +7,14 @@
 <div class="tk-badges" {{ block.shopify_attributes }}>
   {%- if p.tags contains 'exhibicion' -%}<span class="tk-badge tk-badge--warn">{{ block.settings.state_exhibition | escape }}</span>{%- elsif block.settings.state != blank -%}<span class="tk-badge">{{ block.settings.state | escape }}</span>{%- endif -%}
   {%- if p.metafields.tesky.red.value -%}<span class="tk-badge">{{ p.metafields.tesky.red.value | escape }}</span>{%- endif -%}
+  {%- liquid
+    assign gar = block.settings.warranty
+    if p.tags contains 'exhibicion'
+      assign gar = block.settings.warranty_exhibition
+    endif
+  -%}
+  {%- if gar != blank -%}<span class="tk-badge">{{ gar | escape }}</span>{%- endif -%}
 </div>
 {% schema %}
-{"name":"Tesky · Sellos","settings":[{"type":"text","id":"state","label":"Estado","default":"Nuevo y sellado"},{"type":"text","id":"state_exhibition","label":"Estado (productos con la etiqueta exhibicion)","default":"De exhibición"}],"presets":[{"name":"Tesky · Sellos"}]}
+{"name":"Tesky · Sellos","settings":[{"type":"text","id":"state","label":"Estado","default":"Nuevo y sellado"},{"type":"text","id":"state_exhibition","label":"Estado (productos con la etiqueta exhibicion)","default":"De exhibición"},{"type":"text","id":"warranty","label":"Garantía (equipos nuevos)","default":"Garantía 12 meses"},{"type":"text","id":"warranty_exhibition","label":"Garantía (equipos de exhibición)","default":"Garantía 6 meses"}],"presets":[{"name":"Tesky · Sellos"}]}
 {% endschema %}

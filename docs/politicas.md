@@ -2,7 +2,7 @@
 
 Versión del 24 de diciembre de 2026. Dónde van: Configuración → Políticas, cada bloque en la política con el mismo nombre.
 Son textos de trabajo: conviene que un abogado los revise antes de pautar.
-Pendiente del dueño: los meses de garantía de los equipos nuevos y de los de exhibición. Mientras no se definan, el texto remite al término legal.
+Garantía definida por el dueño el 24 de diciembre de 2026: 12 meses los equipos nuevos y 6 meses los de exhibición.
 
 ---
 
@@ -14,9 +14,9 @@ Esta política aplica a las compras hechas en teskycell.com y se rige por el Est
 
 **Reversión del pago.** Si pagaste con tarjeta u otro instrumento de pago electrónico, puedes pedir la reversión del pago cuando seas objeto de fraude, la operación no haya sido solicitada, el producto no sea recibido, no corresponda a lo solicitado o sea defectuoso (artículo 51 de la Ley 1480 de 2011). Debes presentar la queja ante Tesky y notificar al emisor del instrumento de pago dentro de los cinco (5) días hábiles siguientes a la fecha en que conociste el hecho.
 
-**Garantía de los equipos nuevos.** Los equipos marcados como "Nuevo y sellado" tienen garantía legal. Su término es el que informa el fabricante o el que se indica en la página del producto y en la factura; si no se indica, es de un (1) año (artículo 8 de la Ley 1480 de 2011).
+**Garantía de los equipos nuevos.** Los equipos marcados como "Nuevo y sellado" tienen garantía de doce (12) meses, contados desde la entrega.
 
-**Garantía de los equipos de exhibición.** Los equipos marcados como "De exhibición" no son nuevos ni vienen sellados. Su término de garantía se informa en la página del producto y en la factura; si no se indica, es de tres (3) meses (artículo 8 de la Ley 1480 de 2011). Antes de comprar puedes pedirnos por WhatsApp el estado del equipo.
+**Garantía de los equipos de exhibición.** Los equipos marcados como "De exhibición" no son nuevos ni vienen sellados. Tienen garantía de seis (6) meses, contados desde la entrega. Antes de comprar puedes pedirnos por WhatsApp el estado del equipo.
 
 **Qué cubre.** La garantía cubre defectos de calidad, idoneidad y funcionamiento. No cubre daños por golpes, humedad, sobrecargas eléctricas, uso indebido, intervención de terceros no autorizados ni desgaste normal.
 
