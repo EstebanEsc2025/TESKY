@@ -50,7 +50,7 @@ Lectura de la tabla:
 - Las historias y sketches hechos con IA se publican como dramatización y con la etiqueta de contenido generado con IA.
 - Todo video termina con un llamado a la acción dicho por la persona y repetido en pantalla. Por ahora: "Pide tu cupo en nuestra página".
 - Solo hay dos formas de pago: **de contado** y **financiado**. Financiado significa que una financiera aliada hace el estudio y es ella la que da las cuotas. No se habla de "a cuotas" como una forma aparte (corrección del dueño, 2026-12-24). En los videos no se dice "con descuento".
-- Financieras: en Android, Addi, Alocrédito, PayJoy y Krediya; en iPhone, solo Cash 24/7.
+- Financieras: en Android, Addi, Alo Credit, PayJoy y Krediya; en iPhone, solo Cash 24/7.
 - No se generan con IA equipos concretos ni el local: eso debe ser material real.
 
 ## 6. Variaciones para aprender rápido

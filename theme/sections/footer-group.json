@@ -15,7 +15,8 @@
     "tk_popup": {
       "type": "tk-popup",
       "settings": {
-        "enabled": false
+        "enabled": true,
+        "code": "BIENVENIDO5"
       }
     },
     "tk_wa_float": {
