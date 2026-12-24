@@ -21,7 +21,7 @@
           "type": "pregunta",
           "settings": {
             "q": "¿Cuál es la diferencia entre a cuotas y financiado?",
-            "a": "<p><strong>A cuotas:</strong> si ya tienes cupo con Addi, Sistecrédito o Sumas, lo usas para cualquier equipo que tu cupo cubra. <strong>Financiado:</strong> un asesor hace el estudio contigo por WhatsApp con PayJoy o Krediya y te dice qué equipos puedes llevar. La aprobación y las condiciones las define cada entidad.</p>"
+            "a": "<p><strong>A cuotas:</strong> pagas con tu cupo de Addi o Alocrédito, si cubre el valor del equipo. <strong>Financiado:</strong> un asesor hace el estudio contigo por WhatsApp con PayJoy o Krediya y te dice qué equipos puedes llevar. La aprobación y las condiciones las define cada entidad.</p>"
           }
         },
         "q3": {
@@ -34,8 +34,8 @@
         "q4": {
           "type": "pregunta",
           "settings": {
-            "q": "¿Puedo pagar contraentrega?",
-            "a": "<p>En las zonas donde la transportadora lo permite. Te confirmamos antes de despachar.</p>"
+            "q": "¿Qué medios de pago reciben?",
+            "a": "<p>Tarjeta de crédito, Nequi y Daviplata. A cuotas con Addi o Alocrédito, y financiado con PayJoy o Krediya con la ayuda de un asesor.</p>"
           }
         },
         "q5": {

@@ -201,30 +201,48 @@
           "type": "metodo",
           "settings": {
             "visible": true,
-            "name": "Addi",
-            "text": "A cuotas con tu cupo: sirve para cualquier equipo que tu cupo cubra.",
-            "mode": "asesor"
+            "name": "Tarjeta de crédito",
+            "text": "Pagas en línea, en el último paso de la compra.",
+            "mode": "pagar"
           }
         },
         "p2": {
           "type": "metodo",
           "settings": {
             "visible": true,
-            "name": "Sistecrédito",
-            "text": "A cuotas con tu cupo: sirve para cualquier equipo que tu cupo cubra.",
-            "mode": "asesor"
+            "name": "Nequi",
+            "text": "Pagas desde tu app, en el último paso de la compra.",
+            "mode": "pagar"
           }
         },
         "p3": {
           "type": "metodo",
           "settings": {
             "visible": true,
-            "name": "Sumas",
-            "text": "A cuotas con tu cupo: sirve para cualquier equipo que tu cupo cubra.",
-            "mode": "asesor"
+            "name": "Daviplata",
+            "text": "Pagas desde tu app, en el último paso de la compra.",
+            "mode": "pagar"
           }
         },
         "p4": {
+          "type": "metodo",
+          "settings": {
+            "visible": true,
+            "name": "Addi",
+            "text": "A cuotas. Lo eliges al pagar, si tu cupo cubre el valor del equipo.",
+            "mode": "pagar"
+          }
+        },
+        "p5": {
+          "type": "metodo",
+          "settings": {
+            "visible": true,
+            "name": "Alocrédito",
+            "text": "A cuotas. Lo eliges al pagar, si tu cupo cubre el valor del equipo.",
+            "mode": "pagar"
+          }
+        },
+        "p6": {
           "type": "metodo",
           "settings": {
             "visible": true,
@@ -234,7 +252,7 @@
             "logo": "shopify://shop_images/tesky-payjoy.png"
           }
         },
-        "p5": {
+        "p7": {
           "type": "metodo",
           "settings": {
             "visible": true,
@@ -243,34 +261,16 @@
             "mode": "asesor",
             "logo": "shopify://shop_images/tesky-krediya.png"
           }
-        },
-        "p6": {
-          "type": "metodo",
-          "settings": {
-            "visible": true,
-            "name": "Contraentrega",
-            "text": "Pagas cuando recibes, donde la transportadora lo permita.",
-            "mode": "pagar"
-          }
-        },
-        "p7": {
-          "type": "metodo",
-          "settings": {
-            "visible": true,
-            "name": "PSE y tarjetas",
-            "text": "Débito, crédito y billeteras.",
-            "mode": "pagar"
-          }
         }
       },
       "block_order": [
-        "p1",
-        "p2",
-        "p3",
         "p4",
         "p5",
         "p6",
-        "p7"
+        "p7",
+        "p1",
+        "p2",
+        "p3"
       ],
       "settings": {}
     },
@@ -294,7 +294,7 @@
           "type": "pregunta",
           "settings": {
             "q": "¿Cuál es la diferencia entre a cuotas y financiado?",
-            "a": "<p><strong>A cuotas:</strong> si ya tienes cupo con Addi, Sistecrédito o Sumas, lo usas para cualquier equipo que tu cupo cubra. <strong>Financiado:</strong> un asesor hace el estudio contigo por WhatsApp con PayJoy o Krediya y te dice qué equipos puedes llevar. La aprobación y las condiciones las define cada entidad.</p>"
+            "a": "<p><strong>A cuotas:</strong> pagas con tu cupo de Addi o Alocrédito, si cubre el valor del equipo. <strong>Financiado:</strong> un asesor hace el estudio contigo por WhatsApp con PayJoy o Krediya y te dice qué equipos puedes llevar. La aprobación y las condiciones las define cada entidad.</p>"
           }
         },
         "q3": {

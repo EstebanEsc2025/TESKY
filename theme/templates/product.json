@@ -200,7 +200,7 @@
           "type": "pregunta",
           "settings": {
             "q": "¿Cómo lo pago a cuotas o financiado?",
-            "a": "<p><strong>A cuotas:</strong> si ya tienes cupo con Addi, Sistecrédito o Sumas, lo usas si cubre el valor del equipo. <strong>Financiado:</strong> pide tu estudio y un asesor te dice por WhatsApp, con PayJoy o Krediya, qué equipos puedes llevar.</p>"
+            "a": "<p><strong>A cuotas:</strong> con tu cupo de Addi o Alocrédito, si cubre el valor del equipo. <strong>Financiado:</strong> pide tu estudio y un asesor te dice por WhatsApp, con PayJoy o Krediya, qué equipos puedes llevar.</p>"
           }
         },
         "q2": {
