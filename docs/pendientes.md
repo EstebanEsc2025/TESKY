@@ -18,6 +18,7 @@
 - **Activar los medios de pago** (tarjeta de crédito, Nequi, Daviplata). Es la causa más probable de que todo salga "Agotado": la tienda devuelve "agotado" incluso en productos sin control de existencias.
 - **Envío:** dejar solo la tarifa de $0 (hoy hay otra de $14.951).
 - **Recogida en tienda:** activarla. La dirección del local ya quedó puesta en la ubicación.
+- **Colección "Home page" de Nimbret:** quitarla del canal Tienda online (el dueño dijo que sí; la conexión bloquea esa operación). Aparece en la lista de categorías.
 - **Existencias:** decidir si se lleva control. Hoy la tienda vende aunque no haya equipo.
 
 Ya resueltos: zona horaria (Bogotá), correo (infotesky@gmail.com), dominio (teskycell.com), dirección del local, políticas (pegadas por el dueño el 24 de diciembre).
@@ -45,7 +46,6 @@ Recomendación: empezar con la 1 y pasar a la 2 cuando haya volumen.
 
 ## Decisiones abiertas
 
-- La colección "Home page" de Nimbret sigue publicada y aparece en la lista de categorías. Ocultarla o dejarla.
 - 21 variantes donde otra tienda vende más barato que Tesky (`docs/catalogo/precios.md`).
 - Modelos que no coinciden con lo que se vende en Colombia (ZTE A57 Pro "5G", memorias con RAM ampliada, Camon 50 Pro 5G).
 - La ventana del 5 % al tocar "atrás": se puede apagar si Google o TikTok la objetan.
