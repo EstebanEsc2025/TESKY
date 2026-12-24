@@ -49,7 +49,8 @@ Lectura de la tabla:
 - Presentadora de marca, nunca clienta; solo afirmaciones aprobadas; ningún precio inventado.
 - Las historias y sketches hechos con IA se publican como dramatización y con la etiqueta de contenido generado con IA.
 - Todo video termina con un llamado a la acción dicho por la persona y repetido en pantalla. Por ahora: "Pide tu cupo en nuestra página".
-- Las formas de pago se dicen así: "a cuotas, financiado o de contado". En los videos no se dice "con descuento".
+- Solo hay dos formas de pago: **de contado** y **financiado**. Financiado significa que una financiera aliada hace el estudio y es ella la que da las cuotas. No se habla de "a cuotas" como una forma aparte (corrección del dueño, 2026-12-24). En los videos no se dice "con descuento".
+- Financieras: en Android, Addi, Alocrédito, PayJoy y Krediya; en iPhone, solo Cash 24/7.
 - No se generan con IA equipos concretos ni el local: eso debe ser material real.
 
 ## 6. Variaciones para aprender rápido
@@ -137,3 +138,7 @@ Saldo al cotizar: 1.455 créditos. Repetir un clip que salga mal cuesta lo mismo
 - Duraciones finales: video 1, 18,9 s; video 2, 19,1 s; video 3, 18,2 s; video 4, 33,2 s; video 5, 21,8 s.
 - Los prompts de edición tienen ahora una sección de CTA final obligatoria.
 - Costo de este ajuste: 20 créditos. Saldo: 1.342.
+
+## 12. Corrección de formas de pago (2026-12-24)
+
+El dueño aclaró que no existe "a cuotas" como forma aparte: es de contado o financiado. Los videos 1, 2, 3 y 5 no lo contradicen. El video 4 sí dice en voz alta "a cuotas, financiado o de contado" y su prompt de edición pide tres tarjetas; el dueño dijo que no hace falta cambiar los videos hechos, pero se le avisó de este caso. Los videos 6 a 10 usan la regla nueva.

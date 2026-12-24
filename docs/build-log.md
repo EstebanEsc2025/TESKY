@@ -130,3 +130,14 @@ Ruling: se añade un segundo elemento en movimiento (antes solo el video) — lo
 - **No comprobado**: compra real (no hay pagos activos; todo sigue saliendo "Agotado"), y la ventana de bienvenida con un código real.
 - **Costo**: no se gastaron créditos de Higgsfield en este ciclo.
 - **Publicado Tesky v6** con el sí del dueño ("Publicar Tesky v6"). Comprobado en vivo, en celular: orden del inicio (iPhone primero, recomendaciones con Apple al frente), sin accesorios ni "Hot picks", medios de pago nuevos, 12 enlaces de menú y pie sin errores, tres pestañas en producto, páginas de iPhone, exhibición, crédito y preguntas sin errores de Liquid ni desbordes. Catálogo: 93 publicados, 93 correctos. La ventana del 5 % sigue apagada.
+
+## 2026-12-24 · Android en el inicio, dos formas de pago y Cash 24/7 (tema v7)
+
+- Regla del envío incluido confirmada por el dueño: $15.000 + 1 %.
+- Colección automática **Android** (marca distinta de Apple y tipo Celular), publicada. Menú principal: iPhone, Android, iPhone de exhibición, Ofertas, Crédito, Nuestra tienda.
+- Corrección del dueño: solo hay **de contado** y **financiado**; la financiera aliada es la que da las cuotas según el estudio. Se quitó la pestaña "A cuotas" y todos los textos que la trataban como forma aparte (barra de anuncios, franja de confianza, tarjetas, preguntas frecuentes, página de crédito, formulario, pie).
+- Financieras: Android → Addi, Alocrédito, PayJoy, Krediya. iPhone (todo producto de marca Apple, nuevos y de exhibición) → solo Cash 24/7.
+- Inicio: fila "Android" debajo de "Recomendaciones de la semana".
+- Queda "a cuotas" únicamente en el titular del inicio, que el dueño pidió conservar.
+- Copia **Tesky v7** (id 169504932069). Comprobado en celular: orden del inicio, dos pestañas, Cash 24/7 en iPhone 17 y en un iPhone de exhibición, cuatro financieras en un Samsung, botón "Pide tu estudio" que lleva al formulario con el equipo y la forma de pago, página de crédito, colección Android sin iPhone, sin errores de Liquid ni desbordes.
+- Tropiezo: Shopify rechazó en silencio el bloque de pago por una etiqueta de ajuste demasiado larga (81 caracteres). Con etiquetas cortas entró. Conviene mantenerlas por debajo de unos 50.
