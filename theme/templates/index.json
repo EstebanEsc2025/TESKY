@@ -110,29 +110,29 @@
         "m1": {
           "type": "ficha",
           "settings": {
+            "label": "iPhone",
+            "link": "shopify://collections/iphone"
+          }
+        },
+        "m2": {
+          "type": "ficha",
+          "settings": {
             "label": "Samsung",
             "link": "/collections/celulares?filter.p.vendor=Samsung"
           }
         },
-        "m2": {
+        "m3": {
           "type": "ficha",
           "settings": {
             "label": "Xiaomi",
             "link": "/collections/celulares?filter.p.vendor=Xiaomi"
           }
         },
-        "m3": {
+        "m4": {
           "type": "ficha",
           "settings": {
             "label": "Motorola",
             "link": "/collections/celulares?filter.p.vendor=Motorola"
-          }
-        },
-        "m4": {
-          "type": "ficha",
-          "settings": {
-            "label": "Apple",
-            "link": "/collections/celulares?filter.p.vendor=Apple"
           }
         },
         "m5": {
@@ -336,16 +336,39 @@
       "type": "tk-hot-picks",
       "settings": {
         "collection": "mas-vendidos",
-        "limit": 5
+        "limit": 8,
+        "title": "Recomendaciones de la semana",
+        "text": "De cada marca, los que más ahorro tienen frente a otras tiendas."
+      }
+    },
+    "iphone": {
+      "type": "tk-hot-picks",
+      "settings": {
+        "collection": "iphone",
+        "limit": 10,
+        "title": "iPhone",
+        "text": "Nuevos y sellados. A cuotas, financiados o de contado.",
+        "cta": "Lo quiero"
+      }
+    },
+    "exhib": {
+      "type": "tk-products",
+      "settings": {
+        "title": "iPhone de exhibición",
+        "collection": "iphone-de-exhibicion",
+        "limit": 8,
+        "mist": true
       }
     }
   },
   "order": [
     "hero",
     "trust",
+    "iphone",
     "hot",
     "brands",
     "budget",
+    "exhib",
     "best",
     "pay",
     "local",
