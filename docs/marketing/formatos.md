@@ -71,11 +71,11 @@ Así se sabe si lo que funcionó fue el gancho, el tema o el cierre.
 | 3 | 5 · Crédito | 18 s | Comprar bien | ¿Te negaron el crédito? No es el final | Hecho |
 | 4 | 9 · Historia | 32 s | Año nuevo | Se le apagó el celular el 31 a las 11:58 | Hecho |
 | 5 | 6 · Sketch | 18 s | Año nuevo | Cómo decir que tu celular ya no da más, sin decirlo | Hecho |
-| 6 | 3 · Por presupuesto | 40 s | Comprar bien | No sabes qué celular comprar: 2 opciones según tu bolsillo | Falta: 2 modelos reales con precio y fotos |
-| 7 | 1 · Gancho de precio | 8 s | Año nuevo | [Modelo] de contado: $[precio] | Falta: oferta y foto real |
-| 8 | 4 · Bajó de precio | 25 s | Año nuevo | En enero bajamos el [modelo]: te cuento por qué | Falta: promoción real |
-| 9 | 8 · Cómo se compra | 25 s | Comprar bien | Pide tu cupo en 1 minuto | Falta: tienda en pesos y español |
-| 10 | 7 · ¿Vale la pena? | 60 s | Comprar bien | ¿Vale la pena el [modelo] en 2027? | Falta: video o fotos reales del equipo |
+| 6 | 3 · Por presupuesto | 35 s | Comprar bien | ¿Qué iPhone comprar? 2 opciones según tu bolsillo (iPhone 13 y iPhone 17) | Hecho |
+| 7 | 1 · Gancho de precio | 8 s | Año nuevo | iPhone 17 de contado, en sus cinco colores | Hecho (sin voz, con fotos oficiales) |
+| 8 | Compara antes de comprar (en vez de 4 · Bajó de precio) | 21 s | Comprar bien | Antes de comprar un iPhone, haz esto | Hecho. Se cambió el tipo porque no hay una promoción real |
+| 9 | 8 · Cómo se compra | 21 s | Comprar bien | Cotiza tu celular financiado en 1 minuto | Hecho |
+| 10 | 7 · ¿Vale la pena? | 43 s | Comprar bien | ¿Vale la pena el iPhone 17 en 2027? | Hecho |
 
 ### Guiones de los que se pueden hacer ya
 
@@ -142,3 +142,19 @@ Saldo al cotizar: 1.455 créditos. Repetir un clip que salga mal cuesta lo mismo
 ## 12. Corrección de formas de pago (2026-12-24)
 
 El dueño aclaró que no existe "a cuotas" como forma aparte: es de contado o financiado. Los videos 1, 2, 3 y 5 no lo contradicen. El video 4 sí dice en voz alta "a cuotas, financiado o de contado" y su prompt de edición pide tres tarjetas; el dueño dijo que no hace falta cambiar los videos hechos, pero se le avisó de este caso. Los videos 6 a 10 usan la regla nueva.
+
+## 13. Videos 6 a 10 hechos (2026-12-24)
+
+- Costo: 129 créditos (11 clips con presentador, 1 crédito por segundo). El video 7 no costó nada: se armó con las fotos oficiales. Saldo: 1.213.
+- Reparto: la presentadora hace el 6 y el 9; el presentador, el 8 y el 10. Misma referencia de imagen y de voz que en los videos 1 a 5.
+- **Los precios no se dicen en voz alta.** Van escritos en la edición, para poder cambiarlos sin regenerar el video. Precios de contado con envío incluido, del 24 de diciembre de 2026: iPhone 13 de 128 GB, $2.090.000; iPhone 17 de 256 GB, $3.705.000.
+- **Ningún celular se generó con IA.** Los equipos aparecen con sus fotos oficiales (`brand/ugc/apoyo/`), con la captura real del comparador de precios y con una grabación real de la página (`video-09-recorrido-pagina.mp4`). En esa grabación se ocultaron los avisos de "Agotado", que desaparecen cuando se activen los pagos.
+- Video 8: el tipo "Bajó de precio" exige una rebaja real y no la hay. Se cambió por "Compara antes de comprar", que usa algo que la página sí hace: mostrar el precio en otras tiendas con fecha.
+- Video 10: las características salen de la ficha de Apple Colombia guardada en la investigación (pantalla de 6,3 pulgadas a 120 Hz, chip A19, cámara de 48 MP, 256 GB, IP68). El aviso "en la caja viene el cable, no el cargador" es conocimiento general de la línea iPhone y no está en esa ficha: conviene que el dueño lo confirme con una caja en la mano.
+- Cierre: cada video termina con su propio llamado dicho por la persona ("Entra a nuestra página y cotiza el tuyo", "…y compara", "…y cotízalo"). En pantalla, botón y «teskycell.com».
+- Revisión: la transcripción con dos modelos coincide con los guiones. Defectos encontrados y qué se hizo:
+  - Video 9, segundo clip: repetía "Cotizar no te compromete a nada". Se recortó la repetición; queda un corte seco en el segundo 19,4.
+  - Video 6, segundos 14,8 a 17,0: el brazo de la presentadora sale raro. El prompt de edición pide cubrir ese tramo con la tarjeta del iPhone 17 a pantalla completa.
+  - Tono de voz del presentador: entre 131 y 158 Hz según el clip (en el video 10 se nota más). Medición por máquina; falta el oído del dueño.
+  - "Tesky" suena como "Teske" en el video 8.
+- Pedidos exactos a Higgsfield: `docs/marketing/clips-videos-06-10.json`. Prompts de edición: `docs/marketing/edicion/video-06` a `video-10`.

@@ -1,6 +1,6 @@
 # Prompt de edición — Video 1
 
-Adjunta al sistema de edición estos dos archivos y pega el prompt completo:
+Adjunta al sistema de edición estos archivos y pega el prompt completo:
 
 - `brand/ugc/video-01-ojo-antes-de-sacar-a-credito.mp4`
 - `brand/web/tesky-wordmark-blanco.png`
@@ -8,7 +8,7 @@ Adjunta al sistema de edición estos dos archivos y pega el prompt completo:
 ## Prompt
 
 ```text
-Edita este video vertical de Tesky para TikTok, Reels y Shorts. Tesky es una tienda de celulares nuevos de Colombia: se pagan a cuotas, financiados o de contado.
+Edita este video vertical de Tesky para TikTok, Reels y Shorts. Tesky es una tienda de celulares de Colombia: se pagan a cuotas, financiados o de contado.
 
 ARCHIVO
 video-01-ojo-antes-de-sacar-a-credito.mp4 · 18,9 segundos · vertical · con voz en español, sin texto ni música.

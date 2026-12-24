@@ -40,6 +40,12 @@ CTA = """CTA FINAL (obligatorio)
 - Una flecha pequeña apunta hacia abajo, hacia el botón o el enlace de la plataforma. Acompaña el gesto de la persona.
 - Es la única acción que se pide en todo el video. No pongas dirección web, teléfono ni WhatsApp: todavía no están definidos."""
 
+CTA_NUEVO = """CTA FINAL (obligatorio)
+- Empieza cuando la persona dice la frase de cierre (o en el tiempo indicado si el video no tiene voz) y se queda hasta el último cuadro, mínimo 2 segundos.
+- Muestra el logo de Tesky y, debajo, un botón en lima con el texto «{boton}» y la línea «teskycell.com».
+- Una flecha pequeña apunta hacia abajo, hacia el botón o el enlace de la plataforma. Acompaña el gesto de la persona.
+- Es la única acción que se pide en todo el video. No pongas teléfono ni número de WhatsApp."""
+
 EXPORTAR = """EXPORTAR
 - 1080 × 1920, vertical, H.264 con audio AAC, igual que el piloto editado.
 - Duración igual a la del original. Solo puedes congelar el último cuadro hasta 1,2 segundos más para que el cierre se lea.
@@ -193,19 +199,159 @@ VIDEOS = [
   extra=["No pongas risas grabadas ni efectos exagerados. El tono es serio y por eso da risa.","No cubras los silencios con texto: déjalos respirar."],
   post="¿Cuál de las tres excusas es la tuya? Si te viste ahí, en Tesky lo cambias a cuotas. Dramatización.",
   tags="#humor #celulares #estrenarcelular #celularesacuotas #colombia #tesky"),
+ dict(n=6, slug="dos-iphone-segun-tu-bolsillo", archivo="video-06-dos-iphone-segun-tu-bolsillo.mp4", dur="34,6",
+  tipo="Recomendación por presupuesto", quien="la presentadora de Tesky",
+  idea="Dos iPhone nuevos según el bolsillo: el iPhone 13 para gastar lo menos posible y el iPhone 17 para quien puede estirarse. Los dos se llevan de contado o financiados.",
+  musica="Ritmo medio y limpio, tono de asesoría. Un golpe suave cuando entra cada opción (8,3 y 14,8).",
+  adjuntos=["brand/ugc/apoyo/foto-iphone-13.jpg", "brand/ugc/apoyo/foto-iphone-17.jpg"],
+  precios="Los únicos precios permitidos son estos dos, tal cual: iPhone 13 de 128 GB, $2.090.000; iPhone 17 de 256 GB, $3.705.000. Son precios de contado con envío incluido, revisados el 24 de diciembre de 2026. No pongas valor de cuota, plazo ni porcentaje.",
+  cta_boton="Cotiza el tuyo",
+  guion=[("0,0 – 1,6","¿Quieres iPhone y no sabes cuál?","Primer plano en selfie"),
+         ("2,0 – 3,1","Te doy dos opciones","Sentada, muestra dos dedos"),
+         ("4,4 – 5,7","según tu bolsillo.","Selfie, gesto de plata con los dedos"),
+         ("6,2 – 9,2","Si quieres gastar lo menos posible: el iPhone trece.","Selfie con el dedo en «uno»; desde 8,3 de pie, señala la pared vacía a su lado"),
+         ("10,2 – 12,6","Nuevo, sellado y con 5G.","Selfie, asiente"),
+         ("13,0 – 16,1","Si puedes estirarte un poco más: el iPhone diecisiete.","Selfie con dos dedos; desde 14,8 de pie, sube la mano"),
+         ("17,2 – 18,7","Pantalla más fluida,","Selfie, barre el aire con la mano"),
+         ("19,3 – 22,7","cámara de cuarenta y ocho megapíxeles y el doble de memoria.","De pie, señala la pared vacía; luego selfie"),
+         ("22,9 – 23,8","¿Cuál te conviene?","Selfie, ladea la cabeza"),
+         ("25,1 – 26,7","Depende de cuánto quieras pagar.","Sentada, las manos pesan como una balanza"),
+         ("27,2 – 31,5","Los dos los llevas de contado o financiados, y el envío es gratis.","Selfie con dos dedos; luego de pie"),
+         ("31,6 – 34,3","Entra a nuestra página y cotiza el tuyo.","Selfie, señala hacia abajo y sonríe")],
+  pantalla=[("0,0 – 5,7","Gancho: «¿Qué iPhone comprar? 2 opciones según tu bolsillo». Resalta «2 opciones»."),
+            ("8,3 – 12,6","Tarjeta de producto con la foto adjunta del iPhone 13, sobre la pared vacía que ella señala: «Opción 1 · iPhone 13 · 128 GB» y el precio «$2.090.000» grande. En 10,2 entran dos fichas: «Nuevo y sellado» y «5G»."),
+            ("14,8 – 17,0","Tarjeta de producto a pantalla completa con la foto adjunta del iPhone 17: «Opción 2 · iPhone 17 · 256 GB» y el precio «$3.705.000» grande. Debe cubrir toda la imagen en este tramo: en esa toma el brazo de la presentadora sale raro."),
+            ("17,2 – 22,7","La tarjeta del iPhone 17 se encoge a un lado y entran tres fichas con la voz: «Pantalla más fluida» (17,2), «Cámara de 48 MP» (19,3) y «El doble de memoria: 256 GB» (21,5)."),
+            ("25,1 – 26,7","Las dos tarjetas lado a lado, cada una con su precio. Sin ganador marcado."),
+            ("27,2 – 31,5","Dos fichas que entran con la voz: «De contado» (28,5) y «Financiado» (29,2). Luego «Envío gratis» (30,3)."),
+            ("31,6 – 34,6","CTA final.")],
+  ganchos=["iPhone 13 o iPhone 17: ¿cuál te conviene?","2 iPhone nuevos para 2 bolsillos"],
+  extra=["Antes de publicar, confirma en teskycell.com que los dos precios siguen iguales. Si cambiaron, cambia solo el número.","Usa las fotos adjuntas tal cual: no redibujes ni generes los celulares."],
+  post="¿iPhone 13 o iPhone 17? Depende de tu bolsillo. Los dos nuevos, de contado o financiados y con envío gratis. Cotiza el tuyo en teskycell.com",
+  tags="#iphone #iphone17 #iphone13 #celulares #celularesfinanciados #colombia #tesky"),
+
+ dict(n=7, slug="iphone-17-precio", archivo="video-07-iphone-17-precio.mp4", dur="8,0", sin_voz=True,
+  tipo="Gancho de precio (sin voz, en bucle)", quien="nadie: es un clip de producto con las fotos oficiales del iPhone 17 en sus cinco colores",
+  idea="El iPhone 17 cambia de color cada 1,6 segundos. Todo el mensaje va escrito: modelo, precio de contado y envío gratis. Pensado para anuncio pagado y para repetirse en bucle.",
+  musica="Pista con golpe marcado cada 1,6 segundos (o cada 0,8), para que cada cambio de color caiga en el golpe. Volumen normal: aquí no hay voz.",
+  precios="El único precio permitido es «$3.705.000», de contado con envío incluido, para el iPhone 17 de 256 GB, revisado el 24 de diciembre de 2026. No pongas valor de cuota, plazo ni porcentaje.",
+  cta_boton="Cotízalo",
+  guion=[("0,0 – 1,6","(sin voz)","iPhone 17 color Lavanda"),
+         ("1,6 – 3,2","(sin voz)","iPhone 17 color Salvia"),
+         ("3,2 – 4,8","(sin voz)","iPhone 17 color Azul neblina"),
+         ("4,8 – 6,4","(sin voz)","iPhone 17 color Blanco"),
+         ("6,4 – 8,0","(sin voz)","iPhone 17 color Negro")],
+  pantalla=[("0,0 – 8,0","Arriba, dentro de la zona segura: «iPhone 17» grande y debajo «256 GB · nuevo y sellado». Fijo todo el clip."),
+            ("0,0 – 8,0","Debajo de la tarjeta del celular, el nombre del color cambia con cada foto: «Lavanda» (0,0), «Salvia» (1,6), «Azul neblina» (3,2), «Blanco» (4,8), «Negro» (6,4)."),
+            ("0,4 – 8,0","Precio muy grande, en blanco, con «de contado» pequeño al lado: «$3.705.000». Entra con un rebote en 0,4 y se queda."),
+            ("1,6 – 8,0","Ficha en lima: «Envío gratis a toda Colombia»."),
+            ("4,8 – 8,0","CTA final corto: botón «Cotízalo» y «teskycell.com». También «O llévalo financiado» en pequeño.")],
+  ganchos=["iPhone 17 nuevo: $3.705.000","¿En qué color lo quieres?"],
+  extra=["No hay subtítulos porque no hay voz.","El primer y el último cuadro deben verse iguales para que el bucle no se note.","Antes de publicar, confirma en teskycell.com que el precio sigue igual."],
+  post="iPhone 17 de 256 GB, nuevo y sellado: $3.705.000 de contado, con envío gratis. También financiado. teskycell.com",
+  tags="#iphone17 #iphone #apple #celulares #colombia #tesky"),
+
+ dict(n=8, slug="compara-antes-de-comprar", archivo="video-08-compara-antes-de-comprar.mp4", dur="21,1",
+  tipo="Compara antes de comprar (reemplaza a «Bajó de precio»: no hay una promoción real que anunciar)", quien="el presentador de Tesky",
+  idea="Comparar precios da pereza, así que la página de Tesky ya lo hace: muestra cuánto vale el celular en otras tiendas, cuánto en Tesky y en qué fecha se revisó.",
+  musica="Ligera y con algo de humor en la primera mitad; más firme desde el segundo 11.",
+  adjuntos=["brand/ugc/apoyo/video-08-comparador-precios.png (captura real de la página, 1080 × 1920)"],
+  precios="No escribas ningún precio a mano. Los únicos precios que pueden verse son los que ya trae la captura adjunta, que es una foto real de la página con su fecha de consulta.",
+  cta_boton="Compara aquí",
+  guion=[("0,0 – 2,0","Antes de comprar un iPhone, haz esto:","Primer plano en selfie, dedo arriba"),
+         ("2,2 – 2,9","compara.","Sentado, las manos comparan dos cosas"),
+         ("3,0 – 6,6","Yo sé, da pereza abrir cinco páginas.","Sentado; desde 4,5 selfie, muestra cinco dedos con cara de cansancio"),
+         ("6,8 – 10,7","Por eso en la nuestra ya lo hicimos por ti.","Sentado, la mano dice «no hace falta»; luego selfie, se toca el pecho"),
+         ("11,0 – 17,1","Te mostramos cuánto vale en otras tiendas y cuánto vale en Tesky, con la fecha en que lo revisamos.","Selfie; sentado, pone una mano a cada lado; selfie, se toca la muñeca"),
+         ("17,6 – 20,7","Entra a nuestra página y compara.","Selfie, señala hacia abajo y sonríe")],
+  pantalla=[("0,0 – 2,9","Gancho: «Antes de comprar un iPhone, haz esto». En 2,2 entra la palabra «Compara» grande y en lima."),
+            ("4,5 – 6,6","Cinco pestañas de navegador vacías que se apilan una tras otra, sin logos ni nombres de tiendas."),
+            ("8,9 – 10,7","Texto: «Ya lo hicimos por ti»."),
+            ("11,0 – 17,1","La captura adjunta entra como tarjeta grande (70 % del ancho) con un acercamiento lento del 100 al 106 %. Resalta por turnos, con un subrayado en lima: el precio tachado de otras tiendas (12,0), el precio de Tesky (14,0) y la línea con la fecha de consulta (15,5)."),
+            ("17,6 – 21,1","CTA final.")],
+  ganchos=["Comparar precios de iPhone da pereza. Ya lo hicimos","¿Cuánto vale ese iPhone en otras tiendas?"],
+  extra=["La comparación solo existe en los celulares donde se encontró el precio de otra tienda: no escribas «en todos los celulares».","No nombres ni muestres logos de otras tiendas fuera de lo que ya trae la captura.","Si el precio de la página cambió, pide una captura nueva en vez de editar los números."],
+  post="Antes de comprar celular, compara. En teskycell.com te mostramos el precio en otras tiendas al lado del nuestro, con la fecha en que lo revisamos.",
+  tags="#iphone #celulares #comparaprecios #comprarcelular #colombia #tesky"),
+
+ dict(n=9, slug="cotiza-en-un-minuto", archivo="video-09-cotiza-en-un-minuto.mp4", dur="21,2",
+  tipo="Cómo se compra", quien="la presentadora de Tesky",
+  idea="Cotizar un celular financiado toma un minuto: eliges celular y color, tocas Financiado, llenas tus datos, se abre WhatsApp y un asesor te atiende. La financiera hace el estudio y dice las cuotas.",
+  musica="Animada y ordenada, con un toque corto en cada paso.",
+  adjuntos=["brand/ugc/apoyo/video-09-recorrido-pagina.mp4 (11,5 segundos; grabación real de la página en un celular, sin sonido)"],
+  cta_boton="Cotiza el tuyo",
+  guion=[("0,0 – 2,8","¿Sabes cuánto te demoras cotizando tu celular financiado?","Primer plano en selfie"),
+         ("3,4 – 4,0","Un minuto.","Selfie, dedo en «uno»"),
+         ("4,4 – 5,3","Entras a la página,","Sentada, revisa un celular"),
+         ("6,0 – 10,5","eliges el celular y el color, y tocas Financiado.","Selfie, cuenta con los dedos; luego sentada, toca la pantalla"),
+         ("10,9 – 13,9","Llenas tus datos, se abre WhatsApp y un asesor te atiende.","Sentada, escribe en el celular; luego selfie"),
+         ("14,2 – 16,8","La financiera hace el estudio y te dice las cuotas.","Selfie, explica con la palma arriba"),
+         ("17,4 – 19,2","Cotizar no te compromete a nada.","De pie, palmas al frente"),
+         ("19,6 – 20,8","Entra y cotiza el tuyo.","Selfie, sonríe")],
+  pantalla=[("0,0 – 2,8","Gancho: «Cotiza tu celular financiado en 1 minuto»."),
+            ("3,4 – 4,3","«1 minuto» grande y en lima, con un cronómetro simple."),
+            ("4,4 – 10,5","La grabación adjunta, dentro de un marco de celular a un lado (45 % del ancho), del segundo 0 al 6: página del producto, toque en «Financiado» y elección de color. Al otro lado, fichas numeradas: «1 Elige el celular y el color» (6,0) y «2 Toca Financiado» (9,0)."),
+            ("10,9 – 16,8","Sigue la grabación del segundo 6 al 11,5: botón «Cotiza tu financiación» y formulario. Fichas: «3 Llena tus datos» (10,9), «4 Se abre WhatsApp» (12,0), «5 La financiera te dice las cuotas» (15,7)."),
+            ("17,4 – 19,2","Texto grande: «Cotizar no te compromete a nada»."),
+            ("19,4 – 21,2","CTA final.")],
+  ganchos=["Así se cotiza un celular financiado desde la casa","5 pasos para cotizar tu celular sin salir"],
+  extra=["En el segundo 19,4 hay un corte seco entre dos tomas: es intencional, no lo suavices.","No pongas valor de cuota, plazo ni frases como «aprobado» o «sin estudio». La financiera decide.","El logo de la financiera que se alcanza a ver dentro de la grabación hace parte de la página real: no lo agrandes ni lo resaltes."],
+  post="Cotizar tu celular financiado toma un minuto: eliges el celular y el color, llenas tus datos y un asesor te atiende por WhatsApp. No te compromete a nada. teskycell.com",
+  tags="#celularesfinanciados #celulares #comprarcelular #colombia #tesky"),
+
+ dict(n=10, slug="vale-la-pena-el-iphone-17", archivo="video-10-vale-la-pena-el-iphone-17.mp4", dur="43,1",
+  tipo="¿Vale la pena?", quien="el presentador de Tesky",
+  idea="Reseña corta y honesta del iPhone 17: lo bueno (pantalla, chip, cámara, memoria, resistencia), lo que hay que saber (no trae cargador) y para quién es.",
+  musica="Tranquila, de reseña de tecnología. Baja un poco en «lo que debes saber» (25,3) y vuelve a subir en el cierre.",
+  adjuntos=["brand/ugc/apoyo/foto-iphone-17.jpg", "brand/ugc/video-07-iphone-17-precio.mp4 (opcional, como toma de apoyo con los cinco colores)"],
+  precios="El único precio permitido es «$3.705.000», de contado con envío incluido, para el iPhone 17 de 256 GB, revisado el 24 de diciembre de 2026. No pongas valor de cuota, plazo ni porcentaje.",
+  cta_boton="Cotízalo",
+  guion=[("0,0 – 3,7","¿Vale la pena el iPhone diecisiete en dos mil veintisiete?","Primer plano en selfie; luego sentado en el escritorio"),
+         ("4,7 – 9,4","Te lo digo sin rodeos: lo bueno y lo que debes saber.","Selfie, la mano corta el aire; luego pulgar arriba"),
+         ("9,7 – 13,8","Lo bueno: pantalla de seis punto tres pulgadas a ciento veinte hercios,","Selfie con pulgar arriba; sentado, dibuja un rectángulo con las manos"),
+         ("15,0 – 16,6","chip A diecinueve","Selfie, dos dedos"),
+         ("16,7 – 20,4","y cámara principal de cuarenta y ocho megapíxeles.","Sentado, tres dedos y gesto de lente; luego selfie"),
+         ("20,9 – 25,0","Trae doscientos cincuenta y seis gigas y resiste agua y polvo.","Sentado, abre los brazos; luego selfie, dedos como gotas"),
+         ("25,3 – 26,3","Lo que debes saber:","Primer plano, dedo arriba"),
+         ("27,3 – 31,0","en la caja viene el cable, no el cargador.","Sentado, abre una caja blanca y niega con la cabeza; luego selfie"),
+         ("31,2 – 35,5","¿Para quién es? Para quien quiere un iPhone actual sin pagar lo que vale un Pro.","Selfie; sentado, señala a la cámara; selfie, baja la mano"),
+         ("35,8 – 40,2","De contado o financiado, y con envío gratis.","Sentado, las manos pesan como una balanza"),
+         ("40,3 – 42,8","Entra a nuestra página y cotízalo.","Selfie, señala hacia abajo y sonríe")],
+  pantalla=[("0,0 – 3,7","Gancho: «¿Vale la pena el iPhone 17 en 2027?»."),
+            ("7,5 – 9,4","Dos etiquetas: «Lo bueno» (7,5) y «Lo que debes saber» (8,3)."),
+            ("9,7 – 20,4","Etiqueta fija «Lo bueno» y la foto adjunta del iPhone 17 en una tarjeta a un lado. Fichas que entran con la voz: «Pantalla de 6,3\" a 120 Hz» (10,1), «Chip A19» (15,0), «Cámara principal de 48 MP» (16,7)."),
+            ("20,9 – 25,0","Dos fichas más: «256 GB» (20,9) y «Resiste agua y polvo (IP68)» (23,3)."),
+            ("25,3 – 31,0","Cambia la etiqueta a «Lo que debes saber», en blanco sobre azul noche. Tarjeta: «En la caja: cable sí, cargador no»."),
+            ("32,5 – 35,5","Texto: «Un iPhone actual, sin precio de Pro»."),
+            ("35,8 – 40,2","Tarjeta de precio con la foto: «iPhone 17 · 256 GB · $3.705.000 de contado». Debajo, dos fichas: «Financiado» y «Envío gratis»."),
+            ("40,3 – 43,1","CTA final.")],
+  ganchos=["iPhone 17: lo bueno y lo que nadie te dice","Antes de comprar el iPhone 17, mira esto"],
+  extra=["Las características salen de la ficha oficial de Apple Colombia. No agregues otras ni adjetivos como «el mejor» o «la mejor cámara».","Antes de publicar, confirma en teskycell.com que el precio sigue igual.","Usa la foto adjunta tal cual: no redibujes ni generes el celular."],
+  post="¿Vale la pena el iPhone 17 en 2027? Lo bueno y lo que debes saber, sin rodeos. De contado o financiado, con envío gratis. teskycell.com",
+  tags="#iphone17 #iphone #apple #reseña #celulares #colombia #tesky"),
 ]
+
 
 def prompt(v):
     p = []
-    p.append(f"Edita este video vertical de Tesky para TikTok, Reels y Shorts. Tesky es una tienda de celulares nuevos de Colombia: se pagan a cuotas, financiados o de contado.")
-    p.append(f"ARCHIVO\n{v['archivo']} · {v['dur']} segundos · vertical · con voz en español, sin texto ni música.")
-    p.append(f"QUÉ ES\n- Tipo de anuncio: {v['tipo']}.\n- Quién habla: {v['quien']}.\n- Idea: {v['idea']}\n- Objetivo: que la persona vea el video completo y entre a la web a pedir su cupo.")
+    nuevo = v["n"] >= 6
+    pago = "se pagan de contado o financiados (una financiera aliada hace el estudio y da las cuotas)" if nuevo else "se pagan a cuotas, financiados o de contado"
+    p.append(f"Edita este video vertical de Tesky para TikTok, Reels y Shorts. Tesky es una tienda de celulares de Colombia: {pago}.")
+    voz = "sin voz, sin texto y sin música" if v.get("sin_voz") else "con voz en español, sin texto ni música"
+    p.append(f"ARCHIVO\n{v['archivo']} · {v['dur']} segundos · vertical · {voz}.")
+    if v.get("adjuntos"):
+        p.append("MATERIAL DE APOYO (adjunto)\n" + "\n".join("- " + a for a in v["adjuntos"]) + "\nEs material real de la tienda. Úsalo donde lo indica la sección de texto en pantalla.")
+    p.append(f"QUÉ ES\n- Tipo de anuncio: {v['tipo']}.\n- Quién habla: {v['quien']}.\n- Idea: {v['idea']}\n- Objetivo: que la persona vea el video completo y entre a la web a {'cotizar su celular' if nuevo else 'pedir su cupo'}.")
     nt = NO_TOCAR + "".join("\n- " + e for e in v["extra"])
+    if v.get("precios"):
+        nt = nt.replace("- No agregues precios, cuotas, porcentajes, plazos, sellos", "- " + v["precios"] + "\n- No agregues cuotas, porcentajes, plazos, sellos")
+    if v.get("sin_voz"):
+        nt = nt.replace("- No cambies ni agregues palabras al guion. Los subtítulos dicen exactamente lo que se oye.\n", "")
     p.append(nt); p.append(ESTILO); p.append(REGLAS)
     p.append("MÚSICA\n" + v["musica"])
     p.append("GUION CON TIEMPOS (segundos)\n" + "\n".join(f"{t} · {d}  [{s}]" for t, d, s in v["guion"]))
     p.append("TEXTO EN PANTALLA Y TARJETAS (segundos)\n" + "\n".join(f"{t} · {q}" for t, q in v["pantalla"]))
-    p.append(CTA)
+    p.append(CTA_NUEVO.replace("{boton}", v["cta_boton"]) if nuevo else CTA)
     p.append("GANCHOS ALTERNOS PARA VARIANTES\n" + "\n".join(f"- {g}" for g in v["ganchos"]))
     p.append(EXPORTAR)
     return "\n\n".join(p)
@@ -213,13 +359,14 @@ def prompt(v):
 def main():
     os.makedirs(SALIDA, exist_ok=True)
     for v in VIDEOS:
+        adj = "".join("- `" + a.split(" (")[0] + "`\n" for a in v.get("adjuntos", []))
         md = f"""# Prompt de edición — Video {v['n']}
 
-Adjunta al sistema de edición estos dos archivos y pega el prompt completo:
+Adjunta al sistema de edición estos archivos y pega el prompt completo:
 
 - `brand/ugc/{v['archivo']}`
 - `brand/web/tesky-wordmark-blanco.png`
-
+{adj}
 ## Prompt
 
 ```text
