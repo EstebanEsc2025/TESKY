@@ -33,7 +33,8 @@ def main():
         def vv(v):
             ov = ",".join(f'{{optionName:{q(o["optionName"])},name:{q(o["name"])}}}' for o in v["optionValues"])
             s = f'{{optionValues:[{ov}],price:{q(v["price"])}'
-            if "compareAtPrice" in v: s += ",compareAtPrice:" + q(v["compareAtPrice"])
+            # Siempre explícito: sin esto, Shopify le copia a una variante nueva el precio de referencia de la anterior.
+            s += ",compareAtPrice:" + (q(v["compareAtPrice"]) if "compareAtPrice" in v else "null")
             s += ",inventoryPolicy:CONTINUE"
             if "file" in v: s += f',file:{{originalSource:{var(v["file"]["originalSource"], "String!")},contentType:IMAGE}}'
             return s + "}"

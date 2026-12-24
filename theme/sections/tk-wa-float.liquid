@@ -16,6 +16,10 @@
   <span class="tk-waf__txt">{{ section.settings.text | escape }}</span>
 </a>
 {%- endif -%}
+<script>
+/* Evento de medición: clic en cualquier enlace de WhatsApp. Lo puede leer un píxel personalizado (Configuración → Eventos de clientes). */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="https://wa.me/"]');if(!a)return;try{if(window.Shopify&&Shopify.analytics&&Shopify.analytics.publish)Shopify.analytics.publish('tesky_whatsapp',{pagina:location.pathname})}catch(_){}});
+</script>
 {% stylesheet %}
 .tk-waf{position:fixed;right:16px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:29;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-width:58px;height:58px;padding:0 13px;border-radius:999px;background:#25D366;color:#fff;font-weight:700;font-size:.9375rem;text-decoration:none;box-shadow:0 8px 24px rgba(11,16,38,.28)}
 .tk-waf svg{flex:none;display:block}

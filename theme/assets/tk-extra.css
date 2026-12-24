@@ -156,3 +156,7 @@ main .shopify-section h2:not([class]),main .shopify-section .rte h2{font-size:cl
 
 variant-picker input[data-option-name="Color"] + .variant-option__button-label__text::before{content:"";display:inline-block;flex:none;width:16px;height:16px;margin-right:8px;border-radius:50%;vertical-align:-3px;background:#c9ced9;box-shadow:inset 0 0 0 1px rgba(11,16,38,.28)}
 .tk-bb__color{margin:10px 0 0;font-size:.8125rem;color:var(--tk-ink)}
+
+/* La tienda no maneja existencias por color: no se tachan las opciones. */
+variant-picker .variant-option__strikethrough{display:none}
+variant-picker .variant-option__button-label:has(input[data-option-available="false"]:not(:checked)) .variant-option__button-label__text{color:var(--tk-navy);opacity:1}

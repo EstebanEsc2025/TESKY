@@ -2,13 +2,13 @@
 """Compara lo publicado en la tienda con data/productos.json.
 
 Lee el catálogo público de la tienda (products.json) y revisa, producto por producto:
-título, marca, tipo, etiquetas, variantes, precio, precio de referencia e imagen.
+título, marca, tipo, etiquetas, variantes (color y memoria), precio, precio de referencia e imagen.
 Uso: python3 scripts/catalogo/verificar.py [https://dominio]
 """
 import json, os, sys, urllib.request
 
 def main():
-    base = sys.argv[1] if len(sys.argv) > 1 else "https://nimbret.com"
+    base = sys.argv[1] if len(sys.argv) > 1 else "https://teskycell.com"
     raiz = os.path.join(os.path.dirname(__file__), "..", "..")
     esperado = {p["handle"]: p for p in json.load(open(os.path.join(raiz, "data", "productos.json")))}
     vivos, pag = {}, 1
@@ -29,7 +29,10 @@ def main():
         if v["product_type"] != e["tipo"]: mal.append(f"tipo '{v['product_type']}'")
         if sorted(v["tags"]) != sorted(e["tags"]): mal.append(f"etiquetas {v['tags']}")
         if not v["images"]: mal.append("sin imagen")
-        ev = {x["etiqueta"]: x for x in e["variantes"]}
+        cs = [c["nombre"] for c in e.get("colores") or []]
+        ev = {(f"{c} / " if c else "") + x["etiqueta"]: x for c in (cs or [None]) for x in e["variantes"]}
+        sin_foto = [x["title"] for x in v["variants"] if cs and not x.get("featured_image") and any(c["nombre"] == x["title"].split(" / ")[0] and c["imagen"] for c in e["colores"])]
+        if sin_foto: mal.append(f"variantes sin foto de color: {sin_foto[:3]}")
         vv = {x["title"]: x for x in v["variants"]}
         if set(ev) != set(vv): mal.append(f"variantes {sorted(vv)} en vez de {sorted(ev)}")
         for k in set(ev) & set(vv):

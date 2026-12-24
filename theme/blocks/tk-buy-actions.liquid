@@ -80,6 +80,7 @@ if(f){f.querySelectorAll('[data-msg]').forEach(el=>{el.addEventListener('invalid
     const eq=(dlg.querySelector('[data-fin-equipo-input]')||{}).value||equipo();
     const u=wa(this.dataset.waMsg+' '+eq+'.\n\nMis datos:\n'+L.join('\n'));
     try{sessionStorage.setItem(K,u)}catch(e){}
+    try{if(window.Shopify&&Shopify.analytics&&Shopify.analytics.publish)Shopify.analytics.publish('tesky_financiacion',{equipo:eq})}catch(e){}
     try{const w=window.open(u,'_blank');if(w)w.opener=null}catch(e){}})}
 const ok=dlg.querySelector('[data-fin-ok]');
 if(ok){let u=null;try{u=sessionStorage.getItem(K)}catch(e){}const a=ok.querySelector('[data-fin-wa]');if(u&&a)a.href=u;dlg.showModal();const h=ok.querySelector('h2');if(h)h.focus()}
