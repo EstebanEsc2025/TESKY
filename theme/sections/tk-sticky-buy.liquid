@@ -1,13 +1,13 @@
 {% comment %}
   Section contract.
   Barra fija de compra en móvil. Aparece solo cuando el botón principal sale de la pantalla y lo refleja:
-  mismo texto, mismo estado y misma acción (De contado o A cuotas).
+  mismo texto, mismo estado y misma acción (De contado, A cuotas o Financiado).
 {% endcomment %}
 {%- liquid
   assign v = product.selected_or_first_available_variant
   assign wa_msg = section.settings.wa_message | append: ' ' | append: product.title
 -%}
-<tk-sticky-buy class="tk-sbuy" data-mode="contado" data-credit-text="{{ section.settings.credit_text | escape }}">
+<tk-sticky-buy class="tk-sbuy" data-mode="contado" data-credit-text="{{ section.settings.credit_text | escape }}" data-fin-text="{{ section.settings.fin_text | escape }}">
   <div class="tk-sbuy__info">
     <span class="tk-sbuy__name">{{ product.title | escape }}</span>
     <span class="tk-sbuy__price" data-mirror>{{ v.price | money_without_trailing_zeros }}</span>
@@ -16,7 +16,7 @@
   <button type="button" class="tk-btn tk-btn--lime tk-sbuy__btn" data-go>{{ section.settings.buy | escape }}</button>
 </tk-sticky-buy>
 <script>
-if(!customElements.get('tk-sticky-buy')){customElements.define('tk-sticky-buy',class extends HTMLElement{connectedCallback(){document.body.classList.add('tk-has-bottom-nav');const src=document.querySelector('tk-buy-actions [data-main]');const go=this.querySelector('[data-go]');const mir=this.querySelector('[data-mirror]');if(!src){this.classList.add('is-on');return}const sync=()=>{go.textContent=src.textContent;go.disabled=src.disabled};new MutationObserver(sync).observe(src,{attributes:true,childList:true,characterData:true,subtree:true});sync();go.addEventListener('click',()=>src.click());document.addEventListener('tk:mode',e=>{this.dataset.mode=e.detail.mode;mir.textContent=e.detail.mode==='cuotas'?this.dataset.creditText:e.detail.price});if('IntersectionObserver' in window){new IntersectionObserver(es=>{this.classList.toggle('is-on',!es[0].isIntersecting)},{threshold:0}).observe(src)}else{this.classList.add('is-on')}}})}
+if(!customElements.get('tk-sticky-buy')){customElements.define('tk-sticky-buy',class extends HTMLElement{connectedCallback(){document.body.classList.add('tk-has-bottom-nav');const src=document.querySelector('tk-buy-actions [data-main]');const go=this.querySelector('[data-go]');const mir=this.querySelector('[data-mirror]');if(!src){this.classList.add('is-on');return}const sync=()=>{go.textContent=src.textContent;go.disabled=src.disabled};new MutationObserver(sync).observe(src,{attributes:true,childList:true,characterData:true,subtree:true});sync();go.addEventListener('click',()=>src.click());document.addEventListener('tk:mode',e=>{this.dataset.mode=e.detail.mode;mir.textContent=e.detail.mode==='cuotas'?this.dataset.creditText:(e.detail.mode==='financiado'?this.dataset.finText:e.detail.price)});if('IntersectionObserver' in window){new IntersectionObserver(es=>{this.classList.toggle('is-on',!es[0].isIntersecting)},{threshold:0}).observe(src)}else{this.classList.add('is-on')}}})}
 </script>
 {% stylesheet %}
 .tk-sbuy{position:fixed;inset:auto 0 0 0;z-index:30;display:flex;align-items:center;gap:10px;background:#fff;border-top:1px solid var(--tk-border);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
@@ -28,5 +28,5 @@ if(!customElements.get('tk-sticky-buy')){customElements.define('tk-sticky-buy',c
 @media (min-width:750px){.tk-sbuy{display:none}}
 {% endstylesheet %}
 {% schema %}
-{"name":"Tesky · Barra de compra","settings":[{"type":"text","id":"buy","label":"Botón","default":"Comprar ahora"},{"type":"text","id":"credit_text","label":"Texto en modo cuotas","default":"A cuotas"},{"type":"text","id":"wa_message","label":"Mensaje de WhatsApp","default":"Hola, me interesa el"}],"presets":[{"name":"Tesky · Barra de compra"}]}
+{"name":"Tesky · Barra de compra","settings":[{"type":"text","id":"buy","label":"Botón","default":"Comprar ahora"},{"type":"text","id":"credit_text","label":"Texto en modo cuotas","default":"A cuotas"},{"type":"text","id":"fin_text","label":"Texto en modo financiado","default":"Financiado"},{"type":"text","id":"wa_message","label":"Mensaje de WhatsApp","default":"Hola, me interesa el"}],"presets":[{"name":"Tesky · Barra de compra"}]}
 {% endschema %}

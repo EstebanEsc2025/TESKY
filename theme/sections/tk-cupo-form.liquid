@@ -20,6 +20,7 @@
         <label>Correo electrónico<input type="email" name="contact[email]" autocomplete="email" required data-msg="Escribe un correo válido."></label>
         <label>Ciudad o municipio<input type="text" name="contact[Ciudad]" autocomplete="address-level2" required data-msg="Escribe tu ciudad o municipio."></label>
         <label>Equipo que te interesa<input type="text" name="contact[Equipo]" value="{{ section.settings.prefill | escape }}"></label>
+        <label>¿Cómo quieres pagar?<select name="contact[Forma de pago]" data-modo><option value="No sé, que me asesoren">No sé, que me asesoren</option><option value="A cuotas (Addi, Sistecrédito o Sumas)" data-m="cuotas">A cuotas con mi cupo (Addi, Sistecrédito o Sumas)</option><option value="Financiado (con estudio)" data-m="financiado">Financiado con estudio (PayJoy o Krediya)</option></select></label>
         <label>¿Cuánto puedes dar de cuota inicial?<input type="text" name="contact[Cuota inicial]" inputmode="numeric" placeholder="Ejemplo: 100000"></label>
         <label class="tk-cupo__check"><input type="checkbox" name="contact[Autoriza tratamiento de datos]" value="Sí" required data-msg="Debes autorizar el tratamiento de tus datos para continuar."><span>{{ section.settings.consent | escape }} <a href="{{ shop.privacy_policy.url | default: '/policies/privacy-policy' }}" target="_blank" rel="noopener">{{ section.settings.consent_link | escape }}</a>.</span></label>
         <button class="tk-btn tk-btn--lime" type="submit">{{ section.settings.btn | escape }}</button>
@@ -29,14 +30,14 @@
   </div>
 </div>
 <script>
-(function(){var f=document.getElementById('tk-cupo-form');if(!f)return;f.querySelectorAll('[data-msg]').forEach(function(el){el.addEventListener('invalid',function(){el.setCustomValidity(el.dataset.msg)});el.addEventListener('input',function(){el.setCustomValidity('')});el.addEventListener('change',function(){el.setCustomValidity('')})});try{var eq=new URLSearchParams(location.search).get('equipo');var ei=f.querySelector('[name="contact[Equipo]"]');if(eq&&ei&&!ei.value){ei.value=eq.slice(0,120)}}catch(e){}var ok=f.querySelector('.tk-cupo__ok');if(ok){ok.focus()}})();
+(function(){var f=document.getElementById('tk-cupo-form');if(!f)return;f.querySelectorAll('[data-msg]').forEach(function(el){el.addEventListener('invalid',function(){el.setCustomValidity(el.dataset.msg)});el.addEventListener('input',function(){el.setCustomValidity('')});el.addEventListener('change',function(){el.setCustomValidity('')})});try{var eq=new URLSearchParams(location.search).get('equipo');var ei=f.querySelector('[name="contact[Equipo]"]');if(eq&&ei&&!ei.value){ei.value=eq.slice(0,120)}var mo=new URLSearchParams(location.search).get('modo');var ms=f.querySelector('[data-modo]');if(mo&&ms){var op=ms.querySelector('[data-m="'+(mo==='cuotas'?'cuotas':'financiado')+'"]');if(op&&(mo==='cuotas'||mo==='financiado')){op.selected=true}}}catch(e){}var ok=f.querySelector('.tk-cupo__ok');if(ok){ok.focus()}})();
 </script>
 {% stylesheet %}
 .tk-cupo__wrap{max-width:640px}
 .tk-cupo__form{margin-top:20px;display:grid;gap:14px;background:#fff;border-radius:var(--tk-radius);padding:18px;border:1px solid var(--tk-border)}
 .tk-cupo__form label{display:grid;gap:6px;font-weight:600;font-size:.9375rem;color:var(--tk-navy)}
-.tk-cupo__form input[type=text],.tk-cupo__form input[type=tel],.tk-cupo__form input[type=email]{min-height:48px;border-radius:12px;border:1.5px solid var(--tk-border);padding:0 14px;font-size:1rem;color:var(--tk-navy);background:#fff;width:100%}
-.tk-cupo__form input:focus-visible{outline:3px solid var(--tk-lime);border-color:var(--tk-navy)}
+.tk-cupo__form input[type=text],.tk-cupo__form input[type=tel],.tk-cupo__form input[type=email],.tk-cupo__form select{min-height:48px;border-radius:12px;border:1.5px solid var(--tk-border);padding:0 14px;font-size:1rem;color:var(--tk-navy);background:#fff;width:100%}
+.tk-cupo__form select:focus-visible,.tk-cupo__form input:focus-visible{outline:3px solid var(--tk-lime);border-color:var(--tk-navy)}
 .tk-cupo__check{grid-template-columns:24px 1fr;align-items:start;gap:10px!important;font-weight:500!important;font-size:.875rem!important;line-height:1.4}
 .tk-cupo__check input{width:22px;height:22px;accent-color:var(--tk-navy);margin:0}
 .tk-cupo__check a{color:inherit;font-weight:700}

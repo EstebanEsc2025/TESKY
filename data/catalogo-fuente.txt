@@ -1,0 +1,136 @@
+# Lista enviada por la asesora del punto físico el 2026-12-23. Formato: marca|modelo|variante|precio en tienda (COP)|notas
+# estado: nuevo salvo la sección "exhibicion". Precios tal como llegaron; las dudas van en notas.
+Xiaomi|Redmi Pad 2|4/128 GB|730000|tablet
+Xiaomi|Redmi Pad 2|8/256 GB|840000|tablet
+Xiaomi|Redmi A7|3/64 GB|460000|
+Xiaomi|Redmi A7 Pro|64 GB|500000|
+Xiaomi|Redmi A7 Pro|128 GB|570000|
+Xiaomi|Redmi 15C|16/256 GB|670000|
+Xiaomi|Redmi 17|8/128 GB|630000|
+Xiaomi|Redmi 17|4/256 GB|635000|
+Xiaomi|Redmi 17|6/256 GB|680000|
+Xiaomi|Redmi Note 17|4/128 GB|640000|
+Xiaomi|Redmi Note 17|6/128 GB|660000|
+Xiaomi|Redmi Note 17|6/256 GB|770000|
+Xiaomi|Redmi Note 17 Pro 5G|8/256 GB|1190000|
+Xiaomi|Redmi Note 17 Pro 5G|8/512 GB|1400000|
+Xiaomi|Redmi Note 17 Pro Max 5G|8/256 GB|1570000|
+Xiaomi|Redmi Note 17 Pro Max 5G|12/512 GB|1870000|
+Xiaomi|Poco X8 Pro|8/256 GB|1530000|
+Xiaomi|Poco X8 Pro|512 GB|1630000|
+Xiaomi|Poco X8 Pro Max|12/512 GB|2130000|
+Xiaomi|Poco F8 Pro 5G|12/512 GB|2270000|
+Xiaomi|Poco F8 Ultra 5G|12/256 GB|2820000|
+Xiaomi|Poco F9 Pro|12/512 GB|2820000|
+Xiaomi|Poco F9 Ultra|16/512 GB|3300000|
+Xiaomi|Xiaomi 17T Pro|12/512 GB|2900000|
+Xiaomi|Xiaomi 17T|12/512 GB|2500000|
+Xiaomi|Xiaomi 17|16/512 GB|0|DUDA: el precio llegó escrito "3'1900.000"
+Xiaomi|Xiaomi 18 Pro Max 5G|12/512 GB|6150000|
+Samsung|Galaxy A07|64 GB|460000|
+Samsung|Galaxy A07|4/128 GB|540000|
+Samsung|Galaxy A07|6/128 GB|560000|
+Samsung|Galaxy A07s|4/64 GB|480000|
+Samsung|Galaxy A17|128 GB|650000|
+Samsung|Galaxy A17|8/256 GB|890000|
+Samsung|Galaxy A17 5G|8/256 GB|910000|
+Samsung|Galaxy A18|128 GB|860000|
+Samsung|Galaxy A27|8/256 GB|1050000|
+Samsung|Galaxy A37 5G|128 GB|930000|
+Samsung|Galaxy A37 5G|8/256 GB|1340000|
+Samsung|Galaxy A57 5G|8/256 GB|1770000|
+Samsung|Galaxy S25 FE|8/256 GB|2300000|
+Samsung|Galaxy S25 FE|8/512 GB|2430000|
+Samsung|Galaxy S25 Ultra|12/256 GB|3350000|
+Samsung|Galaxy S25 Ultra|12/512 GB|3500000|
+Samsung|Galaxy S26 Ultra|12/256 GB|3990000|
+Samsung|Galaxy S26 Ultra|12/512 GB|4400000|
+Infinix|GT 50 Pro 5G|Única|2200000|sin memoria indicada
+Infinix|Note 60 Pro|16/256 GB|1380000|
+Infinix|Note Edge 5G|16/256 GB|1000000|
+Infinix|Hot 70|8/128 GB|670000|
+Infinix|Hot 70|8/256 GB|680000|
+Infinix|Hot 70 Pro 5G+|16/256 GB|1040000|
+Infinix|Smart 20|64 GB|500000|DUDA: mismo precio que 4/128
+Infinix|Smart 20|4/128 GB|500000|DUDA: mismo precio que 64 GB
+Infinix|Smart 20|8/256 GB|660000|
+Tecno|Spark Go 3|4/64 GB|460000|
+Tecno|Spark Go 3|4/128 GB|540000|
+Tecno|Spark 50|8/256 GB|740000|
+Tecno|Spark 50 5G|8/256 GB|900000|
+Tecno|Pova Slim 5G|16/256 GB|980000|
+Tecno|Pova Curve 2 5G|16/256 GB|1140000|
+Tecno|Camon 50 Pro 5G|8/256 GB|1280000|
+Tecno|Pova 8 Pro Lamborghini|16/256 GB|1510000|
+Honor|Magic 8 Lite 5G|8/256 GB|1170000|
+Honor|X7d|8/256 GB|840000|
+Honor|X6e|4/256 GB|680000|
+Honor|X5d|8/256 GB|550000|
+Honor|Play 20A|4/64 GB|470000|
+Honor|Play 10|64 GB|420000|
+Honor|Play 10|4/128 GB|470000|
+Motorola|Moto G06|4/128 GB|480000|
+Motorola|Moto G06|4/256 GB|550000|
+Motorola|Moto G17|4/256 GB|610000|
+Motorola|Moto G17 Power|4/256 GB|640000|
+Motorola|Moto G56 5G|8/256 GB|870000|
+Motorola|Moto G67|8/256 GB|790000|
+Motorola|Moto G85 5G|8/256 GB|760000|
+Motorola|Moto G77|8/256 GB|870000|la lista dice "+ balón"
+Motorola|Edge 50 Fusion 5G|256 GB|880000|
+Motorola|Edge 50 Fusion 5G|12/512 GB|1080000|
+Motorola|Edge 60 Fusion|8/128 GB|860000|
+Motorola|Edge 60 Fusion|5G 8/256 GB|1010000|
+ZTE|Blade A35e|64 GB|360000|
+ZTE|Blade A36|64 GB|400000|
+ZTE|Blade A56|4/128 GB|450000|
+ZTE|Blade A57 Pro 5G|8/128 GB|490000|
+ZTE|Nubia Music 2|8/256 GB|470000|
+ZTE|Blade V80 Max|20/256 GB|560000|
+ZTE|Blade V80 Pro|20/256 GB|650000|
+ZTE|Nubia Focus 5G|20/256 GB|540000|
+ZTE|Nubia Neo 3 5G|20/256 GB|630000|
+ZTE|Nubia Air|20/256 GB|910000|
+ZTE|Nubia Neo 5 5G|20/256 GB|910000|
+ZTE|Nubia Neo 5 GT 5G|12/512 GB|1320000|
+ZTE|Nubia Focus 2 Ultra 5G|20/256 GB|830000|
+Apple|iPhone 13|128 GB|2050000|
+Apple|iPhone 14|128 GB|2480000|
+Apple|iPhone 15|128 GB|3050000|
+Apple|iPhone 16|128 GB|3250000|
+Apple|iPhone 17|256 GB|3650000|
+Apple|iPhone 17 Pro|256 GB|4750000|
+Apple|iPhone 17 Pro Max|256 GB|4950000|
+Apple|iPhone 17 Pro Max|512 GB|5300000|
+Apple|iPhone 18 Pro|256 GB|4900000|
+Apple|iPhone 18 Pro|512 GB|5400000|
+Apple|iPhone 18 Pro Max|256 GB|6350000|DUDA: 256 GB más caro que 512 GB
+Apple|iPhone 18 Pro Max|512 GB|6150000|DUDA: 512 GB más barato que 256 GB
+Apple|iPhone Duo|512 GB|8650000|la lista dice "Iphone dúo"
+Apple|iPhone 12|64 GB|1350000|exhibicion
+Apple|iPhone 12|128 GB|1450000|exhibicion
+Apple|iPhone 12 Pro|128 GB|1720000|exhibicion
+Apple|iPhone 12 Pro|256 GB|1800000|exhibicion
+Apple|iPhone 12 Pro Max|128 GB|1900000|exhibicion
+Apple|iPhone 12 Pro Max|256 GB|2080000|exhibicion
+Apple|iPhone 13|128 GB|1570000|exhibicion
+Apple|iPhone 13 Pro|128 GB|1920000|exhibicion
+Apple|iPhone 13 Pro Max|128 GB|2120000|exhibicion
+Apple|iPhone 14|128 GB|1700000|exhibicion; DUDA: aparece dos veces (1.700.000 y 1.660.000)
+Apple|iPhone 14|256 GB|1720000|exhibicion
+Apple|iPhone 14 Pro|256 GB|2230000|exhibicion
+Apple|iPhone 14 Pro Max|128 GB|2340000|exhibicion
+Apple|iPhone 14 Pro Max|256 GB|2440000|exhibicion
+Apple|iPhone 15|128 GB|2020000|exhibicion
+Apple|iPhone 15 Pro|128 GB|2680000|exhibicion; DUDA: 128 GB más caro que 256 GB
+Apple|iPhone 15 Pro|256 GB|2590000|exhibicion
+Apple|iPhone 15 Pro|256 GB solo SIM|2450000|exhibicion; la lista dice "256 gb sim"
+Apple|iPhone 15 Pro|512 GB|2690000|exhibicion
+Apple|iPhone 15 Pro|1 TB|2780000|exhibicion
+Apple|iPhone 15 Pro Max|256 GB|2850000|exhibicion
+Apple|iPhone 15 Pro Max|512 GB|2940000|exhibicion
+Apple|iPhone 15 Pro Max|1 TB|3050000|exhibicion
+Apple|iPhone 16 Pro|256 GB|3270000|exhibicion
+Apple|iPhone 16 Pro|512 GB|3290000|exhibicion
+Apple|iPhone 16 Pro Max|256 GB|3350000|exhibicion
+Apple|iPhone 17 Pro Max|256 GB|3950000|exhibicion

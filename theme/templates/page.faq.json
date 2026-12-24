@@ -1,12 +1,90 @@
-{"sections":{
-"head":{"type":"tk-page-hero","settings":{"title":"Preguntas frecuentes","text":"Lo que más nos preguntan sobre crédito, envíos y garantía."}},
-"faq":{"type":"tk-faq","blocks":{
- "q1":{"type":"pregunta","settings":{"q":"¿Los celulares son nuevos?","a":"<p>Sí. Todos los equipos son nuevos, vienen sellados y tienen garantía.</p>"}},
- "q2":{"type":"pregunta","settings":{"q":"¿Cómo funciona el pago a cuotas o financiado?","a":"<p>Eliges tu equipo y la entidad con la que quieres financiarlo. La aprobación y las condiciones las define cada entidad. Un asesor te acompaña por WhatsApp.</p>"}},
- "q3":{"type":"pregunta","settings":{"q":"¿El envío de verdad es gratis?","a":"<p>En todos los celulares, sí: el precio que ves ya incluye el envío a cualquier lugar de Colombia.</p>"}},
- "q4":{"type":"pregunta","settings":{"q":"¿Puedo pagar contraentrega?","a":"<p>En las zonas donde la transportadora lo permite. Te confirmamos antes de despachar.</p>"}},
- "q5":{"type":"pregunta","settings":{"q":"¿Puedo recoger en la tienda?","a":"<p>Claro. Puedes recoger tu pedido en nuestro local de Facatativá.</p>"}},
- "q6":{"type":"pregunta","settings":{"q":"¿Cómo hago válida la garantía?","a":"<p>Escríbenos por WhatsApp con tu número de pedido. Puedes traer el equipo al local o enviarlo, y te guiamos en el proceso.</p>"}},
- "q7":{"type":"pregunta","settings":{"q":"¿Puedo devolver mi compra?","a":"<p>En compras por internet tienes derecho de retracto dentro de los 5 días hábiles siguientes a la entrega, con el producto en las mismas condiciones en que lo recibiste.</p>"}}},"block_order":["q1","q2","q3","q4","q5","q6","q7"],"settings":{"title":""}},
-"cta":{"type":"tk-local-store","settings":{"title":"¿No encontraste tu respuesta?","text":"Escríbenos o visítanos. Te atiende una persona, no un robot.","map_link":"https://maps.app.goo.gl/tK3m5J7Usx9P9J7u8"}}},
-"order":["head","faq","cta"]}
+{
+  "sections": {
+    "head": {
+      "type": "tk-page-hero",
+      "settings": {
+        "title": "Preguntas frecuentes",
+        "text": "Lo que más nos preguntan sobre crédito, envíos y garantía."
+      }
+    },
+    "faq": {
+      "type": "tk-faq",
+      "blocks": {
+        "q1": {
+          "type": "pregunta",
+          "settings": {
+            "q": "¿Los celulares son nuevos?",
+            "a": "<p>Sí: son nuevos y vienen sellados. La única excepción son los iPhone marcados como «de exhibición», que lo dicen en su nombre y en su página.</p>"
+          }
+        },
+        "q2": {
+          "type": "pregunta",
+          "settings": {
+            "q": "¿Cuál es la diferencia entre a cuotas y financiado?",
+            "a": "<p><strong>A cuotas:</strong> si ya tienes cupo con Addi, Sistecrédito o Sumas, lo usas para cualquier equipo que tu cupo cubra. <strong>Financiado:</strong> un asesor hace el estudio contigo por WhatsApp con PayJoy o Krediya y te dice qué equipos puedes llevar. La aprobación y las condiciones las define cada entidad.</p>"
+          }
+        },
+        "q3": {
+          "type": "pregunta",
+          "settings": {
+            "q": "¿El envío de verdad es gratis?",
+            "a": "<p>En todos los celulares, sí: el precio que ves ya incluye el envío a cualquier lugar de Colombia.</p>"
+          }
+        },
+        "q4": {
+          "type": "pregunta",
+          "settings": {
+            "q": "¿Puedo pagar contraentrega?",
+            "a": "<p>En las zonas donde la transportadora lo permite. Te confirmamos antes de despachar.</p>"
+          }
+        },
+        "q5": {
+          "type": "pregunta",
+          "settings": {
+            "q": "¿Puedo recoger en la tienda?",
+            "a": "<p>Claro. Puedes recoger tu pedido en nuestro local de Facatativá.</p>"
+          }
+        },
+        "q6": {
+          "type": "pregunta",
+          "settings": {
+            "q": "¿Cómo hago válida la garantía?",
+            "a": "<p>Escríbenos por WhatsApp con tu número de pedido. Puedes traer el equipo al local o enviarlo, y te guiamos en el proceso.</p>"
+          }
+        },
+        "q7": {
+          "type": "pregunta",
+          "settings": {
+            "q": "¿Puedo devolver mi compra?",
+            "a": "<p>En compras por internet tienes derecho de retracto dentro de los 5 días hábiles siguientes a la entrega, con el producto en las mismas condiciones en que lo recibiste.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6",
+        "q7"
+      ],
+      "settings": {
+        "title": ""
+      }
+    },
+    "cta": {
+      "type": "tk-local-store",
+      "settings": {
+        "title": "¿No encontraste tu respuesta?",
+        "text": "Escríbenos o visítanos. Te atiende una persona, no un robot.",
+        "map_link": "https://maps.app.goo.gl/tK3m5J7Usx9P9J7u8"
+      }
+    }
+  },
+  "order": [
+    "head",
+    "faq",
+    "cta"
+  ]
+}

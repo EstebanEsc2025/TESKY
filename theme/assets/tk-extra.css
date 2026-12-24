@@ -93,10 +93,10 @@ main .shopify-section h2:not([class]),main .shopify-section .rte h2{font-size:cl
 .tk-badge{display:inline-flex;align-items:center;font-size:.8125rem;font-weight:600;padding:.3em .75em;border-radius:999px;background:var(--tk-mist);color:var(--tk-navy)}
 .tk-badge--hot,.tk-badge--v{background:var(--tk-mist);color:var(--tk-navy)}
 .tk-bb{display:block;width:100%}
-.tk-bb__tabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;background:var(--tk-mist);border-radius:14px}
-.tk-bb__tabs button{min-height:44px;border:0;border-radius:10px;background:transparent;color:var(--tk-ink);font:inherit;font-weight:700;font-size:.9375rem;cursor:pointer}
+.tk-bb__tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:4px;background:var(--tk-mist);border-radius:14px}
+.tk-bb__tabs button{min-height:44px;border:0;border-radius:10px;background:transparent;color:var(--tk-ink);font:inherit;font-weight:700;font-size:.875rem;padding:0 4px;cursor:pointer}
 .tk-bb__tabs button[aria-selected="true"]{background:#fff;color:var(--tk-navy);box-shadow:0 1px 3px rgba(11,16,38,.14)}
-.tk-bb[data-mode="cuotas"] .tk-bb__tabs button[aria-selected="true"]{background:var(--tk-grad);color:#fff}
+.tk-bb[data-mode="cuotas"] .tk-bb__tabs button[aria-selected="true"],.tk-bb[data-mode="financiado"] .tk-bb__tabs button[aria-selected="true"]{background:var(--tk-grad);color:#fff}
 .tk-bb__tabs button:focus-visible{outline:3px solid var(--tk-blue);outline-offset:2px}
 .tk-bb__panel{padding:var(--s2) 0 0}
 .tk-bb__price{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
@@ -141,3 +141,8 @@ main .shopify-section h2:not([class]),main .shopify-section .rte h2{font-size:cl
 .tk-bb__logos img{height:20px;width:auto;display:block}
 .tk-pay__logo{display:inline-flex;align-items:center;align-self:flex-start;height:40px;padding:0 12px;border-radius:10px;background:#fff}
 .tk-pay__logo img{height:20px;width:auto;display:block}
+
+/* Catálogo real: precio de referencia y equipos de exhibición */
+.tk-bb__ref{margin:4px 0 0;font-size:.8125rem;color:var(--tk-ink)}
+.tk-badge--warn{background:#FFF3D6;color:#6B4A00}
+.tk-pc__exh{position:absolute;left:10px;bottom:10px;font-size:.75rem;font-weight:700;padding:.35em .7em;border-radius:999px;background:#FFF3D6;color:#6B4A00}

@@ -1,0 +1,1756 @@
+[
+ {
+  "handle": "xiaomi-redmi-pad-2",
+  "titulo": "Xiaomi Redmi Pad 2",
+  "marca": "Xiaomi",
+  "modelo": "Redmi Pad 2",
+  "estado": "nuevo",
+  "tipo": "Tablet",
+  "variantes": [
+   {
+    "variante": "4/128 GB",
+    "precio_tienda": 730000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "8/256 GB",
+    "precio_tienda": 840000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "xiaomi-redmi-a7",
+  "titulo": "Xiaomi Redmi A7",
+  "marca": "Xiaomi",
+  "modelo": "Redmi A7",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "3/64 GB",
+    "precio_tienda": 460000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "xiaomi-redmi-a7-pro",
+  "titulo": "Xiaomi Redmi A7 Pro",
+  "marca": "Xiaomi",
+  "modelo": "Redmi A7 Pro",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "64 GB",
+    "precio_tienda": 500000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "128 GB",
+    "precio_tienda": 570000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "xiaomi-redmi-15c",
+  "titulo": "Xiaomi Redmi 15C",
+  "marca": "Xiaomi",
+  "modelo": "Redmi 15C",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "16/256 GB",
+    "precio_tienda": 670000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "xiaomi-redmi-17",
+  "titulo": "Xiaomi Redmi 17",
+  "marca": "Xiaomi",
+  "modelo": "Redmi 17",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "8/128 GB",
+    "precio_tienda": 630000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "4/256 GB",
+    "precio_tienda": 635000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "6/256 GB",
+    "precio_tienda": 680000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "xiaomi-redmi-note-17",
+  "titulo": "Xiaomi Redmi Note 17",
+  "marca": "Xiaomi",
+  "modelo": "Redmi Note 17",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "4/128 GB",
+    "precio_tienda": 640000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "6/128 GB",
+    "precio_tienda": 660000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "6/256 GB",
+    "precio_tienda": 770000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "xiaomi-redmi-note-17-pro-5g",
+  "titulo": "Xiaomi Redmi Note 17 Pro 5G",
+  "marca": "Xiaomi",
+  "modelo": "Redmi Note 17 Pro 5G",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "8/256 GB",
+    "precio_tienda": 1190000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "8/512 GB",
+    "precio_tienda": 1400000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "xiaomi-redmi-note-17-pro-max-5g",
+  "titulo": "Xiaomi Redmi Note 17 Pro Max 5G",
+  "marca": "Xiaomi",
+  "modelo": "Redmi Note 17 Pro Max 5G",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "8/256 GB",
+    "precio_tienda": 1570000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "12/512 GB",
+    "precio_tienda": 1870000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "xiaomi-poco-x8-pro",
+  "titulo": "Xiaomi Poco X8 Pro",
+  "marca": "Xiaomi",
+  "modelo": "Poco X8 Pro",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "8/256 GB",
+    "precio_tienda": 1530000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "512 GB",
+    "precio_tienda": 1630000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "xiaomi-poco-x8-pro-max",
+  "titulo": "Xiaomi Poco X8 Pro Max",
+  "marca": "Xiaomi",
+  "modelo": "Poco X8 Pro Max",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "12/512 GB",
+    "precio_tienda": 2130000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "xiaomi-poco-f8-pro-5g",
+  "titulo": "Xiaomi Poco F8 Pro 5G",
+  "marca": "Xiaomi",
+  "modelo": "Poco F8 Pro 5G",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "12/512 GB",
+    "precio_tienda": 2270000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "xiaomi-poco-f8-ultra-5g",
+  "titulo": "Xiaomi Poco F8 Ultra 5G",
+  "marca": "Xiaomi",
+  "modelo": "Poco F8 Ultra 5G",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "12/256 GB",
+    "precio_tienda": 2820000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "xiaomi-poco-f9-pro",
+  "titulo": "Xiaomi Poco F9 Pro",
+  "marca": "Xiaomi",
+  "modelo": "Poco F9 Pro",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "12/512 GB",
+    "precio_tienda": 2820000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "xiaomi-poco-f9-ultra",
+  "titulo": "Xiaomi Poco F9 Ultra",
+  "marca": "Xiaomi",
+  "modelo": "Poco F9 Ultra",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "16/512 GB",
+    "precio_tienda": 3300000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "xiaomi-17t-pro",
+  "titulo": "Xiaomi 17T Pro",
+  "marca": "Xiaomi",
+  "modelo": "Xiaomi 17T Pro",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "12/512 GB",
+    "precio_tienda": 2900000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "xiaomi-17t",
+  "titulo": "Xiaomi 17T",
+  "marca": "Xiaomi",
+  "modelo": "Xiaomi 17T",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "12/512 GB",
+    "precio_tienda": 2500000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "xiaomi-17",
+  "titulo": "Xiaomi 17",
+  "marca": "Xiaomi",
+  "modelo": "Xiaomi 17",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "16/512 GB",
+    "precio_tienda": 0,
+    "duda": "DUDA: el precio llegó escrito \"3'1900.000\"",
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "xiaomi-18-pro-max-5g",
+  "titulo": "Xiaomi 18 Pro Max 5G",
+  "marca": "Xiaomi",
+  "modelo": "Xiaomi 18 Pro Max 5G",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "12/512 GB",
+    "precio_tienda": 6150000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "samsung-galaxy-a07",
+  "titulo": "Samsung Galaxy A07",
+  "marca": "Samsung",
+  "modelo": "Galaxy A07",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "64 GB",
+    "precio_tienda": 460000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "4/128 GB",
+    "precio_tienda": 540000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "6/128 GB",
+    "precio_tienda": 560000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "samsung-galaxy-a07s",
+  "titulo": "Samsung Galaxy A07s",
+  "marca": "Samsung",
+  "modelo": "Galaxy A07s",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "4/64 GB",
+    "precio_tienda": 480000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "samsung-galaxy-a17",
+  "titulo": "Samsung Galaxy A17",
+  "marca": "Samsung",
+  "modelo": "Galaxy A17",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "128 GB",
+    "precio_tienda": 650000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "8/256 GB",
+    "precio_tienda": 890000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "samsung-galaxy-a17-5g",
+  "titulo": "Samsung Galaxy A17 5G",
+  "marca": "Samsung",
+  "modelo": "Galaxy A17 5G",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "8/256 GB",
+    "precio_tienda": 910000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "samsung-galaxy-a18",
+  "titulo": "Samsung Galaxy A18",
+  "marca": "Samsung",
+  "modelo": "Galaxy A18",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "128 GB",
+    "precio_tienda": 860000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "samsung-galaxy-a27",
+  "titulo": "Samsung Galaxy A27",
+  "marca": "Samsung",
+  "modelo": "Galaxy A27",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "8/256 GB",
+    "precio_tienda": 1050000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "samsung-galaxy-a37-5g",
+  "titulo": "Samsung Galaxy A37 5G",
+  "marca": "Samsung",
+  "modelo": "Galaxy A37 5G",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "128 GB",
+    "precio_tienda": 930000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "8/256 GB",
+    "precio_tienda": 1340000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "samsung-galaxy-a57-5g",
+  "titulo": "Samsung Galaxy A57 5G",
+  "marca": "Samsung",
+  "modelo": "Galaxy A57 5G",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "8/256 GB",
+    "precio_tienda": 1770000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "samsung-galaxy-s25-fe",
+  "titulo": "Samsung Galaxy S25 FE",
+  "marca": "Samsung",
+  "modelo": "Galaxy S25 FE",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "8/256 GB",
+    "precio_tienda": 2300000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "8/512 GB",
+    "precio_tienda": 2430000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "samsung-galaxy-s25-ultra",
+  "titulo": "Samsung Galaxy S25 Ultra",
+  "marca": "Samsung",
+  "modelo": "Galaxy S25 Ultra",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "12/256 GB",
+    "precio_tienda": 3350000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "12/512 GB",
+    "precio_tienda": 3500000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "samsung-galaxy-s26-ultra",
+  "titulo": "Samsung Galaxy S26 Ultra",
+  "marca": "Samsung",
+  "modelo": "Galaxy S26 Ultra",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "12/256 GB",
+    "precio_tienda": 3990000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "12/512 GB",
+    "precio_tienda": 4400000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "infinix-gt-50-pro-5g",
+  "titulo": "Infinix GT 50 Pro 5G",
+  "marca": "Infinix",
+  "modelo": "GT 50 Pro 5G",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "Única",
+    "precio_tienda": 2200000,
+    "duda": null,
+    "nota": "sin memoria indicada"
+   }
+  ]
+ },
+ {
+  "handle": "infinix-note-60-pro",
+  "titulo": "Infinix Note 60 Pro",
+  "marca": "Infinix",
+  "modelo": "Note 60 Pro",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "16/256 GB",
+    "precio_tienda": 1380000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "infinix-note-edge-5g",
+  "titulo": "Infinix Note Edge 5G",
+  "marca": "Infinix",
+  "modelo": "Note Edge 5G",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "16/256 GB",
+    "precio_tienda": 1000000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "infinix-hot-70",
+  "titulo": "Infinix Hot 70",
+  "marca": "Infinix",
+  "modelo": "Hot 70",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "8/128 GB",
+    "precio_tienda": 670000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "8/256 GB",
+    "precio_tienda": 680000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "infinix-hot-70-pro-5g",
+  "titulo": "Infinix Hot 70 Pro 5G+",
+  "marca": "Infinix",
+  "modelo": "Hot 70 Pro 5G+",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "16/256 GB",
+    "precio_tienda": 1040000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "infinix-smart-20",
+  "titulo": "Infinix Smart 20",
+  "marca": "Infinix",
+  "modelo": "Smart 20",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "64 GB",
+    "precio_tienda": 500000,
+    "duda": "DUDA: mismo precio que 4/128",
+    "nota": null
+   },
+   {
+    "variante": "4/128 GB",
+    "precio_tienda": 500000,
+    "duda": "DUDA: mismo precio que 64 GB",
+    "nota": null
+   },
+   {
+    "variante": "8/256 GB",
+    "precio_tienda": 660000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "tecno-spark-go-3",
+  "titulo": "Tecno Spark Go 3",
+  "marca": "Tecno",
+  "modelo": "Spark Go 3",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "4/64 GB",
+    "precio_tienda": 460000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "4/128 GB",
+    "precio_tienda": 540000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "tecno-spark-50",
+  "titulo": "Tecno Spark 50",
+  "marca": "Tecno",
+  "modelo": "Spark 50",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "8/256 GB",
+    "precio_tienda": 740000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "tecno-spark-50-5g",
+  "titulo": "Tecno Spark 50 5G",
+  "marca": "Tecno",
+  "modelo": "Spark 50 5G",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "8/256 GB",
+    "precio_tienda": 900000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "tecno-pova-slim-5g",
+  "titulo": "Tecno Pova Slim 5G",
+  "marca": "Tecno",
+  "modelo": "Pova Slim 5G",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "16/256 GB",
+    "precio_tienda": 980000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "tecno-pova-curve-2-5g",
+  "titulo": "Tecno Pova Curve 2 5G",
+  "marca": "Tecno",
+  "modelo": "Pova Curve 2 5G",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "16/256 GB",
+    "precio_tienda": 1140000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "tecno-camon-50-pro-5g",
+  "titulo": "Tecno Camon 50 Pro 5G",
+  "marca": "Tecno",
+  "modelo": "Camon 50 Pro 5G",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "8/256 GB",
+    "precio_tienda": 1280000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "tecno-pova-8-pro-lamborghini",
+  "titulo": "Tecno Pova 8 Pro Lamborghini",
+  "marca": "Tecno",
+  "modelo": "Pova 8 Pro Lamborghini",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "16/256 GB",
+    "precio_tienda": 1510000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "honor-magic-8-lite-5g",
+  "titulo": "Honor Magic 8 Lite 5G",
+  "marca": "Honor",
+  "modelo": "Magic 8 Lite 5G",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "8/256 GB",
+    "precio_tienda": 1170000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "honor-x7d",
+  "titulo": "Honor X7d",
+  "marca": "Honor",
+  "modelo": "X7d",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "8/256 GB",
+    "precio_tienda": 840000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "honor-x6e",
+  "titulo": "Honor X6e",
+  "marca": "Honor",
+  "modelo": "X6e",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "4/256 GB",
+    "precio_tienda": 680000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "honor-x5d",
+  "titulo": "Honor X5d",
+  "marca": "Honor",
+  "modelo": "X5d",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "8/256 GB",
+    "precio_tienda": 550000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "honor-play-20a",
+  "titulo": "Honor Play 20A",
+  "marca": "Honor",
+  "modelo": "Play 20A",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "4/64 GB",
+    "precio_tienda": 470000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "honor-play-10",
+  "titulo": "Honor Play 10",
+  "marca": "Honor",
+  "modelo": "Play 10",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "64 GB",
+    "precio_tienda": 420000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "4/128 GB",
+    "precio_tienda": 470000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "motorola-moto-g06",
+  "titulo": "Motorola Moto G06",
+  "marca": "Motorola",
+  "modelo": "Moto G06",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "4/128 GB",
+    "precio_tienda": 480000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "4/256 GB",
+    "precio_tienda": 550000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "motorola-moto-g17",
+  "titulo": "Motorola Moto G17",
+  "marca": "Motorola",
+  "modelo": "Moto G17",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "4/256 GB",
+    "precio_tienda": 610000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "motorola-moto-g17-power",
+  "titulo": "Motorola Moto G17 Power",
+  "marca": "Motorola",
+  "modelo": "Moto G17 Power",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "4/256 GB",
+    "precio_tienda": 640000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "motorola-moto-g56-5g",
+  "titulo": "Motorola Moto G56 5G",
+  "marca": "Motorola",
+  "modelo": "Moto G56 5G",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "8/256 GB",
+    "precio_tienda": 870000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "motorola-moto-g67",
+  "titulo": "Motorola Moto G67",
+  "marca": "Motorola",
+  "modelo": "Moto G67",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "8/256 GB",
+    "precio_tienda": 790000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "motorola-moto-g85-5g",
+  "titulo": "Motorola Moto G85 5G",
+  "marca": "Motorola",
+  "modelo": "Moto G85 5G",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "8/256 GB",
+    "precio_tienda": 760000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "motorola-moto-g77",
+  "titulo": "Motorola Moto G77",
+  "marca": "Motorola",
+  "modelo": "Moto G77",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "8/256 GB",
+    "precio_tienda": 870000,
+    "duda": null,
+    "nota": "la lista dice \"+ balón\""
+   }
+  ]
+ },
+ {
+  "handle": "motorola-edge-50-fusion-5g",
+  "titulo": "Motorola Edge 50 Fusion 5G",
+  "marca": "Motorola",
+  "modelo": "Edge 50 Fusion 5G",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "256 GB",
+    "precio_tienda": 880000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "12/512 GB",
+    "precio_tienda": 1080000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "motorola-edge-60-fusion",
+  "titulo": "Motorola Edge 60 Fusion",
+  "marca": "Motorola",
+  "modelo": "Edge 60 Fusion",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "8/128 GB",
+    "precio_tienda": 860000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "5G 8/256 GB",
+    "precio_tienda": 1010000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "zte-blade-a35e",
+  "titulo": "ZTE Blade A35e",
+  "marca": "ZTE",
+  "modelo": "Blade A35e",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "64 GB",
+    "precio_tienda": 360000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "zte-blade-a36",
+  "titulo": "ZTE Blade A36",
+  "marca": "ZTE",
+  "modelo": "Blade A36",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "64 GB",
+    "precio_tienda": 400000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "zte-blade-a56",
+  "titulo": "ZTE Blade A56",
+  "marca": "ZTE",
+  "modelo": "Blade A56",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "4/128 GB",
+    "precio_tienda": 450000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "zte-blade-a57-pro-5g",
+  "titulo": "ZTE Blade A57 Pro 5G",
+  "marca": "ZTE",
+  "modelo": "Blade A57 Pro 5G",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "8/128 GB",
+    "precio_tienda": 490000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "zte-nubia-music-2",
+  "titulo": "ZTE Nubia Music 2",
+  "marca": "ZTE",
+  "modelo": "Nubia Music 2",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "8/256 GB",
+    "precio_tienda": 470000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "zte-blade-v80-max",
+  "titulo": "ZTE Blade V80 Max",
+  "marca": "ZTE",
+  "modelo": "Blade V80 Max",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "20/256 GB",
+    "precio_tienda": 560000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "zte-blade-v80-pro",
+  "titulo": "ZTE Blade V80 Pro",
+  "marca": "ZTE",
+  "modelo": "Blade V80 Pro",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "20/256 GB",
+    "precio_tienda": 650000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "zte-nubia-focus-5g",
+  "titulo": "ZTE Nubia Focus 5G",
+  "marca": "ZTE",
+  "modelo": "Nubia Focus 5G",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "20/256 GB",
+    "precio_tienda": 540000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "zte-nubia-neo-3-5g",
+  "titulo": "ZTE Nubia Neo 3 5G",
+  "marca": "ZTE",
+  "modelo": "Nubia Neo 3 5G",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "20/256 GB",
+    "precio_tienda": 630000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "zte-nubia-air",
+  "titulo": "ZTE Nubia Air",
+  "marca": "ZTE",
+  "modelo": "Nubia Air",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "20/256 GB",
+    "precio_tienda": 910000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "zte-nubia-neo-5-5g",
+  "titulo": "ZTE Nubia Neo 5 5G",
+  "marca": "ZTE",
+  "modelo": "Nubia Neo 5 5G",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "20/256 GB",
+    "precio_tienda": 910000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "zte-nubia-neo-5-gt-5g",
+  "titulo": "ZTE Nubia Neo 5 GT 5G",
+  "marca": "ZTE",
+  "modelo": "Nubia Neo 5 GT 5G",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "12/512 GB",
+    "precio_tienda": 1320000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "zte-nubia-focus-2-ultra-5g",
+  "titulo": "ZTE Nubia Focus 2 Ultra 5G",
+  "marca": "ZTE",
+  "modelo": "Nubia Focus 2 Ultra 5G",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "20/256 GB",
+    "precio_tienda": 830000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "iphone-13",
+  "titulo": "iPhone 13",
+  "marca": "Apple",
+  "modelo": "iPhone 13",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "128 GB",
+    "precio_tienda": 2050000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "iphone-14",
+  "titulo": "iPhone 14",
+  "marca": "Apple",
+  "modelo": "iPhone 14",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "128 GB",
+    "precio_tienda": 2480000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "iphone-15",
+  "titulo": "iPhone 15",
+  "marca": "Apple",
+  "modelo": "iPhone 15",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "128 GB",
+    "precio_tienda": 3050000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "iphone-16",
+  "titulo": "iPhone 16",
+  "marca": "Apple",
+  "modelo": "iPhone 16",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "128 GB",
+    "precio_tienda": 3250000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "iphone-17",
+  "titulo": "iPhone 17",
+  "marca": "Apple",
+  "modelo": "iPhone 17",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "256 GB",
+    "precio_tienda": 3650000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "iphone-17-pro",
+  "titulo": "iPhone 17 Pro",
+  "marca": "Apple",
+  "modelo": "iPhone 17 Pro",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "256 GB",
+    "precio_tienda": 4750000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "iphone-17-pro-max",
+  "titulo": "iPhone 17 Pro Max",
+  "marca": "Apple",
+  "modelo": "iPhone 17 Pro Max",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "256 GB",
+    "precio_tienda": 4950000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "512 GB",
+    "precio_tienda": 5300000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "iphone-18-pro",
+  "titulo": "iPhone 18 Pro",
+  "marca": "Apple",
+  "modelo": "iPhone 18 Pro",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "256 GB",
+    "precio_tienda": 4900000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "512 GB",
+    "precio_tienda": 5400000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "iphone-18-pro-max",
+  "titulo": "iPhone 18 Pro Max",
+  "marca": "Apple",
+  "modelo": "iPhone 18 Pro Max",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "256 GB",
+    "precio_tienda": 6350000,
+    "duda": "DUDA: 256 GB más caro que 512 GB",
+    "nota": null
+   },
+   {
+    "variante": "512 GB",
+    "precio_tienda": 6150000,
+    "duda": "DUDA: 512 GB más barato que 256 GB",
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "iphone-duo",
+  "titulo": "iPhone Duo",
+  "marca": "Apple",
+  "modelo": "iPhone Duo",
+  "estado": "nuevo",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "512 GB",
+    "precio_tienda": 8650000,
+    "duda": null,
+    "nota": "la lista dice \"Iphone dúo\""
+   }
+  ]
+ },
+ {
+  "handle": "iphone-12-de-exhibicion",
+  "titulo": "iPhone 12 (de exhibición)",
+  "marca": "Apple",
+  "modelo": "iPhone 12",
+  "estado": "exhibicion",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "64 GB",
+    "precio_tienda": 1350000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "128 GB",
+    "precio_tienda": 1450000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "iphone-12-pro-de-exhibicion",
+  "titulo": "iPhone 12 Pro (de exhibición)",
+  "marca": "Apple",
+  "modelo": "iPhone 12 Pro",
+  "estado": "exhibicion",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "128 GB",
+    "precio_tienda": 1720000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "256 GB",
+    "precio_tienda": 1800000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "iphone-12-pro-max-de-exhibicion",
+  "titulo": "iPhone 12 Pro Max (de exhibición)",
+  "marca": "Apple",
+  "modelo": "iPhone 12 Pro Max",
+  "estado": "exhibicion",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "128 GB",
+    "precio_tienda": 1900000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "256 GB",
+    "precio_tienda": 2080000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "iphone-13-de-exhibicion",
+  "titulo": "iPhone 13 (de exhibición)",
+  "marca": "Apple",
+  "modelo": "iPhone 13",
+  "estado": "exhibicion",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "128 GB",
+    "precio_tienda": 1570000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "iphone-13-pro-de-exhibicion",
+  "titulo": "iPhone 13 Pro (de exhibición)",
+  "marca": "Apple",
+  "modelo": "iPhone 13 Pro",
+  "estado": "exhibicion",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "128 GB",
+    "precio_tienda": 1920000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "iphone-13-pro-max-de-exhibicion",
+  "titulo": "iPhone 13 Pro Max (de exhibición)",
+  "marca": "Apple",
+  "modelo": "iPhone 13 Pro Max",
+  "estado": "exhibicion",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "128 GB",
+    "precio_tienda": 2120000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "iphone-14-de-exhibicion",
+  "titulo": "iPhone 14 (de exhibición)",
+  "marca": "Apple",
+  "modelo": "iPhone 14",
+  "estado": "exhibicion",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "128 GB",
+    "precio_tienda": 1700000,
+    "duda": "DUDA: aparece dos veces (1.700.000 y 1.660.000)",
+    "nota": null
+   },
+   {
+    "variante": "256 GB",
+    "precio_tienda": 1720000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "iphone-14-pro-de-exhibicion",
+  "titulo": "iPhone 14 Pro (de exhibición)",
+  "marca": "Apple",
+  "modelo": "iPhone 14 Pro",
+  "estado": "exhibicion",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "256 GB",
+    "precio_tienda": 2230000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "iphone-14-pro-max-de-exhibicion",
+  "titulo": "iPhone 14 Pro Max (de exhibición)",
+  "marca": "Apple",
+  "modelo": "iPhone 14 Pro Max",
+  "estado": "exhibicion",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "128 GB",
+    "precio_tienda": 2340000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "256 GB",
+    "precio_tienda": 2440000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "iphone-15-de-exhibicion",
+  "titulo": "iPhone 15 (de exhibición)",
+  "marca": "Apple",
+  "modelo": "iPhone 15",
+  "estado": "exhibicion",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "128 GB",
+    "precio_tienda": 2020000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "iphone-15-pro-de-exhibicion",
+  "titulo": "iPhone 15 Pro (de exhibición)",
+  "marca": "Apple",
+  "modelo": "iPhone 15 Pro",
+  "estado": "exhibicion",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "128 GB",
+    "precio_tienda": 2680000,
+    "duda": "DUDA: 128 GB más caro que 256 GB",
+    "nota": null
+   },
+   {
+    "variante": "256 GB",
+    "precio_tienda": 2590000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "256 GB solo SIM",
+    "precio_tienda": 2450000,
+    "duda": null,
+    "nota": "la lista dice \"256 gb sim\""
+   },
+   {
+    "variante": "512 GB",
+    "precio_tienda": 2690000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "1 TB",
+    "precio_tienda": 2780000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "iphone-15-pro-max-de-exhibicion",
+  "titulo": "iPhone 15 Pro Max (de exhibición)",
+  "marca": "Apple",
+  "modelo": "iPhone 15 Pro Max",
+  "estado": "exhibicion",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "256 GB",
+    "precio_tienda": 2850000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "512 GB",
+    "precio_tienda": 2940000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "1 TB",
+    "precio_tienda": 3050000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "iphone-16-pro-de-exhibicion",
+  "titulo": "iPhone 16 Pro (de exhibición)",
+  "marca": "Apple",
+  "modelo": "iPhone 16 Pro",
+  "estado": "exhibicion",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "256 GB",
+    "precio_tienda": 3270000,
+    "duda": null,
+    "nota": null
+   },
+   {
+    "variante": "512 GB",
+    "precio_tienda": 3290000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "iphone-16-pro-max-de-exhibicion",
+  "titulo": "iPhone 16 Pro Max (de exhibición)",
+  "marca": "Apple",
+  "modelo": "iPhone 16 Pro Max",
+  "estado": "exhibicion",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "256 GB",
+    "precio_tienda": 3350000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ },
+ {
+  "handle": "iphone-17-pro-max-de-exhibicion",
+  "titulo": "iPhone 17 Pro Max (de exhibición)",
+  "marca": "Apple",
+  "modelo": "iPhone 17 Pro Max",
+  "estado": "exhibicion",
+  "tipo": "Celular",
+  "variantes": [
+   {
+    "variante": "256 GB",
+    "precio_tienda": 3950000,
+    "duda": null,
+    "nota": null
+   }
+  ]
+ }
+]

@@ -1,6 +1,7 @@
 {% doc %}
-  Interruptor "De contado / A cuotas" de la página de producto. De contado muestra el precio, el precio
-  anterior y el ahorro (se actualizan con la variante). A cuotas explica el crédito y las entidades.
+  Interruptor "De contado / A cuotas / Financiado" de la página de producto. De contado muestra el precio,
+  el precio de referencia en otras tiendas y el ahorro (se actualizan con la variante). A cuotas: aliados con
+  los que el cliente paga con su propio cupo. Financiado: entidades que hacen estudio con un asesor.
   Avisa el modo elegido con el evento "tk:mode" para que el botón principal cambie.
   @example
   {% content_for 'block', type: 'tk-buybox', id: 'tk-buybox' %}
@@ -16,20 +17,30 @@
     assign pct = off | times: 100 | divided_by: v.compare_at_price
   endif
   assign ents = block.settings.entities | split: ','
+  assign cents = block.settings.cuotas_entities | split: ','
+  assign ref = p.metafields.tesky.referencia_precio.value
 -%}
 <tk-buybox class="tk-bb" data-mode="contado" {{ block.shopify_attributes }} data-variants='{%- for vv in p.variants -%}{{ vv.id }}:{{ vv.price }}:{{ vv.compare_at_price | default: 0 }}{% unless forloop.last %},{% endunless %}{%- endfor -%}'>
   <div class="tk-bb__tabs" role="tablist" aria-label="{{ block.settings.tabs_label | escape }}">
     <button type="button" role="tab" id="tk-tab-contado-{{ block.id }}" aria-controls="tk-panel-contado-{{ block.id }}" aria-selected="true" data-mode="contado">{{ block.settings.tab_cash | escape }}</button>
     <button type="button" role="tab" id="tk-tab-cuotas-{{ block.id }}" aria-controls="tk-panel-cuotas-{{ block.id }}" aria-selected="false" tabindex="-1" data-mode="cuotas">{{ block.settings.tab_credit | escape }}</button>
+    <button type="button" role="tab" id="tk-tab-financiado-{{ block.id }}" aria-controls="tk-panel-financiado-{{ block.id }}" aria-selected="false" tabindex="-1" data-mode="financiado">{{ block.settings.tab_fin | escape }}</button>
   </div>
   <div class="tk-bb__panel" role="tabpanel" id="tk-panel-contado-{{ block.id }}" aria-labelledby="tk-tab-contado-{{ block.id }}" data-panel="contado">
     <p class="tk-bb__price"><b data-price>{{ v.price | money_without_trailing_zeros }}</b><span data-off {% unless has_off %}hidden{% endunless %}><s data-compare>{{ v.compare_at_price | money_without_trailing_zeros }}</s> <em data-pct>−{{ pct | default: 0 }}%</em></span></p>
     <p class="tk-bb__line" data-save-line {% unless has_off %}hidden{% endunless %}>{{ block.settings.save_a | escape }} <b data-save>{{ off | default: 0 | money_without_trailing_zeros }}</b> {{ block.settings.save_b | escape }}</p>
-    <p class="tk-bb__line">{% if p.type == 'Celular' %}{{ block.settings.cash_note_phone | escape }}{% else %}{{ block.settings.cash_note_other | escape }}{% endif %}</p>
+    {%- if ref != blank -%}<p class="tk-bb__ref" data-ref-line {% unless has_off %}hidden{% endunless %}>{{ ref | escape }}</p>{%- endif -%}
+    <p class="tk-bb__line">{% if p.type == 'Celular' or p.type == 'Tablet' %}{{ block.settings.cash_note_phone | escape }}{% else %}{{ block.settings.cash_note_other | escape }}{% endif %}</p>
   </div>
   <div class="tk-bb__panel" role="tabpanel" id="tk-panel-cuotas-{{ block.id }}" aria-labelledby="tk-tab-cuotas-{{ block.id }}" data-panel="cuotas" hidden>
-    <p class="tk-bb__lead">{% if settings.tk_ref_plan_enabled and c > 0 %}Desde {{ c | times: 100 | money_without_trailing_zeros }} al mes{% else %}{{ block.settings.credit_title | escape }}{% endif %}</p>
+    <p class="tk-bb__lead">{{ block.settings.credit_title | escape }}</p>
     <p class="tk-bb__line">{{ block.settings.credit_text | escape }}</p>
+    {%- if cents.size > 0 -%}<ul class="tk-bb__ents" aria-label="Aliados">{%- for e in cents -%}{%- assign en = e | strip -%}{%- if en != blank -%}<li>{{ en | escape }}</li>{%- endif -%}{%- endfor -%}</ul>{%- endif -%}
+    <p class="tk-bb__note">{{ block.settings.credit_note | escape }}</p>
+  </div>
+  <div class="tk-bb__panel" role="tabpanel" id="tk-panel-financiado-{{ block.id }}" aria-labelledby="tk-tab-financiado-{{ block.id }}" data-panel="financiado" hidden>
+    <p class="tk-bb__lead">{% if settings.tk_ref_plan_enabled and c > 0 %}Desde {{ c | times: 100 | money_without_trailing_zeros }} al mes{% else %}{{ block.settings.fin_title | escape }}{% endif %}</p>
+    <p class="tk-bb__line">{{ block.settings.fin_text | escape }}</p>
     {%- if block.settings.logo_1 or block.settings.logo_2 or block.settings.logo_3 -%}
       <ul class="tk-bb__logos" aria-label="Entidades">
         {%- for i in (1..3) -%}
@@ -43,25 +54,33 @@
         {%- endfor -%}
       </ul>
     {%- elsif ents.size > 0 -%}<ul class="tk-bb__ents" aria-label="Entidades">{%- for e in ents -%}{%- assign en = e | strip -%}{%- if en != blank -%}<li>{{ en | escape }}</li>{%- endif -%}{%- endfor -%}</ul>{%- endif -%}
-    <p class="tk-bb__note">{{ block.settings.credit_note | escape }}</p>
+    <p class="tk-bb__note">{{ block.settings.fin_note | escape }}</p>
   </div>
 </tk-buybox>
 <script>
-if(!customElements.get('tk-buybox')){customElements.define('tk-buybox',class extends HTMLElement{connectedCallback(){this.v={};(this.dataset.variants||'').split(',').filter(Boolean).forEach(s=>{const[i,p,c]=s.split(':');this.v[i]={p:Number(p),c:Number(c)}});this.tabs=[...this.querySelectorAll('[role=tab]')];this.tabs.forEach(t=>{t.addEventListener('click',()=>this.set(t.dataset.mode));t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const o=this.tabs.find(x=>x!==t);o.focus();this.set(o.dataset.mode)}})});const f=n=>'$'+Math.round(n/100).toLocaleString('es-CO');this.onChange=()=>{const id=document.querySelector('main form[action*="/cart/add"] [name="id"]');const d=id&&this.v[id.value];if(!d)return;this.querySelector('[data-price]').textContent=f(d.p);const has=d.c>d.p;this.querySelector('[data-off]').hidden=!has;this.querySelector('[data-save-line]').hidden=!has;if(has){this.querySelector('[data-compare]').textContent=f(d.c);this.querySelector('[data-pct]').textContent='−'+Math.floor((d.c-d.p)*100/d.c)+'%';this.querySelector('[data-save]').textContent=f(d.c-d.p)}this.emit()};document.addEventListener('change',this.onChange);this.emit()}disconnectedCallback(){document.removeEventListener('change',this.onChange)}set(m){this.dataset.mode=m;this.tabs.forEach(t=>{const on=t.dataset.mode===m;t.setAttribute('aria-selected',String(on));t.tabIndex=on?0:-1});this.querySelectorAll('[data-panel]').forEach(p=>{p.hidden=p.dataset.panel!==m});this.emit()}emit(){document.dispatchEvent(new CustomEvent('tk:mode',{detail:{mode:this.dataset.mode,price:this.querySelector('[data-price]').textContent}}))}})}
+if(!customElements.get('tk-buybox')){customElements.define('tk-buybox',class extends HTMLElement{connectedCallback(){this.v={};(this.dataset.variants||'').split(',').filter(Boolean).forEach(s=>{const[i,p,c]=s.split(':');this.v[i]={p:Number(p),c:Number(c)}});this.tabs=[...this.querySelectorAll('[role=tab]')];this.tabs.forEach((t,n)=>{t.addEventListener('click',()=>this.set(t.dataset.mode));t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const o=this.tabs[(n+(e.key==='ArrowRight'?1:this.tabs.length-1))%this.tabs.length];o.focus();this.set(o.dataset.mode)}})});const f=n=>'$'+Math.round(n/100).toLocaleString('es-CO');this.onChange=()=>{const id=document.querySelector('main form[action*="/cart/add"] [name="id"]');const d=id&&this.v[id.value];if(!d)return;this.querySelector('[data-price]').textContent=f(d.p);const has=d.c>d.p;this.querySelector('[data-off]').hidden=!has;this.querySelector('[data-save-line]').hidden=!has;const r=this.querySelector('[data-ref-line]');if(r)r.hidden=!has;if(has){this.querySelector('[data-compare]').textContent=f(d.c);this.querySelector('[data-pct]').textContent='−'+Math.floor((d.c-d.p)*100/d.c)+'%';this.querySelector('[data-save]').textContent=f(d.c-d.p)}this.emit()};document.addEventListener('change',this.onChange);this.emit()}disconnectedCallback(){document.removeEventListener('change',this.onChange)}set(m){this.dataset.mode=m;this.tabs.forEach(t=>{const on=t.dataset.mode===m;t.setAttribute('aria-selected',String(on));t.tabIndex=on?0:-1});this.querySelectorAll('[data-panel]').forEach(p=>{p.hidden=p.dataset.panel!==m});this.emit()}emit(){document.dispatchEvent(new CustomEvent('tk:mode',{detail:{mode:this.dataset.mode,price:this.querySelector('[data-price]').textContent}}))}})}
 </script>
 {% schema %}
 {"name":"Tesky · Cómo pagar","settings":[
 {"type":"text","id":"tabs_label","label":"Nombre accesible del interruptor","default":"Forma de pago"},
 {"type":"text","id":"tab_cash","label":"Pestaña: contado","default":"De contado"},
-{"type":"text","id":"tab_credit","label":"Pestaña: cuotas","default":"A cuotas o financiado"},
+{"type":"text","id":"tab_credit","label":"Pestaña: cuotas","default":"A cuotas"},
+{"type":"text","id":"tab_fin","label":"Pestaña: financiado","default":"Financiado"},
+{"type":"header","content":"De contado"},
 {"type":"text","id":"save_a","label":"Ahorro (antes del valor)","default":"Ahorras"},
-{"type":"text","id":"save_b","label":"Ahorro (después del valor)","default":"pagando de contado."},
+{"type":"text","id":"save_b","label":"Ahorro (después del valor)","default":"frente al precio en otras tiendas."},
 {"type":"text","id":"cash_note_phone","label":"Nota de contado (celulares)","default":"Envío gratis a toda Colombia e impuestos incluidos."},
 {"type":"text","id":"cash_note_other","label":"Nota de contado (otros)","default":"Impuestos incluidos. Envío gratis si va con un celular."},
-{"type":"text","id":"credit_title","label":"Título de cuotas","default":"Págalo a tu ritmo"},
-{"type":"text","id":"credit_text","label":"Texto de cuotas","default":"Pide tu cupo con el equipo ya elegido y un asesor te dice con qué entidad puedes financiarlo."},
-{"type":"text","id":"entities","label":"Entidades (separadas por coma)","default":"PayJoy, Krediya"},
+{"type":"header","content":"A cuotas (aliados con cupo propio)"},
+{"type":"text","id":"credit_title","label":"Título de cuotas","default":"Págalo a cuotas con tu cupo"},
+{"type":"text","id":"credit_text","label":"Texto de cuotas","default":"Con estos aliados puedes llevar cualquier equipo si tu cupo cubre el valor total."},
+{"type":"text","id":"cuotas_entities","label":"Aliados de cuotas (separados por coma)","default":"Addi, Sistecrédito, Sumas"},
+{"type":"text","id":"credit_note","label":"Nota de cuotas","default":"El cupo y el número de cuotas los define cada aliado."},
+{"type":"header","content":"Financiado (con estudio)"},
+{"type":"text","id":"fin_title","label":"Título de financiado","default":"Fináncialo con estudio"},
+{"type":"text","id":"fin_text","label":"Texto de financiado","default":"Un asesor hace el estudio contigo por WhatsApp y te dice qué equipos puedes llevar."},
+{"type":"text","id":"entities","label":"Entidades de financiación (separadas por coma)","default":"PayJoy, Krediya"},
 {"type":"image_picker","id":"logo_1","label":"Logo de la entidad 1"},{"type":"image_picker","id":"logo_2","label":"Logo de la entidad 2"},{"type":"image_picker","id":"logo_3","label":"Logo de la entidad 3"},
-{"type":"text","id":"credit_note","label":"Nota de cuotas","default":"Si una no te aprueba, otra sí puede. La aprobación y las condiciones las define cada entidad."}],
+{"type":"text","id":"fin_note","label":"Nota de financiado","default":"Estar reportado no te descarta: el estudio define la gama del equipo. La aprobación y las condiciones son de cada entidad."}],
 "presets":[{"name":"Tesky · Cómo pagar"}]}
 {% endschema %}

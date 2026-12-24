@@ -9,7 +9,9 @@
   <ul class="tk-list">
     {%- for i in (1..5) -%}
       {%- assign k = 'item_' | append: i -%}
-      {%- if block.settings[k] != blank -%}<li>{% render 'tk-icon', name: 'check', size: 20 %}<span>{{ block.settings[k] | escape }}</span></li>{%- endif -%}
+      {%- assign txt = block.settings[k] -%}
+      {%- if i == 1 and p.tags contains 'exhibicion' -%}{%- assign txt = block.settings.item_1_exhibition -%}{%- endif -%}
+      {%- if txt != blank -%}<li>{% render 'tk-icon', name: 'check', size: 20 %}<span>{{ txt | escape }}</span></li>{%- endif -%}
     {%- endfor -%}
     {%- if p.metafields.tesky.garantia_meses.value -%}<li>{% render 'tk-icon', name: 'shield', size: 20 %}<span>Garantía de {{ p.metafields.tesky.garantia_meses.value }} meses</span></li>{%- endif -%}
   </ul>
@@ -20,6 +22,7 @@
 {% schema %}
 {"name":"Tesky · Promesa","settings":[{"type":"text","id":"title","label":"Título","default":"La promesa Tesky"},
 {"type":"text","id":"item_1","label":"Punto 1","default":"Equipo nuevo y sellado"},
+{"type":"text","id":"item_1_exhibition","label":"Punto 1 (productos con la etiqueta exhibicion)","default":"Equipo de exhibición: no es nuevo ni viene sellado"},
 {"type":"text","id":"item_2","label":"Punto 2","default":"IMEI registrado y homologado"},
 {"type":"text","id":"item_3","label":"Punto 3","default":"Envío asegurado hasta tu puerta"},
 {"type":"text","id":"item_4","label":"Punto 4","default":"Atención de una tienda real, por WhatsApp o en el local"},

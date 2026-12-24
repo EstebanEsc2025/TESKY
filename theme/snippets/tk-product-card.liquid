@@ -24,6 +24,7 @@
     {%- endif -%}
     {%- if pct > 0 -%}<span class="tk-pc__off">−{{ pct }}%</span>{%- endif -%}
     {%- unless product.available -%}<span class="tk-pc__out">Agotado</span>{%- endunless -%}
+    {%- if product.tags contains 'exhibicion' -%}<span class="tk-pc__exh">De exhibición</span>{%- endif -%}
   </span>
   <span class="tk-pc__body">
     <span class="tk-pc__vendor">{{ product.vendor | escape }}</span>

@@ -1,6 +1,6 @@
 {% doc %}
   Botón principal de la página de producto. De contado: "Comprar ahora" (va al pago con la variante y
-  cantidad elegidas; se desactiva si está agotado). A cuotas: "Pide tu cupo" (abre el formulario con el equipo).
+  cantidad elegidas; se desactiva si está agotado). A cuotas y Financiado: abren el formulario con el equipo y la forma de pago.
   @example
   {% content_for 'block', type: 'tk-buy-actions', id: 'tk-actions' %}
 {% enddoc %}
@@ -14,21 +14,23 @@
   data-variants='{%- for vv in p.variants -%}{{ vv.id }}:{% if vv.available %}1{% else %}0{% endif %}{% unless forloop.last %},{% endunless %}{%- endfor -%}'
   data-variant="{{ v.id }}" data-credit="{{ credit }}" data-equipo="{{ p.title | escape }}"
   data-buy="{{ block.settings.label | escape }}" data-out="{{ block.settings.sold_out | escape }}" data-cupo="{{ block.settings.credit_label | escape }}"
-  data-sub-buy="{{ block.settings.sub | escape }}" data-sub-cupo="{{ block.settings.credit_sub | escape }}">
+  data-sub-buy="{{ block.settings.sub | escape }}" data-sub-cupo="{{ block.settings.credit_sub | escape }}" data-fin="{{ block.settings.fin_label | escape }}" data-sub-fin="{{ block.settings.fin_sub | escape }}">
   <button type="button" class="tk-act__main" data-main {% unless v.available %}disabled{% endunless %}>{% if v.available %}{{ block.settings.label | escape }}{% else %}{{ block.settings.sold_out | escape }}{% endif %}</button>
   <span class="tk-act__sub" data-sub>{{ block.settings.sub | escape }}</span>
   {% render 'tk-whatsapp-link', message: notify_msg, class: 'tk-btn tk-btn--ghost tk-act__notify', label: block.settings.notify %}
 </tk-buy-actions>
 <script>
-if(!customElements.get('tk-buy-actions')){customElements.define('tk-buy-actions',class extends HTMLElement{connectedCallback(){this.a={};(this.dataset.variants||'').split(',').filter(Boolean).forEach(s=>{const[i,o]=s.split(':');this.a[i]=o==='1'});this.b=this.querySelector('[data-main]');this.s=this.querySelector('[data-sub]');this.ok=!this.b.disabled;const cur=()=>{const i=document.querySelector('main form[action*="/cart/add"] [name="id"]');return (i&&i.value)||this.dataset.variant};this.b.addEventListener('click',()=>{const root=(window.Shopify&&Shopify.routes?Shopify.routes.root:'/');if(this.dataset.mode==='cuotas'){window.location.href=this.dataset.credit+'?equipo='+encodeURIComponent(this.dataset.equipo)+'#cupo';return}const q=parseInt((document.querySelector('main [name="quantity"]')||{}).value,10)||1;window.location.href=root+'cart/'+cur()+':'+q});this.paint=()=>{const m=this.dataset.mode;if(m==='cuotas'){this.b.disabled=false;this.b.textContent=this.dataset.cupo;this.s.textContent=this.dataset.subCupo}else{this.b.disabled=!this.ok;this.b.textContent=this.ok?this.dataset.buy:this.dataset.out;this.s.textContent=this.dataset.subBuy}this.classList.toggle('is-out',!this.ok)};document.addEventListener('tk:mode',e=>{this.dataset.mode=e.detail.mode;this.paint()});document.addEventListener('change',()=>{const id=cur();if(id in this.a){this.ok=this.a[id];this.paint()}})}})}
+if(!customElements.get('tk-buy-actions')){customElements.define('tk-buy-actions',class extends HTMLElement{connectedCallback(){this.a={};(this.dataset.variants||'').split(',').filter(Boolean).forEach(s=>{const[i,o]=s.split(':');this.a[i]=o==='1'});this.b=this.querySelector('[data-main]');this.s=this.querySelector('[data-sub]');this.ok=!this.b.disabled;const cur=()=>{const i=document.querySelector('main form[action*="/cart/add"] [name="id"]');return (i&&i.value)||this.dataset.variant};this.b.addEventListener('click',()=>{const root=(window.Shopify&&Shopify.routes?Shopify.routes.root:'/');if(this.dataset.mode!=='contado'){window.location.href=this.dataset.credit+'?equipo='+encodeURIComponent(this.dataset.equipo)+'&modo='+this.dataset.mode+'#cupo';return}const q=parseInt((document.querySelector('main [name="quantity"]')||{}).value,10)||1;window.location.href=root+'cart/'+cur()+':'+q});this.paint=()=>{const m=this.dataset.mode;if(m==='cuotas'){this.b.disabled=false;this.b.textContent=this.dataset.cupo;this.s.textContent=this.dataset.subCupo}else if(m==='financiado'){this.b.disabled=false;this.b.textContent=this.dataset.fin;this.s.textContent=this.dataset.subFin}else{this.b.disabled=!this.ok;this.b.textContent=this.ok?this.dataset.buy:this.dataset.out;this.s.textContent=this.dataset.subBuy}this.classList.toggle('is-out',!this.ok)};document.addEventListener('tk:mode',e=>{this.dataset.mode=e.detail.mode;this.paint()});document.addEventListener('change',()=>{const id=cur();if(id in this.a){this.ok=this.a[id];this.paint()}})}})}
 </script>
 {% schema %}
 {"name":"Tesky · Botón principal","settings":[
 {"type":"text","id":"label","label":"Botón de contado","default":"Comprar ahora"},
 {"type":"text","id":"sold_out","label":"Botón agotado","default":"Agotado"},
 {"type":"text","id":"sub","label":"Texto bajo el botón (contado)","default":"Pago seguro. Contraentrega donde la transportadora lo permita."},
-{"type":"text","id":"credit_label","label":"Botón de cuotas","default":"Pide tu cupo"},
-{"type":"text","id":"credit_sub","label":"Texto bajo el botón (cuotas)","default":"Te respondemos por WhatsApp. No te compromete a nada."},
+{"type":"text","id":"credit_label","label":"Botón de cuotas","default":"Quiero pagarlo a cuotas"},
+{"type":"text","id":"credit_sub","label":"Texto bajo el botón (cuotas)","default":"Te escribimos por WhatsApp para hacerlo con tu aliado."},
+{"type":"text","id":"fin_label","label":"Botón de financiado","default":"Pide tu estudio"},
+{"type":"text","id":"fin_sub","label":"Texto bajo el botón (financiado)","default":"Te respondemos por WhatsApp. No te compromete a nada."},
 {"type":"url","id":"link","label":"Página de crédito"},
 {"type":"text","id":"notify","label":"Botón de aviso","default":"Avísame cuando llegue"},
 {"type":"text","id":"notify_message","label":"Mensaje de aviso","default":"Hola, avísenme cuando llegue el"}],
