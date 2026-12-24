@@ -183,3 +183,9 @@ Pedido del dueño en 18 puntos. Hecho:
 - Textos que seguían en inglés, traducidos en el tema en vivo y publicados con el sí del dueño (comprobado en vivo: sin inglés ni errores en error 404, carrito, categorías, contacto, inicio y producto): página de error 404 ("No encontramos esta página", botón "Ver celulares"), carrito ("Carrito", "También te puede interesar", "Ver todos"), lista de categorías, botón "Enviar" de contacto y página de contraseña. Estos archivos solo existen en Shopify, no en `theme/` del repositorio. La plantilla de la almohada de Nimbret (`product.cervical-traction-pillow.json`) sigue en inglés y sin uso.
 - Observado y sin tocar: la colección "Home page" (`frontpage`, de Nimbret, 1 producto) sigue publicada y aparece en `/collections` con su nombre en inglés.
 - El dueño pidió ocultar la colección "Home page". `publishableUnpublish` está bloqueado por la política de seguridad de la conexión; no se buscó otra vía. Queda para hacerlo en el administrador. El tema no usa esa colección.
+
+## 2026-12-24 · Garantía de 12 y 6 meses, y hojas de personaje de Amy y Kevin
+
+- El dueño quitó la colección "Home page" del canal en línea y definió la garantía: 12 meses los equipos nuevos y 6 los de exhibición.
+- Garantía en la tienda: página Garantía actualizada y en vivo; sello "Garantía 12 meses" o "Garantía 6 meses" bajo el título del producto, línea en "La promesa Tesky" y respuestas de preguntas frecuentes, guardados en el tema en vivo y pendientes de publicar. La garantía sale de ajustes del tema según la etiqueta `exhibicion`, no de un dato por producto. La política de reembolso quedó reescrita en `docs/politicas.md` y en la página para pegar; el dueño debe volver a pegar solo esa.
+- Hojas de personaje de Amy y Kevin: ver `docs/marketing/formatos.md`, sección 14, y `brand/personajes/`.

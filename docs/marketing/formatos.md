@@ -158,3 +158,11 @@ El dueño aclaró que no existe "a cuotas" como forma aparte: es de contado o fi
   - Tono de voz del presentador: entre 131 y 158 Hz según el clip (en el video 10 se nota más). Medición por máquina; falta el oído del dueño.
   - "Tesky" suena como "Teske" en el video 8.
 - Pedidos exactos a Higgsfield: `docs/marketing/clips-videos-06-10.json`. Prompts de edición: `docs/marketing/edicion/video-06` a `video-10`.
+
+## 14. Amy y Kevin: hojas de personaje (2026-12-24)
+
+- Los presentadores tienen nombre: **Amy** (la presentadora) y **Kevin** (el presentador). Sus hojas, la guía de uso y los identificadores están en `brand/personajes/`.
+- Hechas con el flujo "character sheet" de Higgsfield por la ruta de foto: la cara sale de los retratos que ya se usaban, no se generó una cara nueva. Cada hoja tiene frente sin cabeza, espalda y retrato; la primera toma mostraba la cara dos veces y a Kevin con la boca abierta, y se repitió una vez como indica el flujo.
+- Prueba de uso (dos clips de 7 segundos, los dos juntos, otra ropa, terraza de un café): con las hojas solas y plano abierto las caras se parecen pero no son las mismas; con retrato más hoja de cada uno y plano medio corto sí se conservan. Cada uno habla con su voz y el otro no mueve la boca. La receta quedó escrita en `brand/personajes/README.md`.
+- Costo: 21 créditos (4 hojas y 2 clips de prueba). Saldo: 1.192.
+- Regla nueva para los videos que vienen: dos imágenes por personaje (retrato y hoja) y su audio de referencia; la ropa y el fondo se cambian en el texto.
