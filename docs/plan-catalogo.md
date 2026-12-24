@@ -15,12 +15,12 @@ y precios, mostrar el ahorro frente al mercado, incluir el envío en el precio, 
 - [x] Categoría "iPhone" y "Recomendaciones de la semana" variadas por marca, con Apple primero.
 - [x] Categoría "iPhone de exhibición".
 
-## Ciclo 3 · Tema (copia "Tesky v6", sin publicar)
+## Ciclo 3 · Tema "Tesky v6" (publicado)
 - [x] Inicio solo de celulares: iPhone primero, recomendaciones de la semana, 8 marcas, compra por presupuesto, iPhone de exhibición.
 - [x] Página de producto con tres formas de pago: de contado, a cuotas (Addi, Alocrédito) y financiado (PayJoy, Krediya). Medios de pago: tarjeta de crédito, Nequi, Daviplata.
 - [x] Sello y aviso para equipos de exhibición; nota del precio de referencia.
 - [x] Ventana de bienvenida con descuento (apagada hasta tener el código).
-- [ ] Publicar con el sí del dueño.
+- [x] Publicado con el sí del dueño.
 
 ## Ciclo 4 · Correo y retención
 - [ ] Crear el código del 5 % (faltan: nombre del código, desde cuándo y quién puede usarlo).

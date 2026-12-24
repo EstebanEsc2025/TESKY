@@ -129,3 +129,4 @@ Ruling: se añade un segundo elemento en movimiento (antes solo el video) — lo
 - **Comprobado en la copia v6 (celular)**: orden de secciones, tarjetas de cada fila, tres pestañas y sus botones, formulario precargado, páginas de iPhone, exhibición, marca, presupuesto y ofertas, sin errores de Liquid ni desbordes.
 - **No comprobado**: compra real (no hay pagos activos; todo sigue saliendo "Agotado"), y la ventana de bienvenida con un código real.
 - **Costo**: no se gastaron créditos de Higgsfield en este ciclo.
+- **Publicado Tesky v6** con el sí del dueño ("Publicar Tesky v6"). Comprobado en vivo, en celular: orden del inicio (iPhone primero, recomendaciones con Apple al frente), sin accesorios ni "Hot picks", medios de pago nuevos, 12 enlaces de menú y pie sin errores, tres pestañas en producto, páginas de iPhone, exhibición, crédito y preguntas sin errores de Liquid ni desbordes. Catálogo: 93 publicados, 93 correctos. La ventana del 5 % sigue apagada.
