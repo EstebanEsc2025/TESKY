@@ -18,6 +18,7 @@ FLETE_BASE = 15000        # flete nacional estimado para un paquete pequeño
 SEGURO = 0.01             # seguro sobre el valor declarado
 REDONDEO = 5000           # el envío se redondea hacia arriba a este múltiplo
 AHORRO_MIN = 0.03         # el precio de referencia debe superar al web al menos en esto
+AHORRO_MAX = 0.40         # por encima de esto la referencia se descarta por sospechosa y se revisa a mano
 FECHA_REF = "24 de diciembre de 2026"
 COL = {"celulares": "gid://shopify/Collection/531690651877", "ofertas": "gid://shopify/Collection/531690815717",
        "mas-vendidos": "gid://shopify/Collection/531690848485"}
@@ -34,6 +35,12 @@ def etiqueta(v):
         return "256 GB · solo SIM física"
     return v
 
+MAL = re.compile(r"(^|\. )agotado( en| hoy|:|\.|$)|producto agotado|combo|vendedor externo|tercero|marketplace|no es pagable|sin stock", re.I)
+
+def sirve(x):
+    """Una referencia sirve si es un precio que hoy se puede pagar por el equipo solo, en una tienda propia."""
+    return isinstance(x.get("precio"), (int, float)) and x["precio"] > 0 and not MAL.search((x.get("nota") or "") + " " + (x.get("tienda") or "").replace("Mercado Libre (", "ML ("))
+
 def pesos(n):
     return "$" + f"{n:,}".replace(",", ".")
 
@@ -46,20 +53,22 @@ def main():
             continue
         for o in json.load(open(f)):
             inv[o["handle"]] = o
+    aj = json.load(open(os.path.join(RAIZ, "data", "ajustes.json")))
     extra = {}
     fx = os.path.join(RAIZ, "data", "colecciones.json")
     if os.path.exists(fx):
         extra = json.load(open(fx))
-    productos, filas, pend = [], [], []
+    productos, filas, pend, caros = [], [], [], []
     for p in cat:
         r = inv.get(p["handle"], {})
         sp = (r.get("specs") or {}) if r.get("encontrado", True) else {}
         exhib = p["estado"] == "exhibicion"
-        titulo = p["titulo"].replace("Xiaomi Poco", "POCO")
+        titulo = aj["titulos"].get(p["handle"], p["titulo"].replace("Xiaomi Poco", "POCO"))
+        etq = lambda v: aj["etiquetas"].get(p["handle"], {}).get(v, etiqueta(v))
         vendor = p["marca"]
         refs = {}
         for x in (r.get("referencias_precio") or []):
-            if isinstance(x.get("precio"), (int, float)) and x["precio"] > 0 and not (x.get("nota") or "").lower().startswith("agotado"):
+            if sirve(x):
                 refs.setdefault(x["variante"], []).append(x)
         variantes, tiendas = [], set()
         for v in p["variantes"]:
@@ -70,11 +79,15 @@ def main():
             cand = refs.get(v["variante"], [])
             if cand and not exhib:
                 m = min(cand, key=lambda x: x["precio"])
-                if m["precio"] >= web * (1 + AHORRO_MIN):
+                if (m["precio"] - web) / m["precio"] > AHORRO_MAX:
+                    pend.append(f"{titulo} {etq(v['variante'])}: referencia sospechosa descartada ({m['tienda']} {pesos(int(m['precio']))} frente a {pesos(web)})")
+                elif m["precio"] >= web * (1 + AHORRO_MIN):
                     comp, fuente = int(m["precio"]), m
-                    tiendas.add(m["tienda"])
-            variantes.append(dict(etiqueta=etiqueta(v["variante"]), tienda=v["precio_tienda"], envio=envio(v["precio_tienda"]), web=web, ref=comp, fuente=fuente, duda=v.get("duda")))
-            filas.append((titulo, etiqueta(v["variante"]), v["precio_tienda"], envio(v["precio_tienda"]), web, comp, fuente, v.get("duda")))
+                    tiendas.add(re.sub(r"\s*\(.*?\)", "", m["tienda"]).strip())
+                elif m["precio"] < web:
+                    caros.append((titulo, etq(v["variante"]), web, int(m["precio"]), m["tienda"], m["url"]))
+            variantes.append(dict(etiqueta=etq(v["variante"]), tienda=v["precio_tienda"], envio=envio(v["precio_tienda"]), web=web, ref=comp, fuente=fuente, duda=v.get("duda")))
+            filas.append((titulo, etq(v["variante"]), v["precio_tienda"], envio(v["precio_tienda"]), web, comp, fuente, v.get("duda")))
         if not variantes:
             continue
         img = os.path.join(RAIZ, "data", "imagenes", "web", p["handle"] + ".jpg")
@@ -132,9 +145,16 @@ def main():
         for t, e, pt, en, w, c, fu, du in filas:
             fuente = f"[{fu['tienda']}]({fu['url']})" if fu else ""
             f.write(f"| {t} | {e} | {pesos(pt)} | {pesos(en)} | {pesos(w)} | {pesos(c) if c else ''} | {fuente} | {(du or '').replace('DUDA: ', '')} |\n")
+        f.write("\n## Donde otra tienda vende más barato que Tesky\n\nNo se muestra ahorro en estos. Sirve para revisar el precio con el proveedor.\n\n| Producto | Memoria | Precio web Tesky | Precio en otra tienda | Tienda |\n|---|---|---|---|---|\n")
+        for t, e, w, r_, ti, u in sorted(caros, key=lambda x: (x[3] - x[2]) / x[2]):
+            f.write(f"| {t} | {e} | {pesos(w)} | {pesos(r_)} | [{ti}]({u}) |\n")
+        f.write("\n## Dudas sobre la lista\n\n")
+        for h, d in aj["dudas"].items():
+            f.write(f"- **{h}**: {d}\n")
     nref = sum(1 for x in filas if x[5])
     print(len(productos), "productos,", len(filas), "variantes,", nref, "con precio de referencia,", sum(1 for x in productos if x["imagen"]), "con imagen")
     print("hot picks:", [(x["titulo"], f"{x['ahorro']*100:.0f}%") for x in top])
+    print("más caro que otra tienda:", len(caros))
     print("pendientes:", pend)
 
 if __name__ == "__main__":

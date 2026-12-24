@@ -1,0 +1,634 @@
+[
+  {
+    "handle": "honor-magic-8-lite-5g",
+    "encontrado": true,
+    "nombre_oficial": "HONOR Magic8 Lite",
+    "specs": {
+      "pantalla": "6,79 pulgadas AMOLED, 120 Hz",
+      "bateria": "8.300 mAh",
+      "carga": "66 W",
+      "camara": "108 MP",
+      "camara_frontal": "16 MP",
+      "red": "5G",
+      "procesador": "Snapdragon 6 Gen 4",
+      "sistema": "MagicOS 9.0 (Android 15)",
+      "resistencia": "IP66, IP68, IP69 e IP69K",
+      "sim": "Dual SIM (nano SIM + nano SIM)"
+    },
+    "fuente_specs": "https://www.honor.com/co/phones/honor-magic8-lite/spec/",
+    "descripcion": "El HONOR Magic8 Lite tiene pantalla AMOLED de 6,79 pulgadas a 120 Hz, procesador Snapdragon 6 Gen 4 y conectividad 5G. Incluye batería de 8.300 mAh con carga de 66 W, cámara principal de 108 MP, cámara frontal de 16 MP y certificación IP66, IP68, IP69 e IP69K.",
+    "imagen": {
+      "archivo": "data/imagenes/originales/honor-magic-8-lite-5g.png",
+      "url": "https://www.honor.com/content/dam/honor/common/product-list/product-series/honor-magic8-lite/honor-magic8-lite-green-list.png",
+      "pagina": "https://www.honor.com/co/phones/honor-magic8-lite/",
+      "ancho": 500,
+      "alto": 500,
+      "fondo": "transparente"
+    },
+    "referencias_precio": [],
+    "notas": "La frecuencia de 120 Hz sale de la página general del modelo (https://www.honor.com/co/phones/honor-magic8-lite/); el resto, de la ficha oficial de Colombia. La ficha oficial lista memoria '8+8 (16GB) RAM + 256GB' y '+ 512GB' (8 GB físicos + 8 GB virtuales), así que 8/256 existe. Sin referencia de precio para 8/256: hoy Alkosto, Ktronix, Alkomprar y Falabella solo publican la versión 8/512 GB (Alkosto $2.299.900 con reloj de obsequio; Falabella $2.299.900). MercadoLibre pide inicio de sesión y Éxito bloqueó la consulta (403), no se revisaron."
+  },
+  {
+    "handle": "honor-x7d",
+    "encontrado": true,
+    "nombre_oficial": "HONOR X7d",
+    "specs": {
+      "pantalla": "6,77 pulgadas TFT LCD, 120 Hz",
+      "bateria": "6.500 mAh",
+      "carga": "35 W",
+      "camara": "108 MP",
+      "camara_frontal": "8 MP",
+      "red": "4G",
+      "procesador": "Qualcomm Snapdragon 685",
+      "sistema": "MagicOS 9.0 (Android 15)",
+      "resistencia": null,
+      "sim": "Dual SIM (nano SIM + nano SIM)"
+    },
+    "fuente_specs": "https://www.honor.com/co/phones/honor-x7d/spec/",
+    "descripcion": "El HONOR X7d tiene pantalla TFT LCD de 6,77 pulgadas a 120 Hz, procesador Qualcomm Snapdragon 685 y red 4G. Incluye batería de 6.500 mAh con carga de 35 W, cámara principal de 108 MP y cámara frontal de 8 MP.",
+    "imagen": {
+      "archivo": "data/imagenes/originales/honor-x7d.png",
+      "url": "https://www.honor.com/content/dam/honor/common/product-list/product-series/honor-x7d/honor-x7d-silver-list.png",
+      "pagina": "https://www.honor.com/co/phones/honor-x7d/",
+      "ancho": 500,
+      "alto": 500,
+      "fondo": "transparente"
+    },
+    "referencias_precio": [
+      {
+        "variante": "8/256 GB",
+        "tienda": "Falabella",
+        "precio": 849900,
+        "url": "https://www.falabella.com.co/falabella-co/product/73532379/cel-honor-x7d-4g-256-8gb-negro",
+        "fecha": "2026-12-24",
+        "nota": "Precio internet, vendido por Falabella; con tarjeta CMR $799.900."
+      }
+    ],
+    "notas": "La ficha oficial no declara certificación IP. La frecuencia de 120 Hz sale de la página general del modelo. La página oficial ya remite al modelo más nuevo (HONOR X7e). Alkosto, Ktronix y Alkomprar no lo tienen publicado hoy; solo se encontró en Falabella."
+  },
+  {
+    "handle": "honor-x6e",
+    "encontrado": true,
+    "nombre_oficial": "HONOR X6e",
+    "specs": {
+      "pantalla": "6,61 pulgadas TFT LCD, 120 Hz",
+      "bateria": "7.500 mAh",
+      "carga": "45 W",
+      "camara": "50 MP",
+      "camara_frontal": "5 MP",
+      "red": "4G",
+      "procesador": "MediaTek Helio G81 Ultra",
+      "sistema": "MagicOS 10.0 (Android 16)",
+      "resistencia": "IP64",
+      "sim": "Dual SIM (nano SIM + nano SIM o microSD)"
+    },
+    "fuente_specs": "https://www.honor.com/co/phones/honor-x6e/spec/",
+    "descripcion": "El HONOR X6e tiene pantalla TFT LCD de 6,61 pulgadas a 120 Hz, procesador MediaTek Helio G81 Ultra y red 4G. Incluye batería de 7.500 mAh con carga de 45 W, cámara principal de 50 MP, cámara frontal de 5 MP y certificación IP64.",
+    "imagen": {
+      "archivo": "data/imagenes/originales/honor-x6e.png",
+      "url": "https://www.honor.com/content/dam/honor/common/product-list/product-series/honor-x6e/honor-x6e-list-gold.png",
+      "pagina": "https://www.honor.com/co/phones/honor-x6e/",
+      "ancho": 500,
+      "alto": 500,
+      "fondo": "transparente"
+    },
+    "referencias_precio": [
+      {
+        "variante": "4/256 GB",
+        "tienda": "Alkosto",
+        "precio": 899050,
+        "url": "https://www.alkosto.com/celular-honor-x6e-256gb-4g-negro-ram-4gb-bateria-7500mah/p/6942785105287",
+        "fecha": "2026-12-24",
+        "nota": "En stock. Mismo precio en Ktronix y Alkomprar."
+      },
+      {
+        "variante": "4/256 GB",
+        "tienda": "Falabella",
+        "precio": 999900,
+        "url": "https://www.falabella.com.co/falabella-co/product/73704070/cel4g-honor-x6e-2564-negro",
+        "fecha": "2026-12-24",
+        "nota": "Precio internet, vendido por Falabella; con tarjeta CMR $979.900."
+      }
+    ],
+    "notas": "Batería: la ficha oficial da 7.500 mAh para las versiones LBU-LX2/LX3 y 7.000 mAh para la LBU-LX1; Alkosto publica el equipo de Colombia con 7.500 mAh. La frecuencia de 120 Hz sale de la página general del modelo."
+  },
+  {
+    "handle": "honor-x5d",
+    "encontrado": true,
+    "nombre_oficial": "HONOR X5d",
+    "specs": {
+      "pantalla": "6,74 pulgadas TFT LCD, 90 Hz",
+      "bateria": "5.260 mAh",
+      "carga": "15 W",
+      "camara": "13 MP",
+      "camara_frontal": "5 MP",
+      "red": "4G",
+      "procesador": "MediaTek Helio G81",
+      "sistema": "MagicOS 9.0 (Android 15)",
+      "resistencia": null,
+      "sim": "Dual SIM (nano SIM + nano SIM)"
+    },
+    "fuente_specs": "https://www.honor.com/co/phones/honor-x5d/spec/",
+    "descripcion": "El HONOR X5d tiene pantalla TFT LCD de 6,74 pulgadas a 90 Hz, procesador MediaTek Helio G81 y red 4G. Incluye batería de 5.260 mAh con carga de 15 W, cámara principal de 13 MP y cámara frontal de 5 MP.",
+    "imagen": {
+      "archivo": "data/imagenes/originales/honor-x5d.png",
+      "url": "https://www.honor.com/content/dam/honor/common/product-list/product-series/honor-x5d/honor-x5d-blue-list.png",
+      "pagina": "https://www.honor.com/co/phones/honor-x5d/",
+      "ancho": 500,
+      "alto": 500,
+      "fondo": "transparente"
+    },
+    "referencias_precio": [],
+    "notas": "DUDA DE MEMORIA: la lista de Tesky dice 8/256 GB, pero la ficha oficial de Colombia solo lista 4GB+64GB y 4GB+128GB, y los retailers venden 256 GB con 4 GB de RAM (el '8' podría ser 4 GB + 4 GB de RAM virtual; no confirmado). Por eso no se registró referencia de precio. Para información: X5d 4/256 GB en Alkosto $699.050 (https://www.alkosto.com/celular-honor-x5d-256gb-4g-negro-ram-4gb-bateria-5260mah/p/6942785101234) y en Falabella $799.900 (https://www.falabella.com.co/falabella-co/product/73704064/cel4g-honor-x5d-2564-azul). DUDA DE CÁMARA: el título de Alkosto dice 'Cámara 50Mpx' pero su propia descripción y la ficha oficial dicen 13 MP; se dejó 13 MP. La ficha oficial no declara certificación IP (Alkosto indica IP54). Los 90 Hz salen de la página general del modelo."
+  },
+  {
+    "handle": "honor-play-20a",
+    "encontrado": true,
+    "nombre_oficial": "HONOR Play20A",
+    "specs": {
+      "pantalla": "6,9 pulgadas LCD, 90 Hz (pantalla secundaria de 2 pulgadas)",
+      "bateria": "6.000 mAh",
+      "carga": "15 W",
+      "camara": "50 MP",
+      "camara_frontal": "5 MP",
+      "red": "4G",
+      "procesador": "MediaTek Helio G81",
+      "sistema": "Android 16 (Go edition)",
+      "resistencia": "IP52",
+      "sim": "Dual SIM (nano SIM + nano SIM)"
+    },
+    "fuente_specs": "https://www.honor.com/co/phones/honor-play20-a/spec/",
+    "descripcion": "El HONOR Play20A tiene pantalla LCD de 6,9 pulgadas a 90 Hz, una pantalla secundaria de 2 pulgadas, procesador MediaTek Helio G81 y red 4G. Incluye batería de 6.000 mAh con carga de 15 W, cámara principal de 50 MP, cámara frontal de 5 MP y certificación IP52.",
+    "imagen": {
+      "archivo": "data/imagenes/originales/honor-play-20a.png",
+      "url": "https://www.honor.com/content/dam/honor/common/product-list/product-series/honor-play20-a/latam/honor-play20-a-blue-list.png",
+      "pagina": "https://www.honor.com/co/phones/honor-play20-a/",
+      "ancho": 500,
+      "alto": 500,
+      "fondo": "transparente"
+    },
+    "referencias_precio": [
+      {
+        "variante": "4/64 GB",
+        "tienda": "Falabella (marketplace, vendedor tercero)",
+        "precio": 529900,
+        "url": "https://www.falabella.com.co/falabella-co/product/160296915/celular-honor-play-20a-64gb-4ram",
+        "fecha": "2026-12-24",
+        "nota": "Vendido por un tercero en el marketplace de Falabella (Quinto Elemento Sas), no por Falabella directamente."
+      }
+    ],
+    "notas": "La ficha oficial lista la memoria como 6(3+3)+32GB, 8(4+4)+64GB y 8(4+4)+128GB (RAM física + virtual); la variante 4/64 de Tesky corresponde a 4 GB físicos + 64 GB. Alkosto, Ktronix y Alkomprar no publican el Play 20A hoy (sí el Play 20); la única referencia es de un vendedor tercero en Falabella. Otro tercero (Korolos) lo ofrece a $499.990 con smartwatch de obsequio. Los 90 Hz salen de la página general del modelo."
+  },
+  {
+    "handle": "honor-play-10",
+    "encontrado": true,
+    "nombre_oficial": "HONOR Play10",
+    "specs": {
+      "pantalla": "6,74 pulgadas TFT LCD, 90 Hz",
+      "bateria": "5.000 mAh",
+      "carga": "10 W",
+      "camara": "13 MP",
+      "camara_frontal": "5 MP",
+      "red": "4G",
+      "procesador": "MediaTek Helio G81",
+      "sistema": "Android 15 (Go edition)",
+      "resistencia": "IP52",
+      "sim": "Dual SIM (nano SIM + nano SIM) + microSD"
+    },
+    "fuente_specs": "https://www.honor.com/co/phones/honor-play10/spec/",
+    "descripcion": "El HONOR Play10 tiene pantalla TFT LCD de 6,74 pulgadas a 90 Hz, procesador MediaTek Helio G81 y red 4G. Incluye batería de 5.000 mAh con carga de 10 W, cámara principal de 13 MP, cámara frontal de 5 MP y certificación IP52.",
+    "imagen": {
+      "archivo": "data/imagenes/originales/honor-play-10.png",
+      "url": "https://www.honor.com/content/dam/honor/common/product-list/product-series/honor-play10/list/honor-play10-black-list.png",
+      "pagina": "https://www.honor.com/co/phones/honor-play10/",
+      "ancho": 500,
+      "alto": 500,
+      "fondo": "transparente"
+    },
+    "referencias_precio": [
+      {
+        "variante": "64 GB",
+        "tienda": "Alkosto",
+        "precio": 399050,
+        "url": "https://www.alkosto.com/celular-honor-play-10-64gb-4g-negro-ram-3gb-bateria/p/6936520877225",
+        "fecha": "2026-12-24",
+        "nota": "En stock; versión 3 GB RAM + 64 GB. Mismo precio en Ktronix y Alkomprar."
+      },
+      {
+        "variante": "64 GB",
+        "tienda": "Falabella (marketplace, vendedor tercero)",
+        "precio": 399900,
+        "url": "https://www.falabella.com.co/falabella-co/product/156324012/celular-honor-play-10-64gb-3gb-ram-negro",
+        "fecha": "2026-12-24",
+        "nota": "Versión 3 GB RAM + 64 GB. Vendido por un tercero en el marketplace de Falabella (Haru Group), no por Falabella directamente."
+      },
+      {
+        "variante": "4/128 GB",
+        "tienda": "Falabella (marketplace, vendedor tercero)",
+        "precio": 451990,
+        "url": "https://www.falabella.com.co/falabella-co/product/152976785/celular-honor-play-10-128gb-4gb-ram",
+        "fecha": "2026-12-24",
+        "nota": "Vendido por un tercero en el marketplace de Falabella (724 Distribuciones), no por Falabella directamente."
+      }
+    ],
+    "notas": "La ficha oficial lista 3GB+64GB y 4GB+128GB; la variante '64 GB' de Tesky se tomó como 3/64. La variante 4/128 no está en Alkosto/Ktronix/Alkomprar; solo vendedores terceros en Falabella (entre $451.990 y $475.000). Los 90 Hz salen de la página general del modelo."
+  },
+  {
+    "handle": "motorola-moto-g06",
+    "encontrado": true,
+    "nombre_oficial": "moto g06",
+    "specs": {
+      "pantalla": "6,88 pulgadas LCD, 120 Hz",
+      "bateria": "5.200 mAh",
+      "carga": "10 W",
+      "camara": "50 MP",
+      "camara_frontal": "8 MP",
+      "red": "4G",
+      "procesador": "MediaTek Helio G81 Extreme",
+      "sistema": "Android 15",
+      "resistencia": "IP64",
+      "sim": "Dual SIM (nano SIM + nano SIM)"
+    },
+    "fuente_specs": "https://www.motorola.com/co/es/p/phones/moto-g/06/pmipmhy42mg",
+    "descripcion": "El moto g06 tiene pantalla LCD de 6,88 pulgadas a 120 Hz, procesador MediaTek Helio G81 Extreme y red 4G. Incluye batería de 5.200 mAh con carga de 10 W, cámara principal de 50 MP, cámara frontal de 8 MP y certificación IP64.",
+    "imagen": {
+      "archivo": "data/imagenes/originales/motorola-moto-g06.jpg",
+      "url": "https://cdn.dam.alkosto.com/products/840493602639/840493602639-001.webp/celular-motorola-g06-128gb-4g-azul-ram-4gb-bateria-5200mah-camara-50mpx?w=1400",
+      "pagina": "https://www.alkosto.com/celular-motorola-g06-128gb-4g-azul-ram-4gb-bateria-5200mah/p/840493602639",
+      "ancho": 1400,
+      "alto": 1400,
+      "fondo": "blanco"
+    },
+    "referencias_precio": [
+      {
+        "variante": "4/128 GB",
+        "tienda": "Alkosto",
+        "precio": 499050,
+        "url": "https://www.alkosto.com/celular-motorola-g06-128gb-4g-azul-ram-4gb-bateria-5200mah/p/840493602639",
+        "fecha": "2026-12-24",
+        "nota": "En stock. Mismo precio en Ktronix y Alkomprar."
+      },
+      {
+        "variante": "4/128 GB",
+        "tienda": "Falabella",
+        "precio": 489900,
+        "url": "https://www.falabella.com.co/falabella-co/product/73553976/moto-g06-128gb-verde",
+        "fecha": "2026-12-24",
+        "nota": "Precio internet, vendido por Falabella."
+      },
+      {
+        "variante": "4/256 GB",
+        "tienda": "Alkosto",
+        "precio": 519050,
+        "url": "https://www.alkosto.com/celular-motorola-g06-256gb-4g-naranja-ram-4gb-bateria/p/840493602615",
+        "fecha": "2026-12-24",
+        "nota": "En stock. Mismo precio en Ktronix."
+      }
+    ],
+    "notas": "El texto de la página oficial dice pantalla de 6,88\"; su tabla técnica la redondea a 6,9\". La tienda oficial motorola.com/co muestra 'desde $499.900' y vende 4/128 y 4/256, pero el precio por variante se carga dinámicamente y no se pudo leer, por eso no se registró. Imagen: se usó la de Alkosto porque la foto principal de motorola.com/co trae en pantalla el fondo promocional de Fórmula 1."
+  },
+  {
+    "handle": "motorola-moto-g17",
+    "encontrado": true,
+    "nombre_oficial": "moto g17",
+    "specs": {
+      "pantalla": "6,72 pulgadas FHD+ LTPS, 60 Hz",
+      "bateria": "5.200 mAh",
+      "carga": "18 W",
+      "camara": "50 MP",
+      "camara_frontal": "32 MP",
+      "red": "4G",
+      "procesador": "MediaTek Helio G81 Extreme",
+      "sistema": "Android 15",
+      "resistencia": "IP64",
+      "sim": "Dual SIM (nano SIM)"
+    },
+    "fuente_specs": "https://www.motorola.com/co/es/p/phones/moto-g/pmipmjn44mh/pmipmjn44mh",
+    "descripcion": "El moto g17 tiene pantalla FHD+ de 6,72 pulgadas a 60 Hz, procesador MediaTek Helio G81 Extreme y red 4G. Incluye batería de 5.200 mAh con carga de 18 W, cámara principal de 50 MP, cámara frontal de 32 MP y certificación IP64.",
+    "imagen": {
+      "archivo": "data/imagenes/originales/motorola-moto-g17.png",
+      "url": "https://p2-ofp.static.pub//fes/cms/2026/01/21/u8o3v23xhd6p3jnjzfvo6atfaobwyn769972.png",
+      "pagina": "https://www.motorola.com/mx/es/p/phones/moto-g/17/pmipmjn44mh",
+      "ancho": 1000,
+      "alto": 1000,
+      "fondo": "transparente"
+    },
+    "referencias_precio": [
+      {
+        "variante": "4/256 GB",
+        "tienda": "Motorola Colombia (tienda oficial)",
+        "precio": 719900,
+        "url": "https://www.motorola.com/co/es/p/phones/moto-g/pmipmjn44mh/pmipmjn44mh",
+        "fecha": "2026-12-24",
+        "nota": "Disponible; única configuración (4/256 GB) en la tienda oficial."
+      }
+    ],
+    "notas": "Carga: la página oficial indica velocidad máxima de 18 W en el dispositivo y cargador de 20 W en la caja. La tabla oficial dice 'Nano SIM (4FF)' y el título de la página 'Dual sim'. Alkosto, Ktronix, Alkomprar y Falabella solo publican el G17 Power, no el G17 base. Imagen: tomada de la página oficial de Motorola México porque la de Colombia trae en pantalla el fondo promocional de Fórmula 1."
+  },
+  {
+    "handle": "motorola-moto-g17-power",
+    "encontrado": true,
+    "nombre_oficial": "moto g17 power",
+    "specs": {
+      "pantalla": "6,72 pulgadas FHD+ LTPS, 60 Hz",
+      "bateria": "6.000 mAh",
+      "carga": "30 W",
+      "camara": "50 MP",
+      "camara_frontal": "32 MP",
+      "red": "4G",
+      "procesador": "MediaTek Helio G81 Extreme",
+      "sistema": "Android 15",
+      "resistencia": "IP64",
+      "sim": "Nano SIM"
+    },
+    "fuente_specs": "https://www.motorola.com/co/es/p/phones/moto-g/pmipmjn44mm/pmipmjn44mm",
+    "descripcion": "El moto g17 power tiene pantalla FHD+ de 6,72 pulgadas a 60 Hz, procesador MediaTek Helio G81 Extreme y red 4G. Incluye batería de 6.000 mAh con carga de 30 W, cámara principal de 50 MP, cámara frontal de 32 MP y certificación IP64.",
+    "imagen": {
+      "archivo": "data/imagenes/originales/motorola-moto-g17-power.jpg",
+      "url": "https://cdn.dam.alkosto.com/products/840493616766/840493616766-001.webp/celular-motorola-g17-power-256gb-4g-celeste-ram-4gb-bateria-6000mah-camara-50mpx?w=1400",
+      "pagina": "https://www.alkosto.com/celular-motorola-g17-power-256gb-4g-celeste-ram-4gb/p/840493616766",
+      "ancho": 1400,
+      "alto": 1400,
+      "fondo": "blanco"
+    },
+    "referencias_precio": [
+      {
+        "variante": "4/256 GB",
+        "tienda": "Motorola Colombia (tienda oficial)",
+        "precio": 719900,
+        "url": "https://www.motorola.com/co/es/p/phones/moto-g/pmipmjn44mm/pmipmjn44mm",
+        "fecha": "2026-12-24",
+        "nota": "Disponible; única configuración (4/256 GB)."
+      },
+      {
+        "variante": "4/256 GB",
+        "tienda": "Alkosto",
+        "precio": 719050,
+        "url": "https://www.alkosto.com/celular-motorola-g17-power-256gb-4g-celeste-ram-4gb/p/840493616766",
+        "fecha": "2026-12-24",
+        "nota": "En stock. Mismo precio en Ktronix y Alkomprar."
+      }
+    ],
+    "notas": "Carga: 30 W TurboPower en el dispositivo; la tabla oficial indica cargador TurboPower de 33 W. La tabla oficial dice 'Nano SIM (4FF)' sin precisar si es dual; un vendedor en Falabella lo anuncia como Dual SIM (no confirmado en fuente oficial). Falabella (vendido por Falabella) lo tiene a $799.900. Imagen: se usó la de Alkosto porque la foto principal de motorola.com/co trae el fondo promocional de Fórmula 1."
+  },
+  {
+    "handle": "motorola-moto-g56-5g",
+    "encontrado": true,
+    "nombre_oficial": "moto g56 5G",
+    "specs": {
+      "pantalla": "6,72 pulgadas FHD+ LTPS, 120 Hz",
+      "bateria": "5.200 mAh",
+      "carga": "30 W",
+      "camara": "50 MP",
+      "camara_frontal": "32 MP",
+      "red": "5G",
+      "procesador": "MediaTek Dimensity 7060",
+      "sistema": "Android 15",
+      "resistencia": "IP68/IP69",
+      "sim": "Nano SIM + eSIM"
+    },
+    "fuente_specs": "https://www.motorola.com/co/es/p/phones/moto-g/56/pmipmhu41mh",
+    "descripcion": "El moto g56 5G tiene pantalla FHD+ de 6,72 pulgadas a 120 Hz, procesador MediaTek Dimensity 7060 y conectividad 5G. Incluye batería de 5.200 mAh con carga de 30 W, cámara principal de 50 MP, cámara frontal de 32 MP y certificación IP68/IP69.",
+    "imagen": {
+      "archivo": "data/imagenes/originales/motorola-moto-g56-5g.png",
+      "url": "https://p1-ofp.static.pub//fes/cms/2025/06/02/qo96xcsrlh4i2u5tha2s4blh3yjoln804689.png",
+      "pagina": "https://www.motorola.com/pa/es/p/phones/moto-g/56-5g/pmipmhu41mg",
+      "ancho": 1000,
+      "alto": 1000,
+      "fondo": "transparente"
+    },
+    "referencias_precio": [
+      {
+        "variante": "8/256 GB",
+        "tienda": "Motorola Colombia (tienda oficial)",
+        "precio": 809900,
+        "url": "https://www.motorola.com/co/es/p/phones/moto-g/56/pmipmhu41mh",
+        "fecha": "2026-12-24",
+        "nota": "Disponible; única configuración (8/256 GB)."
+      },
+      {
+        "variante": "8/256 GB",
+        "tienda": "Falabella (marketplace, vendedor tercero)",
+        "precio": 879900,
+        "url": "https://www.falabella.com.co/falabella-co/product/160681394/celular-motorola-moto-g56-5g-256gb-8gb-verde",
+        "fecha": "2026-12-24",
+        "nota": "Vendido por un tercero en el marketplace de Falabella (Grupo Inity S.a.s), no por Falabella directamente."
+      }
+    ],
+    "notas": "Carga: 30 W TurboPower en el dispositivo; la tabla oficial indica cargador de 33 W. No está en Alkosto, Ktronix ni Alkomprar. Imagen: tomada de la página oficial de Motorola Panamá porque la de Colombia trae el fondo promocional de Fórmula 1."
+  },
+  {
+    "handle": "motorola-moto-g67",
+    "encontrado": true,
+    "nombre_oficial": "moto g67",
+    "specs": {
+      "pantalla": "6,78 pulgadas Extreme AMOLED, 120 Hz",
+      "bateria": "5.200 mAh",
+      "carga": "30 W",
+      "camara": "50 MP",
+      "camara_frontal": "32 MP",
+      "red": "5G",
+      "procesador": "MediaTek Dimensity 6300",
+      "sistema": "Android 16",
+      "resistencia": "IP64",
+      "sim": "Nano SIM + eSIM"
+    },
+    "fuente_specs": "https://www.motorola.com/co/es/p/phones/moto-g/xt2621-1/pmipmjh43mt",
+    "descripcion": "El moto g67 tiene pantalla Extreme AMOLED de 6,78 pulgadas a 120 Hz, procesador MediaTek Dimensity 6300 y conectividad 5G. Incluye batería de 5.200 mAh con carga de 30 W, cámara principal de 50 MP, cámara frontal de 32 MP y certificación IP64.",
+    "imagen": {
+      "archivo": "data/imagenes/originales/motorola-moto-g67.jpg",
+      "url": "https://cdn.dam.alkosto.com/products/840493610641/840493610641-001.webp/celular-motorola-g67-256gb-5g-gris-ram-8gb-bateria-5200mah-camara-50mpx?w=1400",
+      "pagina": "https://www.alkosto.com/celular-motorola-g67-256gb-5g-gris-ram-8gb-bateria-5200mah/p/840493610641",
+      "ancho": 1400,
+      "alto": 1400,
+      "fondo": "blanco"
+    },
+    "referencias_precio": [
+      {
+        "variante": "8/256 GB",
+        "tienda": "Alkosto",
+        "precio": 979050,
+        "url": "https://www.alkosto.com/celular-motorola-g67-256gb-5g-gris-ram-8gb-bateria-5200mah/p/840493610641",
+        "fecha": "2026-12-24",
+        "nota": "En stock. Mismo precio en Ktronix."
+      },
+      {
+        "variante": "8/256 GB",
+        "tienda": "Falabella",
+        "precio": 959900,
+        "url": "https://www.falabella.com.co/falabella-co/product/73553957/moto-g67-256gb-lima",
+        "fecha": "2026-12-24",
+        "nota": "Precio internet, vendido por Falabella."
+      }
+    ],
+    "notas": "El modelo es 5G según Motorola Colombia y Alkosto (la lista de Tesky no lo dice). La tienda oficial muestra 'desde $799.900' y vende 4/256 y 8/256, pero el precio por variante se carga dinámicamente y no se pudo leer; Alkosto vende la 4/256 a $829.050. Imagen: se usó la de Alkosto porque la foto principal de motorola.com/co trae el fondo promocional de Fórmula 1."
+  },
+  {
+    "handle": "motorola-moto-g85-5g",
+    "encontrado": true,
+    "nombre_oficial": "moto g85 5G",
+    "specs": {
+      "pantalla": "6,67 pulgadas pOLED, 120 Hz",
+      "bateria": "5.000 mAh",
+      "carga": "30 W",
+      "camara": "50 MP",
+      "camara_frontal": "32 MP",
+      "red": "5G",
+      "procesador": "Qualcomm Snapdragon 6s Gen 3",
+      "sistema": "Android 14",
+      "resistencia": "IP52",
+      "sim": "Nano SIM + eSIM"
+    },
+    "fuente_specs": "https://www.motorola.com/ec/es/p/phones/moto-g/85-5g/pmipmgv38ma",
+    "descripcion": "El moto g85 5G tiene pantalla pOLED de 6,67 pulgadas a 120 Hz, procesador Qualcomm Snapdragon 6s Gen 3 y conectividad 5G. Incluye batería de 5.000 mAh con carga de 30 W, cámara principal de 50 MP, cámara frontal de 32 MP y certificación IP52.",
+    "imagen": {
+      "archivo": "data/imagenes/originales/motorola-moto-g85-5g.png",
+      "url": "https://p4-ofp.static.pub//fes/cms/2025/12/30/2cqzuvldmpsrg3826gv623ifnvhs5i982228.png",
+      "pagina": "https://www.motorola.com/pa/es/p/phones/moto-g/85-5g/pmipmgv38ma",
+      "ancho": 1000,
+      "alto": 1000,
+      "fondo": "transparente"
+    },
+    "referencias_precio": [
+      {
+        "variante": "8/256 GB",
+        "tienda": "Falabella (marketplace, vendedor tercero)",
+        "precio": 1080007,
+        "url": "https://www.falabella.com.co/falabella-co/product/148348549/Celular-Motorola-G85-5G-256Gb-8Ram-Azul",
+        "fecha": "2026-12-24",
+        "nota": "Vendido por un tercero en el marketplace de Falabella (Intelcom), no por Falabella directamente. El mismo vendedor publica otros colores a $1.560.007–$1.580.007."
+      }
+    ],
+    "notas": "El moto g85 5G ya no aparece en motorola.com/co (la URL devuelve 404); las specs se tomaron de la página oficial de Motorola Ecuador y la imagen de la de Panamá. No está en Alkosto, Ktronix ni Alkomprar. La única referencia de precio es de un vendedor tercero en Falabella y es poco representativa (modelo de 2024 con poca oferta): tratarla con cautela."
+  },
+  {
+    "handle": "motorola-moto-g77",
+    "encontrado": true,
+    "nombre_oficial": "moto g77",
+    "specs": {
+      "pantalla": "6,78 pulgadas Extreme AMOLED, 120 Hz",
+      "bateria": "5.200 mAh",
+      "carga": "30 W",
+      "camara": "108 MP",
+      "camara_frontal": "32 MP",
+      "red": "5G",
+      "procesador": "MediaTek Dimensity 6400",
+      "sistema": "Android 16",
+      "resistencia": "IP64",
+      "sim": "Nano SIM + eSIM"
+    },
+    "fuente_specs": "https://www.motorola.com/co/es/p/phones/moto-g/xt2621-3/pmipmjh43mv",
+    "descripcion": "El moto g77 tiene pantalla Extreme AMOLED de 6,78 pulgadas a 120 Hz, procesador MediaTek Dimensity 6400 y conectividad 5G. Incluye batería de 5.200 mAh con carga de 30 W, cámara principal de 108 MP, cámara frontal de 32 MP y certificación IP64.",
+    "imagen": {
+      "archivo": "data/imagenes/originales/motorola-moto-g77.png",
+      "url": "https://p2-ofp.static.pub//fes/cms/2026/09/10/mz5jgdd2acvus5kfu9xg5xw3270q9v379612.png",
+      "pagina": "https://www.motorola.com/co/es/p/phones/moto-g/xt2621-3/pmipmjh43mv",
+      "ancho": 1000,
+      "alto": 1000,
+      "fondo": "transparente"
+    },
+    "referencias_precio": [
+      {
+        "variante": "8/256 GB",
+        "tienda": "Motorola Colombia (tienda oficial)",
+        "precio": 1099900,
+        "url": "https://www.motorola.com/co/es/p/phones/moto-g/xt2621-3/pmipmjh43mv",
+        "fecha": "2026-12-24",
+        "nota": "Disponible; única configuración (8/256 GB)."
+      }
+    ],
+    "notas": "Imagen: es la foto principal oficial de motorola.com/co (teléfono solo, fondo transparente), pero la pantalla muestra el fondo promocional de Fórmula 1 con el texto 'Socio Global de Smartphones de la Fórmula 1'; no se encontró una versión oficial limpia (el modelo no está en Alkosto/Ktronix). Sobre el '+ balón' de la lista: en Falabella dos vendedores terceros lo publican con 'Obsequio Balón' a $1.099.900 y $1.109.900 (sus títulos dicen '5 GB RAM', por eso no se registraron como referencia). Carga: 30 W TurboPower; la tabla oficial indica cargador de 33 W."
+  },
+  {
+    "handle": "motorola-edge-50-fusion-5g",
+    "encontrado": true,
+    "nombre_oficial": "motorola edge 50 fusion",
+    "specs": {
+      "pantalla": "6,7 pulgadas pOLED, 120 Hz",
+      "bateria": "5.000 mAh",
+      "carga": "68 W",
+      "camara": "50 MP",
+      "camara_frontal": "32 MP",
+      "red": "5G",
+      "procesador": "Qualcomm Snapdragon 6 Gen 1",
+      "sistema": "Android 14",
+      "resistencia": "IP68",
+      "sim": "Nano SIM o eSIM"
+    },
+    "fuente_specs": "https://www.motorola.com/co/es/p/phones/motorola-edge/50-fusion/pmipmgt37mv",
+    "descripcion": "El motorola edge 50 fusion tiene pantalla pOLED de 6,7 pulgadas a 120 Hz, procesador Qualcomm Snapdragon 6 Gen 1 y conectividad 5G. Incluye batería de 5.000 mAh con carga de 68 W, cámara principal de 50 MP, cámara frontal de 32 MP y certificación IP68.",
+    "imagen": {
+      "archivo": "data/imagenes/originales/motorola-edge-50-fusion-5g.png",
+      "url": "https://p2-ofp.static.pub//fes/cms/2024/04/16/kd6nakmb1itaq4rdcn96rwdtspo2mt496306.png",
+      "pagina": "https://www.motorola.com/co/es/p/phones/motorola-edge/50-fusion/pmipmgy39md",
+      "ancho": 1000,
+      "alto": 1000,
+      "fondo": "transparente"
+    },
+    "referencias_precio": [
+      {
+        "variante": "256 GB",
+        "tienda": "Falabella (marketplace, vendedor tercero)",
+        "precio": 929990,
+        "url": "https://www.falabella.com.co/falabella-co/product/147668849/Celular-Motorola-Moto-EDGE-50-FUSION-256GB-8GB-Ampliable-a-16GB-Verde-Azulado",
+        "fecha": "2026-12-24",
+        "nota": "Versión 8/256 GB. Vendido por un tercero en el marketplace de Falabella (724 Distribuciones), no por Falabella directamente."
+      },
+      {
+        "variante": "12/512 GB",
+        "tienda": "Falabella (marketplace, vendedor tercero)",
+        "precio": 1151990,
+        "url": "https://www.falabella.com.co/falabella-co/product/152764880/celular-moto-edge-50-fusion-5g-512gb-12gb-ram-ampliable-a-24gb",
+        "fecha": "2026-12-24",
+        "nota": "Vendido por un tercero en el marketplace de Falabella (724 Distribuciones), no por Falabella directamente."
+      }
+    ],
+    "notas": "En la tienda oficial motorola.com/co el edge 50 fusion figura como 'Temporarily Unavailable' (agotado, sin precio). Motorola Colombia tiene dos páginas del modelo: la usada como fuente (8 GB + 256 GB, Snapdragon 6 Gen 1) y otra (.../50-fusion/pmipmgy39md) cuya tabla indica 12 GB, 'Snapdragon 7 de 2.ª gen.' y carga TurboPower de 68 W, aunque su texto comercial también habla de Snapdragon 6 Gen 1 y 512 GB; el dato de 68 W se tomó de esa segunda página. Verificar el procesador de la variante 12/512 con el equipo físico. La variante '256 GB' de Tesky se tomó como 8/256. No está en Alkosto, Ktronix ni Alkomprar; las dos referencias son de un vendedor tercero en Falabella (otro tercero, Aquishopco, ofrece la 8/256 a $999.900)."
+  },
+  {
+    "handle": "motorola-edge-60-fusion",
+    "encontrado": true,
+    "nombre_oficial": "motorola edge 60 fusion",
+    "specs": {
+      "pantalla": "6,7 pulgadas pOLED",
+      "bateria": "5.200 mAh",
+      "carga": "68 W",
+      "camara": "50 MP",
+      "camara_frontal": "32 MP",
+      "red": "5G",
+      "procesador": "MediaTek Dimensity 7300",
+      "sistema": "Android 15",
+      "resistencia": "IP68/IP69",
+      "sim": "Nano SIM + eSIM"
+    },
+    "fuente_specs": "https://www.motorola.com/co/es/p/phones/motorola-edge/motorola-edge-60-fusion/pmipmhq40my",
+    "descripcion": "El motorola edge 60 fusion tiene pantalla pOLED de 6,7 pulgadas, procesador MediaTek Dimensity 7300 y conectividad 5G. Incluye batería de 5.200 mAh con carga de 68 W, cámara principal de 50 MP, cámara frontal de 32 MP y certificación IP68/IP69.",
+    "imagen": {
+      "archivo": "data/imagenes/originales/motorola-edge-60-fusion.jpg",
+      "url": "https://cdn.dam.alkosto.com/products/840493626628/840493626628-001.webp/celular-motorola-edge-60-fusion-128gb-5g-verde-ram-8gb-bateria-5200mah-camara-50mpx?w=1400",
+      "pagina": "https://www.alkosto.com/celular-motorola-edge-60-fusion-128gb-5g-verde-ram-8gb/p/840493626628",
+      "ancho": 1400,
+      "alto": 1400,
+      "fondo": "blanco"
+    },
+    "referencias_precio": [
+      {
+        "variante": "8/128 GB",
+        "tienda": "Motorola Colombia (tienda oficial)",
+        "precio": 999900,
+        "url": "https://www.motorola.com/co/es/p/phones/motorola-edge/motorola-edge-60-fusion/pmipmhq40my",
+        "fecha": "2026-12-24",
+        "nota": "Disponible; la tienda oficial solo ofrece 8/128 GB."
+      },
+      {
+        "variante": "8/128 GB",
+        "tienda": "Falabella",
+        "precio": 949900,
+        "url": "https://www.falabella.com.co/falabella-co/product/73644557/edge-60-fusion-128gb-rosado",
+        "fecha": "2026-12-24",
+        "nota": "Precio internet, vendido por Falabella; con tarjeta CMR $899.900. La página no confirmó disponibilidad de la variante consultada (color rosado)."
+      }
+    ],
+    "notas": "Todas las versiones son 5G según Motorola Colombia (la lista de Tesky solo marca 5G en la 8/256). La página oficial de Colombia no indica la frecuencia de actualización, por eso la pantalla va sin Hz. Sin referencia para 8/256 GB: la tienda oficial, Alkosto, Ktronix, Alkomprar y Falabella solo publican 8/128 GB (Alkosto $999.050, en stock). Imagen: se usó la de Alkosto porque la foto principal de motorola.com/co trae el fondo promocional de Fórmula 1."
+  }
+]

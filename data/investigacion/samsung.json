@@ -1,0 +1,531 @@
+[
+ {
+  "handle": "samsung-galaxy-a07",
+  "encontrado": true,
+  "nombre_oficial": "Samsung Galaxy A07",
+  "specs": {
+   "pantalla": "6,7 pulgadas PLS LCD (HD+), 90 Hz",
+   "bateria": "5.000 mAh",
+   "carga": "25 W",
+   "camara": "50 MP",
+   "camara_frontal": "8 MP",
+   "red": "4G",
+   "procesador": "MediaTek Helio G99",
+   "sistema": "Android 15",
+   "resistencia": "IP54",
+   "sim": "Dual SIM (nano SIM)"
+  },
+  "fuente_specs": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a07-black-128gb-sm-a075mzkhltc/",
+  "descripcion": "El Samsung Galaxy A07 tiene pantalla PLS LCD de 6,7 pulgadas a 90 Hz, procesador MediaTek Helio G99 y batería de 5.000 mAh con carga de 25 W. Cuenta con cámara principal de 50 MP, cámara frontal de 8 MP, red 4G, Dual SIM y certificación IP54.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/samsung-galaxy-a07.png",
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a075mzkhltc/gallery/co-galaxy-a07-sm-a075-564786-sm-a075mzkhltc-549076678",
+   "pagina": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a07-black-128gb-sm-a075mzkhltc/",
+   "ancho": 1920,
+   "alto": 1280,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "64 GB",
+    "tienda": "Falabella",
+    "precio": 459900,
+    "url": "https://www.falabella.com.co/falabella-co/product/155633627/samsung-galaxy-a07-4ram-64gb",
+    "fecha": "2026-12-24",
+    "nota": "Versión 4/64 GB. Vendido por Celuco Tienda (vendedor externo en el marketplace de Falabella), no por Falabella directamente. Precio tachado en la página: $599.900."
+   },
+   {
+    "variante": "4/128 GB",
+    "tienda": "Alkosto",
+    "precio": 549050,
+    "url": "https://www.alkosto.com/celular-samsung-galaxy-a07-128gb-4g-negro-ram-4gb-bateria/p/8806097661498",
+    "fecha": "2026-12-24",
+    "nota": "Mismo precio en Ktronix."
+   },
+   {
+    "variante": "4/128 GB",
+    "tienda": "Falabella",
+    "precio": 526990,
+    "url": "https://www.falabella.com.co/falabella-co/product/148258682/Celular-Samsung-A07-128GB-4GB-Negro",
+    "fecha": "2026-12-24",
+    "nota": "Vendido por 724 Distribuciones (vendedor externo en el marketplace de Falabella). Precio tachado: $600.000."
+   },
+   {
+    "variante": "6/128 GB",
+    "tienda": "Falabella",
+    "precio": 544990,
+    "url": "https://www.falabella.com.co/falabella-co/product/148411873/Celular-Samsung-A07-128GB-6GB-Verde",
+    "fecha": "2026-12-24",
+    "nota": "Vendido por 724 Distribuciones (vendedor externo en el marketplace de Falabella). Precio tachado: $600.000."
+   }
+  ],
+  "notas": "Pantalla, cámaras, batería, red y SIM tomados de la ficha oficial de Samsung (fuente_specs). Procesador, carga, tasa de refresco, sistema y certificación IP tomados o confirmados en GSMArena (https://www.gsmarena.com/samsung_galaxy_a07-14066.php). La variante '64 GB' del catálogo corresponde a 4 GB de RAM según Samsung Colombia (SM-A075M 4/64). Samsung.com/co lista el A07 (4/64, 4/128 y 6/128) sin precio ni botón de compra hoy; Alkosto/Ktronix solo venden el 4/128. Samsung Colombia también lista una versión de operador de una sola SIM (códigos terminados en COM)."
+ },
+ {
+  "handle": "samsung-galaxy-a07s",
+  "encontrado": true,
+  "nombre_oficial": "Samsung Galaxy A07s",
+  "specs": {
+   "pantalla": "6,7 pulgadas PLS LCD (HD+), 90 Hz",
+   "bateria": "5.000 mAh",
+   "carga": "25 W",
+   "camara": "50 MP",
+   "camara_frontal": "8 MP",
+   "red": "4G",
+   "procesador": "MediaTek Helio G99+",
+   "sistema": "Android 16",
+   "resistencia": "IP54",
+   "sim": "Dual SIM (nano SIM)"
+  },
+  "fuente_specs": "https://www.samsung.com/latin/smartphones/galaxy-a/galaxy-a07s-black-64gb-sm-a077mzkdgto/",
+  "descripcion": "El Samsung Galaxy A07s tiene pantalla PLS LCD de 6,7 pulgadas a 90 Hz, procesador MediaTek Helio G99+ y batería de 5.000 mAh con carga de 25 W. Cuenta con cámara principal de 50 MP, cámara frontal de 8 MP, red 4G, Dual SIM y certificación IP54.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/samsung-galaxy-a07s.png",
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/latin/sm-a077mzkdgto/gallery/latin-galaxy-a07s-sm-a077-sm-a077mzkdgto-554307704",
+   "pagina": "https://www.samsung.com/latin/smartphones/galaxy-a/galaxy-a07s-black-64gb-sm-a077mzkdgto/",
+   "ancho": 1920,
+   "alto": 1280,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "4/64 GB",
+    "tienda": "Falabella",
+    "precio": 516900,
+    "url": "https://www.falabella.com.co/falabella-co/product/160512036/celular-samsung-galaxy-a07s-4gb-ram-64gb-verde",
+    "fecha": "2026-12-24",
+    "nota": "Vendido por STAR (vendedor externo en el marketplace de Falabella). Precio tachado: $699.900."
+   }
+  ],
+  "notas": "El Galaxy A07s (SM-A077, anunciado en septiembre de 2026 según GSMArena) NO aparece en samsung.com/co ni en Alkosto/Ktronix/Alkomprar a la fecha; las specs y la imagen se tomaron del sitio oficial de Samsung Latinoamérica (samsung.com/latin, en español) y de GSMArena (https://www.gsmarena.com/samsung_galaxy_a07s-14930.php) para carga, tasa de refresco y sistema. El procesador 'Mediatek G99+' y la certificación IP54 figuran en la página oficial. Única referencia de precio en Colombia: un vendedor externo en Falabella. Otro vendedor externo (724 Distribuciones) lo publica a $508.990 pero su ficha mezcla 'A07s' y 'A07', por eso no se registró."
+ },
+ {
+  "handle": "samsung-galaxy-a17",
+  "encontrado": true,
+  "nombre_oficial": "Samsung Galaxy A17 LTE",
+  "specs": {
+   "pantalla": "6,7 pulgadas Super AMOLED (FHD+), 90 Hz",
+   "bateria": "5.000 mAh",
+   "carga": "25 W",
+   "camara": "50 MP",
+   "camara_frontal": "13 MP",
+   "red": "4G",
+   "procesador": "MediaTek Helio G99",
+   "sistema": "Android 15 (One UI 7)",
+   "resistencia": "IP54",
+   "sim": "Dual SIM (nano SIM; la segunda ranura es híbrida SIM o microSD)"
+  },
+  "fuente_specs": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a17-black-256gb-sm-a175fzkhltc/",
+  "descripcion": "El Samsung Galaxy A17 LTE tiene pantalla Super AMOLED de 6,7 pulgadas a 90 Hz, procesador MediaTek Helio G99 y batería de 5.000 mAh con carga de 25 W. Cuenta con cámara principal de 50 MP, cámara frontal de 13 MP, red 4G, Dual SIM y certificación IP54.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/samsung-galaxy-a17.png",
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a175fzkhltc/gallery/co-galaxy-a17-sm-a175-sm-a175fzkhltc-549077317",
+   "pagina": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a17-black-256gb-sm-a175fzkhltc/",
+   "ancho": 1920,
+   "alto": 1280,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "128 GB",
+    "tienda": "Samsung Colombia (tienda oficial)",
+    "precio": 729900,
+    "url": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a17-black-128gb-sm-a175fzkfltc/",
+    "fecha": "2026-12-24",
+    "nota": "Versión 4/128 GB (SM-A175FZKFLTC), en stock. Precio de lista tachado: $849.900."
+   },
+   {
+    "variante": "128 GB",
+    "tienda": "Alkosto",
+    "precio": 599050,
+    "url": "https://www.alkosto.com/celular-samsung-galaxy-a17-128gb-lte-4g-negro/p/8806097865643",
+    "fecha": "2026-12-24",
+    "nota": "Versión 4/128 GB. Precio tachado: $739.900."
+   },
+   {
+    "variante": "8/256 GB",
+    "tienda": "Samsung Colombia (tienda oficial)",
+    "precio": 949900,
+    "url": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a17-black-256gb-sm-a175fzkhltc/",
+    "fecha": "2026-12-24",
+    "nota": "En stock. Precio de lista tachado: $1.099.900."
+   },
+   {
+    "variante": "8/256 GB",
+    "tienda": "Alkosto",
+    "precio": 849050,
+    "url": "https://www.alkosto.com/celular-samsung-galaxy-a17-256gb-4g-negro-ram-8gb-bateria/p/8806097667063",
+    "fecha": "2026-12-24",
+    "nota": "Precio tachado: $1.099.050. Falabella (vendido por Falabella) lo publica a $849.900."
+   }
+  ],
+  "notas": "Pantalla, cámaras, batería, red y SIM tomados de la ficha oficial de Samsung (fuente_specs). Procesador, carga, tasa de refresco, sistema y certificación IP tomados o confirmados en GSMArena (https://www.gsmarena.com/samsung_galaxy_a17-14157.php). Nombre oficial en Colombia: 'Galaxy A17 LTE'. La variante '128 GB' del catálogo no indica RAM: Samsung Colombia lista 4/128 y 6/128; las dos referencias de precio son del 4/128 (el 6/128 no tiene precio publicado)."
+ },
+ {
+  "handle": "samsung-galaxy-a17-5g",
+  "encontrado": true,
+  "nombre_oficial": "Samsung Galaxy A17 5G",
+  "specs": {
+   "pantalla": "6,7 pulgadas Super AMOLED (FHD+), 90 Hz",
+   "bateria": "5.000 mAh",
+   "carga": "25 W",
+   "camara": "50 MP",
+   "camara_frontal": "13 MP",
+   "red": "5G",
+   "procesador": "Exynos 1330",
+   "sistema": "Android 15 (One UI 7)",
+   "resistencia": "IP54",
+   "sim": "Dual SIM (nano SIM; la segunda ranura es híbrida SIM o microSD)"
+  },
+  "fuente_specs": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a17-5g-black-256gb-sm-a176bzkqltc/",
+  "descripcion": "El Samsung Galaxy A17 5G tiene pantalla Super AMOLED de 6,7 pulgadas a 90 Hz, procesador Exynos 1330 y batería de 5.000 mAh con carga de 25 W. Cuenta con cámara principal de 50 MP, cámara frontal de 13 MP, red 5G, Dual SIM y certificación IP54.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/samsung-galaxy-a17-5g.png",
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a176bzkqltc/gallery/co-galaxy-a17-5g-sm-a176-564788-sm-a176bzkqltc-549076904",
+   "pagina": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a17-5g-black-256gb-sm-a176bzkqltc/",
+   "ancho": 1920,
+   "alto": 1280,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "8/256 GB",
+    "tienda": "Falabella",
+    "precio": 1074990,
+    "url": "https://www.falabella.com.co/falabella-co/product/148219000/Celular-Samsung-A17-5G-256GB-8GB-Gris",
+    "fecha": "2026-12-24",
+    "nota": "Vendido por 724 Distribuciones (vendedor externo en el marketplace de Falabella). Precio tachado: $1.200.000."
+   }
+  ],
+  "notas": "Pantalla, cámaras, batería, red y SIM tomados de la ficha oficial de Samsung (fuente_specs). Procesador, carga, tasa de refresco, sistema y certificación IP tomados o confirmados en GSMArena (https://www.gsmarena.com/samsung_galaxy_a17_5g-14041.php). Samsung.com/co lista el A17 5G 8/256 sin precio ni botón de compra hoy y no aparece en Alkosto/Ktronix; la única referencia encontrada es de un vendedor externo en Falabella. Samsung Colombia también lista una versión de operador de una sola SIM (códigos terminados en COM)."
+ },
+ {
+  "handle": "samsung-galaxy-a18",
+  "encontrado": true,
+  "nombre_oficial": "Samsung Galaxy A18",
+  "specs": {
+   "pantalla": "6,7 pulgadas Super AMOLED (FHD+), 90 Hz",
+   "bateria": "5.000 mAh",
+   "carga": "25 W",
+   "camara": "50 MP",
+   "camara_frontal": "13 MP",
+   "red": "4G",
+   "procesador": "Exynos 1610",
+   "sistema": "Android 17 (One UI 9)",
+   "resistencia": "IP64",
+   "sim": "Dual SIM (nano SIM; la segunda ranura es híbrida SIM o microSD)"
+  },
+  "fuente_specs": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a18-black-128gb-sm-a185gzkpltc/",
+  "descripcion": "El Samsung Galaxy A18 tiene pantalla Super AMOLED de 6,7 pulgadas a 90 Hz, procesador Exynos 1610 y batería de 5.000 mAh con carga de 25 W. Cuenta con cámara principal de 50 MP, cámara frontal de 13 MP, red 4G, Dual SIM y certificación IP64.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/samsung-galaxy-a18.png",
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a185gzkpltc/gallery/co-galaxy-a18-sm-a185-sm-a185gzkpltc-554848270",
+   "pagina": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a18-black-128gb-sm-a185gzkpltc/",
+   "ancho": 1920,
+   "alto": 1280,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [],
+  "notas": "Pantalla, cámaras, batería, red y SIM tomados de la ficha oficial de Samsung (fuente_specs). Procesador, carga, tasa de refresco, sistema y certificación IP tomados o confirmados en GSMArena (https://www.gsmarena.com/samsung_galaxy_a18-14941.php). Procesador Exynos 1610, carga de 25 W e IP64 figuran también en la página oficial de Samsung Colombia. La variante '128 GB' del catálogo corresponde a 4/128 GB según Samsung Colombia. SIN referencia de precio para 128 GB: samsung.com/co lista el 4/128 sin precio, Alkosto/Ktronix solo venden hoy el 8/256 y en Falabella no apareció ningún A18. Como dato aparte, el 8/256 cuesta $1.149.900 en la tienda oficial de Samsung y $1.149.050 en Alkosto (precio tachado $1.499.900); no se registró como referencia porque no es la misma memoria."
+ },
+ {
+  "handle": "samsung-galaxy-a27",
+  "encontrado": true,
+  "nombre_oficial": "Samsung Galaxy A27 5G",
+  "specs": {
+   "pantalla": "6,7 pulgadas Super AMOLED (FHD+), 120 Hz",
+   "bateria": "5.000 mAh",
+   "carga": "25 W",
+   "camara": "50 MP",
+   "camara_frontal": "12 MP",
+   "red": "5G",
+   "procesador": "Qualcomm Snapdragon 6 Gen 3",
+   "sistema": "Android 16",
+   "resistencia": "IP64",
+   "sim": "Dual SIM (nano SIM; la segunda ranura es híbrida SIM o microSD)"
+  },
+  "fuente_specs": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a27-5g-black-256gb-sm-a276bzkqltc/",
+  "descripcion": "El Samsung Galaxy A27 5G tiene pantalla Super AMOLED de 6,7 pulgadas a 120 Hz, procesador Snapdragon 6 Gen 3 y batería de 5.000 mAh con carga de 25 W. Cuenta con cámara principal de 50 MP, cámara frontal de 12 MP, red 5G, Dual SIM y certificación IP64.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/samsung-galaxy-a27.png",
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a276bzkqltc/gallery/co-galaxy-a27-5g-sm-a276-sm-a276bzkqltc-553647526",
+   "pagina": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a27-5g-black-256gb-sm-a276bzkqltc/",
+   "ancho": 1920,
+   "alto": 1280,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "8/256 GB",
+    "tienda": "Samsung Colombia (tienda oficial)",
+    "precio": 1099900,
+    "url": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a27-5g-black-256gb-sm-a276bzkqltc/",
+    "fecha": "2026-12-24",
+    "nota": "En stock. Precio de lista tachado: $1.549.900."
+   },
+   {
+    "variante": "8/256 GB",
+    "tienda": "Alkosto",
+    "precio": 1079050,
+    "url": "https://www.alkosto.com/celular-samsung-galaxy-a27-256gb-5g-azul-ram-8gb-bateria/p/8806099361136",
+    "fecha": "2026-12-24",
+    "nota": "Precio tachado: $1.499.050."
+   }
+  ],
+  "notas": "Pantalla, cámaras, batería, red y SIM tomados de la ficha oficial de Samsung (fuente_specs). Procesador, carga, tasa de refresco, sistema y certificación IP tomados o confirmados en GSMArena (https://www.gsmarena.com/samsung_galaxy_a27_5g-14606.php). El catálogo lo nombra 'Galaxy A27' sin 5G, pero el único A27 que existe en Samsung Colombia y en GSMArena es el Galaxy A27 5G (SM-A276B); no se encontró un A27 4G. En Colombia solo se vende en 8/256 GB."
+ },
+ {
+  "handle": "samsung-galaxy-a37-5g",
+  "encontrado": true,
+  "nombre_oficial": "Samsung Galaxy A37 5G",
+  "specs": {
+   "pantalla": "6,7 pulgadas Super AMOLED (FHD+), 120 Hz",
+   "bateria": "5.000 mAh",
+   "carga": "45 W",
+   "camara": "50 MP",
+   "camara_frontal": "12 MP",
+   "red": "5G",
+   "procesador": "Exynos 1480",
+   "sistema": "Android 16",
+   "resistencia": "IP68",
+   "sim": "Dual SIM (nano SIM + eSIM)"
+  },
+  "fuente_specs": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-256gb-sm-a376bzakltc/",
+  "descripcion": "El Samsung Galaxy A37 5G tiene pantalla Super AMOLED de 6,7 pulgadas a 120 Hz, procesador Exynos 1480 y batería de 5.000 mAh con carga de 45 W. Cuenta con cámara principal de 50 MP, cámara frontal de 12 MP, red 5G, Dual SIM con eSIM y certificación IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/samsung-galaxy-a37-5g.png",
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a376bzakltc/gallery/co-galaxy-a37-5g-sm-a376-586894-sm-a376bzakltc-552194822",
+   "pagina": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-256gb-sm-a376bzakltc/",
+   "ancho": 1920,
+   "alto": 1280,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "128 GB",
+    "tienda": "Falabella",
+    "precio": 1089900,
+    "url": "https://www.falabella.com.co/falabella-co/product/154871914/samsung-galaxy-a37-5g-de-128gb6gb-ram-negro",
+    "fecha": "2026-12-24",
+    "nota": "Versión 6/128 GB. Vendido por Haru Group (vendedor externo en el marketplace de Falabella). Precio tachado: $1.759.900."
+   },
+   {
+    "variante": "8/256 GB",
+    "tienda": "Samsung Colombia (tienda oficial)",
+    "precio": 1999900,
+    "url": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a37-5g-awesome-lavender-256gb-sm-a376blvkltc/",
+    "fecha": "2026-12-24",
+    "nota": "Solo el color Awesome Lavender tiene precio y stock hoy; los demás colores aparecen sin precio. Precio de lista tachado: $2.399.900."
+   },
+   {
+    "variante": "8/256 GB",
+    "tienda": "Alkosto",
+    "precio": 1699990,
+    "url": "https://www.alkosto.com/celular-samsung-galaxy-a37-256gb-5g-verde-oscuro-ram-8gb/p/8806099056407",
+    "fecha": "2026-12-24",
+    "nota": "Precio tachado: $2.299.990."
+   }
+  ],
+  "notas": "Pantalla, cámaras, batería, red y SIM tomados de la ficha oficial de Samsung (fuente_specs). Procesador, carga, tasa de refresco, sistema y certificación IP tomados o confirmados en GSMArena (https://www.gsmarena.com/samsung_galaxy_a37_5g-14378.php). La variante '128 GB' del catálogo corresponde a 6/128 GB según Samsung Colombia; samsung.com/co la lista sin precio y Alkosto/Ktronix no la venden, por eso su única referencia es un vendedor externo en Falabella."
+ },
+ {
+  "handle": "samsung-galaxy-a57-5g",
+  "encontrado": true,
+  "nombre_oficial": "Samsung Galaxy A57 5G",
+  "specs": {
+   "pantalla": "6,7 pulgadas Super AMOLED Plus (FHD+), 120 Hz",
+   "bateria": "5.000 mAh",
+   "carga": "45 W",
+   "camara": "50 MP",
+   "camara_frontal": "12 MP",
+   "red": "5G",
+   "procesador": "Exynos 1680",
+   "sistema": "Android 16",
+   "resistencia": "IP68",
+   "sim": "Dual SIM (nano SIM + eSIM)"
+  },
+  "fuente_specs": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-256gb-sm-a576bzafltc/",
+  "descripcion": "El Samsung Galaxy A57 5G tiene pantalla Super AMOLED Plus de 6,7 pulgadas a 120 Hz, procesador Exynos 1680 y batería de 5.000 mAh con carga de 45 W. Cuenta con cámara principal de 50 MP, cámara frontal de 12 MP, red 5G, Dual SIM con eSIM y certificación IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/samsung-galaxy-a57-5g.png",
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-a576bzafltc/gallery/co-galaxy-a57-5g-sm-a576-sm-a576bzafltc-551863413",
+   "pagina": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-256gb-sm-a576bzafltc/",
+   "ancho": 1920,
+   "alto": 1280,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "8/256 GB",
+    "tienda": "Samsung Colombia (tienda oficial)",
+    "precio": 2149900,
+    "url": "https://www.samsung.com/co/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-256gb-sm-a576bzafltc/",
+    "fecha": "2026-12-24",
+    "nota": "En stock (el color Lila aparece agotado). Precio de lista tachado: $2.899.900."
+   },
+   {
+    "variante": "8/256 GB",
+    "tienda": "Alkosto",
+    "precio": 1999990,
+    "url": "https://www.alkosto.com/celular-samsung-galaxy-a57-256gb-5g-gris-ram-8gb-bateria/p/8806099057626",
+    "fecha": "2026-12-24",
+    "nota": "Precio tachado: $2.799.990."
+   }
+  ],
+  "notas": "Pantalla, cámaras, batería, red y SIM tomados de la ficha oficial de Samsung (fuente_specs). Procesador, carga, tasa de refresco, sistema y certificación IP tomados o confirmados en GSMArena (https://www.gsmarena.com/samsung_galaxy_a57_5g-14379.php)."
+ },
+ {
+  "handle": "samsung-galaxy-s25-fe",
+  "encontrado": true,
+  "nombre_oficial": "Samsung Galaxy S25 FE",
+  "specs": {
+   "pantalla": "6,7 pulgadas Dynamic AMOLED 2X (FHD+), 120 Hz",
+   "bateria": "4.900 mAh",
+   "carga": "45 W",
+   "camara": "50 MP",
+   "camara_frontal": "12 MP",
+   "red": "5G",
+   "procesador": "Exynos 2400",
+   "sistema": "Android 16",
+   "resistencia": "IP68",
+   "sim": "Dual SIM (nano SIM + eSIM)"
+  },
+  "fuente_specs": "https://www.samsung.com/co/smartphones/galaxy-s/galaxy-s25-fe-jetblack-256gb-sm-s731bzkkltc/",
+  "descripcion": "El Samsung Galaxy S25 FE tiene pantalla Dynamic AMOLED 2X de 6,7 pulgadas a 120 Hz, procesador Exynos 2400 y batería de 4.900 mAh con carga de 45 W. Cuenta con cámara principal de 50 MP, cámara frontal de 12 MP, red 5G, Dual SIM con eSIM y certificación IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/samsung-galaxy-s25-fe.png",
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/co/sm-s731bzkkltc/gallery/co-galaxy-s25-fe-sm-s731-566835-sm-s731bzkkltc-549444840",
+   "pagina": "https://www.samsung.com/co/smartphones/galaxy-s/galaxy-s25-fe-jetblack-256gb-sm-s731bzkkltc/",
+   "ancho": 1920,
+   "alto": 1280,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "8/256 GB",
+    "tienda": "Falabella",
+    "precio": 2629900,
+    "url": "https://www.falabella.com.co/falabella-co/product/149534299/Celular-Samsung-Galaxy-S25-Fe-5G-256Gb-8Ram-Azul-Claro",
+    "fecha": "2026-12-24",
+    "nota": "Vendido por Team Comunicaciones (vendedor externo en el marketplace de Falabella). Precio tachado: $4.697.865. La ficha del vendedor tiene un campo 'Modelo' mal diligenciado ('Samsungs24fe') aunque el título dice S25 FE."
+   }
+  ],
+  "notas": "Pantalla, cámaras, batería, red y SIM tomados de la ficha oficial de Samsung (fuente_specs). Procesador, carga, tasa de refresco, sistema y certificación IP tomados o confirmados en GSMArena (https://www.gsmarena.com/samsung_galaxy_s25_fe_5g-14042.php). Samsung.com/co lista el S25 FE (128, 256 y 512 GB) sin precio ni botón de compra hoy, y Alkosto/Ktronix ya no lo venden (venden el S26 FE). Sin referencia para 8/512 GB. Falabella (vendido por Falabella) solo tiene el 8/128 GB a $1.799.900, que no es una memoria del catálogo."
+ },
+ {
+  "handle": "samsung-galaxy-s25-ultra",
+  "encontrado": true,
+  "nombre_oficial": "Samsung Galaxy S25 Ultra 5G",
+  "specs": {
+   "pantalla": "6,9 pulgadas Dynamic AMOLED 2X (QHD+), 120 Hz",
+   "bateria": "5.000 mAh",
+   "carga": "45 W",
+   "camara": "200 MP",
+   "camara_frontal": "12 MP",
+   "red": "5G",
+   "procesador": "Qualcomm Snapdragon 8 Elite para Galaxy",
+   "sistema": "Android 15",
+   "resistencia": "IP68",
+   "sim": "Dual SIM (nano SIM + eSIM)"
+  },
+  "fuente_specs": "https://www.samsung.com/co/smartphones/galaxy-s25-ultra/",
+  "descripcion": "El Samsung Galaxy S25 Ultra tiene pantalla Dynamic AMOLED 2X de 6,9 pulgadas a 120 Hz, procesador Snapdragon 8 Elite para Galaxy y batería de 5.000 mAh con carga de 45 W. Cuenta con cámara principal de 200 MP, cámara frontal de 12 MP, red 5G, Dual SIM con eSIM y certificación IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/samsung-galaxy-s25-ultra.png",
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/co/2501/gallery/co-galaxy-s25-s938-sm-s938bzkjltc-544701007",
+   "pagina": "https://www.samsung.com/co/smartphones/galaxy-s/galaxy-s25-ultra-titanium-black-256gb-sm-s938bzkjltc/",
+   "ancho": 1920,
+   "alto": 1280,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "12/256 GB",
+    "tienda": "Alkosto",
+    "precio": 3999990,
+    "url": "https://www.alkosto.com/celular-samsung-galaxy-s25-ultra-256gb-5g-negro-titanio/p/8806095872247",
+    "fecha": "2026-12-24",
+    "nota": "Precio tachado: $6.999.990."
+   },
+   {
+    "variante": "12/256 GB",
+    "tienda": "Ktronix",
+    "precio": 3999990,
+    "url": "https://www.ktronix.com/celular-samsung-galaxy-s25-ultra-256gb-5g-negro-titanio/p/8806095872247",
+    "fecha": "2026-12-24",
+    "nota": "Precio tachado: $6.999.990. Ktronix y Alkosto son del mismo grupo."
+   },
+   {
+    "variante": "12/512 GB",
+    "tienda": "Falabella",
+    "precio": 5199900,
+    "url": "https://www.falabella.com.co/falabella-co/product/152925232/celular-samsung-s25-ultra-512gb-12ram-5g",
+    "fecha": "2026-12-24",
+    "nota": "Vendido por Maeko Shop (vendedor externo en el marketplace de Falabella). Precio tachado: $5.899.900."
+   }
+  ],
+  "notas": "Pantalla, cámaras, batería, red y SIM tomados de la ficha oficial de Samsung (fuente_specs). Procesador, carga, tasa de refresco, sistema y certificación IP tomados o confirmados en GSMArena (https://www.gsmarena.com/samsung_galaxy_s25_ultra-13322.php). La imagen oficial incluye el S Pen junto al teléfono. Samsung.com/co lista el S25 Ultra (256 GB, 512 GB y 1 TB) sin precio ni botón de compra hoy. El 12/512 GB no está en Alkosto/Ktronix; su única referencia es un vendedor externo en Falabella."
+ },
+ {
+  "handle": "samsung-galaxy-s26-ultra",
+  "encontrado": true,
+  "nombre_oficial": "Samsung Galaxy S26 Ultra",
+  "specs": {
+   "pantalla": "6,9 pulgadas Dynamic AMOLED 2X (QHD+), 120 Hz",
+   "bateria": "5.000 mAh",
+   "carga": "60 W",
+   "camara": "200 MP",
+   "camara_frontal": "12 MP",
+   "red": "5G",
+   "procesador": "Qualcomm Snapdragon 8 Elite Gen 5 para Galaxy",
+   "sistema": "Android 16",
+   "resistencia": "IP68",
+   "sim": "Dual SIM (nano SIM + eSIM)"
+  },
+  "fuente_specs": "https://www.samsung.com/co/smartphones/galaxy-s26-ultra/",
+  "descripcion": "El Samsung Galaxy S26 Ultra tiene pantalla Dynamic AMOLED 2X de 6,9 pulgadas a 120 Hz, procesador Snapdragon 8 Elite Gen 5 para Galaxy y batería de 5.000 mAh con carga de 60 W. Cuenta con cámara principal de 200 MP, cámara frontal de 12 MP, red 5G, Dual SIM con eSIM y certificación IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/samsung-galaxy-s26-ultra.png",
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/co/s2602/gallery/co-galaxy-s26-ultra-s948-sm-s948bzkjltc-550792254",
+   "pagina": "https://www.samsung.com/co/smartphones/galaxy-s/galaxy-s26-ultra-black-256gb-sm-s948bzkjltc/",
+   "ancho": 1920,
+   "alto": 1280,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "12/256 GB",
+    "tienda": "Samsung Colombia (tienda oficial)",
+    "precio": 6499900,
+    "url": "https://www.samsung.com/co/smartphones/galaxy-s26-ultra/buy/",
+    "fecha": "2026-12-24",
+    "nota": "En stock en Negro, Violeta Cobalto y Blanco; sin descuento sobre el precio de lista."
+   },
+   {
+    "variante": "12/256 GB",
+    "tienda": "Alkosto",
+    "precio": 4599990,
+    "url": "https://www.alkosto.com/celular-samsung-galaxy-s26-ultra-256gb-5g-negro-ram-12gb/p/8806097885313",
+    "fecha": "2026-12-24",
+    "nota": "Precio tachado: $6.999.990. Falabella (vendido por Falabella) lo publica a $5.999.900."
+   },
+   {
+    "variante": "12/512 GB",
+    "tienda": "Alkosto",
+    "precio": 6599990,
+    "url": "https://www.alkosto.com/celular-samsung-galaxy-s26-ultra-512gb-5g-negro-ram-12gb/p/8806097885306",
+    "fecha": "2026-12-24",
+    "nota": "Precio tachado: $7.999.990. Mismo precio en Ktronix."
+   },
+   {
+    "variante": "12/512 GB",
+    "tienda": "Falabella",
+    "precio": 6399900,
+    "url": "https://www.falabella.com.co/falabella-co/product/152922573/celular-samsung-s26-ultra-512gb-12ram-5g-morado",
+    "fecha": "2026-12-24",
+    "nota": "Vendido por Maeko Shop (vendedor externo en el marketplace de Falabella). Precio tachado: $7.509.900."
+   }
+  ],
+  "notas": "Pantalla, cámaras, batería, red y SIM tomados de la ficha oficial de Samsung (fuente_specs). Procesador, carga, tasa de refresco, sistema y certificación IP tomados o confirmados en GSMArena (https://www.gsmarena.com/samsung_galaxy_s26_ultra_5g-14320.php). La imagen oficial incluye el S Pen junto al teléfono. El 12/512 GB aparece en samsung.com/co sin precio ni botón de compra hoy."
+ }
+]

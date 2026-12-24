@@ -1,0 +1,897 @@
+[
+ {
+  "handle": "iphone-13",
+  "encontrado": true,
+  "nombre_oficial": "iPhone 13",
+  "specs": {
+   "pantalla": "6,1 pulgadas OLED Super Retina XDR",
+   "bateria": "3.240 mAh; hasta 19 horas de reproducción de video",
+   "carga": "Carga rápida por Lightning (50 % en 30 min con adaptador de 20 W o más); inalámbrica MagSafe hasta 15 W",
+   "camara": "12 MP",
+   "camara_frontal": "12 MP",
+   "red": "5G",
+   "procesador": "Apple A15 Bionic",
+   "sistema": "iOS 15 (de fábrica; actualizable)",
+   "resistencia": "IP68",
+   "sim": "Doble SIM (nano SIM + eSIM, o dos eSIM)"
+  },
+  "fuente_specs": "https://www.apple.com/co/iphone/compare/",
+  "descripcion": "El iPhone 13 tiene pantalla OLED Super Retina XDR de 6,1 pulgadas, chip A15 Bionic y conectividad 5G. Cuenta con cámara principal de 12 MP, cámara frontal de 12 MP, batería de 3.240 mAh y resistencia IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/iphone-13.jpg",
+   "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone13_blue__dn52e83eu5yu_large_2x.jpg",
+   "pagina": "https://www.apple.com/co/iphone/compare/",
+   "ancho": 612,
+   "alto": 760,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [
+   {
+    "variante": "128 GB",
+    "tienda": "Falabella",
+    "precio": 3479900,
+    "url": "https://www.falabella.com.co/falabella-co/product/prod12000048/iPhone-13-128%C2%A0GB/19604510",
+    "fecha": "2026-12-24",
+    "nota": "AGOTADO: la ficha de Falabella aparece sin stock en todos los colores; es el precio que muestra la ficha, no se puede comprar hoy (el color Azul figura a 2.868.900). No aparece iPhone 13 nuevo en Alkosto, Ktronix ni Alkomprar."
+   }
+  ],
+  "notas": "Apple no publica los mAh ni el sistema de fábrica: salen de GSMArena (https://www.gsmarena.com/apple_iphone_13-11103.php); el resto, del sitio oficial de Apple Colombia. Apple no indica frecuencia de actualización para este modelo (no tiene ProMotion). No se encontró iPhone 13 nuevo en venta hoy en las tiendas de referencia (solo reacondicionados); la única ficha de equipo nuevo está agotada."
+ },
+ {
+  "handle": "iphone-14",
+  "encontrado": true,
+  "nombre_oficial": "iPhone 14",
+  "specs": {
+   "pantalla": "6,1 pulgadas OLED Super Retina XDR",
+   "bateria": "3.279 mAh; hasta 20 horas de reproducción de video",
+   "carga": "Carga rápida por Lightning (50 % en 30 min con adaptador de 20 W o más); inalámbrica MagSafe hasta 15 W",
+   "camara": "12 MP",
+   "camara_frontal": "12 MP",
+   "red": "5G",
+   "procesador": "Apple A15 Bionic",
+   "sistema": "iOS 16 (de fábrica; actualizable)",
+   "resistencia": "IP68",
+   "sim": "Doble SIM (nano SIM + eSIM, o dos eSIM)"
+  },
+  "fuente_specs": "https://www.apple.com/co/iphone/compare/",
+  "descripcion": "El iPhone 14 tiene pantalla OLED Super Retina XDR de 6,1 pulgadas, chip A15 Bionic y conectividad 5G. Cuenta con cámara principal de 12 MP, cámara frontal de 12 MP, batería de 3.279 mAh y resistencia IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/iphone-14.jpg",
+   "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone14_blue__c9pjeddi2qye_large_2x.jpg",
+   "pagina": "https://www.apple.com/co/iphone/compare/",
+   "ancho": 612,
+   "alto": 760,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [
+   {
+    "variante": "128 GB",
+    "tienda": "Falabella",
+    "precio": 3999900,
+    "url": "https://www.falabella.com.co/falabella-co/product/prod13070047/Celular-iPhone-14-5G-128GB-6GB-RAM-Compatible-con-eSIM/65221459",
+    "fecha": "2026-12-24",
+    "nota": "AGOTADO: la ficha de Falabella aparece sin stock en todos los colores; es el precio que muestra la ficha, no se puede comprar hoy. No aparece iPhone 14 nuevo en Alkosto, Ktronix ni Alkomprar."
+   }
+  ],
+  "notas": "Apple no publica los mAh ni el sistema de fábrica: salen de GSMArena (https://www.gsmarena.com/apple_iphone_14-11861.php); el resto, del sitio oficial de Apple Colombia. Apple no indica frecuencia de actualización para este modelo (no tiene ProMotion). Datos de SIM de la versión que Apple publica para Colombia; los equipos importados de EE. UU. son solo eSIM (sin ranura de SIM física), conviene confirmar qué versión vende la tienda. No se encontró iPhone 14 nuevo en venta hoy en las tiendas de referencia (solo reacondicionados); la única ficha de equipo nuevo está agotada."
+ },
+ {
+  "handle": "iphone-15",
+  "encontrado": true,
+  "nombre_oficial": "iPhone 15",
+  "specs": {
+   "pantalla": "6,1 pulgadas OLED Super Retina XDR",
+   "bateria": "3.349 mAh; hasta 20 horas de reproducción de video",
+   "carga": "Carga rápida por USB-C (50 % en 30 min con adaptador de 20 W o más); inalámbrica MagSafe hasta 15 W",
+   "camara": "48 MP",
+   "camara_frontal": "12 MP",
+   "red": "5G",
+   "procesador": "Apple A16 Bionic",
+   "sistema": "iOS 17 (de fábrica; actualizable)",
+   "resistencia": "IP68",
+   "sim": "Doble SIM (nano SIM + eSIM, o dos eSIM)"
+  },
+  "fuente_specs": "https://www.apple.com/co/iphone/compare/",
+  "descripcion": "El iPhone 15 tiene pantalla OLED Super Retina XDR de 6,1 pulgadas, chip A16 Bionic y conectividad 5G. Cuenta con cámara principal de 48 MP, cámara frontal de 12 MP, batería de 3.349 mAh y resistencia IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/iphone-15.jpg",
+   "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone15_blue__cq4qefddyl8i_large_2x.jpg",
+   "pagina": "https://www.apple.com/co/iphone/compare/",
+   "ancho": 612,
+   "alto": 760,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [
+   {
+    "variante": "128 GB",
+    "tienda": "Alkosto",
+    "precio": 3299010,
+    "url": "https://www.alkosto.com/iphone-15-128gb-5g-negro-ram-6gb-bateria-3877mah-camara/p/195949035913",
+    "fecha": "2026-12-24",
+    "nota": "En stock (Negro y Azul). Precio de oferta para cualquier medio de pago; precio tachado 4.599.010; con Tarjeta Alkosto 3.099.010 (vigencia 19 al 25-12-2026)."
+   },
+   {
+    "variante": "128 GB",
+    "tienda": "Ktronix",
+    "precio": 3299010,
+    "url": "https://www.ktronix.com/iphone-15-128gb-5g-negro-ram-6gb-bateria-3877mah-camara/p/195949035913",
+    "fecha": "2026-12-24",
+    "nota": "En stock. Mismo grupo que Alkosto, mismo precio; tachado 4.599.010; con Tarjeta Alkosto 3.099.010."
+   }
+  ],
+  "notas": "Apple no publica los mAh ni el sistema de fábrica: salen de GSMArena (https://www.gsmarena.com/apple_iphone_15-12559.php); el resto, del sitio oficial de Apple Colombia. Apple no indica frecuencia de actualización para este modelo (no tiene ProMotion). Datos de SIM de la versión que Apple publica para Colombia; los equipos importados de EE. UU. son solo eSIM (sin ranura de SIM física), conviene confirmar qué versión vende la tienda."
+ },
+ {
+  "handle": "iphone-16",
+  "encontrado": true,
+  "nombre_oficial": "iPhone 16",
+  "specs": {
+   "pantalla": "6,1 pulgadas OLED Super Retina XDR",
+   "bateria": "3.561 mAh; hasta 22 horas de reproducción de video",
+   "carga": "Carga rápida por USB-C (50 % en 30 min con adaptador de 20 W o más); inalámbrica MagSafe hasta 25 W",
+   "camara": "48 MP",
+   "camara_frontal": "12 MP",
+   "red": "5G",
+   "procesador": "Apple A18",
+   "sistema": "iOS 18 (de fábrica; actualizable)",
+   "resistencia": "IP68",
+   "sim": "Doble SIM (nano SIM + eSIM); admite doble eSIM"
+  },
+  "fuente_specs": "https://www.apple.com/co/iphone-16/specs/",
+  "descripcion": "El iPhone 16 tiene pantalla OLED Super Retina XDR de 6,1 pulgadas, chip A18 y conectividad 5G. Cuenta con cámara principal de 48 MP, cámara frontal de 12 MP, batería de 3.561 mAh y resistencia IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/iphone-16.jpg",
+   "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone16_ultramarine__sr260qois4am_large_2x.jpg",
+   "pagina": "https://www.apple.com/co/iphone/compare/",
+   "ancho": 612,
+   "alto": 760,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [
+   {
+    "variante": "128 GB",
+    "tienda": "Alkosto",
+    "precio": 3749010,
+    "url": "https://www.alkosto.com/iphone-16-128gb-5g-negro-camara-48mpx/p/195949821813",
+    "fecha": "2026-12-24",
+    "nota": "En stock (Negro y Blanco). Precio de oferta para cualquier medio de pago; tachado 4.649.010; con Tarjeta Alkosto 3.549.010 (vigencia 19 al 25-12-2026)."
+   },
+   {
+    "variante": "128 GB",
+    "tienda": "Falabella",
+    "precio": 3599900,
+    "url": "https://www.falabella.com.co/falabella-co/product/73059824/Celular-iPhone-16-5G-128-GB-8-GB-RAM-Compatible-con-eSIM/73059824",
+    "fecha": "2026-12-24",
+    "nota": "Disponible solo en color Negro; tachado 4.649.900. Los demás colores figuran sin stock a 4.649.900."
+   }
+  ],
+  "notas": "Apple no publica los mAh ni el sistema de fábrica: salen de GSMArena (https://www.gsmarena.com/apple_iphone_16-13317.php); el resto, del sitio oficial de Apple Colombia. Apple no indica frecuencia de actualización para este modelo (no tiene ProMotion). Datos de SIM de la versión que Apple publica para Colombia; los equipos importados de EE. UU. son solo eSIM (sin ranura de SIM física), conviene confirmar qué versión vende la tienda."
+ },
+ {
+  "handle": "iphone-17",
+  "encontrado": true,
+  "nombre_oficial": "iPhone 17",
+  "specs": {
+   "pantalla": "6,3 pulgadas OLED Super Retina XDR, 120 Hz (ProMotion)",
+   "bateria": "3.692 mAh; hasta 30 horas de reproducción de video",
+   "carga": "Carga rápida por USB-C (50 % en 20 min con adaptador de 40 W o más); inalámbrica MagSafe hasta 25 W",
+   "camara": "48 MP",
+   "camara_frontal": "18 MP",
+   "red": "5G",
+   "procesador": "Apple A19",
+   "sistema": "iOS 26 (de fábrica; actualizable)",
+   "resistencia": "IP68",
+   "sim": "Doble SIM (nano SIM + eSIM); admite doble eSIM"
+  },
+  "fuente_specs": "https://www.apple.com/co/iphone-17/specs/",
+  "descripcion": "El iPhone 17 tiene pantalla OLED Super Retina XDR de 6,3 pulgadas a 120 Hz, chip A19 y conectividad 5G. Cuenta con cámara principal de 48 MP, cámara frontal de 18 MP, batería de 3.692 mAh y resistencia IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/iphone-17.jpg",
+   "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone17_mist_blue__fjf0c9euujee_large_2x.jpg",
+   "pagina": "https://www.apple.com/co/iphone/compare/",
+   "ancho": 612,
+   "alto": 760,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [
+   {
+    "variante": "256 GB",
+    "tienda": "Falabella",
+    "precio": 4648900,
+    "url": "https://www.falabella.com.co/falabella-co/product/157996562/celular-iphone-17-256-gb-8-gb-6-63-pulgadas-5g-2-camaras-sim-card-color-azul",
+    "fecha": "2026-12-24",
+    "nota": "Vendido por Homecenter dentro de falabella.com.co (no por Falabella directamente); disponible, color Azul; tachado 5.949.900. Alkosto, Ktronix y Alkomprar hoy solo listan el iPhone 17 de 512 GB (5.119.010)."
+   }
+  ],
+  "notas": "Apple no publica los mAh ni el sistema de fábrica: salen de GSMArena (https://www.gsmarena.com/apple_iphone_17-14050.php); el resto, del sitio oficial de Apple Colombia. Datos de SIM de la versión que Apple publica para Colombia; los equipos importados de EE. UU. son solo eSIM (sin ranura de SIM física), conviene confirmar qué versión vende la tienda. Solo una referencia de precio para 256 GB (vendedor Homecenter en Falabella)."
+ },
+ {
+  "handle": "iphone-17-pro",
+  "encontrado": true,
+  "nombre_oficial": "iPhone 17 Pro",
+  "specs": {
+   "pantalla": "6,3 pulgadas OLED Super Retina XDR, 120 Hz (ProMotion)",
+   "bateria": "3.998 mAh (versión con nano SIM; 4.252 mAh la versión solo eSIM); hasta 31 horas de reproducción de video",
+   "carga": "Carga rápida por USB-C (50 % en 20 min con adaptador de 40 W o más); inalámbrica MagSafe hasta 25 W",
+   "camara": "48 MP",
+   "camara_frontal": "18 MP",
+   "red": "5G",
+   "procesador": "Apple A19 Pro",
+   "sistema": "iOS 26 (de fábrica; actualizable)",
+   "resistencia": "IP68",
+   "sim": "Doble SIM (nano SIM + eSIM, o dos eSIM)"
+  },
+  "fuente_specs": "https://www.apple.com/co/iphone/compare/",
+  "descripcion": "El iPhone 17 Pro tiene pantalla OLED Super Retina XDR de 6,3 pulgadas a 120 Hz, chip A19 Pro y conectividad 5G. Cuenta con cámara principal de 48 MP, cámara frontal de 18 MP, batería de 3.998 mAh y resistencia IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/iphone-17-pro.jpg",
+   "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone17_pro_cosmic_orange__dm1qripnvq82_large_2x.jpg",
+   "pagina": "https://www.apple.com/co/iphone/compare/",
+   "ancho": 612,
+   "alto": 760,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [
+   {
+    "variante": "256 GB",
+    "tienda": "Mercado Libre (Apple Tienda Oficial)",
+    "precio": 4999900,
+    "url": "https://www.mercadolibre.com.co/tienda/apple",
+    "fecha": "2026-12-24",
+    "nota": "Precio leído en la portada de la tienda oficial de Apple en Mercado Libre (color Naranja cósmico, 20 % OFF, tachado 6.318.900). La ficha del producto (https://www.mercadolibre.com.co/apple-iphone-17-pro-256-gb-naranja-cosmico-distribuidor-autorizado/p/MCO1055308774) pide iniciar sesión y no se pudo abrir. No aparece iPhone 17 Pro en Alkosto, Ktronix, Alkomprar ni Falabella."
+   }
+  ],
+  "notas": "Apple no publica los mAh ni el sistema de fábrica: salen de GSMArena (https://www.gsmarena.com/apple_iphone_17_pro-14049.php); el resto, del sitio oficial de Apple Colombia. La capacidad de batería cambia según la versión (con nano SIM o solo eSIM). Datos de SIM de la versión que Apple publica para Colombia; los equipos importados de EE. UU. son solo eSIM (sin ranura de SIM física), conviene confirmar qué versión vende la tienda. Solo una referencia de precio; apple.com/co ya no tiene página propia del iPhone 17 Pro (redirige a /co/iphone/), los datos salen del comparador oficial."
+ },
+ {
+  "handle": "iphone-17-pro-max",
+  "encontrado": true,
+  "nombre_oficial": "iPhone 17 Pro Max",
+  "specs": {
+   "pantalla": "6,9 pulgadas OLED Super Retina XDR, 120 Hz (ProMotion)",
+   "bateria": "4.823 mAh (versión con nano SIM; 5.088 mAh la versión solo eSIM); hasta 37 horas de reproducción de video",
+   "carga": "Carga rápida por USB-C (50 % en 20 min con adaptador de 40 W o más); inalámbrica MagSafe hasta 25 W",
+   "camara": "48 MP",
+   "camara_frontal": "18 MP",
+   "red": "5G",
+   "procesador": "Apple A19 Pro",
+   "sistema": "iOS 26 (de fábrica; actualizable)",
+   "resistencia": "IP68",
+   "sim": "Doble SIM (nano SIM + eSIM, o dos eSIM)"
+  },
+  "fuente_specs": "https://www.apple.com/co/iphone/compare/",
+  "descripcion": "El iPhone 17 Pro Max tiene pantalla OLED Super Retina XDR de 6,9 pulgadas a 120 Hz, chip A19 Pro y conectividad 5G. Cuenta con cámara principal de 48 MP, cámara frontal de 18 MP, batería de 4.823 mAh y resistencia IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/iphone-17-pro-max.jpg",
+   "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone17_pro_max_cosmic_orange__d7yolstz8cmu_large_2x.jpg",
+   "pagina": "https://www.apple.com/co/iphone/compare/",
+   "ancho": 612,
+   "alto": 760,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [
+   {
+    "variante": "256 GB",
+    "tienda": "Falabella",
+    "precio": 5489000,
+    "url": "https://www.falabella.com.co/falabella-co/product/73417531/iPhone-17-Pro-Max-256GB-5G-Chip-Apple-A19-Pro/73417532",
+    "fecha": "2026-12-24",
+    "nota": "Disponible solo en color Naranja; tachado 6.998.900. No aparece en Alkosto, Ktronix ni Alkomprar."
+   },
+   {
+    "variante": "512 GB",
+    "tienda": "Falabella",
+    "precio": 6220290,
+    "url": "https://www.falabella.com.co/falabella-co/product/73417534/iPhone-17-Pro-Max-512GB-5G-Chip-Apple-A19-Pro",
+    "fecha": "2026-12-24",
+    "nota": "AGOTADO: la ficha aparece sin stock en todos los colores; 6.220.290 es el precio que muestra para el color Naranja (tachado 8.158.900) y los demás colores figuran a 8.158.900. No se puede comprar hoy."
+   }
+  ],
+  "notas": "Apple no publica los mAh ni el sistema de fábrica: salen de GSMArena (https://www.gsmarena.com/apple_iphone_17_pro_max-13964.php); el resto, del sitio oficial de Apple Colombia. La capacidad de batería cambia según la versión (con nano SIM o solo eSIM). Datos de SIM de la versión que Apple publica para Colombia; los equipos importados de EE. UU. son solo eSIM (sin ranura de SIM física), conviene confirmar qué versión vende la tienda. apple.com/co ya no tiene página propia del iPhone 17 Pro Max, los datos salen del comparador oficial. La referencia de 512 GB está agotada."
+ },
+ {
+  "handle": "iphone-18-pro",
+  "encontrado": true,
+  "nombre_oficial": "iPhone 18 Pro",
+  "specs": {
+   "pantalla": "6,3 pulgadas OLED Super Retina XDR, 120 Hz (ProMotion)",
+   "bateria": "4.056 mAh (versión con nano SIM); hasta 34 horas de reproducción de video",
+   "carga": "Carga rápida por USB-C (50 % en unos 15 min con adaptador de 60 W o más); inalámbrica MagSafe hasta 25 W",
+   "camara": "48 MP (apertura variable)",
+   "camara_frontal": "18 MP",
+   "red": "5G",
+   "procesador": "Apple A20 Pro",
+   "sistema": "iOS 27",
+   "resistencia": "IP68",
+   "sim": "Doble SIM (nano SIM + eSIM); admite doble eSIM"
+  },
+  "fuente_specs": "https://www.apple.com/co/iphone-18-pro/specs/",
+  "descripcion": "El iPhone 18 Pro tiene pantalla OLED Super Retina XDR de 6,3 pulgadas a 120 Hz, chip A20 Pro y conectividad 5G. Cuenta con cámara principal de 48 MP, cámara frontal de 18 MP, batería de 4.056 mAh y resistencia IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/iphone-18-pro.jpg",
+   "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone_18_pro_burgundy__mdv9ns7r6oa6_large_2x.jpg",
+   "pagina": "https://www.apple.com/co/iphone/compare/",
+   "ancho": 612,
+   "alto": 760,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [
+   {
+    "variante": "256 GB",
+    "tienda": "Alkosto",
+    "precio": 5399010,
+    "url": "https://www.alkosto.com/iphone-18-pro-256gb-5g-negro-camara-48mpx/p/195951415024",
+    "fecha": "2026-12-24",
+    "nota": "En stock. Precio de oferta para cualquier medio de pago; tachado 5.569.010; con Tarjeta Alkosto 5.199.010 (vigencia 19 al 25-12-2026)."
+   },
+   {
+    "variante": "256 GB",
+    "tienda": "Falabella",
+    "precio": 5639900,
+    "url": "https://www.falabella.com.co/falabella-co/product/73730314/iphone-18-pro-256gb-azul",
+    "fecha": "2026-12-24",
+    "nota": "Disponible. Precio internet; con tarjeta CMR 5.299.900. La tienda oficial de Apple en Mercado Libre muestra el mismo precio (5.639.900)."
+   },
+   {
+    "variante": "512 GB",
+    "tienda": "Alkosto",
+    "precio": 6299010,
+    "url": "https://www.alkosto.com/iphone-18-pro-512gb-5g-negro-camara-48mpx/p/195951415062",
+    "fecha": "2026-12-24",
+    "nota": "En stock. Precio de oferta para cualquier medio de pago; tachado 6.479.010; con Tarjeta Alkosto 6.099.010."
+   },
+   {
+    "variante": "512 GB",
+    "tienda": "Falabella",
+    "precio": 6559900,
+    "url": "https://www.falabella.com.co/falabella-co/product/73730318/iphone-18-pro-512gb-azul",
+    "fecha": "2026-12-24",
+    "nota": "Disponible. Precio internet; con tarjeta CMR 6.199.900."
+   }
+  ],
+  "notas": "Apple no publica los mAh ni el sistema de fábrica: salen de GSMArena (https://www.gsmarena.com/apple_iphone_18_pro-14934.php); el resto, del sitio oficial de Apple Colombia. La capacidad de batería cambia según la versión (con nano SIM o solo eSIM). GSMArena da 4.288 mAh para la versión solo eSIM, pero la marca como no confirmada oficialmente. Datos de SIM de la versión que Apple publica para Colombia; los equipos importados de EE. UU. son solo eSIM (sin ranura de SIM física), conviene confirmar qué versión vende la tienda. Especificaciones de la página oficial de Colombia, que cubre iPhone 18 Pro y 18 Pro Max."
+ },
+ {
+  "handle": "iphone-18-pro-max",
+  "encontrado": true,
+  "nombre_oficial": "iPhone 18 Pro Max",
+  "specs": {
+   "pantalla": "6,9 pulgadas OLED Super Retina XDR, 120 Hz (ProMotion)",
+   "bateria": "5.391 mAh (versión con nano SIM; 5.567 mAh la versión solo eSIM); hasta 43 horas de reproducción de video",
+   "carga": "Carga rápida por USB-C (50 % en unos 15 min con adaptador de 60 W o más); inalámbrica MagSafe hasta 25 W",
+   "camara": "48 MP (apertura variable)",
+   "camara_frontal": "18 MP",
+   "red": "5G",
+   "procesador": "Apple A20 Pro",
+   "sistema": "iOS 27",
+   "resistencia": "IP68",
+   "sim": "Doble SIM (nano SIM + eSIM); admite doble eSIM"
+  },
+  "fuente_specs": "https://www.apple.com/co/iphone-18-pro/specs/",
+  "descripcion": "El iPhone 18 Pro Max tiene pantalla OLED Super Retina XDR de 6,9 pulgadas a 120 Hz, chip A20 Pro y conectividad 5G. Cuenta con cámara principal de 48 MP, cámara frontal de 18 MP, batería de 5.391 mAh y resistencia IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/iphone-18-pro-max.jpg",
+   "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone_18_pro_max_burgundy__dcz67l4005oy_large_2x.jpg",
+   "pagina": "https://www.apple.com/co/iphone/compare/",
+   "ancho": 612,
+   "alto": 760,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [
+   {
+    "variante": "256 GB",
+    "tienda": "Alkosto",
+    "precio": 5899010,
+    "url": "https://www.alkosto.com/iphone-18-pro-max-256gb-5g-negro-camara-48mpx/p/195951409382",
+    "fecha": "2026-12-24",
+    "nota": "En stock. Precio de oferta para cualquier medio de pago; tachado 6.139.010; con Tarjeta Alkosto 5.699.010 (vigencia 19 al 25-12-2026)."
+   },
+   {
+    "variante": "256 GB",
+    "tienda": "Falabella",
+    "precio": 6199900,
+    "url": "https://www.falabella.com.co/falabella-co/product/73730330/iphone-18-pro-max-256gb-azul",
+    "fecha": "2026-12-24",
+    "nota": "Disponible. Precio internet; con tarjeta CMR 5.859.900. La tienda oficial de Apple en Mercado Libre muestra el mismo precio (6.199.900)."
+   },
+   {
+    "variante": "512 GB",
+    "tienda": "Alkosto",
+    "precio": 6849010,
+    "url": "https://www.alkosto.com/iphone-18-pro-max-512gb-5g-azul-camara-48mpx/p/195951409450",
+    "fecha": "2026-12-24",
+    "nota": "En stock (Azul y Borgoña). Precio de oferta para cualquier medio de pago; tachado 7.049.010; con Tarjeta Alkosto 6.649.010."
+   },
+   {
+    "variante": "512 GB",
+    "tienda": "Falabella",
+    "precio": 7119900,
+    "url": "https://www.falabella.com.co/falabella-co/product/73730331/iphone-18-pro-max-512gb-negro",
+    "fecha": "2026-12-24",
+    "nota": "Disponible. Precio internet; con tarjeta CMR 6.699.900."
+   }
+  ],
+  "notas": "Apple no publica los mAh ni el sistema de fábrica: salen de GSMArena (https://www.gsmarena.com/apple_iphone_18_pro_max-14716.php); el resto, del sitio oficial de Apple Colombia. La capacidad de batería cambia según la versión (con nano SIM o solo eSIM). Datos de SIM de la versión que Apple publica para Colombia; los equipos importados de EE. UU. son solo eSIM (sin ranura de SIM física), conviene confirmar qué versión vende la tienda. OJO con la lista de la tienda: 256 GB a 6.350.000 queda por encima de Alkosto (5.899.010) y Falabella (6.199.900), y más caro que su propio 512 GB (6.150.000); en el mercado el 512 GB cuesta más que el 256 GB (6.849.010 frente a 5.899.010 en Alkosto). Parece que los dos precios de la lista están cruzados."
+ },
+ {
+  "handle": "iphone-duo",
+  "encontrado": true,
+  "nombre_oficial": "iPhone Duo",
+  "specs": {
+   "pantalla": "7,6 pulgadas OLED plegable (interior) + 5,4 pulgadas OLED (exterior), Super Retina XDR, 120 Hz (ProMotion)",
+   "bateria": "4.883 mAh (dos baterías); hasta 31 horas de video con la pantalla interior y 44 con la exterior",
+   "carga": "Carga rápida por USB-C (50 % en unos 20 min con adaptador de 60 W o más); inalámbrica MagSafe/Qi2 hasta 25 W",
+   "camara": "48 MP",
+   "camara_frontal": "12 MP (pantalla exterior) + cámara bajo la pantalla interior",
+   "red": "5G",
+   "procesador": "Apple A20 Pro",
+   "sistema": "iOS 27",
+   "resistencia": "IP68",
+   "sim": "Doble eSIM (no admite SIM física)"
+  },
+  "fuente_specs": "https://www.apple.com/co/iphone-duo/specs/",
+  "descripcion": "El iPhone Duo es un teléfono plegable con pantalla interior OLED de 7,6 pulgadas y pantalla exterior OLED de 5,4 pulgadas, ambas de 120 Hz, chip A20 Pro y conectividad 5G. Tiene cámara principal de 48 MP, cámara frontal exterior de 12 MP, batería de 4.883 mAh, resistencia IP68 y funciona solo con eSIM.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/iphone-duo.jpg",
+   "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone_duo_night_sky__l4khpo7rqpeu_large_2x.jpg",
+   "pagina": "https://www.apple.com/co/iphone/compare/",
+   "ancho": 612,
+   "alto": 760,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [
+   {
+    "variante": "512 GB",
+    "tienda": "Alkosto",
+    "precio": 9999010,
+    "url": "https://www.alkosto.com/iphone-duo-512gb-5g-azul-camara-48mpx/p/195951406534",
+    "fecha": "2026-12-24",
+    "nota": "En stock (Azul y Blanco). Sin descuento; con Tarjeta Alkosto 9.799.010 (vigencia 19 al 25-12-2026)."
+   },
+   {
+    "variante": "512 GB",
+    "tienda": "Ktronix",
+    "precio": 9999010,
+    "url": "https://www.ktronix.com/iphone-duo-512gb-5g-azul-camara-48mpx/p/195951406534",
+    "fecha": "2026-12-24",
+    "nota": "En stock. Mismo grupo que Alkosto, mismo precio; con Tarjeta Alkosto 9.799.010. Falabella y la tienda oficial de Apple en Mercado Libre solo muestran el Duo de 256 GB (9.099.900)."
+   }
+  ],
+  "notas": "Producto confirmado: el nombre oficial es \"iPhone Duo\", el iPhone plegable de Apple (página oficial https://www.apple.com/co/iphone-duo/; GSMArena lo lista como lanzado el 23-10-2026). Capacidades oficiales: 256 GB, 512 GB, 1 TB y 2 TB, así que el \"Iphone dúo 512 gb\" de la lista existe. Funciona solo con eSIM y usa Touch ID en el botón lateral. Apple no publica los mAh: la capacidad sale de GSMArena (https://www.gsmarena.com/apple_iphone_duo_fold-13804.php). La imagen oficial muestra el equipo abierto de frente (no se ve la parte trasera)."
+ },
+ {
+  "handle": "iphone-12-de-exhibicion",
+  "encontrado": true,
+  "nombre_oficial": "iPhone 12",
+  "specs": {
+   "pantalla": "6,1 pulgadas OLED Super Retina XDR",
+   "bateria": "2.815 mAh; hasta 17 horas de reproducción de video",
+   "carga": "Carga rápida por Lightning (50 % en 30 min con adaptador de 20 W o más); inalámbrica MagSafe hasta 15 W",
+   "camara": "12 MP",
+   "camara_frontal": "12 MP",
+   "red": "5G",
+   "procesador": "Apple A14 Bionic",
+   "sistema": "iOS 14.1 (de fábrica; actualizable)",
+   "resistencia": "IP68",
+   "sim": "Doble SIM (nano SIM + eSIM)"
+  },
+  "fuente_specs": "https://www.apple.com/co/iphone/compare/",
+  "descripcion": "El iPhone 12 tiene pantalla OLED Super Retina XDR de 6,1 pulgadas, chip A14 Bionic y conectividad 5G. Cuenta con cámara principal de 12 MP, cámara frontal de 12 MP, batería de 2.815 mAh y resistencia IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/iphone-12-de-exhibicion.jpg",
+   "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone12_blue__ffk87fz4nuqi_large_2x.jpg",
+   "pagina": "https://www.apple.com/co/iphone/compare/",
+   "ancho": 612,
+   "alto": 760,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [],
+  "notas": "Apple no publica los mAh ni el sistema de fábrica: salen de GSMArena (https://www.gsmarena.com/apple_iphone_12-10509.php); el resto, del sitio oficial de Apple Colombia. Apple no indica frecuencia de actualización para este modelo (no tiene ProMotion). Unidad de exhibición: no se buscaron precios de referencia; la imagen es la misma del modelo."
+ },
+ {
+  "handle": "iphone-12-pro-de-exhibicion",
+  "encontrado": true,
+  "nombre_oficial": "iPhone 12 Pro",
+  "specs": {
+   "pantalla": "6,1 pulgadas OLED Super Retina XDR",
+   "bateria": "2.815 mAh; hasta 17 horas de reproducción de video",
+   "carga": "Carga rápida por Lightning (50 % en 30 min con adaptador de 20 W o más); inalámbrica MagSafe hasta 15 W",
+   "camara": "12 MP",
+   "camara_frontal": "12 MP",
+   "red": "5G",
+   "procesador": "Apple A14 Bionic",
+   "sistema": "iOS 14.1 (de fábrica; actualizable)",
+   "resistencia": "IP68",
+   "sim": "Doble SIM (nano SIM + eSIM)"
+  },
+  "fuente_specs": "https://www.apple.com/co/iphone/compare/",
+  "descripcion": "El iPhone 12 Pro tiene pantalla OLED Super Retina XDR de 6,1 pulgadas, chip A14 Bionic y conectividad 5G. Cuenta con cámara principal de 12 MP, cámara frontal de 12 MP, batería de 2.815 mAh y resistencia IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/iphone-12-pro-de-exhibicion.jpg",
+   "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone12_pro_pacific_blue__gniw0xbrh7ue_large_2x.jpg",
+   "pagina": "https://www.apple.com/co/iphone/compare/",
+   "ancho": 612,
+   "alto": 760,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [],
+  "notas": "Apple no publica los mAh ni el sistema de fábrica: salen de GSMArena (https://www.gsmarena.com/apple_iphone_12_pro-10508.php); el resto, del sitio oficial de Apple Colombia. Apple no indica frecuencia de actualización para este modelo (no tiene ProMotion). Unidad de exhibición: no se buscaron precios de referencia; la imagen es la misma del modelo."
+ },
+ {
+  "handle": "iphone-12-pro-max-de-exhibicion",
+  "encontrado": true,
+  "nombre_oficial": "iPhone 12 Pro Max",
+  "specs": {
+   "pantalla": "6,7 pulgadas OLED Super Retina XDR",
+   "bateria": "3.687 mAh; hasta 20 horas de reproducción de video",
+   "carga": "Carga rápida por Lightning (50 % en 30 min con adaptador de 20 W o más); inalámbrica MagSafe hasta 15 W",
+   "camara": "12 MP",
+   "camara_frontal": "12 MP",
+   "red": "5G",
+   "procesador": "Apple A14 Bionic",
+   "sistema": "iOS 14.1 (de fábrica; actualizable)",
+   "resistencia": "IP68",
+   "sim": "Doble SIM (nano SIM + eSIM)"
+  },
+  "fuente_specs": "https://www.apple.com/co/iphone/compare/",
+  "descripcion": "El iPhone 12 Pro Max tiene pantalla OLED Super Retina XDR de 6,7 pulgadas, chip A14 Bionic y conectividad 5G. Cuenta con cámara principal de 12 MP, cámara frontal de 12 MP, batería de 3.687 mAh y resistencia IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/iphone-12-pro-max-de-exhibicion.jpg",
+   "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone12_pro_max_pacific_blue__i251ea884ei6_large_2x.jpg",
+   "pagina": "https://www.apple.com/co/iphone/compare/",
+   "ancho": 612,
+   "alto": 760,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [],
+  "notas": "Apple no publica los mAh ni el sistema de fábrica: salen de GSMArena (https://www.gsmarena.com/apple_iphone_12_pro_max-10237.php); el resto, del sitio oficial de Apple Colombia. Apple no indica frecuencia de actualización para este modelo (no tiene ProMotion). Unidad de exhibición: no se buscaron precios de referencia; la imagen es la misma del modelo."
+ },
+ {
+  "handle": "iphone-13-de-exhibicion",
+  "encontrado": true,
+  "nombre_oficial": "iPhone 13",
+  "specs": {
+   "pantalla": "6,1 pulgadas OLED Super Retina XDR",
+   "bateria": "3.240 mAh; hasta 19 horas de reproducción de video",
+   "carga": "Carga rápida por Lightning (50 % en 30 min con adaptador de 20 W o más); inalámbrica MagSafe hasta 15 W",
+   "camara": "12 MP",
+   "camara_frontal": "12 MP",
+   "red": "5G",
+   "procesador": "Apple A15 Bionic",
+   "sistema": "iOS 15 (de fábrica; actualizable)",
+   "resistencia": "IP68",
+   "sim": "Doble SIM (nano SIM + eSIM, o dos eSIM)"
+  },
+  "fuente_specs": "https://www.apple.com/co/iphone/compare/",
+  "descripcion": "El iPhone 13 tiene pantalla OLED Super Retina XDR de 6,1 pulgadas, chip A15 Bionic y conectividad 5G. Cuenta con cámara principal de 12 MP, cámara frontal de 12 MP, batería de 3.240 mAh y resistencia IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/iphone-13-de-exhibicion.jpg",
+   "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone13_blue__dn52e83eu5yu_large_2x.jpg",
+   "pagina": "https://www.apple.com/co/iphone/compare/",
+   "ancho": 612,
+   "alto": 760,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [],
+  "notas": "Apple no publica los mAh ni el sistema de fábrica: salen de GSMArena (https://www.gsmarena.com/apple_iphone_13-11103.php); el resto, del sitio oficial de Apple Colombia. Apple no indica frecuencia de actualización para este modelo (no tiene ProMotion). Unidad de exhibición: no se buscaron precios de referencia; la imagen es la misma del modelo."
+ },
+ {
+  "handle": "iphone-13-pro-de-exhibicion",
+  "encontrado": true,
+  "nombre_oficial": "iPhone 13 Pro",
+  "specs": {
+   "pantalla": "6,1 pulgadas OLED Super Retina XDR, 120 Hz (ProMotion)",
+   "bateria": "3.095 mAh; hasta 22 horas de reproducción de video",
+   "carga": "Carga rápida por Lightning (50 % en 30 min con adaptador de 20 W o más); inalámbrica MagSafe hasta 15 W",
+   "camara": "12 MP",
+   "camara_frontal": "12 MP",
+   "red": "5G",
+   "procesador": "Apple A15 Bionic",
+   "sistema": "iOS 15 (de fábrica; actualizable)",
+   "resistencia": "IP68",
+   "sim": "Doble SIM (nano SIM + eSIM, o dos eSIM)"
+  },
+  "fuente_specs": "https://www.apple.com/co/iphone/compare/",
+  "descripcion": "El iPhone 13 Pro tiene pantalla OLED Super Retina XDR de 6,1 pulgadas a 120 Hz, chip A15 Bionic y conectividad 5G. Cuenta con cámara principal de 12 MP, cámara frontal de 12 MP, batería de 3.095 mAh y resistencia IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/iphone-13-pro-de-exhibicion.jpg",
+   "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone13_pro_sierra_blue__q5g805k09uym_large_2x.jpg",
+   "pagina": "https://www.apple.com/co/iphone/compare/",
+   "ancho": 612,
+   "alto": 760,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [],
+  "notas": "Apple no publica los mAh ni el sistema de fábrica: salen de GSMArena (https://www.gsmarena.com/apple_iphone_13_pro-11102.php); el resto, del sitio oficial de Apple Colombia. Unidad de exhibición: no se buscaron precios de referencia; la imagen es la misma del modelo."
+ },
+ {
+  "handle": "iphone-13-pro-max-de-exhibicion",
+  "encontrado": true,
+  "nombre_oficial": "iPhone 13 Pro Max",
+  "specs": {
+   "pantalla": "6,7 pulgadas OLED Super Retina XDR, 120 Hz (ProMotion)",
+   "bateria": "4.352 mAh; hasta 28 horas de reproducción de video",
+   "carga": "Carga rápida por Lightning (50 % en 35 min con adaptador de 20 W o más); inalámbrica MagSafe hasta 15 W",
+   "camara": "12 MP",
+   "camara_frontal": "12 MP",
+   "red": "5G",
+   "procesador": "Apple A15 Bionic",
+   "sistema": "iOS 15 (de fábrica; actualizable)",
+   "resistencia": "IP68",
+   "sim": "Doble SIM (nano SIM + eSIM, o dos eSIM)"
+  },
+  "fuente_specs": "https://www.apple.com/co/iphone/compare/",
+  "descripcion": "El iPhone 13 Pro Max tiene pantalla OLED Super Retina XDR de 6,7 pulgadas a 120 Hz, chip A15 Bionic y conectividad 5G. Cuenta con cámara principal de 12 MP, cámara frontal de 12 MP, batería de 4.352 mAh y resistencia IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/iphone-13-pro-max-de-exhibicion.jpg",
+   "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone13_pro_max_sierra_blue__ccdnnwrapdau_large_2x.jpg",
+   "pagina": "https://www.apple.com/co/iphone/compare/",
+   "ancho": 612,
+   "alto": 760,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [],
+  "notas": "Apple no publica los mAh ni el sistema de fábrica: salen de GSMArena (https://www.gsmarena.com/apple_iphone_13_pro_max-11089.php); el resto, del sitio oficial de Apple Colombia. Unidad de exhibición: no se buscaron precios de referencia; la imagen es la misma del modelo."
+ },
+ {
+  "handle": "iphone-14-de-exhibicion",
+  "encontrado": true,
+  "nombre_oficial": "iPhone 14",
+  "specs": {
+   "pantalla": "6,1 pulgadas OLED Super Retina XDR",
+   "bateria": "3.279 mAh; hasta 20 horas de reproducción de video",
+   "carga": "Carga rápida por Lightning (50 % en 30 min con adaptador de 20 W o más); inalámbrica MagSafe hasta 15 W",
+   "camara": "12 MP",
+   "camara_frontal": "12 MP",
+   "red": "5G",
+   "procesador": "Apple A15 Bionic",
+   "sistema": "iOS 16 (de fábrica; actualizable)",
+   "resistencia": "IP68",
+   "sim": "Doble SIM (nano SIM + eSIM, o dos eSIM)"
+  },
+  "fuente_specs": "https://www.apple.com/co/iphone/compare/",
+  "descripcion": "El iPhone 14 tiene pantalla OLED Super Retina XDR de 6,1 pulgadas, chip A15 Bionic y conectividad 5G. Cuenta con cámara principal de 12 MP, cámara frontal de 12 MP, batería de 3.279 mAh y resistencia IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/iphone-14-de-exhibicion.jpg",
+   "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone14_blue__c9pjeddi2qye_large_2x.jpg",
+   "pagina": "https://www.apple.com/co/iphone/compare/",
+   "ancho": 612,
+   "alto": 760,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [],
+  "notas": "Apple no publica los mAh ni el sistema de fábrica: salen de GSMArena (https://www.gsmarena.com/apple_iphone_14-11861.php); el resto, del sitio oficial de Apple Colombia. Apple no indica frecuencia de actualización para este modelo (no tiene ProMotion). Datos de SIM de la versión que Apple publica para Colombia; los equipos importados de EE. UU. son solo eSIM (sin ranura de SIM física), conviene confirmar qué versión vende la tienda. Unidad de exhibición: no se buscaron precios de referencia; la imagen es la misma del modelo."
+ },
+ {
+  "handle": "iphone-14-pro-de-exhibicion",
+  "encontrado": true,
+  "nombre_oficial": "iPhone 14 Pro",
+  "specs": {
+   "pantalla": "6,1 pulgadas OLED Super Retina XDR, 120 Hz (ProMotion)",
+   "bateria": "3.200 mAh; hasta 23 horas de reproducción de video",
+   "carga": "Carga rápida por Lightning (50 % en 30 min con adaptador de 20 W o más); inalámbrica MagSafe hasta 15 W",
+   "camara": "48 MP",
+   "camara_frontal": "12 MP",
+   "red": "5G",
+   "procesador": "Apple A16 Bionic",
+   "sistema": "iOS 16 (de fábrica; actualizable)",
+   "resistencia": "IP68",
+   "sim": "Doble SIM (nano SIM + eSIM, o dos eSIM)"
+  },
+  "fuente_specs": "https://www.apple.com/co/iphone/compare/",
+  "descripcion": "El iPhone 14 Pro tiene pantalla OLED Super Retina XDR de 6,1 pulgadas a 120 Hz, chip A16 Bionic y conectividad 5G. Cuenta con cámara principal de 48 MP, cámara frontal de 12 MP, batería de 3.200 mAh y resistencia IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/iphone-14-pro-de-exhibicion.jpg",
+   "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone14_pro_deep_purple__p5fjz0npooiq_large_2x.jpg",
+   "pagina": "https://www.apple.com/co/iphone/compare/",
+   "ancho": 612,
+   "alto": 760,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [],
+  "notas": "Apple no publica los mAh ni el sistema de fábrica: salen de GSMArena (https://www.gsmarena.com/apple_iphone_14_pro-11860.php); el resto, del sitio oficial de Apple Colombia. Datos de SIM de la versión que Apple publica para Colombia; los equipos importados de EE. UU. son solo eSIM (sin ranura de SIM física), conviene confirmar qué versión vende la tienda. Unidad de exhibición: no se buscaron precios de referencia; la imagen es la misma del modelo."
+ },
+ {
+  "handle": "iphone-14-pro-max-de-exhibicion",
+  "encontrado": true,
+  "nombre_oficial": "iPhone 14 Pro Max",
+  "specs": {
+   "pantalla": "6,7 pulgadas OLED Super Retina XDR, 120 Hz (ProMotion)",
+   "bateria": "4.323 mAh; hasta 29 horas de reproducción de video",
+   "carga": "Carga rápida por Lightning (50 % en 35 min con adaptador de 20 W o más); inalámbrica MagSafe hasta 15 W",
+   "camara": "48 MP",
+   "camara_frontal": "12 MP",
+   "red": "5G",
+   "procesador": "Apple A16 Bionic",
+   "sistema": "iOS 16 (de fábrica; actualizable)",
+   "resistencia": "IP68",
+   "sim": "Doble SIM (nano SIM + eSIM, o dos eSIM)"
+  },
+  "fuente_specs": "https://www.apple.com/co/iphone/compare/",
+  "descripcion": "El iPhone 14 Pro Max tiene pantalla OLED Super Retina XDR de 6,7 pulgadas a 120 Hz, chip A16 Bionic y conectividad 5G. Cuenta con cámara principal de 48 MP, cámara frontal de 12 MP, batería de 4.323 mAh y resistencia IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/iphone-14-pro-max-de-exhibicion.jpg",
+   "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone14_pro_max_deep_purple__r2k8f3zaymi6_large_2x.jpg",
+   "pagina": "https://www.apple.com/co/iphone/compare/",
+   "ancho": 612,
+   "alto": 760,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [],
+  "notas": "Apple no publica los mAh ni el sistema de fábrica: salen de GSMArena (https://www.gsmarena.com/apple_iphone_14_pro_max-11773.php); el resto, del sitio oficial de Apple Colombia. Datos de SIM de la versión que Apple publica para Colombia; los equipos importados de EE. UU. son solo eSIM (sin ranura de SIM física), conviene confirmar qué versión vende la tienda. Unidad de exhibición: no se buscaron precios de referencia; la imagen es la misma del modelo."
+ },
+ {
+  "handle": "iphone-15-de-exhibicion",
+  "encontrado": true,
+  "nombre_oficial": "iPhone 15",
+  "specs": {
+   "pantalla": "6,1 pulgadas OLED Super Retina XDR",
+   "bateria": "3.349 mAh; hasta 20 horas de reproducción de video",
+   "carga": "Carga rápida por USB-C (50 % en 30 min con adaptador de 20 W o más); inalámbrica MagSafe hasta 15 W",
+   "camara": "48 MP",
+   "camara_frontal": "12 MP",
+   "red": "5G",
+   "procesador": "Apple A16 Bionic",
+   "sistema": "iOS 17 (de fábrica; actualizable)",
+   "resistencia": "IP68",
+   "sim": "Doble SIM (nano SIM + eSIM, o dos eSIM)"
+  },
+  "fuente_specs": "https://www.apple.com/co/iphone/compare/",
+  "descripcion": "El iPhone 15 tiene pantalla OLED Super Retina XDR de 6,1 pulgadas, chip A16 Bionic y conectividad 5G. Cuenta con cámara principal de 48 MP, cámara frontal de 12 MP, batería de 3.349 mAh y resistencia IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/iphone-15-de-exhibicion.jpg",
+   "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone15_blue__cq4qefddyl8i_large_2x.jpg",
+   "pagina": "https://www.apple.com/co/iphone/compare/",
+   "ancho": 612,
+   "alto": 760,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [],
+  "notas": "Apple no publica los mAh ni el sistema de fábrica: salen de GSMArena (https://www.gsmarena.com/apple_iphone_15-12559.php); el resto, del sitio oficial de Apple Colombia. Apple no indica frecuencia de actualización para este modelo (no tiene ProMotion). Datos de SIM de la versión que Apple publica para Colombia; los equipos importados de EE. UU. son solo eSIM (sin ranura de SIM física), conviene confirmar qué versión vende la tienda. Unidad de exhibición: no se buscaron precios de referencia; la imagen es la misma del modelo."
+ },
+ {
+  "handle": "iphone-15-pro-de-exhibicion",
+  "encontrado": true,
+  "nombre_oficial": "iPhone 15 Pro",
+  "specs": {
+   "pantalla": "6,1 pulgadas OLED Super Retina XDR, 120 Hz (ProMotion)",
+   "bateria": "3.274 mAh; hasta 23 horas de reproducción de video",
+   "carga": "Carga rápida por USB-C (50 % en 30 min con adaptador de 20 W o más); inalámbrica MagSafe hasta 15 W",
+   "camara": "48 MP",
+   "camara_frontal": "12 MP",
+   "red": "5G",
+   "procesador": "Apple A17 Pro",
+   "sistema": "iOS 17 (de fábrica; actualizable)",
+   "resistencia": "IP68",
+   "sim": "Doble SIM (nano SIM + eSIM, o dos eSIM)"
+  },
+  "fuente_specs": "https://www.apple.com/co/iphone/compare/",
+  "descripcion": "El iPhone 15 Pro tiene pantalla OLED Super Retina XDR de 6,1 pulgadas a 120 Hz, chip A17 Pro y conectividad 5G. Cuenta con cámara principal de 48 MP, cámara frontal de 12 MP, batería de 3.274 mAh y resistencia IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/iphone-15-pro-de-exhibicion.jpg",
+   "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone15_pro_natural_titanium__scqfo7q20n2i_large_2x.jpg",
+   "pagina": "https://www.apple.com/co/iphone/compare/",
+   "ancho": 612,
+   "alto": 760,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [],
+  "notas": "Apple no publica los mAh ni el sistema de fábrica: salen de GSMArena (https://www.gsmarena.com/apple_iphone_15_pro-12557.php); el resto, del sitio oficial de Apple Colombia. Datos de SIM de la versión que Apple publica para Colombia; los equipos importados de EE. UU. son solo eSIM (sin ranura de SIM física), conviene confirmar qué versión vende la tienda. Unidad de exhibición: no se buscaron precios de referencia; la imagen es la misma del modelo."
+ },
+ {
+  "handle": "iphone-15-pro-max-de-exhibicion",
+  "encontrado": true,
+  "nombre_oficial": "iPhone 15 Pro Max",
+  "specs": {
+   "pantalla": "6,7 pulgadas OLED Super Retina XDR, 120 Hz (ProMotion)",
+   "bateria": "4.441 mAh; hasta 29 horas de reproducción de video",
+   "carga": "Carga rápida por USB-C (50 % en 35 min con adaptador de 20 W o más); inalámbrica MagSafe hasta 15 W",
+   "camara": "48 MP",
+   "camara_frontal": "12 MP",
+   "red": "5G",
+   "procesador": "Apple A17 Pro",
+   "sistema": "iOS 17 (de fábrica; actualizable)",
+   "resistencia": "IP68",
+   "sim": "Doble SIM (nano SIM + eSIM, o dos eSIM)"
+  },
+  "fuente_specs": "https://www.apple.com/co/iphone/compare/",
+  "descripcion": "El iPhone 15 Pro Max tiene pantalla OLED Super Retina XDR de 6,7 pulgadas a 120 Hz, chip A17 Pro y conectividad 5G. Cuenta con cámara principal de 48 MP, cámara frontal de 12 MP, batería de 4.441 mAh y resistencia IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/iphone-15-pro-max-de-exhibicion.jpg",
+   "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone15_pro_max_natural_titanium__byvhspupwiuq_large_2x.jpg",
+   "pagina": "https://www.apple.com/co/iphone/compare/",
+   "ancho": 612,
+   "alto": 760,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [],
+  "notas": "Apple no publica los mAh ni el sistema de fábrica: salen de GSMArena (https://www.gsmarena.com/apple_iphone_15_pro_max-12548.php); el resto, del sitio oficial de Apple Colombia. Datos de SIM de la versión que Apple publica para Colombia; los equipos importados de EE. UU. son solo eSIM (sin ranura de SIM física), conviene confirmar qué versión vende la tienda. Unidad de exhibición: no se buscaron precios de referencia; la imagen es la misma del modelo."
+ },
+ {
+  "handle": "iphone-16-pro-de-exhibicion",
+  "encontrado": true,
+  "nombre_oficial": "iPhone 16 Pro",
+  "specs": {
+   "pantalla": "6,3 pulgadas OLED Super Retina XDR, 120 Hz (ProMotion)",
+   "bateria": "3.582 mAh; hasta 27 horas de reproducción de video",
+   "carga": "Carga rápida por USB-C (50 % en 30 min con adaptador de 20 W o más); inalámbrica MagSafe hasta 22 W",
+   "camara": "48 MP",
+   "camara_frontal": "12 MP",
+   "red": "5G",
+   "procesador": "Apple A18 Pro",
+   "sistema": "iOS 18 (de fábrica; actualizable)",
+   "resistencia": "IP68",
+   "sim": "Doble SIM (nano SIM + eSIM, o dos eSIM)"
+  },
+  "fuente_specs": "https://www.apple.com/co/iphone/compare/",
+  "descripcion": "El iPhone 16 Pro tiene pantalla OLED Super Retina XDR de 6,3 pulgadas a 120 Hz, chip A18 Pro y conectividad 5G. Cuenta con cámara principal de 48 MP, cámara frontal de 12 MP, batería de 3.582 mAh y resistencia IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/iphone-16-pro-de-exhibicion.jpg",
+   "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone16_pro_desert_titanium__ftixjyyve6qi_large_2x.jpg",
+   "pagina": "https://www.apple.com/co/iphone/compare/",
+   "ancho": 612,
+   "alto": 760,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [],
+  "notas": "Apple no publica los mAh ni el sistema de fábrica: salen de GSMArena (https://www.gsmarena.com/apple_iphone_16_pro-13315.php); el resto, del sitio oficial de Apple Colombia. Datos de SIM de la versión que Apple publica para Colombia; los equipos importados de EE. UU. son solo eSIM (sin ranura de SIM física), conviene confirmar qué versión vende la tienda. Carga inalámbrica: el comparador de Apple indica hasta 22 W para este modelo y GSMArena 25 W. Unidad de exhibición: no se buscaron precios de referencia; la imagen es la misma del modelo."
+ },
+ {
+  "handle": "iphone-16-pro-max-de-exhibicion",
+  "encontrado": true,
+  "nombre_oficial": "iPhone 16 Pro Max",
+  "specs": {
+   "pantalla": "6,9 pulgadas OLED Super Retina XDR, 120 Hz (ProMotion)",
+   "bateria": "4.685 mAh; hasta 33 horas de reproducción de video",
+   "carga": "Carga rápida por USB-C (50 % en 35 min con adaptador de 20 W o más); inalámbrica MagSafe hasta 25 W",
+   "camara": "48 MP",
+   "camara_frontal": "12 MP",
+   "red": "5G",
+   "procesador": "Apple A18 Pro",
+   "sistema": "iOS 18 (de fábrica; actualizable)",
+   "resistencia": "IP68",
+   "sim": "Doble SIM (nano SIM + eSIM, o dos eSIM)"
+  },
+  "fuente_specs": "https://www.apple.com/co/iphone/compare/",
+  "descripcion": "El iPhone 16 Pro Max tiene pantalla OLED Super Retina XDR de 6,9 pulgadas a 120 Hz, chip A18 Pro y conectividad 5G. Cuenta con cámara principal de 48 MP, cámara frontal de 12 MP, batería de 4.685 mAh y resistencia IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/iphone-16-pro-max-de-exhibicion.jpg",
+   "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone16_pro_max_desert_titanium__f8058hcu01ua_large_2x.jpg",
+   "pagina": "https://www.apple.com/co/iphone/compare/",
+   "ancho": 612,
+   "alto": 760,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [],
+  "notas": "Apple no publica los mAh ni el sistema de fábrica: salen de GSMArena (https://www.gsmarena.com/apple_iphone_16_pro_max-13123.php); el resto, del sitio oficial de Apple Colombia. Datos de SIM de la versión que Apple publica para Colombia; los equipos importados de EE. UU. son solo eSIM (sin ranura de SIM física), conviene confirmar qué versión vende la tienda. Unidad de exhibición: no se buscaron precios de referencia; la imagen es la misma del modelo."
+ },
+ {
+  "handle": "iphone-17-pro-max-de-exhibicion",
+  "encontrado": true,
+  "nombre_oficial": "iPhone 17 Pro Max",
+  "specs": {
+   "pantalla": "6,9 pulgadas OLED Super Retina XDR, 120 Hz (ProMotion)",
+   "bateria": "4.823 mAh (versión con nano SIM; 5.088 mAh la versión solo eSIM); hasta 37 horas de reproducción de video",
+   "carga": "Carga rápida por USB-C (50 % en 20 min con adaptador de 40 W o más); inalámbrica MagSafe hasta 25 W",
+   "camara": "48 MP",
+   "camara_frontal": "18 MP",
+   "red": "5G",
+   "procesador": "Apple A19 Pro",
+   "sistema": "iOS 26 (de fábrica; actualizable)",
+   "resistencia": "IP68",
+   "sim": "Doble SIM (nano SIM + eSIM, o dos eSIM)"
+  },
+  "fuente_specs": "https://www.apple.com/co/iphone/compare/",
+  "descripcion": "El iPhone 17 Pro Max tiene pantalla OLED Super Retina XDR de 6,9 pulgadas a 120 Hz, chip A19 Pro y conectividad 5G. Cuenta con cámara principal de 48 MP, cámara frontal de 18 MP, batería de 4.823 mAh y resistencia IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/iphone-17-pro-max-de-exhibicion.jpg",
+   "url": "https://www.apple.com/v/iphone/compare/am/images/overview/compare_iphone17_pro_max_cosmic_orange__d7yolstz8cmu_large_2x.jpg",
+   "pagina": "https://www.apple.com/co/iphone/compare/",
+   "ancho": 612,
+   "alto": 760,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [],
+  "notas": "Apple no publica los mAh ni el sistema de fábrica: salen de GSMArena (https://www.gsmarena.com/apple_iphone_17_pro_max-13964.php); el resto, del sitio oficial de Apple Colombia. La capacidad de batería cambia según la versión (con nano SIM o solo eSIM). Datos de SIM de la versión que Apple publica para Colombia; los equipos importados de EE. UU. son solo eSIM (sin ranura de SIM física), conviene confirmar qué versión vende la tienda. Unidad de exhibición: no se buscaron precios de referencia; la imagen es la misma del modelo."
+ }
+]

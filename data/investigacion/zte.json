@@ -1,0 +1,532 @@
+[
+ {
+  "handle": "zte-blade-a35e",
+  "encontrado": true,
+  "nombre_oficial": "ZTE Blade A35e",
+  "specs": {
+   "pantalla": "6,52 pulgadas IPS LCD",
+   "bateria": "5.000 mAh",
+   "carga": "10 W",
+   "camara": "8 MP",
+   "camara_frontal": "5 MP",
+   "red": "4G",
+   "procesador": "Ocho núcleos, hasta 1,6 GHz",
+   "sistema": "Android (Go edition)",
+   "resistencia": null,
+   "sim": "Dual SIM"
+  },
+  "fuente_specs": "https://www.gsmarena.com/zte_blade_a35e-15111.php",
+  "descripcion": "Celular 4G con pantalla IPS LCD de 6,52 pulgadas y batería de 5.000 mAh con carga de 10 W. Tiene cámara principal de 8 MP, cámara frontal de 5 MP y Dual SIM.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/zte-blade-a35e.png",
+   "url": "https://www.ztedevices.com/content/dam/zte-devices/global/products/smartphones/blade/zte-blade-a35e/ZTE%20Blade%20A35e-front.png",
+   "pagina": "https://www.ztedevices.com/en/products/smartphones/blade/zte-blade-a35e.html",
+   "ancho": 1200,
+   "alto": 1200,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "64 GB",
+    "tienda": "Alkosto",
+    "precio": 319900,
+    "url": "https://www.alkosto.com/celular-zte-blade-a35e-64gb-4g-verde-ram-2gb-bateria/p/6902176131585",
+    "fecha": "2026-12-24",
+    "nota": "Color verde, 2 GB de RAM, en stock; el color gris figura agotado."
+   },
+   {
+    "variante": "64 GB",
+    "tienda": "Mercado Libre (Tienda Oficial ZTE)",
+    "precio": 355900,
+    "url": "https://articulo.mercadolibre.com.co/MCO-2845936890-zte-blade-a35e-dual-sim-64gb-2gb-ram-_JM",
+    "fecha": "2026-12-24",
+    "nota": "64 GB + 2 GB de RAM. Precio leído hoy en la portada de la Tienda Oficial ZTE en Mercado Libre (https://www.mercadolibre.com.co/tienda/zte); la ficha individual pide iniciar sesión y no se abrió."
+   }
+  ],
+  "notas": "RAM real de la versión de 64 GB vendida en Colombia: 2 GB (Alkosto, Mercado Libre y GSMArena). La web oficial menciona RAM dinámica 4(2+2)/6(2+4) GB. GSMArena no indica el chipset ni la versión de Android; Alkosto indica procesador Unisoc, Android 14, pantalla de 6,5 pulgadas y cargador de 5 W incluido (GSMArena: carga de 10 W). Ktronix y Alkomprar muestran el mismo precio que Alkosto ($319.900)."
+ },
+ {
+  "handle": "zte-blade-a36",
+  "encontrado": true,
+  "nombre_oficial": "ZTE Blade A36",
+  "specs": {
+   "pantalla": "6,75 pulgadas IPS LCD, 90 Hz",
+   "bateria": "5.000 mAh",
+   "carga": "10 W",
+   "camara": "13 MP",
+   "camara_frontal": "5 MP",
+   "red": "4G",
+   "procesador": "Unisoc T7200",
+   "sistema": "Android 15",
+   "resistencia": null,
+   "sim": "Dual SIM"
+  },
+  "fuente_specs": "https://www.gsmarena.com/zte_blade_a36-13966.php",
+  "descripcion": "Celular 4G con pantalla IPS LCD de 6,75 pulgadas a 90 Hz y batería de 5.000 mAh con carga de 10 W. Tiene cámara principal de 13 MP, cámara frontal de 5 MP y procesador Unisoc T7200.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/zte-blade-a36.jpg",
+   "url": "https://fdn2.gsmarena.com/vv/pics/zte/zte-nubia-a36-1.jpg",
+   "pagina": "https://www.gsmarena.com/zte_blade_a36-pictures-13966.php",
+   "ancho": 681,
+   "alto": 709,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [],
+  "notas": "RAM real: 4 GB (GSMArena: 64 GB + 4 GB; Falabella lo anuncia como '4GB ampliable a 6GB'). También aparece como nubia A36. No está en la web oficial de ZTE consultada ni en Alkosto/Ktronix/Alkomprar; las publicaciones de Falabella (vendedor 724 Distribuciones) figuran sin stock y sin precio, y las de Mercado Libre piden iniciar sesión, así que no se registró precio. Imagen de GSMArena (frente, dorso y canto sobre blanco) con una marca de agua pequeña 'GSMArena.com' en la esquina inferior; la miniatura bigpic mide solo 160x212 px."
+ },
+ {
+  "handle": "zte-blade-a56",
+  "encontrado": true,
+  "nombre_oficial": "ZTE Blade A56",
+  "specs": {
+   "pantalla": "6,75 pulgadas IPS LCD, 90 Hz",
+   "bateria": "5.000 mAh",
+   "carga": "10 W",
+   "camara": "13 MP",
+   "camara_frontal": "8 MP",
+   "red": "4G",
+   "procesador": "Unisoc T7200",
+   "sistema": "Android 15",
+   "resistencia": null,
+   "sim": "Dual SIM"
+  },
+  "fuente_specs": "https://www.gsmarena.com/zte_blade_a56-13948.php",
+  "descripcion": "Celular 4G con pantalla IPS LCD de 6,75 pulgadas a 90 Hz y batería de 5.000 mAh con carga de 10 W. Tiene cámara principal de 13 MP, cámara frontal de 8 MP y procesador Unisoc T7200.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/zte-blade-a56.png",
+   "url": "https://www.ztedevices.com/content/dam/zte-devices/global/products/smartphones/blade/zte-blade-a56/Blade%20A56-front.png",
+   "pagina": "https://www.ztedevices.com/en/products/smartphones/blade/zte-blade-a56.html",
+   "ancho": 1200,
+   "alto": 1200,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [],
+  "notas": "RAM real: 4 GB (GSMArena: 128 GB + 4 GB); la web oficial anuncia hasta 12 GB de RAM (4+8 dinámica). Sin precio de referencia: en Alkosto, Ktronix y Alkomprar solo encontré el 'Blade A56 Pro' (cámara de 50 MP), que es otro modelo y no se usó. Éxito tiene una ficha del Blade A56 4/128 GB (https://www.exito.com/celular-zte-blade-a56-4g-4-128gb-dorado-124163152/p) pero la página devolvió error 403 y no se pudo leer."
+ },
+ {
+  "handle": "zte-blade-a57-pro-5g",
+  "encontrado": true,
+  "nombre_oficial": "ZTE A57 Pro (Blade A57 Pro), versión 4G",
+  "specs": {
+   "pantalla": "6,75 pulgadas IPS LCD",
+   "bateria": "5.000 mAh",
+   "carga": null,
+   "camara": "50 MP",
+   "camara_frontal": "8 MP",
+   "red": "4G",
+   "procesador": "Unisoc de 8 núcleos, 1,8 GHz",
+   "sistema": "Android 16",
+   "resistencia": "IP64",
+   "sim": "Dual SIM"
+  },
+  "fuente_specs": "https://www.alkosto.com/celular-zte-a57-pro-128gb-4g-plateado-ram-4gb-bateria/p/6902176177316",
+  "descripcion": "Celular 4G con pantalla IPS LCD de 6,75 pulgadas y batería de 5.000 mAh. Tiene cámara principal de 50 MP, cámara frontal de 8 MP, Android 16 y certificación IP64.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/zte-blade-a57-pro-5g.jpg",
+   "url": "https://cdn.dam.alkosto.com/products/6902176177316/6902176177316-001.webp/celular-zte-a57-pro-128gb-4g-plateado-ram-4gb-bateria-5000mah-camara-50mpx",
+   "pagina": "https://www.alkosto.com/celular-zte-a57-pro-128gb-4g-plateado-ram-4gb-bateria/p/6902176177316",
+   "ancho": 2000,
+   "alto": 2000,
+   "fondo": "blanco"
+  },
+  "referencias_precio": [
+   {
+    "variante": "8/128 GB",
+    "tienda": "Alkosto",
+    "precio": 499900,
+    "url": "https://www.alkosto.com/celular-zte-a57-pro-128gb-4g-plateado-ram-4gb-bateria/p/6902176177316",
+    "fecha": "2026-12-24",
+    "nota": "Versión 4G, 128 GB + 4 GB de RAM física, color plateado, en stock."
+   },
+   {
+    "variante": "8/128 GB",
+    "tienda": "Mercado Libre (Tienda Oficial ZTE)",
+    "precio": 443900,
+    "url": "https://www.mercadolibre.com.co/celular-zte-blade-a57-pro-128gb-4gb-dual-sim/up/MCOU5339199573",
+    "fecha": "2026-12-24",
+    "nota": "Publicado como 128 GB + 4 GB de RAM, plateado. Precio leído hoy en la portada de la Tienda Oficial ZTE en Mercado Libre (https://www.mercadolibre.com.co/tienda/zte); la ficha individual pide iniciar sesión y no se abrió."
+   }
+  ],
+  "notas": "OJO: no se encontró ninguna versión 5G. Alkosto y Ktronix venden el 'ZTE A57 Pro' como 4G, y Alkosto, Falabella y la Tienda Oficial ZTE en Mercado Libre ('Blade A57 Pro') lo publican con 128 GB y 4 GB de RAM física (el '8' del catálogo probablemente suma RAM virtual; no confirmado). Conviene verificar el '5G' del título con el proveedor. No tiene ficha propia en GSMArena ni en la web oficial (allí solo figura el nubia A57, 4G, con cámara de 13 MP); por eso las specs son de la ficha de Alkosto, que no indica tasa de refresco ni potencia de carga. La ficha de Falabella indica procesador Unisoc T7250. El archivo de imagen es JPEG aunque la URL termine en .webp. Ktronix muestra el mismo precio que Alkosto ($499.900)."
+ },
+ {
+  "handle": "zte-nubia-music-2",
+  "encontrado": true,
+  "nombre_oficial": "nubia Music 2",
+  "specs": {
+   "pantalla": "6,7 pulgadas IPS LCD, 120 Hz",
+   "bateria": "5.000 mAh",
+   "carga": "10 W",
+   "camara": "50 MP",
+   "camara_frontal": "5 MP",
+   "red": "4G",
+   "procesador": "Unisoc T7200",
+   "sistema": "Android 14",
+   "resistencia": null,
+   "sim": "Dual SIM"
+  },
+  "fuente_specs": "https://www.gsmarena.com/zte_nubia_music_2-13611.php",
+  "descripcion": "Celular 4G con pantalla IPS LCD de 6,7 pulgadas a 120 Hz y batería de 5.000 mAh con carga de 10 W. Tiene cámara principal de 50 MP, cámara frontal de 5 MP y procesador Unisoc T7200.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/zte-nubia-music-2.png",
+   "url": "https://www.nubia.com/content/dam/zte-devices/global/products/smartphones/nubia/nubia-music-2/nubia%20Music%202-front.png",
+   "pagina": "https://www.nubia.com/latam/products/smartphones/nubia/nubia-music-2.html",
+   "ancho": 1200,
+   "alto": 1200,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "8/256 GB",
+    "tienda": "Alkosto",
+    "precio": 379900,
+    "url": "https://www.alkosto.com/celular-nubia-music-2-melody-256gb-4g-multicolor/p/6902176136696",
+    "fecha": "2026-12-24",
+    "nota": "AGOTADO: la página muestra 'Producto agotado' y no exhibe precio de venta; $379.900 es el precio que queda en los datos de la ficha. Versión 256 GB + 4 GB de RAM física."
+   },
+   {
+    "variante": "8/256 GB",
+    "tienda": "Ktronix",
+    "precio": 379900,
+    "url": "https://www.ktronix.com/celular-nubia-music-2-melody-256gb-4g-multicolor/p/6902176136696",
+    "fecha": "2026-12-24",
+    "nota": "AGOTADO: mismo caso que Alkosto; precio tomado de los datos de la ficha. Versión 256 GB + 4 GB de RAM física."
+   }
+  ],
+  "notas": "RAM real: 4 GB; el '8' corresponde a 4 GB + 4 GB de RAM dinámica (web oficial nubia LATAM: '4GB+4GB dynamic RAM'). GSMArena solo lista 128 GB + 4 GB; la versión de 256 GB + 4 GB es la que venden Alkosto/Ktronix/Alkomprar. Hoy está agotado en las tres tiendas y sin stock en Falabella, así que no hay un precio realmente pagable."
+ },
+ {
+  "handle": "zte-blade-v80-max",
+  "encontrado": true,
+  "nombre_oficial": "nubia V80 Max (ZTE Blade V80 Max)",
+  "specs": {
+   "pantalla": "6,9 pulgadas IPS LCD, 120 Hz",
+   "bateria": "6.000 mAh",
+   "carga": "22,5 W",
+   "camara": "50 MP",
+   "camara_frontal": "16 MP",
+   "red": "4G",
+   "procesador": "Unisoc T7250",
+   "sistema": "Android 16",
+   "resistencia": "IP64",
+   "sim": "Dual SIM"
+  },
+  "fuente_specs": "https://www.gsmarena.com/zte_blade_v80_max-14449.php",
+  "descripcion": "Celular 4G con pantalla IPS LCD de 6,9 pulgadas a 120 Hz y batería de 6.000 mAh con carga de 22,5 W. Tiene cámara principal de 50 MP, cámara frontal de 16 MP y certificación IP64.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/zte-blade-v80-max.png",
+   "url": "https://www.nubia.com/content/dam/nubia/global/products/smartphones/nubia/nubia-v80-max/nubia%20V80%20Max-front.png",
+   "pagina": "https://www.nubia.com/latam/products/smartphones/nubia/nubia-v80-max.html",
+   "ancho": 1200,
+   "alto": 1200,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "20/256 GB",
+    "tienda": "Alkosto",
+    "precio": 629900,
+    "url": "https://www.alkosto.com/celular-zte-nubia-v80-max-256gb-4g-negro/p/6902176163470",
+    "fecha": "2026-12-24",
+    "nota": "256 GB + 8 GB de RAM física, color negro, en stock."
+   },
+   {
+    "variante": "20/256 GB",
+    "tienda": "Mercado Libre (Tienda Oficial ZTE)",
+    "precio": 619900,
+    "url": "https://www.mercadolibre.com.co/celular-zte-nubia-v80-max-256gb-4g-negro/up/MCOU3706605987",
+    "fecha": "2026-12-24",
+    "nota": "256 GB, color negro. Precio leído hoy en la portada de la Tienda Oficial ZTE en Mercado Libre (https://www.mercadolibre.com.co/tienda/zte); la ficha individual pide iniciar sesión y no se abrió."
+   }
+  ],
+  "notas": "En Colombia se vende como 'nubia V80 Max' (GSMArena: ZTE Blade V80 Max, también llamado nubia V80 Max). RAM real: 8 GB (GSMArena y Alkosto); el '20' del catálogo probablemente es 8 + 12 GB de RAM virtual, cifra que no pude confirmar en una página oficial de este modelo. La ficha de Alkosto indica Android 15; GSMArena indica Android 16. Ktronix y Alkomprar muestran el mismo precio que Alkosto ($629.900)."
+ },
+ {
+  "handle": "zte-blade-v80-pro",
+  "encontrado": true,
+  "nombre_oficial": "nubia V80 Pro (ZTE Blade V80 Pro)",
+  "specs": {
+   "pantalla": "6,75 pulgadas IPS LCD, 120 Hz",
+   "bateria": "5.000 mAh",
+   "carga": "22,5 W",
+   "camara": "108 MP",
+   "camara_frontal": "16 MP",
+   "red": "4G",
+   "procesador": "Unisoc T7280",
+   "sistema": "Android 16",
+   "resistencia": "IP64",
+   "sim": "Dual SIM"
+  },
+  "fuente_specs": "https://www.gsmarena.com/zte_blade_v80_pro-14305.php",
+  "descripcion": "Celular 4G con pantalla IPS LCD de 6,75 pulgadas a 120 Hz y batería de 5.000 mAh con carga de 22,5 W. Tiene cámara principal de 108 MP, cámara frontal de 16 MP y procesador Unisoc T7280.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/zte-blade-v80-pro.png",
+   "url": "https://www.nubia.com/content/dam/zte-devices/mexico/product/smartphones/nubia/v80-pro/id-nubia-v80pro-new.png",
+   "pagina": "https://www.nubia.com/pe/products/smartphones/nubia/nubia_v80_pro.html",
+   "ancho": 640,
+   "alto": 640,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "20/256 GB",
+    "tienda": "Alkosto",
+    "precio": 699900,
+    "url": "https://www.alkosto.com/celular-zte-nubia-v80-pro-256gb-4g-dorado/p/6902176159916",
+    "fecha": "2026-12-24",
+    "nota": "256 GB + 8 GB de RAM física, color dorado, en stock."
+   },
+   {
+    "variante": "20/256 GB",
+    "tienda": "Mercado Libre (Tienda Oficial ZTE)",
+    "precio": 666999,
+    "url": "https://www.mercadolibre.com.co/nubia-v80-pro-8gb-ram-256gb-android-16-color-negro-unisoc-t7280/p/MCO66344306",
+    "fecha": "2026-12-24",
+    "nota": "256 GB + 8 GB de RAM, color negro; el dorado figura a $689.900 en la misma tienda. Precio leído hoy en la portada de la Tienda Oficial ZTE en Mercado Libre (https://www.mercadolibre.com.co/tienda/zte); la ficha individual pide iniciar sesión y no se abrió."
+   }
+  ],
+  "notas": "En Colombia se vende como 'nubia V80 Pro'. RAM real: 8 GB; el '20' es 8 + 12 GB de RAM dinámica (web oficial nubia Perú: '20(8+12)GB RAM + 256GB ROM'). La web oficial confirma Unisoc T7280, Android 16, 108 MP, 5.000 mAh y carga de 22,5 W. Discrepancias: la ficha de Alkosto dice Android 15 y 'No resistente al agua', mientras GSMArena indica IP64. La imagen oficial mide 640x640 px (la más grande disponible en el sitio oficial). Ktronix muestra el mismo precio que Alkosto ($699.900)."
+ },
+ {
+  "handle": "zte-nubia-focus-5g",
+  "encontrado": true,
+  "nombre_oficial": "nubia Focus 5G",
+  "specs": {
+   "pantalla": "6,56 pulgadas IPS LCD, 120 Hz",
+   "bateria": "5.000 mAh",
+   "carga": "22,5 W o 33 W según versión",
+   "camara": "108 MP",
+   "camara_frontal": "5 MP u 8 MP según versión",
+   "red": "5G",
+   "procesador": "Unisoc T760",
+   "sistema": "Android 14",
+   "resistencia": null,
+   "sim": "Dual SIM"
+  },
+  "fuente_specs": "https://www.gsmarena.com/zte_nubia_focus-12849.php",
+  "descripcion": "Celular 5G con pantalla IPS LCD de 6,56 pulgadas y batería de 5.000 mAh. Tiene cámara principal de 108 MP, procesador Unisoc T760 y Dual SIM.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/zte-nubia-focus-5g.png",
+   "url": "https://www.nubia.com/content/dam/zte-devices/global/products/smartphones/nubia/nubia-focus-5g/nubiaFocus5G-front.png",
+   "pagina": "https://www.nubia.com/latam/products/smartphones/nubia/nubia-focus-5g.html",
+   "ancho": 1200,
+   "alto": 1200,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [],
+  "notas": "Modelo de 2024. GSMArena indica que la versión LATAM tiene pantalla de 90 Hz (120 Hz en otras regiones), y que la cámara frontal (5 u 8 MP) y la carga (22,5 o 33 W) dependen de la versión; la web oficial nubia LATAM anuncia 120 Hz, cámara frontal de 8 MP y 'hasta 16 GB (6+10) de RAM dinámica'. RAM real según GSMArena: 4, 6, 8 o 12 GB con 256 GB; el '20/256' del catálogo sería 8 + 12 GB virtuales, pero no pude confirmar esa configuración en ninguna página. Sin precio de referencia: no lo encontré en Alkosto, Ktronix, Alkomprar ni Falabella, ni en la portada de la Tienda Oficial ZTE de Mercado Libre (las búsquedas solo devolvieron el nubia Focus Pro 5G y el Focus 2 Ultra 5G, que son otros modelos)."
+ },
+ {
+  "handle": "zte-nubia-neo-3-5g",
+  "encontrado": true,
+  "nombre_oficial": "nubia Neo 3 5G",
+  "specs": {
+   "pantalla": "6,8 pulgadas IPS LCD, 120 Hz",
+   "bateria": "6.000 mAh",
+   "carga": "33 W",
+   "camara": "50 MP",
+   "camara_frontal": "16 MP",
+   "red": "5G",
+   "procesador": "Unisoc T8300",
+   "sistema": "Android 15",
+   "resistencia": null,
+   "sim": "Dual SIM"
+  },
+  "fuente_specs": "https://www.gsmarena.com/zte_nubia_neo_3-13711.php",
+  "descripcion": "Celular 5G con pantalla IPS LCD de 6,8 pulgadas a 120 Hz y batería de 6.000 mAh con carga de 33 W. Tiene cámara principal de 50 MP, cámara frontal de 16 MP y procesador Unisoc T8300.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/zte-nubia-neo-3-5g.png",
+   "url": "https://www.nubia.com/content/dam/zte-devices/global/products/smartphones/nubia/nubia-neo-3-5g/nubia%20Neo%203%205G-frontNEW.png",
+   "pagina": "https://www.nubia.com/latam/products/smartphones/nubia/nubia-neo-3-5g.html",
+   "ancho": 1200,
+   "alto": 1200,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [],
+  "notas": "RAM real: 8 GB; el '20' es 8 + 12 GB de RAM dinámica (web oficial nubia LATAM: '20(8+12)GB Dynamic RAM'). Batería: GSMArena dice '6000 mAh o 5000 mAh' según versión y la web oficial LATAM anuncia 6.000 mAh; las fichas de Falabella dicen 5.200 mAh, así que conviene confirmar la del equipo que se vende. Sin precio de referencia: la ficha de Alkosto/Ktronix/Alkomprar ya no existe (404), Falabella lo muestra sin stock y sin precio, Éxito bloquea la lectura automática (403) y no está en la portada de la Tienda Oficial ZTE de Mercado Libre."
+ },
+ {
+  "handle": "zte-nubia-air",
+  "encontrado": true,
+  "nombre_oficial": "nubia Air",
+  "specs": {
+   "pantalla": "6,78 pulgadas AMOLED, 120 Hz",
+   "bateria": "5.000 mAh",
+   "carga": "33 W",
+   "camara": "50 MP",
+   "camara_frontal": "20 MP",
+   "red": "5G",
+   "procesador": "Unisoc T8300",
+   "sistema": "Android 15",
+   "resistencia": "IP68/IP69K",
+   "sim": "Dual SIM"
+  },
+  "fuente_specs": "https://www.gsmarena.com/zte_nubia_air_5g-14123.php",
+  "descripcion": "Celular 5G con pantalla AMOLED de 6,78 pulgadas a 120 Hz y batería de 5.000 mAh con carga de 33 W. Tiene cámara principal de 50 MP, cámara frontal de 20 MP y certificación IP68/IP69K.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/zte-nubia-air.png",
+   "url": "https://www.nubia.com/content/dam/zte-devices/global/products/smartphones/nubia/nubia-air/nubia%20Air-front.png",
+   "pagina": "https://www.nubia.com/latam/products/smartphones/nubia/nubia-air.html",
+   "ancho": 1200,
+   "alto": 1200,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "20/256 GB",
+    "tienda": "Alkosto",
+    "precio": 899900,
+    "url": "https://www.alkosto.com/celular-nubia-air-256gb-5g-negro/p/6902176160417",
+    "fecha": "2026-12-24",
+    "nota": "256 GB + 8 GB de RAM física, color negro, en stock."
+   },
+   {
+    "variante": "20/256 GB",
+    "tienda": "Mercado Libre (Tienda Oficial ZTE)",
+    "precio": 889900,
+    "url": "https://www.mercadolibre.com.co/zte-nubia-air-256gb-dorado-20gb-ram-5g-812-virtuales/up/MCOU3713312982",
+    "fecha": "2026-12-24",
+    "nota": "Publicado como '256gb Dorado 20gb Ram 5g (8+12 Virtuales)'. Precio leído hoy en la portada de la Tienda Oficial ZTE en Mercado Libre (https://www.mercadolibre.com.co/tienda/zte); la ficha individual pide iniciar sesión y no se abrió."
+   }
+  ],
+  "notas": "RAM real: 8 GB; el '20' es 8 + 12 GB de RAM dinámica (web oficial nubia LATAM: '20(8+12)GB de RAM dinámica'; la Tienda Oficial en Mercado Libre lo publica como '20gb Ram (8+12 Virtuales)'). La web oficial confirma 5.000 mAh, carga de 33 W, cámara de 50 MP, frontal de 20 MP y certificación IP68/IP69/IP69K; Alkosto lo lista como IP68. Ktronix y Alkomprar muestran el mismo precio que Alkosto ($899.900)."
+ },
+ {
+  "handle": "zte-nubia-neo-5-5g",
+  "encontrado": true,
+  "nombre_oficial": "nubia Neo 5 5G",
+  "specs": {
+   "pantalla": "6,8 pulgadas IPS LCD, 120 Hz",
+   "bateria": "6.050 mAh",
+   "carga": "45 W",
+   "camara": "50 MP",
+   "camara_frontal": "16 MP",
+   "red": "5G",
+   "procesador": "Unisoc T9300",
+   "sistema": "Android 16",
+   "resistencia": "IP64",
+   "sim": "Dual SIM (nano SIM + nano SIM o nano SIM + eSIM)"
+  },
+  "fuente_specs": "https://www.gsmarena.com/zte_nubia_neo_5_5g-14595.php",
+  "descripcion": "Celular 5G con pantalla IPS LCD de 6,8 pulgadas a 120 Hz y batería de 6.050 mAh con carga de 45 W. Tiene cámara principal de 50 MP, cámara frontal de 16 MP y certificación IP64.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/zte-nubia-neo-5-5g.png",
+   "url": "https://www.nubia.com/content/dam/zte-devices/global/products/smartphones/nubia/nubia-neo-5-5g/5g.png",
+   "pagina": "https://www.nubia.com/latam/products/smartphones/nubia/nubia-neo-5-5g.html",
+   "ancho": 1000,
+   "alto": 1000,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "20/256 GB",
+    "tienda": "Alkosto",
+    "precio": 1149900,
+    "url": "https://www.alkosto.com/cel5g-nubia-neo5-256gb-ng/p/6902176165672",
+    "fecha": "2026-12-24",
+    "nota": "256 GB + 8 GB de RAM física, color negro, en stock."
+   },
+   {
+    "variante": "20/256 GB",
+    "tienda": "Mercado Libre (Tienda Oficial ZTE)",
+    "precio": 1139900,
+    "url": "https://www.mercadolibre.com.co/celular-zte-nubia-neo-5-negro-de-256-gb-y-8-gb-ram-con-5g/p/MCO77110467",
+    "fecha": "2026-12-24",
+    "nota": "256 GB + 8 GB de RAM, color negro (el plateado figura al mismo precio). Precio leído hoy en la portada de la Tienda Oficial ZTE en Mercado Libre (https://www.mercadolibre.com.co/tienda/zte); la ficha individual pide iniciar sesión y no se abrió."
+   }
+  ],
+  "notas": "RAM real: 8 GB (GSMArena, Alkosto y Mercado Libre); el '20' del catálogo sería 8 + 12 GB de RAM virtual, cifra que no pude confirmar en la página oficial de este modelo. La web oficial LATAM confirma pantalla de 6,8 pulgadas a 120 Hz, 6.050 mAh, 45 W, 50 MP, frontal de 16 MP e IP64 (los conductos de aire solo IP54). La ficha de Alkosto dice 6,75 pulgadas, 'Dual SIM' y 'No resistente al agua'. Ktronix muestra el mismo precio que Alkosto ($1.149.900)."
+ },
+ {
+  "handle": "zte-nubia-neo-5-gt-5g",
+  "encontrado": true,
+  "nombre_oficial": "nubia Neo 5 GT",
+  "specs": {
+   "pantalla": "6,8 pulgadas AMOLED, 144 Hz",
+   "bateria": "6.210 mAh",
+   "carga": "80 W",
+   "camara": "50 MP",
+   "camara_frontal": "16 MP",
+   "red": "5G",
+   "procesador": "MediaTek Dimensity 7400",
+   "sistema": "Android 16",
+   "resistencia": "IP64",
+   "sim": "Dual SIM (nano SIM + nano SIM o nano SIM + eSIM)"
+  },
+  "fuente_specs": "https://www.gsmarena.com/zte_nubia_neo_5_gt_5g-14524.php",
+  "descripcion": "Celular 5G con pantalla AMOLED de 6,8 pulgadas a 144 Hz y batería de 6.210 mAh con carga de 80 W. Tiene cámara principal de 50 MP, cámara frontal de 16 MP y procesador MediaTek Dimensity 7400.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/zte-nubia-neo-5-gt-5g.png",
+   "url": "https://www.nubia.com/content/dam/zte-devices/global/products/smartphones/nubia/nubia-neo-5-gt-5g/nubia%20Neo%205%20GT-front.png",
+   "pagina": "https://www.nubia.com/latam/products/smartphones/nubia/nubia-neo-5-gt.html",
+   "ancho": 1200,
+   "alto": 1200,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "12/512 GB",
+    "tienda": "Alkosto",
+    "precio": 1999900,
+    "url": "https://www.alkosto.com/celular-nubia-neo-5-gt-512gb-5g-negro/p/6902176166501",
+    "fecha": "2026-12-24",
+    "nota": "512 GB + 12 GB de RAM, color negro, en stock."
+   },
+   {
+    "variante": "12/512 GB",
+    "tienda": "Ktronix",
+    "precio": 1999900,
+    "url": "https://www.ktronix.com/celular-nubia-neo-5-gt-512gb-5g-dorado/p/6902176166549",
+    "fecha": "2026-12-24",
+    "nota": "512 GB + 12 GB de RAM, color dorado, en stock."
+   }
+  ],
+  "notas": "RAM real: 12 GB con 512 GB (configuración listada en GSMArena y en Alkosto). GSMArena indica carga de 80 W fuera de Europa (45 W en Europa); la web oficial LATAM anuncia cargador de 80 W. La ficha de Alkosto dice 'OLED', 'Dual SIM' y 'No resistente al agua', mientras GSMArena y la web oficial indican IP64 (los ductos de aire solo IP54). La Tienda Oficial ZTE en Mercado Libre vende la 'Edición Especial' 12/512 GB a $1.989.900; no se registró como referencia por ser una variante con diseño distinto."
+ },
+ {
+  "handle": "zte-nubia-focus-2-ultra-5g",
+  "encontrado": true,
+  "nombre_oficial": "nubia Focus 2 Ultra 5G",
+  "specs": {
+   "pantalla": "6,8 pulgadas AMOLED, 120 Hz",
+   "bateria": "5.000 mAh",
+   "carga": "33 W",
+   "camara": "50 MP",
+   "camara_frontal": "32 MP",
+   "red": "5G",
+   "procesador": "Unisoc T8100",
+   "sistema": "Android 15",
+   "resistencia": null,
+   "sim": "Dual SIM"
+  },
+  "fuente_specs": "https://www.gsmarena.com/zte_nubia_focus_2_ultra-13708.php",
+  "descripcion": "Celular 5G con pantalla AMOLED de 6,8 pulgadas a 120 Hz y batería de 5.000 mAh con carga de 33 W. Tiene cámara principal de 50 MP, cámara frontal de 32 MP y procesador Unisoc T8100.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/zte-nubia-focus-2-ultra-5g.png",
+   "url": "https://www.nubia.com/content/dam/zte-devices/global/products/smartphones/nubia/nubia-focus-2-ultra-5g/nubia%20Focus%202%20Ultra%205G-front.png",
+   "pagina": "https://www.nubia.com/latam/products/smartphones/nubia/nubia-focus-2-ultra-5g.html",
+   "ancho": 1200,
+   "alto": 1200,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "20/256 GB",
+    "tienda": "Alkosto",
+    "precio": 799900,
+    "url": "https://www.alkosto.com/celular-nubia-focus-2-ultra-256gb-5g-blanco-ram-8gb/p/6902176142000",
+    "fecha": "2026-12-24",
+    "nota": "256 GB + 8 GB de RAM física, color blanco, en stock; el verde figura agotado."
+   },
+   {
+    "variante": "20/256 GB",
+    "tienda": "Mercado Libre (Tienda Oficial ZTE)",
+    "precio": 901900,
+    "url": "https://www.mercadolibre.com.co/celular-zte-nubia-focus-2-ultra-5g-8256gb-verde/up/MCOU3168101560",
+    "fecha": "2026-12-24",
+    "nota": "Publicado como 8+256 GB, color verde. Precio leído hoy en la portada de la Tienda Oficial ZTE en Mercado Libre (https://www.mercadolibre.com.co/tienda/zte); la ficha individual pide iniciar sesión y no se abrió."
+   }
+  ],
+  "notas": "RAM real: 8 GB; el '20' es 8 + 12 GB de RAM dinámica (web oficial nubia LATAM: '20(8+12)GB Dynamic RAM'). GSMArena solo lista la versión de 512 GB + 8 GB; la de 256 GB + 8 GB es la que venden Alkosto, Ktronix, Alkomprar y la Tienda Oficial ZTE. Ktronix muestra el mismo precio que Alkosto ($799.900, blanco)."
+ }
+]

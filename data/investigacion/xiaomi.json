@@ -1,0 +1,837 @@
+[
+ {
+  "handle": "xiaomi-redmi-pad-2",
+  "encontrado": true,
+  "nombre_oficial": "REDMI Pad 2",
+  "specs": {
+   "pantalla": "11 pulgadas (2.560 × 1.600), 90 Hz",
+   "bateria": "9.000 mAh",
+   "carga": "18 W",
+   "camara": "8 MP",
+   "camara_frontal": "5 MP",
+   "red": "Wi-Fi",
+   "procesador": "MediaTek Helio G100-Ultra",
+   "sistema": "Xiaomi HyperOS 2",
+   "resistencia": null,
+   "sim": null
+  },
+  "fuente_specs": "https://www.mi.com/co/product/redmi-pad-2/specs/",
+  "descripcion": "Tablet con pantalla de 11 pulgadas a 90 Hz, procesador MediaTek Helio G100-Ultra y batería de 9.000 mAh con carga de 18 W. Tiene cámara trasera de 8 MP, cámara frontal de 5 MP y sistema Xiaomi HyperOS 2.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/xiaomi-redmi-pad-2.png",
+   "url": "https://i02.appmifile.com/109_item_co/22/08/2025/4b54c876d264c60cd690ddf3b02a1794.png",
+   "pagina": "https://www.mi.com/co/product/redmi-pad-2/specs/",
+   "ancho": 1600,
+   "alto": 1600,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "4/128 GB",
+    "tienda": "Xiaomi Colombia (mi.com/co)",
+    "precio": 699900,
+    "url": "https://www.mi.com/co/product/redmi-pad-2/buy/",
+    "fecha": "2026-12-24",
+    "nota": null
+   },
+   {
+    "variante": "4/128 GB",
+    "tienda": "Alkosto",
+    "precio": 649030,
+    "url": "https://www.alkosto.com/tablet-redmi-11-pulgadas-pad-2-128gb-wifi-gris/p/6932554444525",
+    "fecha": "2026-12-24",
+    "nota": "Agotado en la página. Versión WiFi, color gris, 4 GB RAM."
+   },
+   {
+    "variante": "8/256 GB",
+    "tienda": "Xiaomi Colombia (mi.com/co)",
+    "precio": 799900,
+    "url": "https://www.mi.com/co/product/redmi-pad-2/buy/",
+    "fecha": "2026-12-24",
+    "nota": "Agotado en mi.com/co; es el precio que muestra la tienda."
+   }
+  ],
+  "notas": "Es una tablet. Specs tomadas de la versión Wi-Fi (sin red móvil ni SIM); existe un modelo aparte \"Redmi Pad 2 4G\" (Dual SIM 4G, https://www.mi.com/co/product/redmi-pad-2-4g/specs/) y el catálogo no indica cuál vende Tesky. La web oficial no indica el tipo de panel. En Ktronix la versión de 256 GB es de 4 GB RAM, no 8 GB, por eso no se registró."
+ },
+ {
+  "handle": "xiaomi-redmi-a7",
+  "encontrado": true,
+  "nombre_oficial": "REDMI A7",
+  "specs": {
+   "pantalla": "6,88 pulgadas LCD, 120 Hz",
+   "bateria": "5.200 mAh",
+   "carga": "15 W",
+   "camara": "13 MP",
+   "camara_frontal": "8 MP",
+   "red": "4G",
+   "procesador": "UNISOC T7250",
+   "sistema": "Android 15 (Go Edition)",
+   "resistencia": null,
+   "sim": "Dual SIM + microSD"
+  },
+  "fuente_specs": "https://www.mi.com/co/product/redmi-a7/specs/",
+  "descripcion": "Celular 4G con pantalla LCD de 6,88 pulgadas a 120 Hz, procesador UNISOC T7250 y batería de 5.200 mAh con carga de 15 W. Tiene cámara principal de 13 MP, cámara frontal de 8 MP y Android 15 (Go Edition).",
+  "imagen": {
+   "archivo": "data/imagenes/originales/xiaomi-redmi-a7.png",
+   "url": "https://i02.appmifile.com/917_operatorx_operatorx_xm/08/06/2026/5595cd715086dd24c0b302907bfc4719.png",
+   "pagina": "https://www.mi.com/co/product/redmi-a7/buy/",
+   "ancho": 1600,
+   "alto": 1600,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "3/64 GB",
+    "tienda": "Xiaomi Colombia (mi.com/co)",
+    "precio": 599900,
+    "url": "https://www.mi.com/co/product/redmi-a7/buy/",
+    "fecha": "2026-12-24",
+    "nota": null
+   },
+   {
+    "variante": "3/64 GB",
+    "tienda": "Alkosto",
+    "precio": 399050,
+    "url": "https://www.alkosto.com/celular-redmi-a7-64-4g-morado/p/6932554421502",
+    "fecha": "2026-12-24",
+    "nota": "Color morado; mismo precio en Ktronix."
+   }
+  ],
+  "notas": "En Falabella (vendido por Falabella) figura además entre 379.900 y 399.900 según color (búsqueda del 2026-12-24), no registrado por el límite de dos referencias."
+ },
+ {
+  "handle": "xiaomi-redmi-a7-pro",
+  "encontrado": true,
+  "nombre_oficial": "REDMI A7 Pro",
+  "specs": {
+   "pantalla": "6,9 pulgadas LCD, 120 Hz",
+   "bateria": "6.000 mAh",
+   "carga": "15 W",
+   "camara": "13 MP",
+   "camara_frontal": "8 MP",
+   "red": "4G",
+   "procesador": "UNISOC T7250",
+   "sistema": "Xiaomi HyperOS 3",
+   "resistencia": null,
+   "sim": "Dual SIM + microSD"
+  },
+  "fuente_specs": "https://www.mi.com/co/product/redmi-a7-pro/specs/",
+  "descripcion": "Celular 4G con pantalla LCD de 6,9 pulgadas a 120 Hz, procesador UNISOC T7250 y batería de 6.000 mAh con carga de 15 W. Tiene cámara principal de 13 MP, cámara frontal de 8 MP y sistema Xiaomi HyperOS 3.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/xiaomi-redmi-a7-pro.png",
+   "url": "https://i02.appmifile.com/980_item_co/27/03/2026/fcd74aed0a3355cbf6611baae5b051ca.png",
+   "pagina": "https://www.mi.com/co/product/redmi-a7-pro/specs/",
+   "ancho": 1600,
+   "alto": 1600,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "64 GB",
+    "tienda": "Xiaomi Colombia (mi.com/co)",
+    "precio": 449900,
+    "url": "https://www.mi.com/co/product/redmi-a7-pro/buy/",
+    "fecha": "2026-12-24",
+    "nota": "El precio varía según color: 449.900 / 479.900."
+   },
+   {
+    "variante": "64 GB",
+    "tienda": "Alkosto",
+    "precio": 429050,
+    "url": "https://www.alkosto.com/celular-redmi-a7-pro-64-4g-verde/p/6932554493561",
+    "fecha": "2026-12-24",
+    "nota": "Versión 4 GB + 64 GB, color verde."
+   },
+   {
+    "variante": "128 GB",
+    "tienda": "Xiaomi Colombia (mi.com/co)",
+    "precio": 499900,
+    "url": "https://www.mi.com/co/product/redmi-a7-pro/buy/",
+    "fecha": "2026-12-24",
+    "nota": "El precio varía según color: 499.900 / 549.900."
+   },
+   {
+    "variante": "128 GB",
+    "tienda": "Alkosto",
+    "precio": 469050,
+    "url": "https://www.alkosto.com/celular-redmi-a7-pro-128gb-4g-negro-ram-4gb-bateria/p/6932554493387",
+    "fecha": "2026-12-24",
+    "nota": "Versión 4 GB + 128 GB, color negro."
+   }
+  ],
+  "notas": "El catálogo no indica RAM; ambas versiones oficiales son de 4 GB (4+64 y 4+128)."
+ },
+ {
+  "handle": "xiaomi-redmi-15c",
+  "encontrado": true,
+  "nombre_oficial": "REDMI 15C",
+  "specs": {
+   "pantalla": "6,9 pulgadas (1.600 × 720), 120 Hz",
+   "bateria": "6.000 mAh",
+   "carga": "33 W",
+   "camara": "50 MP",
+   "camara_frontal": "8 MP",
+   "red": "4G",
+   "procesador": "MediaTek Helio G81-Ultra",
+   "sistema": "Xiaomi HyperOS 2",
+   "resistencia": "IP64",
+   "sim": "Dual SIM + microSD"
+  },
+  "fuente_specs": "https://www.mi.com/co/product/redmi-15c/specs/",
+  "descripcion": "Celular 4G con pantalla de 6,9 pulgadas a 120 Hz, procesador MediaTek Helio G81-Ultra y batería de 6.000 mAh con carga de 33 W. Tiene cámara principal de 50 MP, cámara frontal de 8 MP, resistencia IP64 y sistema Xiaomi HyperOS 2.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/xiaomi-redmi-15c.png",
+   "url": "https://i02.appmifile.com/17_item_co/29/08/2025/ad93bb27924338ef90fe712baebdc9ff.png",
+   "pagina": "https://www.mi.com/co/product/redmi-15c/specs/",
+   "ancho": 1600,
+   "alto": 1600,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "16/256 GB",
+    "tienda": "Xiaomi Colombia (mi.com/co)",
+    "precio": 639900,
+    "url": "https://www.mi.com/co/product/redmi-15c/buy/",
+    "fecha": "2026-12-24",
+    "nota": "Corresponde a la versión oficial 8 GB + 256 GB (\"hasta 16 GB de RAM con extensión de memoria\"); no existe una versión con 16 GB de RAM física. Agotado en mi.com/co; es el precio que muestra la tienda."
+   }
+  ],
+  "notas": "La variante \"16/256 GB\" del catálogo no existe como RAM física: las versiones oficiales son 4+128, 4+256 y 8+256, con \"hasta 16 GB de RAM con extensión de memoria\". El precio registrado es el de 8 GB + 256 GB; conviene confirmar con el proveedor que el equipo sea 8+256. La web oficial no indica el tipo de panel. Existe también un modelo distinto \"REDMI 15C 5G\". En Alkosto solo se encontró la versión 4+256 (567.050, agotada), no registrada."
+ },
+ {
+  "handle": "xiaomi-redmi-17",
+  "encontrado": true,
+  "nombre_oficial": "REDMI 17",
+  "specs": {
+   "pantalla": "6,9 pulgadas (1.600 × 720), 120 Hz",
+   "bateria": "7.500 mAh",
+   "carga": "45 W",
+   "camara": "50 MP",
+   "camara_frontal": "8 MP",
+   "red": "4G",
+   "procesador": "MediaTek Helio G91-Ultra",
+   "sistema": "Xiaomi HyperOS 3",
+   "resistencia": "IP64",
+   "sim": "Dual SIM (ranura híbrida SIM o microSD)"
+  },
+  "fuente_specs": "https://www.mi.com/co/product/redmi-17/specs/",
+  "descripcion": "Celular 4G con pantalla de 6,9 pulgadas a 120 Hz, procesador MediaTek Helio G91-Ultra y batería de 7.500 mAh con carga de 45 W. Tiene cámara principal de 50 MP, cámara frontal de 8 MP, resistencia IP64 y sistema Xiaomi HyperOS 3.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/xiaomi-redmi-17.png",
+   "url": "https://i02.appmifile.com/256_item_co/03/08/2026/a754e396ac0a4106942298e7a3a3b8ef.png",
+   "pagina": "https://www.mi.com/co/product/redmi-17/specs/",
+   "ancho": 1600,
+   "alto": 1600,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "4/256 GB",
+    "tienda": "Xiaomi Colombia (mi.com/co)",
+    "precio": 799900,
+    "url": "https://www.mi.com/co/product/redmi-17/buy/",
+    "fecha": "2026-12-24",
+    "nota": null
+   },
+   {
+    "variante": "4/256 GB",
+    "tienda": "Alkosto",
+    "precio": 699050,
+    "url": "https://www.alkosto.com/celular-redmi-17-4-256gb-4g-negro/p/6939093017159",
+    "fecha": "2026-12-24",
+    "nota": "Color negro."
+   },
+   {
+    "variante": "6/256 GB",
+    "tienda": "Xiaomi Colombia (mi.com/co)",
+    "precio": 849900,
+    "url": "https://www.mi.com/co/product/redmi-17/buy/",
+    "fecha": "2026-12-24",
+    "nota": "Algunos colores agotados."
+   },
+   {
+    "variante": "6/256 GB",
+    "tienda": "Alkosto",
+    "precio": 799050,
+    "url": "https://www.alkosto.com/celular-redmi-17-6-256gb-4g-negro/p/6939093019924",
+    "fecha": "2026-12-24",
+    "nota": "Color negro."
+   }
+  ],
+  "notas": "La variante \"8/128 GB\" no figura en la web oficial de Colombia (versiones: 4+128, 4+256 y 6+256, con \"hasta 12 GB de RAM con extensión de memoria\"); puede tratarse de 4+128 con RAM extendida, sin confirmar, así que no se registró precio. Como dato: 4+128 cuesta 649.900 en mi.com/co. La web oficial no indica el tipo de panel."
+ },
+ {
+  "handle": "xiaomi-redmi-note-17",
+  "encontrado": true,
+  "nombre_oficial": "REDMI Note 17",
+  "specs": {
+   "pantalla": "6,99 pulgadas AMOLED, 120 Hz",
+   "bateria": "7.700 mAh",
+   "carga": "45 W",
+   "camara": "50 MP",
+   "camara_frontal": "16 MP",
+   "red": "4G",
+   "procesador": "Snapdragon 6s 4G Gen 2",
+   "sistema": "Xiaomi HyperOS 3",
+   "resistencia": "IP65",
+   "sim": "Dual SIM (ranura híbrida SIM o microSD)"
+  },
+  "fuente_specs": "https://www.mi.com/co/product/redmi-note-17/specs/",
+  "descripcion": "Celular 4G con pantalla AMOLED de 6,99 pulgadas a 120 Hz, procesador Snapdragon 6s 4G Gen 2 y batería de 7.700 mAh con carga de 45 W. Tiene cámara principal de 50 MP, cámara frontal de 16 MP, resistencia IP65 y sistema Xiaomi HyperOS 3.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/xiaomi-redmi-note-17.png",
+   "url": "https://i02.appmifile.com/59_item_co/24/08/2026/40515714e3ae76a0b81f78bf7f13a22c.png",
+   "pagina": "https://www.mi.com/co/product/redmi-note-17/specs/",
+   "ancho": 1600,
+   "alto": 1600,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "4/128 GB",
+    "tienda": "Xiaomi Colombia (mi.com/co)",
+    "precio": 849900,
+    "url": "https://www.mi.com/co/product/redmi-note-17/buy/",
+    "fecha": "2026-12-24",
+    "nota": null
+   },
+   {
+    "variante": "6/128 GB",
+    "tienda": "Xiaomi Colombia (mi.com/co)",
+    "precio": 899900,
+    "url": "https://www.mi.com/co/product/redmi-note-17/buy/",
+    "fecha": "2026-12-24",
+    "nota": null
+   },
+   {
+    "variante": "6/256 GB",
+    "tienda": "Xiaomi Colombia (mi.com/co)",
+    "precio": 999900,
+    "url": "https://www.mi.com/co/product/redmi-note-17/buy/",
+    "fecha": "2026-12-24",
+    "nota": null
+   },
+   {
+    "variante": "6/256 GB",
+    "tienda": "Alkosto",
+    "precio": 899050,
+    "url": "https://www.alkosto.com/celular-redmi-note-17-256gb-4g-morado-ram-6gb-bateria/p/6939093009321",
+    "fecha": "2026-12-24",
+    "nota": "Color morado."
+   }
+  ],
+  "notas": "Se tomó la versión 4G (las memorias del catálogo coinciden con ella). Existe un modelo distinto \"REDMI Note 17 5G\" (https://www.mi.com/co/product/redmi-note-17-5g/specs/). En Alkosto/Ktronix no se encontraron las versiones de 128 GB."
+ },
+ {
+  "handle": "xiaomi-redmi-note-17-pro-5g",
+  "encontrado": true,
+  "nombre_oficial": "REDMI Note 17 Pro 5G",
+  "specs": {
+   "pantalla": "6,83 pulgadas AMOLED, 120 Hz",
+   "bateria": "8.340 mAh",
+   "carga": "67 W",
+   "camara": "50 MP",
+   "camara_frontal": "16 MP",
+   "red": "5G",
+   "procesador": "Snapdragon 6s Gen 4",
+   "sistema": "Xiaomi HyperOS 3",
+   "resistencia": "IP66/IP68/IP69/IP69K",
+   "sim": "Dual SIM (nano SIM + nano SIM o nano SIM + eSIM)"
+  },
+  "fuente_specs": "https://www.mi.com/co/product/redmi-note-17-pro-5g/specs/",
+  "descripcion": "Celular 5G con pantalla AMOLED de 6,83 pulgadas a 120 Hz, procesador Snapdragon 6s Gen 4 y batería de 8.340 mAh con carga de 67 W. Tiene cámara principal de 50 MP, cámara frontal de 16 MP, resistencia IP66/IP68/IP69/IP69K y sistema Xiaomi HyperOS 3.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/xiaomi-redmi-note-17-pro-5g.png",
+   "url": "https://i02.appmifile.com/742_item_co/25/08/2026/a50c2188c916da09f1b119319e101861.png",
+   "pagina": "https://www.mi.com/co/product/redmi-note-17-pro-5g/specs/",
+   "ancho": 1600,
+   "alto": 1600,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "8/512 GB",
+    "tienda": "Xiaomi Colombia (mi.com/co)",
+    "precio": 1999900,
+    "url": "https://www.mi.com/co/product/redmi-note-17-pro-5g/buy/",
+    "fecha": "2026-12-24",
+    "nota": "Algunos colores agotados."
+   },
+   {
+    "variante": "8/512 GB",
+    "tienda": "Alkosto",
+    "precio": 1999050,
+    "url": "https://www.alkosto.com/celular-redmi-note-17-pro-512gb-5g-negro-ram-8gb-bateria/p/6939093009819",
+    "fecha": "2026-12-24",
+    "nota": "Color negro; se vende en combo con Power Bank 165W."
+   }
+  ],
+  "notas": "La versión 8+256 figura en la ficha oficial, pero no se encontró a la venta: mi.com/co vende 6+128, 6+256 y 8+512, y Alkosto/Ktronix/Falabella tienen 256 GB solo con 6 GB de RAM. Como dato: 6+256 cuesta 1.699.900 en mi.com/co."
+ },
+ {
+  "handle": "xiaomi-redmi-note-17-pro-max-5g",
+  "encontrado": true,
+  "nombre_oficial": "REDMI Note 17 Pro Max 5G",
+  "specs": {
+   "pantalla": "6,83 pulgadas AMOLED, 120 Hz",
+   "bateria": "9.210 mAh",
+   "carga": "100 W",
+   "camara": "50 MP",
+   "camara_frontal": "32 MP",
+   "red": "5G",
+   "procesador": "Snapdragon 6 Gen 5",
+   "sistema": "Xiaomi HyperOS 3",
+   "resistencia": "IP66/IP68/IP69/IP69K",
+   "sim": "Dual SIM (nano SIM + nano SIM, nano SIM + eSIM o eSIM + eSIM)"
+  },
+  "fuente_specs": "https://www.mi.com/co/product/redmi-note-17-pro-max-5g/specs/",
+  "descripcion": "Celular 5G con pantalla AMOLED de 6,83 pulgadas a 120 Hz, procesador Snapdragon 6 Gen 5 y batería de 9.210 mAh con carga de 100 W. Tiene cámara principal de 50 MP, cámara frontal de 32 MP, resistencia IP66/IP68/IP69/IP69K y sistema Xiaomi HyperOS 3.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/xiaomi-redmi-note-17-pro-max-5g.png",
+   "url": "https://i02.appmifile.com/631_item_co/07/09/2026/b1a74f4e2422a90858e4f808fe8f2407.png",
+   "pagina": "https://www.mi.com/co/product/redmi-note-17-pro-max-5g/specs/",
+   "ancho": 1600,
+   "alto": 1600,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "8/256 GB",
+    "tienda": "Xiaomi Colombia (mi.com/co)",
+    "precio": 1699900,
+    "url": "https://www.mi.com/co/product/redmi-note-17-pro-max-5g/buy/",
+    "fecha": "2026-12-24",
+    "nota": null
+   }
+  ],
+  "notas": "La variante \"12/512 GB\" no figura en la ficha oficial de Colombia (versiones: 8+128, 8+256, 8+512 y 12+256), por eso no se registró precio. Como dato: 8+512 cuesta 2.299.900 en mi.com/co. Alkosto/Ktronix solo tienen la versión de 512 GB (8 GB RAM)."
+ },
+ {
+  "handle": "xiaomi-poco-x8-pro",
+  "encontrado": true,
+  "nombre_oficial": "POCO X8 Pro",
+  "specs": {
+   "pantalla": "6,59 pulgadas AMOLED, 120 Hz",
+   "bateria": "6.500 mAh",
+   "carga": "100 W",
+   "camara": "50 MP",
+   "camara_frontal": "20 MP",
+   "red": "5G",
+   "procesador": "MediaTek Dimensity 8500-Ultra",
+   "sistema": "Xiaomi HyperOS 3",
+   "resistencia": "IP68",
+   "sim": "Dual SIM (nano SIM + nano SIM)"
+  },
+  "fuente_specs": "https://www.mi.com/co/product/poco-x8-pro/specs/",
+  "descripcion": "Celular 5G con pantalla AMOLED de 6,59 pulgadas a 120 Hz, procesador MediaTek Dimensity 8500-Ultra y batería de 6.500 mAh con carga de 100 W. Tiene cámara principal de 50 MP, cámara frontal de 20 MP, resistencia IP68 y sistema Xiaomi HyperOS 3.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/xiaomi-poco-x8-pro.png",
+   "url": "https://i02.appmifile.com/685_item_co/10/03/2026/6a34d1f383200816b7735130158c39fa.png",
+   "pagina": "https://www.mi.com/co/product/poco-x8-pro/specs/",
+   "ancho": 1600,
+   "alto": 1600,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "8/256 GB",
+    "tienda": "Xiaomi Colombia (mi.com/co)",
+    "precio": 1699900,
+    "url": "https://www.mi.com/co/product/poco-x8-pro/buy/",
+    "fecha": "2026-12-24",
+    "nota": "Agotado en mi.com/co; es el precio que muestra la tienda. El precio varía según color: 1.699.900 / 1.999.900."
+   },
+   {
+    "variante": "512 GB",
+    "tienda": "Xiaomi Colombia (mi.com/co)",
+    "precio": 1849900,
+    "url": "https://www.mi.com/co/product/poco-x8-pro/buy/",
+    "fecha": "2026-12-24",
+    "nota": "El catálogo no indica RAM; se tomó la versión 8 GB + 512 GB."
+   },
+   {
+    "variante": "512 GB",
+    "tienda": "Alkosto",
+    "precio": 2099900,
+    "url": "https://www.alkosto.com/celular-poco-x8-pro-512gb-5g-negro-ram-8gb-bateria-6500mah/p/6932554412395",
+    "fecha": "2026-12-24",
+    "nota": "Versión 8 GB + 512 GB, color negro, en combo con parlante Sound Party 50W; sin combo figura agotado a 2.299.900."
+   }
+  ],
+  "notas": "La variante \"512 GB\" del catálogo no indica RAM: existen 8+512 y 12+512. Se registró 8+512; como dato, 12+512 cuesta 1.849.900 en mi.com/co (color amarillo, con existencias). No se encontró la versión 8+256 en Alkosto/Ktronix."
+ },
+ {
+  "handle": "xiaomi-poco-x8-pro-max",
+  "encontrado": true,
+  "nombre_oficial": "POCO X8 Pro Max",
+  "specs": {
+   "pantalla": "6,83 pulgadas AMOLED, 120 Hz",
+   "bateria": "8.500 mAh",
+   "carga": "100 W",
+   "camara": "50 MP",
+   "camara_frontal": "20 MP",
+   "red": "5G",
+   "procesador": "MediaTek Dimensity 9500s",
+   "sistema": "Xiaomi HyperOS 3",
+   "resistencia": "IP68",
+   "sim": "Dual SIM (nano SIM + nano SIM o nano SIM + eSIM)"
+  },
+  "fuente_specs": "https://www.mi.com/co/product/poco-x8-pro-max/specs/",
+  "descripcion": "Celular 5G con pantalla AMOLED de 6,83 pulgadas a 120 Hz, procesador MediaTek Dimensity 9500s y batería de 8.500 mAh con carga de 100 W. Tiene cámara principal de 50 MP, cámara frontal de 20 MP, resistencia IP68 y sistema Xiaomi HyperOS 3.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/xiaomi-poco-x8-pro-max.png",
+   "url": "https://i02.appmifile.com/648_item_co/10/03/2026/1e3559e652d25e44892030b0e59e9fbb.png",
+   "pagina": "https://www.mi.com/co/product/poco-x8-pro-max/specs/",
+   "ancho": 1600,
+   "alto": 1600,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "12/512 GB",
+    "tienda": "Xiaomi Colombia (mi.com/co)",
+    "precio": 2199900,
+    "url": "https://www.mi.com/co/product/poco-x8-pro-max/buy/",
+    "fecha": "2026-12-24",
+    "nota": "Agotado en mi.com/co; es el precio que muestra la tienda."
+   },
+   {
+    "variante": "12/512 GB",
+    "tienda": "Alkosto",
+    "precio": 2699900,
+    "url": "https://www.alkosto.com/celular-poco-x8-pro-max-512gb-5g-negro/p/6932554487966",
+    "fecha": "2026-12-24",
+    "nota": "Agotado en la página. Color negro; también agotado en Ktronix al mismo precio."
+   }
+  ],
+  "notas": "La versión 12+512 está agotada hoy en mi.com/co, Alkosto y Ktronix; los precios son los que muestran esas páginas. Como dato: 12+256 cuesta 2.099.900 en mi.com/co (con existencias)."
+ },
+ {
+  "handle": "xiaomi-poco-f8-pro-5g",
+  "encontrado": true,
+  "nombre_oficial": "POCO F8 Pro",
+  "specs": {
+   "pantalla": "6,59 pulgadas AMOLED, 120 Hz",
+   "bateria": "6.210 mAh",
+   "carga": "100 W",
+   "camara": "50 MP",
+   "camara_frontal": "20 MP",
+   "red": "5G",
+   "procesador": "Snapdragon 8 Elite",
+   "sistema": "Xiaomi HyperOS 3",
+   "resistencia": "IP68",
+   "sim": "Dual SIM (nano SIM + nano SIM, nano SIM + eSIM o eSIM + eSIM)"
+  },
+  "fuente_specs": "https://www.mi.com/co/product/poco-f8-pro/specs/",
+  "descripcion": "Celular 5G con pantalla AMOLED de 6,59 pulgadas a 120 Hz, procesador Snapdragon 8 Elite y batería de 6.210 mAh con carga de 100 W. Tiene cámara principal de 50 MP, cámara frontal de 20 MP, resistencia IP68 y sistema Xiaomi HyperOS 3.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/xiaomi-poco-f8-pro-5g.png",
+   "url": "https://i02.appmifile.com/687_item_co/24/11/2025/5442ddc70d56102ea8706fd7c40a8549.png",
+   "pagina": "https://www.mi.com/co/product/poco-f8-pro/specs/",
+   "ancho": 1600,
+   "alto": 1600,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "12/512 GB",
+    "tienda": "Xiaomi Colombia (mi.com/co)",
+    "precio": 2499900,
+    "url": "https://www.mi.com/co/product/poco-f8-pro/buy/",
+    "fecha": "2026-12-24",
+    "nota": "Algunos colores agotados."
+   },
+   {
+    "variante": "12/512 GB",
+    "tienda": "Alkosto",
+    "precio": 3499900,
+    "url": "https://www.alkosto.com/celular-poco-f8-pro-512gb-5g-negro/p/6932554472283",
+    "fecha": "2026-12-24",
+    "nota": "Agotado en la página. Color negro; también agotado en Ktronix al mismo precio."
+   }
+  ],
+  "notas": "El nombre oficial es \"POCO F8 Pro\" (sin \"5G\" en el nombre; el equipo es 5G)."
+ },
+ {
+  "handle": "xiaomi-poco-f8-ultra-5g",
+  "encontrado": true,
+  "nombre_oficial": "POCO F8 Ultra",
+  "specs": {
+   "pantalla": "6,9 pulgadas AMOLED, 120 Hz",
+   "bateria": "6.500 mAh",
+   "carga": "100 W (inalámbrica 50 W)",
+   "camara": "50 MP",
+   "camara_frontal": "32 MP",
+   "red": "5G",
+   "procesador": "Snapdragon 8 Elite Gen 5",
+   "sistema": "Xiaomi HyperOS 3",
+   "resistencia": "IP68",
+   "sim": "Dual SIM (nano SIM + nano SIM, nano SIM + eSIM o eSIM + eSIM)"
+  },
+  "fuente_specs": "https://www.mi.com/co/product/poco-f8-ultra/specs/",
+  "descripcion": "Celular 5G con pantalla AMOLED de 6,9 pulgadas a 120 Hz, procesador Snapdragon 8 Elite Gen 5 y batería de 6.500 mAh con carga de 100 W por cable y 50 W inalámbrica. Tiene cámara principal de 50 MP, cámara frontal de 32 MP, resistencia IP68 y sistema Xiaomi HyperOS 3.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/xiaomi-poco-f8-ultra-5g.png",
+   "url": "https://i02.appmifile.com/765_item_co/24/11/2025/42500116e64d0f6230f0d995badd3b87.png",
+   "pagina": "https://www.mi.com/co/product/poco-f8-ultra/specs/",
+   "ancho": 1600,
+   "alto": 1600,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "12/256 GB",
+    "tienda": "Xiaomi Colombia (mi.com/co)",
+    "precio": 2999900,
+    "url": "https://www.mi.com/co/product/poco-f8-ultra/buy/",
+    "fecha": "2026-12-24",
+    "nota": null
+   }
+  ],
+  "notas": "El nombre oficial es \"POCO F8 Ultra\" (sin \"5G\" en el nombre; el equipo es 5G). No se encontró en Alkosto/Ktronix."
+ },
+ {
+  "handle": "xiaomi-poco-f9-pro",
+  "encontrado": true,
+  "nombre_oficial": "POCO F9 Pro",
+  "specs": {
+   "pantalla": "6,59 pulgadas AMOLED, 185 Hz",
+   "bateria": "6.330 mAh",
+   "carga": "100 W (inalámbrica 50 W)",
+   "camara": "200 MP",
+   "camara_frontal": "32 MP",
+   "red": "5G",
+   "procesador": "Snapdragon 8 Elite Gen 5 (V series)",
+   "sistema": "Xiaomi HyperOS 3",
+   "resistencia": "IP68",
+   "sim": "Dual SIM (nano SIM + nano SIM, nano SIM + eSIM o eSIM + eSIM)"
+  },
+  "fuente_specs": "https://www.mi.com/co/product/poco-f9-pro/specs/",
+  "descripcion": "Celular 5G con pantalla AMOLED de 6,59 pulgadas a 185 Hz, procesador Snapdragon 8 Elite Gen 5 (V series) y batería de 6.330 mAh con carga de 100 W por cable y 50 W inalámbrica. Tiene cámara principal de 200 MP, cámara frontal de 32 MP, resistencia IP68 y sistema Xiaomi HyperOS 3.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/xiaomi-poco-f9-pro.png",
+   "url": "https://i02.appmifile.com/220_item_co/21/08/2026/9d02cc2457e70ef05a981b5558d06a8f.png",
+   "pagina": "https://www.mi.com/co/product/poco-f9-pro/specs/",
+   "ancho": 1600,
+   "alto": 1600,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "12/512 GB",
+    "tienda": "Xiaomi Colombia (mi.com/co)",
+    "precio": 3299900,
+    "url": "https://www.mi.com/co/product/poco-f9-pro/buy/",
+    "fecha": "2026-12-24",
+    "nota": null
+   }
+  ],
+  "notas": "No se encontró en Alkosto/Ktronix."
+ },
+ {
+  "handle": "xiaomi-poco-f9-ultra",
+  "encontrado": true,
+  "nombre_oficial": "POCO F9 Ultra",
+  "specs": {
+   "pantalla": "6,9 pulgadas AMOLED, 185 Hz",
+   "bateria": "8.050 mAh",
+   "carga": "100 W (inalámbrica 50 W)",
+   "camara": "200 MP",
+   "camara_frontal": "32 MP",
+   "red": "5G",
+   "procesador": "Snapdragon 8 Elite Gen 5",
+   "sistema": "Xiaomi HyperOS 3",
+   "resistencia": "IP68",
+   "sim": "Dual SIM (nano SIM + nano SIM, nano SIM + eSIM o eSIM + eSIM)"
+  },
+  "fuente_specs": "https://www.mi.com/co/product/poco-f9-ultra/specs/",
+  "descripcion": "Celular 5G con pantalla AMOLED de 6,9 pulgadas a 185 Hz, procesador Snapdragon 8 Elite Gen 5 y batería de 8.050 mAh con carga de 100 W por cable y 50 W inalámbrica. Tiene cámara principal de 200 MP, cámara frontal de 32 MP, resistencia IP68 y sistema Xiaomi HyperOS 3.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/xiaomi-poco-f9-ultra.png",
+   "url": "https://i02.appmifile.com/325_item_co/21/08/2026/32d4e8d385941f38783012e7c36b5687.png",
+   "pagina": "https://www.mi.com/co/product/poco-f9-ultra/specs/",
+   "ancho": 1600,
+   "alto": 1600,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "16/512 GB",
+    "tienda": "Xiaomi Colombia (mi.com/co)",
+    "precio": 3999900,
+    "url": "https://www.mi.com/co/product/poco-f9-ultra/buy/",
+    "fecha": "2026-12-24",
+    "nota": "Algunos colores agotados."
+   }
+  ],
+  "notas": "No se encontró en Alkosto/Ktronix."
+ },
+ {
+  "handle": "xiaomi-17t-pro",
+  "encontrado": true,
+  "nombre_oficial": "Xiaomi 17T Pro",
+  "specs": {
+   "pantalla": "6,83 pulgadas AMOLED, 144 Hz",
+   "bateria": "7.000 mAh",
+   "carga": "100 W (inalámbrica 50 W)",
+   "camara": "50 MP",
+   "camara_frontal": "32 MP",
+   "red": "5G",
+   "procesador": "MediaTek Dimensity 9500",
+   "sistema": "Xiaomi HyperOS 3",
+   "resistencia": "IP68",
+   "sim": "Dual SIM (nano SIM + nano SIM, nano SIM + eSIM o eSIM + eSIM)"
+  },
+  "fuente_specs": "https://www.mi.com/co/product/xiaomi-17t-pro/specs/",
+  "descripcion": "Celular 5G con pantalla AMOLED de 6,83 pulgadas a 144 Hz, procesador MediaTek Dimensity 9500 y batería de 7.000 mAh con carga de 100 W por cable y 50 W inalámbrica. Tiene cámara principal de 50 MP, cámara frontal de 32 MP, resistencia IP68 y sistema Xiaomi HyperOS 3.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/xiaomi-17t-pro.png",
+   "url": "https://i02.appmifile.com/236_item_co/18/05/2026/5981c08db54c501828534a281d917b0b.png",
+   "pagina": "https://www.mi.com/co/product/xiaomi-17t-pro/specs/",
+   "ancho": 1600,
+   "alto": 1600,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "12/512 GB",
+    "tienda": "Xiaomi Colombia (mi.com/co)",
+    "precio": 4299900,
+    "url": "https://www.mi.com/co/product/xiaomi-17t-pro/buy/",
+    "fecha": "2026-12-24",
+    "nota": null
+   },
+   {
+    "variante": "12/512 GB",
+    "tienda": "Alkosto",
+    "precio": 4065050,
+    "url": "https://www.alkosto.com/celular-xiaomi-17t-pro-512gb-5g-azul-ram-12gb-bateria/p/6932554498405",
+    "fecha": "2026-12-24",
+    "nota": "Color azul; se vende en combo con Tablet Redmi Pad 2."
+   }
+  ],
+  "notas": null
+ },
+ {
+  "handle": "xiaomi-17t",
+  "encontrado": true,
+  "nombre_oficial": "Xiaomi 17T",
+  "specs": {
+   "pantalla": "6,59 pulgadas AMOLED, 120 Hz",
+   "bateria": "6.500 mAh",
+   "carga": "67 W",
+   "camara": "50 MP",
+   "camara_frontal": "32 MP",
+   "red": "5G",
+   "procesador": "MediaTek Dimensity 8500-Ultra",
+   "sistema": "Xiaomi HyperOS 3",
+   "resistencia": "IP68",
+   "sim": "Dual SIM (nano SIM + nano SIM, nano SIM + eSIM o eSIM + eSIM)"
+  },
+  "fuente_specs": "https://www.mi.com/co/product/xiaomi-17t/specs/",
+  "descripcion": "Celular 5G con pantalla AMOLED de 6,59 pulgadas a 120 Hz, procesador MediaTek Dimensity 8500-Ultra y batería de 6.500 mAh con carga de 67 W. Tiene cámara principal de 50 MP, cámara frontal de 32 MP, resistencia IP68 y sistema Xiaomi HyperOS 3.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/xiaomi-17t.png",
+   "url": "https://i02.appmifile.com/754_item_co/18/05/2026/ea2276d3a8bae1aa31aeadc3ba1a8249.png",
+   "pagina": "https://www.mi.com/co/product/xiaomi-17t/specs/",
+   "ancho": 1600,
+   "alto": 1600,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "12/512 GB",
+    "tienda": "Xiaomi Colombia (mi.com/co)",
+    "precio": 3499900,
+    "url": "https://www.mi.com/co/product/xiaomi-17t/buy/",
+    "fecha": "2026-12-24",
+    "nota": null
+   },
+   {
+    "variante": "12/512 GB",
+    "tienda": "Alkosto",
+    "precio": 3299050,
+    "url": "https://www.alkosto.com/celular-xiaomi-17t-512gb-5g-morado-ram-12gb-bateria/p/6932554424510",
+    "fecha": "2026-12-24",
+    "nota": "Color morado; se vende en combo con Tablet Redmi Pad 2. Mismo precio en Ktronix (azul)."
+   }
+  ],
+  "notas": null
+ },
+ {
+  "handle": "xiaomi-17",
+  "encontrado": true,
+  "nombre_oficial": "Xiaomi 17",
+  "specs": {
+   "pantalla": "6,3 pulgadas OLED, 120 Hz",
+   "bateria": "6.330 mAh",
+   "carga": "100 W (inalámbrica 50 W)",
+   "camara": "50 MP",
+   "camara_frontal": "50 MP",
+   "red": "5G",
+   "procesador": "Snapdragon 8 Elite Gen 5",
+   "sistema": "Xiaomi HyperOS 3",
+   "resistencia": "IP68",
+   "sim": "Dual SIM (nano SIM + nano SIM, nano SIM + eSIM o eSIM + eSIM)"
+  },
+  "fuente_specs": "https://www.mi.com/co/product/xiaomi-17/specs/",
+  "descripcion": "Celular 5G con pantalla OLED de 6,3 pulgadas a 120 Hz, procesador Snapdragon 8 Elite Gen 5 y batería de 6.330 mAh con carga de 100 W por cable y 50 W inalámbrica. Tiene cámara principal de 50 MP, cámara frontal de 50 MP, resistencia IP68 y sistema Xiaomi HyperOS 3.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/xiaomi-17.png",
+   "url": "https://i02.appmifile.com/348_item_co/24/03/2026/3b4e5eb1a21ee3ae7de1281ea48fab21.png",
+   "pagina": "https://www.mi.com/co/product/xiaomi-17/specs/",
+   "ancho": 1600,
+   "alto": 1600,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [],
+  "notas": "La variante \"16/512 GB\" del catálogo no figura en Colombia: la ficha oficial y la tienda mi.com/co solo listan 12 GB + 512 GB, por eso no se registró precio. Como dato, 12+512 cuesta 5.499.900 en mi.com/co (con existencias, https://www.mi.com/co/product/xiaomi-17/buy/) y 5.499.050 en Alkosto y Ktronix (agotado en ambos, https://www.alkosto.com/celular-xiaomi-17-512gb-5g-negro-ram-12gb-bateria-6330mah/p/6932554484910). Conviene confirmar la memoria real del equipo de Tesky."
+ },
+ {
+  "handle": "xiaomi-18-pro-max-5g",
+  "encontrado": true,
+  "nombre_oficial": "Xiaomi 18 Pro Max",
+  "specs": {
+   "pantalla": "6,9 pulgadas, LTPO 1-120 Hz (pantalla trasera AMOLED de 2,9 pulgadas)",
+   "bateria": "7.050 mAh",
+   "carga": "100 W (inalámbrica 50 W)",
+   "camara": "200 MP",
+   "camara_frontal": "50 MP",
+   "red": "5G",
+   "procesador": "Snapdragon 8 Elite Extreme Gen 6",
+   "sistema": "Xiaomi HyperOS 4",
+   "resistencia": "IP68",
+   "sim": "Dual SIM (nano SIM + nano SIM, nano SIM + eSIM o eSIM + eSIM)"
+  },
+  "fuente_specs": "https://www.mi.com/co/product/xiaomi-18-pro-max/specs/",
+  "descripcion": "Celular 5G con pantalla de 6,9 pulgadas de 1 a 120 Hz y pantalla trasera AMOLED de 2,9 pulgadas, procesador Snapdragon 8 Elite Extreme Gen 6 y batería de 7.050 mAh con carga de 100 W por cable y 50 W inalámbrica. Tiene cámara principal de 200 MP, cámara frontal de 50 MP, resistencia IP68 y sistema Xiaomi HyperOS 4.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/xiaomi-18-pro-max-5g.png",
+   "url": "https://i02.appmifile.com/85_operatorx_operatorx_xm/12/11/2026/c00b622c7b70c7aa3aa6b149c4ddb8c2.png",
+   "pagina": "https://www.mi.com/co/product/xiaomi-18-pro-max/buy/",
+   "ancho": 1600,
+   "alto": 1600,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "12/512 GB",
+    "tienda": "Xiaomi Colombia (mi.com/co)",
+    "precio": 6799900,
+    "url": "https://www.mi.com/co/product/xiaomi-18-pro-max/buy/",
+    "fecha": "2026-12-24",
+    "nota": "Agotado en mi.com/co; es el precio que muestra la tienda."
+   },
+   {
+    "variante": "12/512 GB",
+    "tienda": "Alkosto",
+    "precio": 6799050,
+    "url": "https://www.alkosto.com/celular-xiaomi-18-pro-max-512gb-5g-negro-ram-12gb-bateria/p/6939093047316",
+    "fecha": "2026-12-24",
+    "nota": "Agotado en la página. Color negro; también agotado en Ktronix al mismo precio."
+   }
+  ],
+  "notas": "El nombre oficial es \"Xiaomi 18 Pro Max\" (sin \"5G\" en el nombre; el equipo es 5G). Hoy figura agotado en mi.com/co, Alkosto y Ktronix; los precios son los que muestran esas páginas. La web oficial no indica el tipo de panel de la pantalla principal."
+ }
+]

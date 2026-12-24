@@ -1,0 +1,540 @@
+[
+ {
+  "handle": "infinix-gt-50-pro-5g",
+  "encontrado": true,
+  "nombre_oficial": "Infinix GT 50 Pro",
+  "specs": {
+   "pantalla": "6,78 pulgadas AMOLED, 144 Hz",
+   "bateria": "6.150 mAh",
+   "carga": "45 W (inalámbrica de 30 W)",
+   "camara": "50 MP",
+   "camara_frontal": "13 MP",
+   "red": "5G",
+   "procesador": "MediaTek Dimensity 8400 Ultimate",
+   "sistema": "XOS 16 (Android 16)",
+   "resistencia": "IP64",
+   "sim": "Dual SIM (2 nano SIM)"
+  },
+  "fuente_specs": "https://co.infinixmobility.com/GT-50-PRO",
+  "descripcion": "Celular 5G con pantalla AMOLED de 6,78 pulgadas a 144 Hz y procesador MediaTek Dimensity 8400 Ultimate. Tiene cámara principal de 50 MP, cámara frontal de 13 MP, batería de 6.150 mAh con carga de 45 W y certificación IP64.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/infinix-gt-50-pro-5g.png",
+   "url": "https://global.pro.infinixmobility.com/media/wysiwyg/X6891_GT_50_Pro_Family_series_Base_4.png",
+   "pagina": "https://co.infinixmobility.com/GT-50-PRO",
+   "ancho": 800,
+   "alto": 800,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "Única",
+    "tienda": "Alkosto",
+    "precio": 2479050,
+    "url": "https://www.alkosto.com/celular-infinix-gt50-pro-256gb-5g-abismo-negro-ram-12gb/p/4894947119767",
+    "fecha": "2026-12-24",
+    "nota": "Ficha de la tienda: 12 GB RAM + 256 GB. Mismo precio en todos los colores. El catálogo no indica memoria; esta es la versión de 12 GB + 256 GB."
+   },
+   {
+    "variante": "Única",
+    "tienda": "Ktronix",
+    "precio": 2479050,
+    "url": "https://www.ktronix.com/celular-infinix-gt50-pro-256gb-5g-abismo-negro-ram-12gb/p/4894947119767",
+    "fecha": "2026-12-24",
+    "nota": "Ficha de la tienda: 12 GB RAM + 256 GB. Mismo precio en todos los colores. El catálogo no indica memoria; esta es la versión de 12 GB + 256 GB."
+   }
+  ],
+  "notas": "Specs tomadas de la pestaña Especificaciones del sitio oficial de Infinix Colombia (los datos se cargan por JavaScript). El catálogo no indica memoria ('Única'): el sitio oficial lista 12 GB + 256 GB y 12 GB + 512 GB; Alkosto y Ktronix venden 12/256, que es la versión usada para la referencia de precio; confirmar cuál tiene Tesky. GSMArena indica batería de 6.150 o 6.500 mAh según región; el sitio colombiano y Alkosto indican 6.150 mAh. La ficha de Alkosto dice IP65, el sitio oficial IP64. Imagen oficial con los tres colores (fondo transparente)."
+ },
+ {
+  "handle": "infinix-note-60-pro",
+  "encontrado": true,
+  "nombre_oficial": "Infinix NOTE 60 Pro",
+  "specs": {
+   "pantalla": "6,78 pulgadas AMOLED, 144 Hz",
+   "bateria": "6.000 mAh",
+   "carga": "90 W (inalámbrica de 30 W)",
+   "camara": "50 MP",
+   "camara_frontal": "13 MP",
+   "red": "5G",
+   "procesador": "Qualcomm Snapdragon 7s Gen 4",
+   "sistema": "XOS 16 (Android 16)",
+   "resistencia": "IP64",
+   "sim": "Dual SIM (2 nano SIM)"
+  },
+  "fuente_specs": "https://co.infinixmobility.com/note-60-pro",
+  "descripcion": "Celular 5G con pantalla AMOLED de 6,78 pulgadas a 144 Hz y procesador Qualcomm Snapdragon 7s Gen 4. Tiene cámara principal de 50 MP, cámara frontal de 13 MP, batería de 6.000 mAh con carga de 90 W y certificación IP64.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/infinix-note-60-pro.webp",
+   "url": "https://global.pro.infinixmobility.com/media/wysiwyg/x6878_note60pro_family-new.webp",
+   "pagina": "https://co.infinixmobility.com/note-60-pro",
+   "ancho": 800,
+   "alto": 800,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "16/256 GB",
+    "tienda": "Alkosto",
+    "precio": 1799050,
+    "url": "https://www.alkosto.com/celular-infinix-note-60-pro-256gb-5g-naranja-solar-ram-8gb/p/4894947114403",
+    "fecha": "2026-12-24",
+    "nota": "Ficha de la tienda: 8 GB RAM + 256 GB. Precio igual en los colores disponibles (2 de 5 colores con existencias). El sitio oficial describe esta versión como 8 GB de RAM + 8 GB de RAM extendida + 256 GB; el '16/256' del catálogo corresponde a esa suma."
+   },
+   {
+    "variante": "16/256 GB",
+    "tienda": "Ktronix",
+    "precio": 1799050,
+    "url": "https://www.ktronix.com/celular-infinix-note-60-pro-256gb-5g-naranja-solar-ram-8gb/p/4894947114403",
+    "fecha": "2026-12-24",
+    "nota": "Ficha de la tienda: 8 GB RAM + 256 GB. Precio igual en los colores disponibles (2 de 5 colores con existencias). El sitio oficial describe esta versión como 8 GB de RAM + 8 GB de RAM extendida + 256 GB; el '16/256' del catálogo corresponde a esa suma."
+   }
+  ],
+  "notas": "Specs del sitio oficial de Infinix Colombia. El '16/256' del catálogo es 8 GB de RAM física + 8 GB de RAM extendida (el sitio oficial lista 8+8+256 y 12+12+256); las tiendas lo publican como 8 GB RAM. GSMArena indica 6.000 o 6.500 mAh según región y añade eSIM; el sitio colombiano indica 6.000 mAh y 2 nano SIM. Imagen oficial con todos los colores (fondo transparente)."
+ },
+ {
+  "handle": "infinix-note-edge-5g",
+  "encontrado": true,
+  "nombre_oficial": "Infinix NOTE Edge",
+  "specs": {
+   "pantalla": "6,78 pulgadas AMOLED, 120 Hz",
+   "bateria": "6.150 mAh",
+   "carga": "45 W",
+   "camara": "50 MP",
+   "camara_frontal": "13 MP",
+   "red": "5G",
+   "procesador": "MediaTek Dimensity 7100",
+   "sistema": "XOS 16 (Android 16)",
+   "resistencia": "IP65",
+   "sim": "Dual SIM (2 nano SIM)"
+  },
+  "fuente_specs": "https://co.infinixmobility.com/NOTE-Edge",
+  "descripcion": "Celular 5G con pantalla AMOLED de 6,78 pulgadas a 120 Hz y procesador MediaTek Dimensity 7100. Tiene cámara principal de 50 MP, cámara frontal de 13 MP, batería de 6.150 mAh con carga de 45 W y certificación IP65.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/infinix-note-edge-5g.webp",
+   "url": "https://global.pro.infinixmobility.com/media/wysiwyg/x6887_note_edge_family_1_.webp",
+   "pagina": "https://co.infinixmobility.com/NOTE-Edge",
+   "ancho": 1000,
+   "alto": 1000,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "16/256 GB",
+    "tienda": "Alkosto",
+    "precio": 999050,
+    "url": "https://www.alkosto.com/celular-infinix-note-edge-256gb-5g-negro-sombra-ram-8gb/p/4894947111150",
+    "fecha": "2026-12-24",
+    "nota": "Ficha de la tienda: 8 GB RAM + 256 GB. Mismo precio en todos los colores. El sitio oficial describe esta versión como 8 GB de RAM + 8 GB de RAM extendida + 256 GB; el '16/256' del catálogo corresponde a esa suma."
+   },
+   {
+    "variante": "16/256 GB",
+    "tienda": "Ktronix",
+    "precio": 999050,
+    "url": "https://www.ktronix.com/celular-infinix-note-edge-256gb-5g-negro-sombra-ram-8gb/p/4894947111150",
+    "fecha": "2026-12-24",
+    "nota": "Ficha de la tienda: 8 GB RAM + 256 GB. Mismo precio en todos los colores. El sitio oficial describe esta versión como 8 GB de RAM + 8 GB de RAM extendida + 256 GB; el '16/256' del catálogo corresponde a esa suma."
+   }
+  ],
+  "notas": "Specs del sitio oficial de Infinix Colombia. El '16/256' del catálogo es 8 GB de RAM física + 8 GB de RAM extendida (única configuración de 256 GB en el sitio oficial); las tiendas lo publican como 8 GB RAM. La ficha de Alkosto dice IP64 y GSMArena 6.500 mAh; el sitio oficial colombiano indica IP65 y 6.150 mAh. Imagen oficial con varios colores (fondo transparente)."
+ },
+ {
+  "handle": "infinix-hot-70",
+  "encontrado": true,
+  "nombre_oficial": "Infinix HOT 70",
+  "specs": {
+   "pantalla": "6,78 pulgadas LCD IPS, 120 Hz",
+   "bateria": "5.600 mAh",
+   "carga": "45 W",
+   "camara": "50 MP",
+   "camara_frontal": "8 MP",
+   "red": "4G",
+   "procesador": "MediaTek Helio G100 Ultimate",
+   "sistema": "XOS 16 (Android 16)",
+   "resistencia": "IP65",
+   "sim": "Dual SIM (2 nano SIM) + microSD"
+  },
+  "fuente_specs": "https://co.infinixmobility.com/hot-70",
+  "descripcion": "Celular 4G con pantalla LCD IPS de 6,78 pulgadas a 120 Hz y procesador MediaTek Helio G100 Ultimate. Tiene cámara principal de 50 MP, cámara frontal de 8 MP, batería de 5.600 mAh con carga de 45 W y certificación IP65.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/infinix-hot-70.png",
+   "url": "https://global.pro.infinixmobility.com/media/wysiwyg/X6895_X6895B_HOT70_Family_series_Base_4.webp",
+   "pagina": "https://co.infinixmobility.com/hot-70",
+   "ancho": 800,
+   "alto": 801,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [],
+  "notas": "Specs del sitio oficial de Infinix Colombia. SIN referencias de precio: no se pudo confirmar a qué memoria real corresponde el '8' del catálogo. El sitio oficial lista 6+6 y 8+8 GB (RAM + RAM extendida) con 128 y 256 GB, pero en Colombia lo que más se vende es 4 GB + 4 GB extendida. Precios vistos hoy (24-12-2026) que NO se registraron por esa duda: Alkosto y Ktronix, 256 GB con 4 GB RAM, $749.050 (antes $1.049.050); Falabella (vendido por Falabella), 256 GB con 4 GB RAM, $749.900; Homecenter en Falabella, 128 GB con 4+4 GB, $728.900 y 256 GB con 4+4 GB, $794.900; Hunter Store en Falabella, '8+256GB', $949.900. Si el '8' de Tesky es 4+4, la referencia es Alkosto $749.050. La ficha de Alkosto dice IP64 y GSMArena 6.000 mAh; el sitio colombiano indica IP65 y 5.600 mAh. El archivo de imagen se sirve con extensión .webp pero su contenido es PNG, por eso se guardó como .png."
+ },
+ {
+  "handle": "infinix-hot-70-pro-5g",
+  "encontrado": true,
+  "nombre_oficial": "Infinix HOT 70 Pro 5G+",
+  "specs": {
+   "pantalla": "6,76 pulgadas LCD, 144 Hz",
+   "bateria": "5.600 mAh",
+   "carga": "45 W",
+   "camara": "50 MP",
+   "camara_frontal": "8 MP",
+   "red": "5G",
+   "procesador": "MediaTek Dimensity 7100 5G",
+   "sistema": "XOS 16 (Android 16)",
+   "resistencia": "IP68",
+   "sim": "Dual SIM (2 nano SIM) + microSD"
+  },
+  "fuente_specs": "https://www.infinixmobility.com/hot-70-pro-5g%2B",
+  "descripcion": "Celular 5G con pantalla LCD de 6,76 pulgadas a 144 Hz y procesador MediaTek Dimensity 7100 5G. Tiene cámara principal de 50 MP, cámara frontal de 8 MP, batería de 5.600 mAh con carga de 45 W y certificación IP68.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/infinix-hot-70-pro-5g.png",
+   "url": "https://global.pro.infinixmobility.com/media/wysiwyg/20260714-181606.png",
+   "pagina": "https://www.infinixmobility.com/hot-70-pro-5g%2B",
+   "ancho": 800,
+   "alto": 801,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "16/256 GB",
+    "tienda": "Falabella",
+    "precio": 1232900,
+    "url": "https://www.falabella.com.co/falabella-co/product/157753716/celular-infinix-hot-70-pro-5g-256gb-8gb-ram",
+    "fecha": "2026-12-24",
+    "nota": "Vendido por un tercero (Celbeeper SAS) en el marketplace de Falabella. Publicado como 8 GB RAM + 256 GB; se toma como equivalente al '16/256' del catálogo (8 GB + 8 GB extendida), supuesto por confirmar. Precio tachado $1.430.000."
+   }
+  ],
+  "notas": "Specs del sitio oficial global de Infinix (página HOT 70 Pro 5G+); en el sitio de Colombia solo aparece la 'HOT 70 Pro 5G+ Free Fire Edition' (https://co.infinixmobility.com/HOT-70-Pro-5G%2B-Free-Fire-Edition) con las mismas specs. Batería: la página global dice '6000mAh / 5600mAh'; la página colombiana y Alkosto dicen 5.600 mAh, que es el valor usado. Memoria: el sitio oficial lista 128 GB con 6 u 8 GB de RAM y 256 GB con 8 GB de RAM (+ RAM extendida); el '16/256' del catálogo se interpretó como 8 GB + 8 GB extendida. OJO: Alkosto y Ktronix solo venden 256 GB con 6 GB de RAM a $999.050 (antes $1.699.050), que NO se registró por ser otra memoria; si Tesky vende en realidad la de 6 GB, esa es la referencia correcta. Las tiendas lo llaman 'Hot 70 Pro 5G' sin el '+'. Imagen oficial con todos los colores (fondo transparente)."
+ },
+ {
+  "handle": "infinix-smart-20",
+  "encontrado": true,
+  "nombre_oficial": "Infinix SMART 20",
+  "specs": {
+   "pantalla": "6,78 pulgadas LCD IPS, 120 Hz",
+   "bateria": "5.200 mAh",
+   "carga": "15 W",
+   "camara": "8 MP",
+   "camara_frontal": "8 MP",
+   "red": "4G",
+   "procesador": "MediaTek Helio G81 Ultimate",
+   "sistema": "XOS 16 (Android 16)",
+   "resistencia": "IP64",
+   "sim": "Dual SIM (2 nano SIM) + microSD"
+  },
+  "fuente_specs": "https://www.infinixmobility.com/smart-20",
+  "descripcion": "Celular 4G con pantalla LCD IPS de 6,78 pulgadas a 120 Hz y procesador MediaTek Helio G81 Ultimate. Tiene cámara principal de 8 MP, cámara frontal de 8 MP, batería de 5.200 mAh con carga de 15 W y certificación IP64.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/infinix-smart-20.webp",
+   "url": "https://global.pro.infinixmobility.com/media/wysiwyg/X6840_X6840B_SMART_20_Base_4.webp",
+   "pagina": "https://www.infinixmobility.com/smart-20",
+   "ancho": 1000,
+   "alto": 1000,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "64 GB",
+    "tienda": "Falabella",
+    "precio": 500000,
+    "url": "https://www.falabella.com.co/falabella-co/product/157411606/infinix-smart-20-464gb-negro",
+    "fecha": "2026-12-24",
+    "nota": "Vendido por un tercero (Celulander) en el marketplace de Falabella. Publicado como 4 GB RAM + 64 GB. Precio tachado $580.000."
+   },
+   {
+    "variante": "4/128 GB",
+    "tienda": "Alkosto",
+    "precio": 549050,
+    "url": "https://www.alkosto.com/celular-infinix-smart-20-128gb-4g-negro-sombra-ram-4gb/p/4894947116537",
+    "fecha": "2026-12-24",
+    "nota": "Ficha de la tienda: 4 GB RAM + 128 GB. Mismo precio en todos los colores."
+   },
+   {
+    "variante": "4/128 GB",
+    "tienda": "Ktronix",
+    "precio": 549050,
+    "url": "https://www.ktronix.com/celular-infinix-smart-20-128gb-4g-negro-sombra-ram-4gb/p/4894947116537",
+    "fecha": "2026-12-24",
+    "nota": "Ficha de la tienda: 4 GB RAM + 128 GB. Mismo precio en todos los colores."
+   }
+  ],
+  "notas": "Specs del sitio oficial global de Infinix (el modelo no tiene página en el sitio de Colombia). El sitio oficial indica carga de 15 W con cargador de 10 W incluido, y solo lista 64 GB + 4 GB y 128 GB + 4 GB (RAM ampliable hasta 8 GB): la variante '8/256 GB' del catálogo NO aparece en el sitio oficial ni en GSMArena, y no se registró precio para ella. En el marketplace de Falabella hay un 'Smart 20 4+256GB' de Viva Tu Crédito a $789.900 (no registrado: no se pudo confirmar que sea la misma memoria que el '8/256' del catálogo; conviene revisar esa variante). Otros precios vistos hoy para 4/128: Falabella (vendido por Falabella) $549.900. Para 64 GB la única oferta encontrada es de un vendedor tercero; Alkosto y Ktronix no venden la de 64 GB. Imagen oficial con los cuatro colores (fondo transparente)."
+ },
+ {
+  "handle": "tecno-spark-go-3",
+  "encontrado": true,
+  "nombre_oficial": "TECNO SPARK Go 3",
+  "specs": {
+   "pantalla": "6,75 pulgadas LCD IPS, 120 Hz",
+   "bateria": "5.000 mAh",
+   "carga": "15 W",
+   "camara": "13 MP",
+   "camara_frontal": "8 MP",
+   "red": "4G",
+   "procesador": "Unisoc T7250",
+   "sistema": "Android 15",
+   "resistencia": "IP64",
+   "sim": "Dual SIM"
+  },
+  "fuente_specs": "https://www.tecno.com/co/phones/tech-specs/techspecs/spark-go-3/",
+  "descripcion": "Celular 4G con pantalla LCD IPS de 6,75 pulgadas a 120 Hz y procesador Unisoc T7250. Tiene cámara principal de 13 MP, cámara frontal de 8 MP, batería de 5.000 mAh con carga de 15 W y certificación IP64.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/tecno-spark-go-3.png",
+   "url": "https://d13pvy8xd75yde.cloudfront.net/global/sparkgo3-pop20/800%2A800/KN3-%E6%B7%B1%E8%93%9D%E8%89%B2.png",
+   "pagina": "https://www.tecno.com/co/phones/tech-specs/techspecs/spark-go-3/",
+   "ancho": 800,
+   "alto": 800,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "4/64 GB",
+    "tienda": "Alkosto",
+    "precio": 999900,
+    "url": "https://www.alkosto.com/celular-tecno-spark-go3-64gb-4g-negro/p/4894947105265",
+    "fecha": "2026-12-24",
+    "nota": "Ficha de la tienda: 4 GB RAM + 64 GB. Producto agotado en todos los colores; el precio mostrado es el de lista, sin oferta."
+   },
+   {
+    "variante": "4/64 GB",
+    "tienda": "Ktronix",
+    "precio": 999900,
+    "url": "https://www.ktronix.com/celular-tecno-spark-go3-64gb-4g-negro/p/4894947105265",
+    "fecha": "2026-12-24",
+    "nota": "Ficha de la tienda: 4 GB RAM + 64 GB. Producto agotado en todos los colores; el precio mostrado es el de lista, sin oferta."
+   },
+   {
+    "variante": "4/128 GB",
+    "tienda": "Alkosto",
+    "precio": 599050,
+    "url": "https://www.alkosto.com/celular-tecno-spark-go3-128gb-4g-negro-ram-4gb-bateria/p/4894947105272",
+    "fecha": "2026-12-24",
+    "nota": "Ficha de la tienda: 4 GB RAM + 128 GB. Mismo precio en todos los colores."
+   },
+   {
+    "variante": "4/128 GB",
+    "tienda": "Ktronix",
+    "precio": 599050,
+    "url": "https://www.ktronix.com/celular-tecno-spark-go3-128gb-4g-negro-ram-4gb-bateria/p/4894947105272",
+    "fecha": "2026-12-24",
+    "nota": "Ficha de la tienda: 4 GB RAM + 128 GB. Mismo precio en todos los colores."
+   }
+  ],
+  "notas": "Specs del sitio oficial de TECNO Colombia (pantalla, cámaras, batería, carga, procesador, Android 15). El sitio oficial no indica tipo de panel, IP ni SIM: 'LCD IPS', 'IP64' y 'Dual SIM' se tomaron de GSMArena (https://www.gsmarena.com/tecno_spark_go_3-14420.php) y coinciden con la ficha de Alkosto. GSMArena y Alkosto dan 6,74 pulgadas; el sitio oficial 6,75. La versión de 64 GB está agotada en Alkosto y Ktronix y muestra precio de lista ($999.900) sin oferta, más alto que la de 128 GB en oferta ($599.050): no sirve como comparación de mercado. Imagen oficial en color azul, frente y reverso (fondo transparente)."
+ },
+ {
+  "handle": "tecno-spark-50",
+  "encontrado": true,
+  "nombre_oficial": "TECNO SPARK 50",
+  "specs": {
+   "pantalla": "6,78 pulgadas LCD IPS, 120 Hz",
+   "bateria": "6.700 mAh",
+   "carga": "18 W",
+   "camara": "50 MP",
+   "camara_frontal": "8 MP",
+   "red": "4G",
+   "procesador": "MediaTek Helio G81",
+   "sistema": "Android 16",
+   "resistencia": "IP64",
+   "sim": "Dual SIM"
+  },
+  "fuente_specs": "https://www.tecno.com/co/phones/tech-specs/techspecs/spark-50/",
+  "descripcion": "Celular 4G con pantalla LCD IPS de 6,78 pulgadas a 120 Hz y procesador MediaTek Helio G81. Tiene cámara principal de 50 MP, cámara frontal de 8 MP, batería de 6.700 mAh con carga de 18 W y certificación IP64.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/tecno-spark-50.png",
+   "url": "https://d13pvy8xd75yde.cloudfront.net/global/spark50_kn4_kn4n/800%2A800/halo-blue.png",
+   "pagina": "https://www.tecno.com/co/phones/tech-specs/techspecs/spark-50/",
+   "ancho": 800,
+   "alto": 800,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [],
+  "notas": "Specs del sitio oficial de TECNO Colombia; IP64 sale de la página de producto oficial (https://www.tecno.com/co/phones/product-detail/product/spark-50/); 'LCD IPS' y 'Dual SIM' de GSMArena (https://www.gsmarena.com/tecno_spark_50_4g-14596.php; Alkosto habla de bandeja híbrida SIM + memoria). BATERÍA dudosa: la ficha técnica oficial colombiana y Alkosto dicen 6.700 mAh (valor usado); la página de producto oficial y GSMArena dicen 7.000 mAh. SIN referencias de precio: la ficha oficial colombiana solo lista 256 GB + 12 GB (4 GB de RAM física + 8 GB ampliada) y Alkosto/Ktronix lo venden como 4 GB RAM + 256 GB a $799.050 (antes $1.399.050; color rosado agotado). No se pudo confirmar que el '8/256' del catálogo sea esa misma versión (GSMArena lista también una de 8 GB reales), por eso no se registró; si Tesky vende la de 4 GB físicos, la referencia es $799.050. Imagen oficial en azul, frente y reverso (fondo transparente)."
+ },
+ {
+  "handle": "tecno-spark-50-5g",
+  "encontrado": true,
+  "nombre_oficial": "TECNO SPARK 50 5G",
+  "specs": {
+   "pantalla": "6,78 pulgadas LCD IPS, 120 Hz",
+   "bateria": "6.150 mAh",
+   "carga": "45 W",
+   "camara": "50 MP",
+   "camara_frontal": "8 MP",
+   "red": "5G",
+   "procesador": "MediaTek Dimensity 6400 5G+",
+   "sistema": "Android 16",
+   "resistencia": "IP64",
+   "sim": "Dual SIM"
+  },
+  "fuente_specs": "https://www.tecno.com/co/phones/tech-specs/techspecs/spark-50-5g/",
+  "descripcion": "Celular 5G con pantalla LCD IPS de 6,78 pulgadas a 120 Hz y procesador MediaTek Dimensity 6400 5G+. Tiene cámara principal de 50 MP, cámara frontal de 8 MP, batería de 6.150 mAh con carga de 45 W y certificación IP64.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/tecno-spark-50-5g.png",
+   "url": "https://d13pvy8xd75yde.cloudfront.net/global/spark-50-5g_kn8/800%2A800/KN8-%E7%BB%AE%E5%A2%83%E7%B4%AB.png",
+   "pagina": "https://www.tecno.com/co/phones/tech-specs/techspecs/spark-50-5g/",
+   "ancho": 800,
+   "alto": 800,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "8/256 GB",
+    "tienda": "Alkosto",
+    "precio": 989050,
+    "url": "https://www.alkosto.com/celular-tecno-spark-50-256gb-5g-negro-ram-8gb-bateria/p/4894947118678",
+    "fecha": "2026-12-24",
+    "nota": "Ficha de la tienda: 8 GB RAM + 256 GB. Precio igual en los colores disponibles (3 de 5 colores con existencias). El sitio oficial lo describe como 256 GB + 24 GB (8 GB de RAM + 16 GB de RAM extendida)."
+   },
+   {
+    "variante": "8/256 GB",
+    "tienda": "Ktronix",
+    "precio": 989050,
+    "url": "https://www.ktronix.com/celular-tecno-spark-50-256gb-5g-negro-ram-8gb-bateria/p/4894947118678",
+    "fecha": "2026-12-24",
+    "nota": "Ficha de la tienda: 8 GB RAM + 256 GB. Precio igual en los colores disponibles (3 de 5 colores con existencias). El sitio oficial lo describe como 256 GB + 24 GB (8 GB de RAM + 16 GB de RAM extendida)."
+   }
+  ],
+  "notas": "Specs del sitio oficial de TECNO Colombia; IP64 sale de la página de producto oficial (https://www.tecno.com/co/phones/product-detail/product/spark-50-5g/); 'LCD IPS' y 'Dual SIM' de GSMArena (https://www.gsmarena.com/tecno_spark_50_5g-14566.php). BATERÍA dudosa: la ficha técnica oficial colombiana y Alkosto dicen 6.150 mAh (valor usado); la página de producto oficial y GSMArena dicen 6.500 mAh. Imagen oficial en púrpura, frente y reverso (fondo transparente)."
+ },
+ {
+  "handle": "tecno-pova-slim-5g",
+  "encontrado": true,
+  "nombre_oficial": "TECNO POVA Slim 5G",
+  "specs": {
+   "pantalla": "6,78 pulgadas AMOLED, 144 Hz",
+   "bateria": "5.160 mAh",
+   "carga": "45 W",
+   "camara": "50 MP",
+   "camara_frontal": "13 MP",
+   "red": "5G",
+   "procesador": "MediaTek Dimensity 6400 5G+",
+   "sistema": "Android 15",
+   "resistencia": "IP64",
+   "sim": "Nano SIM"
+  },
+  "fuente_specs": "https://www.tecno.com/co/phones/tech-specs/techspecs/pova-slim-5g/",
+  "descripcion": "Celular 5G con pantalla AMOLED de 6,78 pulgadas a 144 Hz y procesador MediaTek Dimensity 6400 5G+. Tiene cámara principal de 50 MP, cámara frontal de 13 MP, batería de 5.160 mAh con carga de 45 W y certificación IP64.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/tecno-pova-slim-5g.png",
+   "url": "https://d13pvy8xd75yde.cloudfront.net/global/phones/km9/%E8%93%9D%E8%89%B2.png",
+   "pagina": "https://www.tecno.com/co/phones/tech-specs/techspecs/pova-slim-5g/",
+   "ancho": 800,
+   "alto": 800,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "16/256 GB",
+    "tienda": "Falabella",
+    "precio": 993900,
+    "url": "https://www.falabella.com.co/falabella-co/product/155250954/tecno-pova-slim-5g-256-gb-rom-8-gb-ram-50-mp-6-78-amoled",
+    "fecha": "2026-12-24",
+    "nota": "Vendido por un tercero (Aquishopco) en el marketplace de Falabella. Publicado como 8 GB RAM + 256 GB; el sitio oficial de TECNO Colombia describe esta versión como 256 GB + 16 GB (8 GB de RAM + 8 GB de RAM extendida), que es el '16/256' del catálogo. Precio con tarjeta CMR $943.900; precio tachado $1.499.900."
+   }
+  ],
+  "notas": "Specs del sitio oficial de TECNO Colombia; el tamaño de pantalla (6,78) e IP64 salen de la página de producto oficial (https://www.tecno.com/co/phones/product-detail/product/pova-slim-5g/); la SIM ('Nano-SIM', una sola) es de GSMArena (https://www.gsmarena.com/tecno_pova_slim_5g-14111.php) y conviene verificarla. El '16/256' del catálogo es 8 GB de RAM física + 8 GB extendida (única configuración en el sitio colombiano). No está en Alkosto, Ktronix ni Alkomprar. En Falabella solo lo venden terceros: además de la referencia registrada, vistos hoy $1.047.990 (724 Distribuciones), $1.049.900 (Haru Group) y $1.189.900 (Maeko Shop). Éxito lo vende pero su página devolvió error 403 y no se pudo leer. Imagen oficial en azul, frente y reverso (fondo transparente)."
+ },
+ {
+  "handle": "tecno-pova-curve-2-5g",
+  "encontrado": true,
+  "nombre_oficial": "TECNO POVA Curve 2 5G",
+  "specs": {
+   "pantalla": "6,78 pulgadas AMOLED curva, 144 Hz",
+   "bateria": "8.000 mAh",
+   "carga": "45 W",
+   "camara": "50 MP",
+   "camara_frontal": "13 MP",
+   "red": "5G",
+   "procesador": "MediaTek Dimensity 7100 5G",
+   "sistema": "HiOS 16 (Android 16)",
+   "resistencia": "IP64",
+   "sim": "Dual SIM"
+  },
+  "fuente_specs": "https://www.tecno.com/co/phones/tech-specs/techspecs/pova-curve-2-5g/",
+  "descripcion": "Celular 5G con pantalla AMOLED curva de 6,78 pulgadas a 144 Hz y procesador MediaTek Dimensity 7100 5G. Tiene cámara principal de 50 MP, cámara frontal de 13 MP, batería de 8.000 mAh con carga de 45 W y certificación IP64.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/tecno-pova-curve-2-5g.png",
+   "url": "https://d13pvy8xd75yde.cloudfront.net/ph/1.png",
+   "pagina": "https://www.tecno.com/co/phones/tech-specs/techspecs/pova-curve-2-5g/",
+   "ancho": 800,
+   "alto": 800,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [
+   {
+    "variante": "16/256 GB",
+    "tienda": "Alkosto",
+    "precio": 1151050,
+    "url": "https://www.alkosto.com/celular-tecno-pova-curve2-256gb-5g-gris-ram-8gb-bateria/p/4894947116698",
+    "fecha": "2026-12-24",
+    "nota": "Ficha de la tienda: 8 GB RAM + 256 GB. Mismo precio en todos los colores. El sitio oficial describe esta versión como 8 GB de RAM + 8 GB de RAM extendida + 256 GB; el '16/256' del catálogo corresponde a esa suma."
+   },
+   {
+    "variante": "16/256 GB",
+    "tienda": "Ktronix",
+    "precio": 1151050,
+    "url": "https://www.ktronix.com/celular-tecno-pova-curve2-256gb-5g-gris-ram-8gb-bateria/p/4894947116698",
+    "fecha": "2026-12-24",
+    "nota": "Ficha de la tienda: 8 GB RAM + 256 GB. Mismo precio en todos los colores. El sitio oficial describe esta versión como 8 GB de RAM + 8 GB de RAM extendida + 256 GB; el '16/256' del catálogo corresponde a esa suma."
+   }
+  ],
+  "notas": "Specs del sitio oficial de TECNO Colombia. El sitio oficial no indica IP ni SIM: 'IP64' y 'Dual SIM' se tomaron de GSMArena (https://www.gsmarena.com/tecno_pova_curve_2_5g-14384.php) y coinciden con la ficha de Alkosto. El '16/256' del catálogo es 8 GB de RAM física + 8 GB extendida, según el sitio oficial colombiano. Imagen oficial, frente y reverso (fondo transparente)."
+ },
+ {
+  "handle": "tecno-camon-50-pro-5g",
+  "encontrado": true,
+  "nombre_oficial": "TECNO CAMON 50 Pro 5G",
+  "specs": {
+   "pantalla": "6,78 pulgadas AMOLED, 144 Hz",
+   "bateria": "6.500 mAh",
+   "carga": "45 W",
+   "camara": "50 MP",
+   "camara_frontal": "50 MP",
+   "red": "5G",
+   "procesador": "MediaTek Dimensity 7400 Ultimate",
+   "sistema": "HiOS 16 (Android 16)",
+   "resistencia": "IP68 / IP69K",
+   "sim": "Dual SIM"
+  },
+  "fuente_specs": "https://www.gsmarena.com/tecno_camon_50_pro_5g-14538.php",
+  "descripcion": "Celular 5G con pantalla AMOLED de 6,78 pulgadas a 144 Hz y procesador MediaTek Dimensity 7400 Ultimate. Tiene cámara principal de 50 MP, cámara frontal de 50 MP, batería de 6.500 mAh con carga de 45 W y certificación IP68 / IP69K.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/tecno-camon-50-pro-5g.png",
+   "url": "https://d13pvy8xd75yde.cloudfront.net/camon/CN7C-%E6%9C%88%E5%BD%B1%E9%BB%91.png",
+   "pagina": "https://www.tecno.com/co/phones/product-list/camon",
+   "ancho": 800,
+   "alto": 800,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [],
+  "notas": "VERIFICAR CON TESKY QUÉ VERSIÓN VENDE. El sitio oficial de TECNO (Colombia y global) solo tiene la página 'CAMON 50 Pro', que es la versión 4G: Helio G200 Ultimate, 6.150 mAh, carga de 45 W, cámara frontal de 32 MP, IP69K/IP69/IP68, 256 GB + 16 GB (8+8) (https://www.tecno.com/co/phones/tech-specs/techspecs/camon-50-pro/). La versión 5G existe según GSMArena (modelo CN7c) y de ahí salen estas specs; no hay página oficial de la 5G en Colombia. Si Tesky vende la 4G hay que cambiar red, procesador, batería y cámara frontal por los valores anteriores. La imagen viene del CDN oficial de TECNO (archivo 'CN7C', el código de modelo de la 5G según GSMArena; se usa como miniatura de la categoría CAMON en el sitio colombiano); la 4G (cn5c) se ve casi igual y su imagen oficial está en https://d13pvy8xd75yde.cloudfront.net/camon/cn5c-%E6%9C%88%E5%BD%B1%E9%BB%91.png. SIN referencias de precio: no está en Alkosto, Ktronix ni Alkomprar (solo Camon 50 Ultra). En Falabella hay un 'Camon 50 Pro 8GB 256GB' de un tercero (Marketplace Ten) a $1.349.900, pero su ficha mezcla datos (dice 4G, Dimensity 7400 Ultimate y 6.150 mAh) y no se pudo confirmar que sea la 5G, así que no se registró."
+ },
+ {
+  "handle": "tecno-pova-8-pro-lamborghini",
+  "encontrado": true,
+  "nombre_oficial": "TECNO POVA 8 Pro 5G Tonino Lamborghini Limited Edition",
+  "specs": {
+   "pantalla": "6,78 pulgadas AMOLED, 144 Hz",
+   "bateria": "6.500 mAh",
+   "carga": "45 W",
+   "camara": "50 MP",
+   "camara_frontal": "13 MP",
+   "red": "5G",
+   "procesador": "MediaTek Dimensity 7400 Ultimate 5G",
+   "sistema": "HiOS 16 (Android 16)",
+   "resistencia": "IP69K / IP69 / IP68 / IP66",
+   "sim": null
+  },
+  "fuente_specs": "https://www.tecno.com/co/phones/tech-specs/techspecs/pova-8-pro-5g-tonino-lamborghini-limited-edition/",
+  "descripcion": "Celular 5G con pantalla AMOLED de 6,78 pulgadas a 144 Hz y procesador MediaTek Dimensity 7400 Ultimate 5G. Tiene cámara principal de 50 MP, cámara frontal de 13 MP, batería de 6.500 mAh con carga de 45 W y certificaciones IP69K, IP69, IP68 e IP66.",
+  "imagen": {
+   "archivo": "data/imagenes/originales/tecno-pova-8-pro-lamborghini.png",
+   "url": "https://d13pvy8xd75yde.cloudfront.net/global/phones/pova-8-pro-5g-tonini-lamborghini-limited-edition/pova-8-pro-5g-tonini-lamborghini-limited-edition.png",
+   "pagina": "https://www.tecno.com/co/phones/product-detail/product/pova-8-pro-5g-tonino-lamborghini-limited-edition/",
+   "ancho": 800,
+   "alto": 800,
+   "fondo": "transparente"
+  },
+  "referencias_precio": [],
+  "notas": "Specs del sitio oficial de TECNO Colombia; las certificaciones IP salen de la página de producto oficial (https://www.tecno.com/co/phones/product-detail/product/pova-8-pro-5g-tonino-lamborghini-limited-edition/). El sitio oficial no indica la SIM de esta edición (GSMArena da Nano-SIM + Nano-SIM para el POVA 8 Pro estándar, no confirmado para la edición Lamborghini). El '16/256' del catálogo es 8 GB de RAM física + 8 GB extendida, única configuración en el sitio colombiano. SIN referencias de precio: no está en Alkosto, Ktronix, Alkomprar ni Falabella. La búsqueda web mostró publicaciones en Mercado Libre Colombia entre $1.609.900 y $1.625.000, pero Mercado Libre pidió inicio de sesión y no se pudo abrir la página ni confirmar que sea tienda oficial, así que no se registraron. Imagen oficial, frente y reverso, con el logo Tonino Lamborghini propio del equipo (fondo transparente)."
+ }
+]

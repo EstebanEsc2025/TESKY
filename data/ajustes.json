@@ -1,0 +1,78 @@
+{
+ "_nota": "Ajustes manuales sobre la lista de la tienda, con su razón. Los revisa el dueño.",
+ "titulos": {
+  "zte-blade-a57-pro-5g": "ZTE Blade A57 Pro",
+  "xiaomi-redmi-pad-2": "Xiaomi Redmi Pad 2 (tablet)"
+ },
+ "etiquetas": {
+  "zte-blade-a57-pro-5g": {
+   "8/128 GB": "128 GB · 8 GB RAM (incluye ampliada)"
+  },
+  "zte-nubia-music-2": {
+   "8/256 GB": "256 GB · 8 GB RAM (incluye ampliada)"
+  },
+  "zte-blade-v80-max": {
+   "20/256 GB": "256 GB · 20 GB RAM (incluye ampliada)"
+  },
+  "zte-blade-v80-pro": {
+   "20/256 GB": "256 GB · 20 GB RAM (incluye ampliada)"
+  },
+  "zte-nubia-focus-5g": {
+   "20/256 GB": "256 GB · 20 GB RAM (incluye ampliada)"
+  },
+  "zte-nubia-neo-3-5g": {
+   "20/256 GB": "256 GB · 20 GB RAM (incluye ampliada)"
+  },
+  "zte-nubia-air": {
+   "20/256 GB": "256 GB · 20 GB RAM (incluye ampliada)"
+  },
+  "zte-nubia-neo-5-5g": {
+   "20/256 GB": "256 GB · 20 GB RAM (incluye ampliada)"
+  },
+  "zte-nubia-focus-2-ultra-5g": {
+   "20/256 GB": "256 GB · 20 GB RAM (incluye ampliada)"
+  },
+  "xiaomi-redmi-15c": {
+   "16/256 GB": "256 GB · 16 GB RAM (incluye ampliada)"
+  },
+  "infinix-note-60-pro": {
+   "16/256 GB": "256 GB · 16 GB RAM (incluye ampliada)"
+  },
+  "infinix-note-edge-5g": {
+   "16/256 GB": "256 GB · 16 GB RAM (incluye ampliada)"
+  },
+  "infinix-hot-70-pro-5g": {
+   "16/256 GB": "256 GB · 16 GB RAM (incluye ampliada)"
+  },
+  "tecno-pova-slim-5g": {
+   "16/256 GB": "256 GB · 16 GB RAM (incluye ampliada)"
+  },
+  "tecno-pova-curve-2-5g": {
+   "16/256 GB": "256 GB · 16 GB RAM (incluye ampliada)"
+  },
+  "tecno-pova-8-pro-lamborghini": {
+   "16/256 GB": "256 GB · 16 GB RAM (incluye ampliada)"
+  }
+ },
+ "dudas": {
+  "zte-blade-a57-pro-5g": "La lista dice 5G, pero todas las fuentes lo venden como 4G con 4 GB de RAM física. Se publicó sin '5G' en el nombre.",
+  "xiaomi-redmi-17": "La versión 8/128 GB no figura en Xiaomi Colombia (hay 4/128, 4/256 y 6/256); puede ser 4/128 con RAM ampliada.",
+  "xiaomi-redmi-15c": "16/256 GB no existe como RAM física: la versión oficial es 8 + 256 GB con RAM ampliada hasta 16 GB.",
+  "xiaomi-redmi-note-17-pro-max-5g": "La versión 12/512 GB no figura en Xiaomi Colombia (hay 8/512 y 12/256).",
+  "xiaomi-poco-x8-pro": "La lista dice '512 GB' sin RAM: existen 8/512 y 12/512.",
+  "xiaomi-redmi-pad-2": "Es una tablet. Hay versión Wi-Fi y versión 4G; la lista no dice cuál. Se publicó con los datos de la Wi-Fi.",
+  "samsung-galaxy-a27": "En Colombia solo existe como Galaxy A27 5G.",
+  "samsung-galaxy-a18": "La versión de 128 GB no se encontró a la venta en Colombia (solo 8/256).",
+  "infinix-smart-20": "La versión 8/256 GB no figura en el sitio oficial (solo 64 y 128 GB con 4 GB de RAM). Además 64 GB y 4/128 GB tienen el mismo precio en la lista.",
+  "infinix-hot-70": "No se pudo confirmar a qué RAM real corresponde el \"8\" de la lista (el sitio oficial lista 6+6 y 8+8 con RAM ampliada).",
+  "honor-x5d": "La lista dice 8/256 GB, pero Honor y las tiendas solo publican 4 GB de RAM; el 8 puede incluir RAM ampliada.",
+  "tecno-camon-50-pro-5g": "El sitio oficial de Tecno solo tiene el Camon 50 Pro en versión 4G. Hay que confirmar cuál versión vende la tienda; se publicó con los datos encontrados.",
+  "motorola-moto-g77": "La lista dice \"+ balón\": no se publicó ningún regalo. La imagen oficial trae en pantalla el fondo de Fórmula 1 de Motorola.",
+  "motorola-edge-50-fusion-5g": "Motorola tiene dos versiones del modelo con procesador distinto; conviene confirmar la de 12/512 GB en el equipo físico.",
+  "iphone-18-pro-max": "Los precios de 256 GB (6.350.000) y 512 GB (6.150.000) parecen invertidos. Se publicaron tal como llegaron.",
+  "iphone-14-de-exhibicion": "El de 128 GB aparece dos veces en la lista (1.700.000 y 1.660.000). Se publicó a 1.700.000.",
+  "iphone-15-pro-de-exhibicion": "El de 128 GB (2.680.000) está más caro que el de 256 GB (2.590.000).",
+  "xiaomi-17": "El precio llegó escrito \"3'1900.000\" y la versión 16/512 GB no figura en Colombia (solo 12/512). No se publicó.",
+  "infinix-gt-50-pro-5g": "La lista no dice la memoria. Las tiendas venden 12/256 GB."
+ }
+}
