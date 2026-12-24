@@ -1,6 +1,6 @@
 {% comment %}
   Section contract.
-  "Hot picks": selección destacada de una colección con la tarjeta de producto de Tesky y botón lima.
+  Selección destacada de una colección (por ejemplo iPhone o las recomendaciones de la semana) con la tarjeta de producto de Tesky y botón lima.
 {% endcomment %}
 {%- assign col = section.settings.collection -%}
 {%- if col.products.size > 0 -%}
@@ -23,7 +23,7 @@
 {"type":"text","id":"title","label":"Título","default":"Hot picks"},
 {"type":"text","id":"text","label":"Texto","default":"Lo que más recomendamos esta semana. A cuotas, financiado o de contado."},
 {"type":"collection","id":"collection","label":"Colección"},
-{"type":"range","id":"limit","label":"Cantidad","min":3,"max":8,"step":1,"default":5},
+{"type":"range","id":"limit","label":"Cantidad","min":3,"max":12,"step":1,"default":5},
 {"type":"text","id":"cta","label":"Botón","default":"Lo quiero"}],
 "presets":[{"name":"Tesky · Hot picks"}]}
 {% endschema %}
