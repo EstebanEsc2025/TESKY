@@ -47,7 +47,6 @@ Recomendación: empezar con la 1 y pasar a la 2 cuando haya volumen.
 ## Decisiones abiertas
 
 - Dos páginas viejas de Nimbret siguen publicadas: `/pages/customer-stories` (reseñas de la almohada) y `/pages/contact` (en inglés). Ocultarlas o dejarlas.
-- Corrección guardada en el tema y sin publicar: la respuesta "¿Tiene garantía?" de las páginas de producto decía "Todos los equipos son nuevos".
 - 21 variantes donde otra tienda vende más barato que Tesky (`docs/catalogo/precios.md`).
 - Modelos que no coinciden con lo que se vende en Colombia (ZTE A57 Pro "5G", memorias con RAM ampliada, Camon 50 Pro 5G).
 - La ventana del 5 % al tocar "atrás": se puede apagar si Google o TikTok la objetan.
