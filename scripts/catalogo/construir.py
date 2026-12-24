@@ -118,11 +118,16 @@ def main():
         cols = [COL["celulares"]]
         if any(v["ref"] for v in variantes): cols.append(COL["ofertas"])
         if exhib and extra.get("iphone-de-exhibicion"): cols.append(extra["iphone-de-exhibicion"])
+        if vendor == "Apple" and not exhib and extra.get("iphone"): cols.append(extra["iphone"])
         ahorro = max([(v["ref"] - v["web"]) / v["ref"] for v in variantes if v["ref"]] or [0])
         productos.append(dict(handle=p["handle"], titulo=titulo, vendor=vendor, tipo=p["tipo"], exhib=exhib, tags=tags, html=html, metafields=mf,
                               variantes=variantes, imagen=tiene_img, colecciones=cols, ahorro=round(ahorro, 4), encontrado=bool(r.get("encontrado", False))))
-    # Hot picks: los 6 nuevos con mayor ahorro verificado frente a otras tiendas
-    top = sorted([x for x in productos if x["ahorro"] > 0 and x["imagen"] and not x["exhib"]], key=lambda x: -x["ahorro"])[:6]
+    # Recomendaciones de la semana: variadas por marca, con Apple primero. De cada marca, los de mayor
+    # ahorro verificado frente a otras tiendas (2 de Apple, 2 de Samsung, 1 de cada una de las demás).
+    cupo = [("Apple", 2), ("Samsung", 2), ("Xiaomi", 1), ("Motorola", 1), ("Honor", 1), ("ZTE", 1)]
+    top = []
+    for marca, n in cupo:
+        top += sorted([x for x in productos if x["vendor"] == marca and x["ahorro"] > 0 and x["imagen"] and not x["exhib"]], key=lambda x: -x["ahorro"])[:n]
     for x in top:
         x["colecciones"].append(COL["mas-vendidos"])
     base = f"https://raw.githubusercontent.com/EstebanEsc2025/TESKY/{sha}/data/imagenes/web/"
@@ -153,7 +158,7 @@ def main():
             f.write(f"- **{h}**: {d}\n")
     nref = sum(1 for x in filas if x[5])
     print(len(productos), "productos,", len(filas), "variantes,", nref, "con precio de referencia,", sum(1 for x in productos if x["imagen"]), "con imagen")
-    print("hot picks:", [(x["titulo"], f"{x['ahorro']*100:.0f}%") for x in top])
+    print("recomendaciones:", [(x["titulo"], f"{x['ahorro']*100:.0f}%") for x in top])
     print("más caro que otra tienda:", len(caros))
     print("pendientes:", pend)
 

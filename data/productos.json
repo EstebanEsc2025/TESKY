@@ -434,8 +434,7 @@
   "imagen": true,
   "colecciones": [
    "gid://shopify/Collection/531690651877",
-   "gid://shopify/Collection/531690815717",
-   "gid://shopify/Collection/531690848485"
+   "gid://shopify/Collection/531690815717"
   ],
   "ahorro": 0.2388,
   "encontrado": true
@@ -513,8 +512,7 @@
   "imagen": true,
   "colecciones": [
    "gid://shopify/Collection/531690651877",
-   "gid://shopify/Collection/531690815717",
-   "gid://shopify/Collection/531690848485"
+   "gid://shopify/Collection/531690815717"
   ],
   "ahorro": 0.285,
   "encontrado": true
@@ -1224,8 +1222,7 @@
   "imagen": true,
   "colecciones": [
    "gid://shopify/Collection/531690651877",
-   "gid://shopify/Collection/531690815717",
-   "gid://shopify/Collection/531690848485"
+   "gid://shopify/Collection/531690815717"
   ],
   "ahorro": 0.2743,
   "encontrado": true
@@ -1759,7 +1756,8 @@
   "imagen": true,
   "colecciones": [
    "gid://shopify/Collection/531690651877",
-   "gid://shopify/Collection/531690815717"
+   "gid://shopify/Collection/531690815717",
+   "gid://shopify/Collection/531690848485"
   ],
   "ahorro": 0.1941,
   "encontrado": true
@@ -3134,7 +3132,8 @@
   "imagen": true,
   "colecciones": [
    "gid://shopify/Collection/531690651877",
-   "gid://shopify/Collection/531690815717"
+   "gid://shopify/Collection/531690815717",
+   "gid://shopify/Collection/531690848485"
   ],
   "ahorro": 0.2158,
   "encontrado": true
@@ -3848,7 +3847,8 @@
   "imagen": true,
   "colecciones": [
    "gid://shopify/Collection/531690651877",
-   "gid://shopify/Collection/531690815717"
+   "gid://shopify/Collection/531690815717",
+   "gid://shopify/Collection/531690848485"
   ],
   "ahorro": 0.1863,
   "encontrado": true
@@ -4820,7 +4820,8 @@
   ],
   "imagen": true,
   "colecciones": [
-   "gid://shopify/Collection/531690651877"
+   "gid://shopify/Collection/531690651877",
+   "gid://shopify/Collection/531858948325"
   ],
   "ahorro": 0,
   "encontrado": true
@@ -4875,7 +4876,8 @@
   ],
   "imagen": true,
   "colecciones": [
-   "gid://shopify/Collection/531690651877"
+   "gid://shopify/Collection/531690651877",
+   "gid://shopify/Collection/531858948325"
   ],
   "ahorro": 0,
   "encontrado": true
@@ -4944,7 +4946,8 @@
   "imagen": true,
   "colecciones": [
    "gid://shopify/Collection/531690651877",
-   "gid://shopify/Collection/531690815717"
+   "gid://shopify/Collection/531690815717",
+   "gid://shopify/Collection/531858948325"
   ],
   "ahorro": 0.0603,
   "encontrado": true
@@ -5013,7 +5016,8 @@
   "imagen": true,
   "colecciones": [
    "gid://shopify/Collection/531690651877",
-   "gid://shopify/Collection/531690815717"
+   "gid://shopify/Collection/531690815717",
+   "gid://shopify/Collection/531858948325"
   ],
   "ahorro": 0.1198,
   "encontrado": true
@@ -5082,7 +5086,9 @@
   "imagen": true,
   "colecciones": [
    "gid://shopify/Collection/531690651877",
-   "gid://shopify/Collection/531690815717"
+   "gid://shopify/Collection/531690815717",
+   "gid://shopify/Collection/531858948325",
+   "gid://shopify/Collection/531690848485"
   ],
   "ahorro": 0.203,
   "encontrado": true
@@ -5151,7 +5157,8 @@
   "imagen": true,
   "colecciones": [
    "gid://shopify/Collection/531690651877",
-   "gid://shopify/Collection/531690815717"
+   "gid://shopify/Collection/531690815717",
+   "gid://shopify/Collection/531858948325"
   ],
   "ahorro": 0.037,
   "encontrado": true
@@ -5229,7 +5236,8 @@
   "imagen": true,
   "colecciones": [
    "gid://shopify/Collection/531690651877",
-   "gid://shopify/Collection/531690815717"
+   "gid://shopify/Collection/531690815717",
+   "gid://shopify/Collection/531858948325"
   ],
   "ahorro": 0.0864,
   "encontrado": true
@@ -5314,7 +5322,9 @@
   "imagen": true,
   "colecciones": [
    "gid://shopify/Collection/531690651877",
-   "gid://shopify/Collection/531690815717"
+   "gid://shopify/Collection/531690815717",
+   "gid://shopify/Collection/531858948325",
+   "gid://shopify/Collection/531690848485"
   ],
   "ahorro": 0.1316,
   "encontrado": true
@@ -5392,7 +5402,8 @@
   "imagen": true,
   "colecciones": [
    "gid://shopify/Collection/531690651877",
-   "gid://shopify/Collection/531690815717"
+   "gid://shopify/Collection/531690815717",
+   "gid://shopify/Collection/531858948325"
   ],
   "ahorro": 0.0904,
   "encontrado": true
@@ -5461,7 +5472,8 @@
   "imagen": true,
   "colecciones": [
    "gid://shopify/Collection/531690651877",
-   "gid://shopify/Collection/531690815717"
+   "gid://shopify/Collection/531690815717",
+   "gid://shopify/Collection/531858948325"
   ],
   "ahorro": 0.1244,
   "encontrado": true
