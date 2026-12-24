@@ -17,11 +17,16 @@
       "settings": {
         "enabled": false
       }
+    },
+    "tk_wa_float": {
+      "type": "tk-wa-float",
+      "settings": {}
     }
   },
   "order": [
     "tk_footer",
     "tk_bottom_nav",
+    "tk_wa_float",
     "tk_popup"
   ]
 }

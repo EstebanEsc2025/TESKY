@@ -5,8 +5,8 @@
       "settings": {
         "title": "Tu celular financiado, sin enredos",
         "text": "Una financiera aliada te hace el estudio y te da las cuotas. Un asesor te acompaña por WhatsApp.",
-        "btn_label": "Pide tu estudio",
-        "btn_link": "#cupo"
+        "btn_label": "Cotiza por WhatsApp",
+        "btn_link": "https://wa.me/573108601042?text=Hola%2C%20quiero%20cotizar%20la%20financiaci%C3%B3n%20de%20un%20celular."
       }
     },
     "steps": {
@@ -23,7 +23,7 @@
           "type": "paso",
           "settings": {
             "title": "Cuéntanos de ti",
-            "text": "Llena el formulario o escríbenos por WhatsApp. Ten tu cédula a la mano."
+            "text": "Escríbenos por WhatsApp o llena el formulario. Ten tu cédula a la mano."
           }
         },
         "s3": {
@@ -138,7 +138,10 @@
     },
     "cupo": {
       "type": "tk-cupo-form",
-      "settings": {}
+      "settings": {
+        "title": "¿Prefieres que te escribamos?",
+        "text": "Déjanos tus datos y un asesor te contacta por WhatsApp para hacer tu estudio."
+      }
     },
     "faq": {
       "type": "tk-faq",
