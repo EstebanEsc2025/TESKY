@@ -106,3 +106,26 @@ Ruling: se añade un segundo elemento en movimiento (antes solo el video) — lo
 - Revisado en captura de celular: inicio y página de producto, sin desbordes; la pestaña cabe en una línea.
 - Observado: la tienda ya se llama Tesky y está en pesos (COP). Los productos siguen saliendo "Agotado".
 - Publicado con el sí del dueño ("Publicar Tesky v5"). Comprobado en la tienda en vivo, en pantalla de celular: inicio, producto, crédito y preguntas frecuentes muestran los textos nuevos, sin "con descuento" ni "Paga a cuotas", sin errores de Liquid y sin desborde horizontal.
+
+## 2026-12-24 · Catálogo real, solo celulares y tema v6
+
+- **Lista de la asesora** → `data/catalogo.json`: 95 productos, 134 variantes. Dudas de precio y de memoria en `data/ajustes.json` y al final de `docs/catalogo/precios.md`.
+- **Investigación** (6 grupos por marca, `data/investigacion/`): características de sitios oficiales, 95 imágenes oficiales y precios de otras tiendas leídos el 24 de diciembre de 2026. Las imágenes se centran en lienzo blanco de 1200 px con `scripts/catalogo/imagenes.py`; no se altera el equipo.
+- **Reglas de precio** (`scripts/catalogo/construir.py`), provisionales hasta que el dueño las confirme:
+  - Precio web = precio de la tienda + envío (flete base $15.000 + seguro del 1 %, redondeado hacia arriba a $5.000).
+  - Precio en otras tiendas = el menor precio que hoy paga un comprador en tienda oficial o gran superficie. Se descartan vendedores externos de marketplace, productos agotados, combos y diferencias mayores al 40 %. Solo se muestra si supera al precio web en 3 % o más.
+  - Resultado: 42 de 133 variantes muestran ahorro (37 productos). En 21 variantes otra tienda vende más barato que Tesky; no se muestra ahorro y quedan listadas para revisar.
+- **Carga en Shopify**: la carga masiva está bloqueada por el conector, así que se hizo con `productSet` en 12 tandas de 8 (`scripts/catalogo/lotes.py`). Verificación automática contra el catálogo público (`scripts/catalogo/verificar.py`): 93 publicados, 93 correctos en título, marca, tipo, etiquetas, variantes, precio, precio de referencia e imagen.
+- **No publicados**: la tablet Redmi Pad 2 (creada, sin publicar, porque la tienda es solo de celulares) y el Xiaomi 17 (precio ilegible en la lista).
+- **Borrado** a pedido del dueño: los 14 productos de muestra y las colecciones accesorios, audio, relojes y tecnología. Menú principal: iPhone, Celulares, iPhone de exhibición, Ofertas, Crédito, Nuestra tienda.
+- **Colecciones nuevas**: iPhone (nuevos) e iPhone de exhibición. "Más vendidos" pasó a llamarse "Recomendaciones de la semana": 2 de Apple, 2 de Samsung y 1 de Xiaomi, Motorola, Honor y ZTE, los de mayor ahorro verificado de cada marca, con Apple primero.
+- **Tema "Tesky v6"** (copia sin publicar, id 169502900453):
+  - Inicio: iPhone, recomendaciones de la semana, marcas (iPhone primero), presupuesto, iPhone de exhibición, todos los celulares, formas de pago, tienda, preguntas, correo. Sin accesorios.
+  - Producto: tres pestañas (de contado, a cuotas, financiado), nota con la fuente del precio de referencia, sello "De exhibición" y aviso de que no es nuevo ni sellado, sin "Llévalo completo".
+  - Formas de pago según el dueño: tarjeta de crédito, Nequi, Daviplata, Addi, Alocrédito, PayJoy, Krediya. Se quitaron Sistecrédito, Sumas, PSE y contraentrega de los textos.
+  - Formulario de cupo con selector de forma de pago, precargado desde la página de producto.
+  - Ventana de bienvenida con descuento (`sections/tk-popup.liquid`), apagada hasta crear el código. Probada: abre a los segundos configurados, cierra, no reabre y no sale en la página de crédito.
+  - Interruptor en el botón principal para mandar "A cuotas" al pago cuando Addi o Alocrédito estén activos en el checkout.
+- **Comprobado en la copia v6 (celular)**: orden de secciones, tarjetas de cada fila, tres pestañas y sus botones, formulario precargado, páginas de iPhone, exhibición, marca, presupuesto y ofertas, sin errores de Liquid ni desbordes.
+- **No comprobado**: compra real (no hay pagos activos; todo sigue saliendo "Agotado"), y la ventana de bienvenida con un código real.
+- **Costo**: no se gastaron créditos de Higgsfield en este ciclo.

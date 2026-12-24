@@ -48,13 +48,11 @@ Cosas que pidió que se le recuerden. Repetirlas al final de cada entrega hasta 
 
 Está terminando de configurar la tienda para empezar a vender. Cuando termine, debe pedir la revisión de lo que falte o no sepa configurar: pagos, envío a Colombia, moneda, idioma, nombre de la tienda, WhatsApp, políticas, impuestos y productos reales.
 
-### 2. Material para los 5 videos que faltan
+### 2. Decisiones pendientes del dueño (2026-12-24)
 
-Lo está consiguiendo con la tienda física. Cuando lo tenga, lo envía y se continúa con esos videos (detalle en `docs/marketing/formatos.md`, sección 7).
-
-| Qué enviar | Para cuál video |
-|---|---|
-| 2 o 3 modelos reales con precio de contado y precio normal | 6 · Recomendación por presupuesto, 7 · Gancho de precio |
-| Fotos o video reales de esos equipos (en la mano, la caja, el mostrador) | 6, 7 y 10 · ¿Vale la pena? |
-| Una promoción real para enero: modelo, precio antes y ahora, hasta cuándo y por qué baja | 8 · Bajó de precio |
-| La tienda en pesos y en español | 9 · Cómo se compra (recorrido de "Pide tu cupo") |
+- Confirmar la regla del envío incluido en el precio (hoy: $15.000 + 1 % del valor).
+- Resolver las dudas de la lista (`docs/catalogo/precios.md`, al final) y decidir si la tablet se publica.
+- Código del 5 %: nombre, desde cuándo y quién puede usarlo.
+- Confirmar el nombre exacto de "Alocrédito".
+- Datos del punto físico: dirección, horario, WhatsApp, correo, garantías y estado de los iPhone de exhibición.
+- Con los precios confirmados se hacen los videos 6 a 10.
