@@ -219,7 +219,7 @@
           "type": "pregunta",
           "settings": {
             "q": "¿Tiene garantía?",
-            "a": "<p>Sí. Todos los equipos son nuevos y tienen garantía. Puedes tramitarla en el local o por envío.</p>"
+            "a": "<p>Sí. Todos los equipos tienen garantía, tanto los nuevos como los de exhibición. Puedes tramitarla en el local o por envío.</p>"
           }
         }
       },
