@@ -1,7 +1,8 @@
 {% doc %}
   Interruptor "De contado / A cuotas / Financiado" de la página de producto. De contado muestra el precio,
   el precio de referencia en otras tiendas y el ahorro (se actualizan con la variante). A cuotas: aliados con
-  los que el cliente paga con su propio cupo. Financiado: entidades que hacen estudio con un asesor.
+  los que el cliente paga con su propio cupo. Financiado: entidades que hacen estudio con un asesor
+  (una lista para Android y otra para los productos de Apple).
   Avisa el modo elegido con el evento "tk:mode" para que el botón principal cambie.
   @example
   {% content_for 'block', type: 'tk-buybox', id: 'tk-buybox' %}
@@ -17,6 +18,11 @@
     assign pct = off | times: 100 | divided_by: v.compare_at_price
   endif
   assign ents = block.settings.entities | split: ','
+  assign es_apple = false
+  if p.vendor == 'Apple'
+    assign es_apple = true
+    assign ents = block.settings.entities_apple | split: ','
+  endif
   assign cents = block.settings.cuotas_entities | split: ','
   assign ref = p.metafields.tesky.referencia_precio.value
 -%}
@@ -41,7 +47,9 @@
   <div class="tk-bb__panel" role="tabpanel" id="tk-panel-financiado-{{ block.id }}" aria-labelledby="tk-tab-financiado-{{ block.id }}" data-panel="financiado" hidden>
     <p class="tk-bb__lead">{% if settings.tk_ref_plan_enabled and c > 0 %}Desde {{ c | times: 100 | money_without_trailing_zeros }} al mes{% else %}{{ block.settings.fin_title | escape }}{% endif %}</p>
     <p class="tk-bb__line">{{ block.settings.fin_text | escape }}</p>
-    {%- if block.settings.logo_1 or block.settings.logo_2 or block.settings.logo_3 -%}
+    {%- if es_apple and block.settings.logo_apple -%}
+      <ul class="tk-bb__logos" aria-label="Entidades"><li>{{ block.settings.logo_apple | image_url: height: 80 | image_tag: loading: 'lazy', alt: ents[0] }}</li></ul>
+    {%- elsif es_apple == false and block.settings.logo_1 or es_apple == false and block.settings.logo_2 or es_apple == false and block.settings.logo_3 -%}
       <ul class="tk-bb__logos" aria-label="Entidades">
         {%- for i in (1..3) -%}
           {%- liquid
@@ -81,6 +89,8 @@ if(!customElements.get('tk-buybox')){customElements.define('tk-buybox',class ext
 {"type":"text","id":"fin_text","label":"Texto de financiado","default":"Un asesor hace el estudio contigo por WhatsApp y te dice qué equipos puedes llevar."},
 {"type":"text","id":"entities","label":"Entidades de financiación (separadas por coma)","default":"PayJoy, Krediya"},
 {"type":"image_picker","id":"logo_1","label":"Logo de la entidad 1"},{"type":"image_picker","id":"logo_2","label":"Logo de la entidad 2"},{"type":"image_picker","id":"logo_3","label":"Logo de la entidad 3"},
+{"type":"text","id":"entities_apple","label":"Entidades de financiación para iPhone (separadas por coma)","default":"Cash 24/7"},
+{"type":"image_picker","id":"logo_apple","label":"Logo de la entidad para iPhone"},
 {"type":"text","id":"fin_note","label":"Nota de financiado","default":"Estar reportado no te descarta: el estudio define la gama del equipo. La aprobación y las condiciones son de cada entidad."}],
 "presets":[{"name":"Tesky · Cómo pagar"}]}
 {% endschema %}

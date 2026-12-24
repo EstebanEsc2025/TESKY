@@ -176,10 +176,18 @@
             "label": "Todas",
             "link": "shopify://collections/celulares"
           }
+        },
+        "m2a": {
+          "type": "ficha",
+          "settings": {
+            "label": "Android",
+            "link": "shopify://collections/android"
+          }
         }
       },
       "block_order": [
         "m1",
+        "m2a",
         "m2",
         "m3",
         "m4",
@@ -247,7 +255,7 @@
           "settings": {
             "visible": true,
             "name": "PayJoy",
-            "text": "Financiado con estudio. Un asesor lo hace contigo por WhatsApp.",
+            "text": "Financiado con estudio, para Android. Un asesor lo hace contigo por WhatsApp.",
             "mode": "asesor",
             "logo": "shopify://shop_images/tesky-payjoy.png"
           }
@@ -257,15 +265,25 @@
           "settings": {
             "visible": true,
             "name": "Krediya",
-            "text": "Financiado con estudio. Un asesor lo hace contigo por WhatsApp.",
+            "text": "Financiado con estudio, para Android. Un asesor lo hace contigo por WhatsApp.",
             "mode": "asesor",
             "logo": "shopify://shop_images/tesky-krediya.png"
+          }
+        },
+        "p8": {
+          "type": "metodo",
+          "settings": {
+            "visible": true,
+            "name": "Cash 24/7",
+            "text": "Financiado con estudio, para iPhone. Un asesor lo hace contigo por WhatsApp.",
+            "mode": "asesor"
           }
         }
       },
       "block_order": [
         "p4",
         "p5",
+        "p8",
         "p6",
         "p7",
         "p1",
@@ -294,7 +312,7 @@
           "type": "pregunta",
           "settings": {
             "q": "¿Cuál es la diferencia entre a cuotas y financiado?",
-            "a": "<p><strong>A cuotas:</strong> pagas con tu cupo de Addi o Alocrédito, si cubre el valor del equipo. <strong>Financiado:</strong> un asesor hace el estudio contigo por WhatsApp con PayJoy o Krediya y te dice qué equipos puedes llevar. La aprobación y las condiciones las define cada entidad.</p>"
+            "a": "<p><strong>A cuotas:</strong> pagas con tu cupo de Addi o Alocrédito, si cubre el valor del equipo. <strong>Financiado:</strong> un asesor hace el estudio contigo por WhatsApp y te dice qué equipos puedes llevar: con PayJoy o Krediya si es Android, y con Cash 24/7 si es iPhone. La aprobación y las condiciones las define cada entidad.</p>"
           }
         },
         "q3": {
@@ -359,6 +377,16 @@
         "limit": 8,
         "mist": true
       }
+    },
+    "android": {
+      "type": "tk-hot-picks",
+      "settings": {
+        "collection": "android",
+        "limit": 10,
+        "title": "Android",
+        "text": "Samsung, Xiaomi, Motorola, Honor y más. Nuevos y sellados.",
+        "cta": "Lo quiero"
+      }
     }
   },
   "order": [
@@ -366,6 +394,7 @@
     "trust",
     "iphone",
     "hot",
+    "android",
     "brands",
     "budget",
     "exhib",
