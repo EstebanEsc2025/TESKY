@@ -23,8 +23,8 @@
           "type": "item",
           "settings": {
             "icon": "id",
-            "title": "A cuotas o financiado",
-            "text": "Con aliados y entidades"
+            "title": "Financiado",
+            "text": "Con financieras aliadas"
           }
         },
         "t3": {
@@ -237,8 +237,8 @@
           "settings": {
             "visible": true,
             "name": "Addi",
-            "text": "A cuotas. Lo eliges al pagar, si tu cupo cubre el valor del equipo.",
-            "mode": "pagar"
+            "text": "Financiado para Android. La financiera te da las cuotas según tu estudio.",
+            "mode": "asesor"
           }
         },
         "p5": {
@@ -246,8 +246,8 @@
           "settings": {
             "visible": true,
             "name": "Alocrédito",
-            "text": "A cuotas. Lo eliges al pagar, si tu cupo cubre el valor del equipo.",
-            "mode": "pagar"
+            "text": "Financiado para Android. La financiera te da las cuotas según tu estudio.",
+            "mode": "asesor"
           }
         },
         "p6": {
@@ -255,7 +255,7 @@
           "settings": {
             "visible": true,
             "name": "PayJoy",
-            "text": "Financiado con estudio, para Android. Un asesor lo hace contigo por WhatsApp.",
+            "text": "Financiado para Android. La financiera te da las cuotas según tu estudio.",
             "mode": "asesor",
             "logo": "shopify://shop_images/tesky-payjoy.png"
           }
@@ -265,7 +265,7 @@
           "settings": {
             "visible": true,
             "name": "Krediya",
-            "text": "Financiado con estudio, para Android. Un asesor lo hace contigo por WhatsApp.",
+            "text": "Financiado para Android. La financiera te da las cuotas según tu estudio.",
             "mode": "asesor",
             "logo": "shopify://shop_images/tesky-krediya.png"
           }
@@ -275,15 +275,15 @@
           "settings": {
             "visible": true,
             "name": "Cash 24/7",
-            "text": "Financiado con estudio, para iPhone. Un asesor lo hace contigo por WhatsApp.",
+            "text": "Financiado para iPhone. La financiera te da las cuotas según tu estudio.",
             "mode": "asesor"
           }
         }
       },
       "block_order": [
+        "p8",
         "p4",
         "p5",
-        "p8",
         "p6",
         "p7",
         "p1",
@@ -311,8 +311,8 @@
         "q2": {
           "type": "pregunta",
           "settings": {
-            "q": "¿Cuál es la diferencia entre a cuotas y financiado?",
-            "a": "<p><strong>A cuotas:</strong> pagas con tu cupo de Addi o Alocrédito, si cubre el valor del equipo. <strong>Financiado:</strong> un asesor hace el estudio contigo por WhatsApp y te dice qué equipos puedes llevar: con PayJoy o Krediya si es Android, y con Cash 24/7 si es iPhone. La aprobación y las condiciones las define cada entidad.</p>"
+            "q": "¿Cómo funciona el financiado?",
+            "a": "<p>Una financiera aliada te hace un estudio y, según el resultado, te da las cuotas. Para Android trabajamos con Addi, Alocrédito, PayJoy y Krediya; para iPhone, con Cash 24/7. Un asesor te acompaña por WhatsApp. La aprobación, el cupo y las cuotas los define cada financiera.</p>"
           }
         },
         "q3": {
@@ -365,7 +365,7 @@
         "collection": "iphone",
         "limit": 10,
         "title": "iPhone",
-        "text": "Nuevos y sellados. A cuotas, financiados o de contado.",
+        "text": "Nuevos y sellados. Financiados o de contado.",
         "cta": "Lo quiero"
       }
     },

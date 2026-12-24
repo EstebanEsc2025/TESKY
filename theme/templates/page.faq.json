@@ -20,8 +20,8 @@
         "q2": {
           "type": "pregunta",
           "settings": {
-            "q": "¿Cuál es la diferencia entre a cuotas y financiado?",
-            "a": "<p><strong>A cuotas:</strong> pagas con tu cupo de Addi o Alocrédito, si cubre el valor del equipo. <strong>Financiado:</strong> un asesor hace el estudio contigo por WhatsApp y te dice qué equipos puedes llevar: con PayJoy o Krediya si es Android, y con Cash 24/7 si es iPhone. La aprobación y las condiciones las define cada entidad.</p>"
+            "q": "¿Cómo funciona el financiado?",
+            "a": "<p>Una financiera aliada te hace un estudio y, según el resultado, te da las cuotas. Para Android trabajamos con Addi, Alocrédito, PayJoy y Krediya; para iPhone, con Cash 24/7. Un asesor te acompaña por WhatsApp. La aprobación, el cupo y las cuotas los define cada financiera.</p>"
           }
         },
         "q3": {
@@ -35,7 +35,7 @@
           "type": "pregunta",
           "settings": {
             "q": "¿Qué medios de pago reciben?",
-            "a": "<p>Tarjeta de crédito, Nequi y Daviplata. A cuotas con Addi o Alocrédito. Financiado con la ayuda de un asesor: PayJoy o Krediya para Android y Cash 24/7 para iPhone.</p>"
+            "a": "<p>De contado: tarjeta de crédito, Nequi y Daviplata. Financiado: con Addi, Alocrédito, PayJoy o Krediya si es Android, y con Cash 24/7 si es iPhone.</p>"
           }
         },
         "q5": {

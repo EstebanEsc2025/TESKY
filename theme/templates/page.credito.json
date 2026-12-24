@@ -3,9 +3,9 @@
     "head": {
       "type": "tk-page-hero",
       "settings": {
-        "title": "Tu celular a cuotas o financiado, sin enredos",
-        "text": "Dos caminos: a cuotas con tu cupo, o financiado con estudio. Un asesor te acompaña por WhatsApp.",
-        "btn_label": "Conoce tu cupo",
+        "title": "Tu celular financiado, sin enredos",
+        "text": "Una financiera aliada te hace el estudio y te da las cuotas. Un asesor te acompaña por WhatsApp.",
+        "btn_label": "Pide tu estudio",
         "btn_link": "#cupo"
       }
     },
@@ -23,14 +23,14 @@
           "type": "paso",
           "settings": {
             "title": "Cuéntanos de ti",
-            "text": "Llena el formulario y dinos si quieres pagar a cuotas o financiado. Ten tu cédula a la mano."
+            "text": "Llena el formulario o escríbenos por WhatsApp. Ten tu cédula a la mano."
           }
         },
         "s3": {
           "type": "paso",
           "settings": {
             "title": "Recíbelo",
-            "text": "Cuando el aliado o la entidad aprueba, te confirmamos si te lo enviamos o lo recoges en Facatativá."
+            "text": "Cuando la financiera aprueba, te confirmamos si te lo enviamos o lo recoges en Facatativá."
           }
         }
       },
@@ -78,8 +78,8 @@
           "settings": {
             "visible": true,
             "name": "Addi",
-            "text": "A cuotas. Lo eliges al pagar, si tu cupo cubre el valor del equipo.",
-            "mode": "pagar"
+            "text": "Financiado para Android. La financiera te da las cuotas según tu estudio.",
+            "mode": "asesor"
           }
         },
         "p5": {
@@ -87,8 +87,8 @@
           "settings": {
             "visible": true,
             "name": "Alocrédito",
-            "text": "A cuotas. Lo eliges al pagar, si tu cupo cubre el valor del equipo.",
-            "mode": "pagar"
+            "text": "Financiado para Android. La financiera te da las cuotas según tu estudio.",
+            "mode": "asesor"
           }
         },
         "p6": {
@@ -96,7 +96,7 @@
           "settings": {
             "visible": true,
             "name": "PayJoy",
-            "text": "Financiado con estudio, para Android. Un asesor lo hace contigo por WhatsApp.",
+            "text": "Financiado para Android. La financiera te da las cuotas según tu estudio.",
             "mode": "asesor",
             "logo": "shopify://shop_images/tesky-payjoy.png"
           }
@@ -106,7 +106,7 @@
           "settings": {
             "visible": true,
             "name": "Krediya",
-            "text": "Financiado con estudio, para Android. Un asesor lo hace contigo por WhatsApp.",
+            "text": "Financiado para Android. La financiera te da las cuotas según tu estudio.",
             "mode": "asesor",
             "logo": "shopify://shop_images/tesky-krediya.png"
           }
@@ -116,15 +116,15 @@
           "settings": {
             "visible": true,
             "name": "Cash 24/7",
-            "text": "Financiado con estudio, para iPhone. Un asesor lo hace contigo por WhatsApp.",
+            "text": "Financiado para iPhone. La financiera te da las cuotas según tu estudio.",
             "mode": "asesor"
           }
         }
       },
       "block_order": [
+        "p8",
         "p4",
         "p5",
-        "p8",
         "p6",
         "p7",
         "p1",
@@ -174,8 +174,8 @@
         "q0": {
           "type": "pregunta",
           "settings": {
-            "q": "¿Cuál es la diferencia entre a cuotas y financiado?",
-            "a": "<p><strong>A cuotas:</strong> pagas con tu cupo de Addi o Alocrédito, si cubre el valor del equipo. <strong>Financiado:</strong> un asesor hace el estudio contigo por WhatsApp y te dice qué equipos puedes llevar: con PayJoy o Krediya si es Android, y con Cash 24/7 si es iPhone. La aprobación y las condiciones las define cada entidad.</p>"
+            "q": "¿Cómo funciona el financiado?",
+            "a": "<p>Una financiera aliada te hace un estudio y, según el resultado, te da las cuotas. Para Android trabajamos con Addi, Alocrédito, PayJoy y Krediya; para iPhone, con Cash 24/7. Un asesor te acompaña por WhatsApp. La aprobación, el cupo y las cuotas los define cada financiera.</p>"
           }
         }
       },

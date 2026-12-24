@@ -199,8 +199,8 @@
         "q1": {
           "type": "pregunta",
           "settings": {
-            "q": "¿Cómo lo pago a cuotas o financiado?",
-            "a": "<p><strong>A cuotas:</strong> con tu cupo de Addi o Alocrédito, si cubre el valor del equipo. <strong>Financiado:</strong> pide tu estudio y un asesor te dice por WhatsApp qué equipos puedes llevar, con PayJoy o Krediya en Android y con Cash 24/7 en iPhone.</p>"
+            "q": "¿Cómo lo saco financiado?",
+            "a": "<p>Pide tu estudio en esta página. Una financiera aliada te lo hace y, según el resultado, te da las cuotas; un asesor te acompaña por WhatsApp. En Android trabajamos con Addi, Alocrédito, PayJoy y Krediya, y en iPhone con Cash 24/7.</p>"
           }
         },
         "q2": {

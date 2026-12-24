@@ -20,7 +20,7 @@
         <label>Correo electrónico<input type="email" name="contact[email]" autocomplete="email" required data-msg="Escribe un correo válido."></label>
         <label>Ciudad o municipio<input type="text" name="contact[Ciudad]" autocomplete="address-level2" required data-msg="Escribe tu ciudad o municipio."></label>
         <label>Equipo que te interesa<input type="text" name="contact[Equipo]" value="{{ section.settings.prefill | escape }}"></label>
-        <label>¿Cómo quieres pagar?<select name="contact[Forma de pago]" data-modo><option value="No sé, que me asesoren">No sé, que me asesoren</option><option value="A cuotas (Addi o Alocrédito)" data-m="cuotas">A cuotas con mi cupo (Addi o Alocrédito)</option><option value="Financiado (con estudio)" data-m="financiado">Financiado con estudio (PayJoy, Krediya o Cash 24/7)</option></select></label>
+        <label>¿Cómo quieres pagar?<select name="contact[Forma de pago]" data-modo><option value="No sé, que me asesoren">No sé, que me asesoren</option><option value="Financiado (con estudio)" data-m="financiado">Financiado: quiero mi estudio</option><option value="De contado">De contado</option></select></label>
         <label>¿Cuánto puedes dar de cuota inicial?<input type="text" name="contact[Cuota inicial]" inputmode="numeric" placeholder="Ejemplo: 100000"></label>
         <label class="tk-cupo__check"><input type="checkbox" name="contact[Autoriza tratamiento de datos]" value="Sí" required data-msg="Debes autorizar el tratamiento de tus datos para continuar."><span>{{ section.settings.consent | escape }} <a href="{{ shop.privacy_policy.url | default: '/policies/privacy-policy' }}" target="_blank" rel="noopener">{{ section.settings.consent_link | escape }}</a>.</span></label>
         <button class="tk-btn tk-btn--lime" type="submit">{{ section.settings.btn | escape }}</button>
@@ -30,7 +30,7 @@
   </div>
 </div>
 <script>
-(function(){var f=document.getElementById('tk-cupo-form');if(!f)return;f.querySelectorAll('[data-msg]').forEach(function(el){el.addEventListener('invalid',function(){el.setCustomValidity(el.dataset.msg)});el.addEventListener('input',function(){el.setCustomValidity('')});el.addEventListener('change',function(){el.setCustomValidity('')})});try{var eq=new URLSearchParams(location.search).get('equipo');var ei=f.querySelector('[name="contact[Equipo]"]');if(eq&&ei&&!ei.value){ei.value=eq.slice(0,120)}var mo=new URLSearchParams(location.search).get('modo');var ms=f.querySelector('[data-modo]');if(mo&&ms){var op=ms.querySelector('[data-m="'+(mo==='cuotas'?'cuotas':'financiado')+'"]');if(op&&(mo==='cuotas'||mo==='financiado')){op.selected=true}}}catch(e){}var ok=f.querySelector('.tk-cupo__ok');if(ok){ok.focus()}})();
+(function(){var f=document.getElementById('tk-cupo-form');if(!f)return;f.querySelectorAll('[data-msg]').forEach(function(el){el.addEventListener('invalid',function(){el.setCustomValidity(el.dataset.msg)});el.addEventListener('input',function(){el.setCustomValidity('')});el.addEventListener('change',function(){el.setCustomValidity('')})});try{var eq=new URLSearchParams(location.search).get('equipo');var ei=f.querySelector('[name="contact[Equipo]"]');if(eq&&ei&&!ei.value){ei.value=eq.slice(0,120)}var mo=new URLSearchParams(location.search).get('modo');var ms=f.querySelector('[data-modo]');if(mo&&ms){var op=ms.querySelector('[data-m="financiado"]');if(op&&(mo==='cuotas'||mo==='financiado')){op.selected=true}}}catch(e){}var ok=f.querySelector('.tk-cupo__ok');if(ok){ok.focus()}})();
 </script>
 {% stylesheet %}
 .tk-cupo__wrap{max-width:640px}

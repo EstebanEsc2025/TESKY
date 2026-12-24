@@ -1,7 +1,7 @@
 {% doc %}
-  Interruptor "De contado / A cuotas / Financiado" de la página de producto. De contado muestra el precio,
-  el precio de referencia en otras tiendas y el ahorro (se actualizan con la variante). A cuotas: aliados con
-  los que el cliente paga con su propio cupo. Financiado: entidades que hacen estudio con un asesor
+  Interruptor "De contado / Financiado" de la página de producto. De contado muestra el precio,
+  el precio de referencia en otras tiendas y el ahorro (se actualizan con la variante).
+  Financiado: la financiera aliada hace el estudio y da las cuotas
   (una lista para Android y otra para los productos de Apple).
   Avisa el modo elegido con el evento "tk:mode" para que el botón principal cambie.
   @example
@@ -23,13 +23,12 @@
     assign es_apple = true
     assign ents = block.settings.entities_apple | split: ','
   endif
-  assign cents = block.settings.cuotas_entities | split: ','
+  assign chips = block.settings.entities_text | split: ','
   assign ref = p.metafields.tesky.referencia_precio.value
 -%}
 <tk-buybox class="tk-bb" data-mode="contado" {{ block.shopify_attributes }} data-variants='{%- for vv in p.variants -%}{{ vv.id }}:{{ vv.price }}:{{ vv.compare_at_price | default: 0 }}{% unless forloop.last %},{% endunless %}{%- endfor -%}'>
   <div class="tk-bb__tabs" role="tablist" aria-label="{{ block.settings.tabs_label | escape }}">
     <button type="button" role="tab" id="tk-tab-contado-{{ block.id }}" aria-controls="tk-panel-contado-{{ block.id }}" aria-selected="true" data-mode="contado">{{ block.settings.tab_cash | escape }}</button>
-    <button type="button" role="tab" id="tk-tab-cuotas-{{ block.id }}" aria-controls="tk-panel-cuotas-{{ block.id }}" aria-selected="false" tabindex="-1" data-mode="cuotas">{{ block.settings.tab_credit | escape }}</button>
     <button type="button" role="tab" id="tk-tab-financiado-{{ block.id }}" aria-controls="tk-panel-financiado-{{ block.id }}" aria-selected="false" tabindex="-1" data-mode="financiado">{{ block.settings.tab_fin | escape }}</button>
   </div>
   <div class="tk-bb__panel" role="tabpanel" id="tk-panel-contado-{{ block.id }}" aria-labelledby="tk-tab-contado-{{ block.id }}" data-panel="contado">
@@ -38,15 +37,10 @@
     {%- if ref != blank -%}<p class="tk-bb__ref" data-ref-line {% unless has_off %}hidden{% endunless %}>{{ ref | escape }}</p>{%- endif -%}
     <p class="tk-bb__line">{% if p.type == 'Celular' or p.type == 'Tablet' %}{{ block.settings.cash_note_phone | escape }}{% else %}{{ block.settings.cash_note_other | escape }}{% endif %}</p>
   </div>
-  <div class="tk-bb__panel" role="tabpanel" id="tk-panel-cuotas-{{ block.id }}" aria-labelledby="tk-tab-cuotas-{{ block.id }}" data-panel="cuotas" hidden>
-    <p class="tk-bb__lead">{{ block.settings.credit_title | escape }}</p>
-    <p class="tk-bb__line">{{ block.settings.credit_text | escape }}</p>
-    {%- if cents.size > 0 -%}<ul class="tk-bb__ents" aria-label="Aliados">{%- for e in cents -%}{%- assign en = e | strip -%}{%- if en != blank -%}<li>{{ en | escape }}</li>{%- endif -%}{%- endfor -%}</ul>{%- endif -%}
-    <p class="tk-bb__note">{{ block.settings.credit_note | escape }}</p>
-  </div>
   <div class="tk-bb__panel" role="tabpanel" id="tk-panel-financiado-{{ block.id }}" aria-labelledby="tk-tab-financiado-{{ block.id }}" data-panel="financiado" hidden>
     <p class="tk-bb__lead">{% if settings.tk_ref_plan_enabled and c > 0 %}Desde {{ c | times: 100 | money_without_trailing_zeros }} al mes{% else %}{{ block.settings.fin_title | escape }}{% endif %}</p>
     <p class="tk-bb__line">{{ block.settings.fin_text | escape }}</p>
+    {%- if es_apple == false and chips.size > 0 -%}<ul class="tk-bb__ents" aria-label="Financieras aliadas">{%- for e in chips -%}{%- assign en = e | strip -%}{%- if en != blank -%}<li>{{ en | escape }}</li>{%- endif -%}{%- endfor -%}</ul>{%- endif -%}
     {%- if es_apple and block.settings.logo_apple -%}
       <ul class="tk-bb__logos" aria-label="Entidades"><li>{{ block.settings.logo_apple | image_url: height: 80 | image_tag: loading: 'lazy', alt: ents[0] }}</li></ul>
     {%- elsif es_apple == false and block.settings.logo_1 or es_apple == false and block.settings.logo_2 or es_apple == false and block.settings.logo_3 -%}
@@ -72,25 +66,20 @@ if(!customElements.get('tk-buybox')){customElements.define('tk-buybox',class ext
 {"name":"Tesky · Cómo pagar","settings":[
 {"type":"text","id":"tabs_label","label":"Nombre accesible del interruptor","default":"Forma de pago"},
 {"type":"text","id":"tab_cash","label":"Pestaña: contado","default":"De contado"},
-{"type":"text","id":"tab_credit","label":"Pestaña: cuotas","default":"A cuotas"},
 {"type":"text","id":"tab_fin","label":"Pestaña: financiado","default":"Financiado"},
 {"type":"header","content":"De contado"},
 {"type":"text","id":"save_a","label":"Ahorro (antes del valor)","default":"Ahorras"},
 {"type":"text","id":"save_b","label":"Ahorro (después del valor)","default":"frente al precio en otras tiendas."},
 {"type":"text","id":"cash_note_phone","label":"Nota de contado (celulares)","default":"Envío gratis a toda Colombia e impuestos incluidos."},
 {"type":"text","id":"cash_note_other","label":"Nota de contado (otros)","default":"Impuestos incluidos. Envío gratis si va con un celular."},
-{"type":"header","content":"A cuotas (aliados con cupo propio)"},
-{"type":"text","id":"credit_title","label":"Título de cuotas","default":"Págalo a cuotas con tu cupo"},
-{"type":"text","id":"credit_text","label":"Texto de cuotas","default":"Con estos aliados llevas cualquier equipo si tu cupo cubre el valor total."},
-{"type":"text","id":"cuotas_entities","label":"Aliados de cuotas (separados por coma)","default":"Addi, Alocrédito"},
-{"type":"text","id":"credit_note","label":"Nota de cuotas","default":"El cupo y el número de cuotas los define cada aliado."},
 {"type":"header","content":"Financiado (con estudio)"},
-{"type":"text","id":"fin_title","label":"Título de financiado","default":"Fináncialo con estudio"},
-{"type":"text","id":"fin_text","label":"Texto de financiado","default":"Un asesor hace el estudio contigo por WhatsApp y te dice qué equipos puedes llevar."},
-{"type":"text","id":"entities","label":"Entidades de financiación (separadas por coma)","default":"PayJoy, Krediya"},
+{"type":"text","id":"fin_title","label":"Título de financiado","default":"Llévalo financiado"},
+{"type":"text","id":"fin_text","label":"Texto de financiado","default":"Una financiera aliada te hace el estudio y, según el resultado, te da las cuotas. Un asesor te acompaña por WhatsApp."},
+{"type":"text","id":"entities_text","label":"Financieras para Android, sin logo (separadas por coma)","default":"Addi, Alocrédito"},
+{"type":"text","id":"entities","label":"Financieras para Android, con logo (separadas por coma, en el orden de los logos)","default":"PayJoy, Krediya"},
 {"type":"image_picker","id":"logo_1","label":"Logo de la entidad 1"},{"type":"image_picker","id":"logo_2","label":"Logo de la entidad 2"},{"type":"image_picker","id":"logo_3","label":"Logo de la entidad 3"},
 {"type":"text","id":"entities_apple","label":"Entidades de financiación para iPhone (separadas por coma)","default":"Cash 24/7"},
 {"type":"image_picker","id":"logo_apple","label":"Logo de la entidad para iPhone"},
-{"type":"text","id":"fin_note","label":"Nota de financiado","default":"Estar reportado no te descarta: el estudio define la gama del equipo. La aprobación y las condiciones son de cada entidad."}],
+{"type":"text","id":"fin_note","label":"Nota de financiado","default":"Estar reportado no te descarta: el estudio define la gama del equipo. La aprobación, el cupo y las cuotas los define cada financiera."}],
 "presets":[{"name":"Tesky · Cómo pagar"}]}
 {% endschema %}
