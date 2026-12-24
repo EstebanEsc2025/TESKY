@@ -179,3 +179,4 @@ Pedido del dueño en 18 puntos. Hecho:
 - Páginas Garantía y Contacto actualizadas en la tienda (`pageUpdate`) y comprobadas en vivo.
 - Corregida y publicada, con el sí del dueño, la respuesta "¿Tiene garantía?" del producto, que decía "Todos los equipos son nuevos". Comprobado en vivo en un iPhone de exhibición y en un Samsung.
 - Observado: siguen publicadas dos páginas de Nimbret (`customer-stories` y `contact`). No se tocaron.
+- El dueño pegó las seis políticas (comprobado por la API: texto nuevo, en español). Con su sí se ocultaron las páginas `customer-stories` y `contact` de Nimbret; siguen en el administrador, sin publicar.
