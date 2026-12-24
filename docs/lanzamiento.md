@@ -48,11 +48,6 @@ Cosas que pidió que se le recuerden. Repetirlas al final de cada entrega hasta 
 
 Está terminando de configurar la tienda para empezar a vender. Cuando termine, debe pedir la revisión de lo que falte o no sepa configurar: pagos, envío a Colombia, moneda, idioma, nombre de la tienda, WhatsApp, políticas, impuestos y productos reales.
 
-### 2. Decisiones pendientes del dueño (2026-12-24)
+### 2. Pendientes
 
-- Confirmar la regla del envío incluido en el precio (hoy: $15.000 + 1 % del valor).
-- Resolver las dudas de la lista (`docs/catalogo/precios.md`, al final) y decidir si la tablet se publica.
-- Código del 5 %: nombre, desde cuándo y quién puede usarlo.
-- Confirmar el nombre exacto de "Alocrédito".
-- Datos del punto físico: dirección, horario, WhatsApp, correo, garantías y estado de los iPhone de exhibición.
-- Con los precios confirmados se hacen los videos 6 a 10.
+La lista completa y actualizada está en `docs/pendientes.md`.

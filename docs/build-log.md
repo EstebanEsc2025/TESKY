@@ -141,3 +141,13 @@ Ruling: se añade un segundo elemento en movimiento (antes solo el video) — lo
 - Queda "a cuotas" únicamente en el titular del inicio, que el dueño pidió conservar.
 - Copia **Tesky v7** (id 169504932069). Comprobado en celular: orden del inicio, dos pestañas, Cash 24/7 en iPhone 17 y en un iPhone de exhibición, cuatro financieras en un Samsung, botón "Pide tu estudio" que lleva al formulario con el equipo y la forma de pago, página de crédito, colección Android sin iPhone, sin errores de Liquid ni desbordes.
 - Tropiezo: Shopify rechazó en silencio el bloque de pago por una etiqueta de ajuste demasiado larga (81 caracteres). Con etiquetas cortas entró. Conviene mantenerlas por debajo de unos 50.
+
+## 2026-12-24 · WhatsApp, cotización por WhatsApp y tema v8
+
+- WhatsApp Business de la tienda: 310 860 1042 (ajuste global `tk_whatsapp_number` = 573108601042). Con eso se encienden todos los botones de WhatsApp que ya existían.
+- Botón flotante de WhatsApp en todas las páginas (`sections/tk-wa-float.liquid`); en producto el mensaje nombra el equipo. En celular queda por encima de la barra inferior.
+- Financiado: el botón de la página de producto ("Cotiza tu financiación") abre WhatsApp con el equipo y la memoria elegidos. La página de crédito abre WhatsApp y deja el formulario como alternativa.
+- Addi y Alocrédito: "Con asesor" (son financiación, no pago directo).
+- **Incidente:** al publicar Tesky v7 la tienda quedó mostrando otra vez tres pestañas (con la de "Financiado" descolgada). Causa: en v7 se mezclaron dos vías de edición; la herramienta `theme_bash` guardó una copia del tema antes de que entrara el archivo corregido, y al publicar repuso esa copia vieja. Duró desde la publicación de v7 hasta la de v8. Corrección: se volvió a subir el archivo y se sincronizó la copia de trabajo (`rebase`) antes de publicar.
+- **Regla desde ahora:** si en un tema se usa `theme_bash`, después de cualquier subida por URL hay que ejecutar `rebase` y comprobar el archivo dentro de `theme_bash` antes de publicar.
+- **Publicado Tesky v8** (id 169505685733) con autorización previa del dueño. Comprobado en vivo en celular: fila Android, dos pestañas, Cash 24/7 en iPhone nuevo y de exhibición, cuatro financieras en Android, botón flotante, enlaces de cotización con equipo y memoria, etiquetas "Con asesor", sin errores de Liquid ni desbordes. Catálogo: 93 publicados, 93 correctos.
