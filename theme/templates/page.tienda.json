@@ -1,5 +1,5 @@
 {"sections":{
-"head":{"type":"tk-page-hero","settings":{"title":"12 años atendiendo en Facatativá","text":"Somos una tienda familiar de celulares y tecnología. Ahora también vendemos en línea, con envío a toda Colombia."}},
+"head":{"type":"tk-page-hero","settings":{"title":"12 años atendiendo en Facatativá","text":"Somos una tienda familiar de celulares. Ahora también vendemos en línea, con envío a toda Colombia."}},
 "local":{"type":"tk-local-store","settings":{"title":"Ven a conocernos","text":"Puedes ver los equipos, resolver dudas y recoger tu pedido en el local.","map_link":"https://maps.app.goo.gl/tK3m5J7Usx9P9J7u8"}},
 "trust":{"type":"tk-trust-strip","blocks":{
  "t1":{"type":"item","settings":{"icon":"shield","title":"Equipos nuevos","text":"Sellados y con garantía"}},

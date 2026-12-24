@@ -1,1 +1,27 @@
-{"type":"footer","name":"t:names.footer","sections":{"tk_footer":{"type":"tk-footer","settings":{"menu":"tesky-pie"}},"tk_bottom_nav":{"type":"tk-bottom-nav","settings":{}}},"order":["tk_footer","tk_bottom_nav"]}
+{
+  "type": "footer",
+  "name": "t:names.footer",
+  "sections": {
+    "tk_footer": {
+      "type": "tk-footer",
+      "settings": {
+        "menu": "tesky-pie"
+      }
+    },
+    "tk_bottom_nav": {
+      "type": "tk-bottom-nav",
+      "settings": {}
+    },
+    "tk_popup": {
+      "type": "tk-popup",
+      "settings": {
+        "enabled": false
+      }
+    }
+  },
+  "order": [
+    "tk_footer",
+    "tk_bottom_nav",
+    "tk_popup"
+  ]
+}

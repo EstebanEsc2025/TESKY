@@ -1,0 +1,93 @@
+{% comment %}
+  Section contract.
+  Ventana de bienvenida: pide el correo y, al enviarlo, muestra el código de descuento.
+  Se abre sola una vez (tras unos segundos, al bajar media página o al intentar salir en computador)
+  y no vuelve a salir durante los días configurados. Solo se muestra si está activada y tiene código.
+  El código debe existir en Shopify (Descuentos); aquí solo se muestra.
+{% endcomment %}
+{%- if section.settings.enabled and section.settings.code != blank -%}
+<dialog class="tk-pop" id="tk-pop" aria-labelledby="tk-pop-title" data-delay="{{ section.settings.delay }}" data-days="{{ section.settings.days }}">
+  <button type="button" class="tk-pop__x" data-close aria-label="Cerrar">&times;</button>
+  {%- form 'customer', id: 'tk-pop-form', class: 'tk-pop__form' -%}
+    <input type="hidden" name="contact[tags]" value="newsletter,bienvenida">
+    {%- if form.posted_successfully? -%}
+      <div data-ok>
+        <h2 class="tk-pop__title" id="tk-pop-title">{{ section.settings.success_title | escape }}</h2>
+        <p class="tk-pop__code"><span data-code>{{ section.settings.code | escape }}</span></p>
+        <button type="button" class="tk-btn tk-btn--lime tk-pop__btn" data-copy data-done="{{ section.settings.copied | escape }}">{{ section.settings.copy | escape }}</button>
+        <p class="tk-pop__small">{{ section.settings.success_text | escape }}</p>
+      </div>
+    {%- else -%}
+      <p class="tk-pop__kicker">{{ section.settings.kicker | escape }}</p>
+      <h2 class="tk-pop__title" id="tk-pop-title">{{ section.settings.title | escape }}</h2>
+      <p class="tk-pop__text">{{ section.settings.text | escape }}</p>
+      <label class="tk-visually-hidden" for="tk-pop-email">Correo electrónico</label>
+      <input id="tk-pop-email" type="email" name="contact[email]" required autocomplete="email" placeholder="tucorreo@ejemplo.com">
+      {%- if form.errors -%}<p class="tk-pop__err" role="alert" data-err>{{ section.settings.error | escape }}</p>{%- endif -%}
+      <button class="tk-btn tk-btn--lime tk-pop__btn" type="submit">{{ section.settings.btn | escape }}</button>
+      <button type="button" class="tk-pop__no" data-close>{{ section.settings.decline | escape }}</button>
+      <p class="tk-pop__small">{{ section.settings.legal | escape }} <a href="{{ shop.privacy_policy.url | default: '/policies/privacy-policy' }}">{{ section.settings.legal_link | escape }}</a>.</p>
+    {%- endif -%}
+  {%- endform -%}
+</dialog>
+<script>
+(function(){var d=document.getElementById('tk-pop');if(!d||!d.showModal)return;var K='tk_pop',now=Date.now(),st={};try{st=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+function save(s){try{localStorage.setItem(K,JSON.stringify({s:s,t:Date.now()}))}catch(e){}}
+function open(){if(d.open||document.querySelector('dialog[open]'))return false;d.showModal();return true}
+d.querySelectorAll('[data-close]').forEach(function(b){b.addEventListener('click',function(){d.close()})});
+d.addEventListener('click',function(e){if(e.target===d)d.close()});
+d.addEventListener('close',function(){if(!d.querySelector('[data-ok]'))save('closed')});
+var cp=d.querySelector('[data-copy]');if(cp){cp.addEventListener('click',function(){var c=d.querySelector('[data-code]').textContent;var ok=function(){cp.textContent=cp.dataset.done};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(c).then(ok,function(){})}else{var r=document.createRange();r.selectNodeContents(d.querySelector('[data-code]'));var s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand('copy');ok()}catch(e){}}})}
+if(d.querySelector('[data-ok]')){save('done');open();return}
+if(d.querySelector('[data-err]')){open();return}
+if(st.s==='done')return;
+var days=parseInt(d.dataset.days,10)||7;if(st.s==='closed'&&now-st.t<days*864e5)return;
+var p=location.pathname;if(/\/(cart|checkout|account|policies)/.test(p)||/\/pages\/(credito|contacto)/.test(p))return;
+var fired=false;function go(){if(fired)return;if(open()){fired=true;off()}}
+function onScroll(){var h=document.documentElement;if((h.scrollTop+innerHeight)/h.scrollHeight>0.5)go()}
+function onLeave(e){if(e.clientY<=0&&!e.relatedTarget)go()}
+function off(){removeEventListener('scroll',onScroll);document.removeEventListener('mouseout',onLeave);clearTimeout(tm)}
+var tm=setTimeout(go,(parseInt(d.dataset.delay,10)||12)*1000);addEventListener('scroll',onScroll,{passive:true});
+if(matchMedia('(hover:hover) and (pointer:fine)').matches)document.addEventListener('mouseout',onLeave);
+})();
+</script>
+{%- endif -%}
+{% stylesheet %}
+.tk-pop{border:0;padding:0;border-radius:20px;background:var(--tk-navy,#0B1026);color:#fff;width:min(420px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;box-shadow:0 24px 60px rgba(11,16,38,.45)}
+.tk-pop::backdrop{background:rgba(11,16,38,.62)}
+.tk-pop__form{display:grid;gap:12px;padding:32px 24px 24px}
+.tk-pop__x{position:absolute;top:8px;right:8px;width:44px;height:44px;border:0;border-radius:999px;background:transparent;color:#fff;font-size:1.75rem;line-height:1;cursor:pointer}
+.tk-pop__x:focus-visible,.tk-pop__no:focus-visible{outline:3px solid var(--tk-lime,#C6FF3D);outline-offset:2px}
+.tk-pop__kicker{margin:0;font-weight:700;font-size:.875rem;color:var(--tk-lime,#C6FF3D)}
+.tk-pop__title{margin:0;font-family:var(--font-heading--family,inherit);font-weight:800;font-size:1.75rem;line-height:1.1;color:#fff;padding-right:28px}
+.tk-pop__text{margin:0;color:rgba(255,255,255,.82)}
+.tk-pop input[type=email]{min-height:52px;border-radius:12px;border:0;padding:0 14px;font-size:1rem;color:var(--tk-navy,#0B1026);background:#fff;width:100%}
+.tk-pop input[type=email]:focus-visible{outline:3px solid var(--tk-lime,#C6FF3D);outline-offset:2px}
+.tk-pop__btn{width:100%;min-height:52px}
+.tk-pop__no{min-height:44px;border:0;background:transparent;color:rgba(255,255,255,.78);font:inherit;font-size:.9375rem;text-decoration:underline;cursor:pointer}
+.tk-pop__small{margin:0;font-size:.75rem;color:rgba(255,255,255,.7)}
+.tk-pop__small a{color:inherit}
+.tk-pop__err{margin:0;background:#fdecec;color:#a11d22;font-weight:600;padding:10px 12px;border-radius:10px}
+.tk-pop__code{margin:4px 0;padding:16px;border-radius:14px;border:2px dashed var(--tk-lime,#C6FF3D);text-align:center;font-weight:800;font-size:1.75rem;letter-spacing:.06em;color:var(--tk-lime,#C6FF3D)}
+[data-ok]{display:grid;gap:12px}
+{% endstylesheet %}
+{% schema %}
+{"name":"Tesky · Bienvenida","settings":[
+{"type":"checkbox","id":"enabled","label":"Mostrar la ventana","default":false},
+{"type":"text","id":"code","label":"Código de descuento","info":"Debe existir en Descuentos de Shopify. Sin código, la ventana no se muestra."},
+{"type":"text","id":"kicker","label":"Antetítulo","default":"Primera compra"},
+{"type":"text","id":"title","label":"Título","default":"5 % de descuento en tu celular"},
+{"type":"text","id":"text","label":"Texto","default":"Déjanos tu correo y te mostramos el código al instante."},
+{"type":"text","id":"btn","label":"Botón","default":"Quiero mi 5 %"},
+{"type":"text","id":"decline","label":"Enlace para cerrar","default":"Ahora no"},
+{"type":"text","id":"legal","label":"Texto legal","default":"Al enviar aceptas recibir correos de Tesky y nuestra"},
+{"type":"text","id":"legal_link","label":"Texto del enlace legal","default":"política de tratamiento de datos"},
+{"type":"text","id":"error","label":"Mensaje de error","default":"Revisa el correo e inténtalo de nuevo."},
+{"type":"text","id":"success_title","label":"Título al enviar","default":"Listo. Este es tu código"},
+{"type":"text","id":"copy","label":"Botón de copiar","default":"Copiar código"},
+{"type":"text","id":"copied","label":"Texto al copiar","default":"Código copiado"},
+{"type":"text","id":"success_text","label":"Texto al enviar","default":"Escríbelo al pagar. Sirve una vez por cliente, en compras por la web."},
+{"type":"range","id":"delay","label":"Segundos antes de abrirse","min":5,"max":60,"step":1,"default":12},
+{"type":"range","id":"days","label":"Días sin volver a mostrarse tras cerrarla","min":1,"max":30,"step":1,"default":7}],
+"presets":[{"name":"Tesky · Bienvenida"}]}
+{% endschema %}
