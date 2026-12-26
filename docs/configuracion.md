@@ -35,7 +35,7 @@ Base del administrador: `https://admin.shopify.com/store/0cxy-z7gjsm-v5`
 
 ## Lo que solo se puede hacer en el administrador
 
-- Activar los medios de pago. Hasta entonces todos los productos salen "Agotado".
+- Medios de pago: activos con Bold. El "Agotado" no era por los pagos sino porque el mercado de Colombia no tenía envío configurado (resuelto el 26 de diciembre).
 - Dejar el envío en $0 (hoy hay una tarifa de $14.951).
 - Poner la dirección en la ubicación y activar la recogida local.
 - Cambiar la zona horaria a Bogotá.

@@ -5,23 +5,20 @@
 | # | Qué falta | Para qué |
 |---|---|---|
 | 1 | Volver a pegar la política de reembolso (ya dice 12 y 6 meses) desde `docs/politicas-para-pegar.html` | La conexión no puede guardar políticas |
-| 2 | Estado de los iPhone de exhibición (batería, caja, accesorios, detalles) y qué colores hay de cada uno | Describirlos con honestidad y no ofrecer colores que no hay |
-| 3 | Cuenta de Instagram de Tesky | Ponerla en la web y conectar publicación y anuncios |
-| 4 | Terminar TikTok Ads cuando estén los 10 videos: cuenta de anuncios, medio de pago, píxel (pasos en `docs/marketing/tiktok-ads.md`) | Pautar |
-| 5 | Probar una vez el formulario "Cotiza tu financiación" desde su celular | Confirmar que llega el correo a infotesky@gmail.com (no se pudo probar con un navegador automático) |
-| 6 | Revisar los colores por modelo contra lo que hay en el local | Son los colores oficiales de cada modelo, no las existencias de Tesky |
-| 7 | Confirmar con una caja en la mano que el iPhone 17 trae cable y no cargador | El video 10 lo dice |
-| 8 | Oír los videos 6 a 10 y avisar si alguna voz o frase no convence | La revisión fue por transcripción automática |
+| 2 | TikTok Ads: instalar el canal de TikTok en Shopify, crear el píxel y definir el presupuesto (guía en `docs/marketing/tiktok-ads.md`) | Pautar |
+| 3 | Cuenta de Instagram de Tesky | Ponerla en la web y repetir la pauta en Meta |
+| 4 | Confirmar con una caja en la mano que el iPhone 17 trae cable y no cargador | El video 10 lo dice |
+| 5 | Decir dónde falla el enlace de WhatsApp si vuelve a fallar: en qué aplicación abre la tienda y qué aparece | No se pudo reproducir en un navegador normal |
 
-## Lo que solo se hace en el administrador de Shopify
+## Estado de la administración de Shopify (26 de diciembre)
 
-- **Activar los medios de pago** (tarjeta de crédito, Nequi, Daviplata). Es la causa más probable de que todo salga "Agotado": la tienda devuelve "agotado" incluso en productos sin control de existencias.
-- **Envío:** dejar solo la tarifa de $0 (hoy hay otra de $14.951).
-- **Recogida en tienda:** activarla. La dirección del local ya quedó puesta en la ubicación.
-- **Colección "Home page" de Nimbret:** quitarla del canal Tienda online (el dueño dijo que sí; la conexión bloquea esa operación). Aparece en la lista de categorías.
-- **Existencias:** decidir si se lleva control. Hoy la tienda vende aunque no haya equipo.
-
-Ya resueltos: zona horaria (Bogotá), correo (infotesky@gmail.com), dominio (teskycell.com), dirección del local, políticas (pegadas por el dueño el 24 de diciembre).
+- **Pagos:** Bold activo. Comprobado en la pantalla de pago.
+- **"Agotado":** resuelto. La causa era que el mercado de Colombia no tenía envío configurado; no eran los pagos.
+- **Envío:** gratis a toda Colombia, desde la ubicación de Facatativá.
+- **Recogida en tienda:** activada, con aviso de "listo en 24 horas" (cambiar si el plazo real es otro).
+- **Existencias:** sin control. La tienda vende aunque no haya equipo; el color se confirma con el proveedor. Decisión del dueño si algún día se quiere controlar.
+- **Políticas:** pegadas por el dueño; falta repetir la de reembolso con los meses de garantía.
+- Quedó un pago de prueba sin terminar con el correo `prueba@teskycell.com`; se puede borrar en Pedidos → Pagos abandonados.
 
 ## Solicitudes de financiación como órdenes
 

@@ -189,3 +189,15 @@ Pedido del dueño en 18 puntos. Hecho:
 - El dueño quitó la colección "Home page" del canal en línea y definió la garantía: 12 meses los equipos nuevos y 6 los de exhibición.
 - Garantía en la tienda: página Garantía actualizada y en vivo; sello "Garantía 12 meses" o "Garantía 6 meses" bajo el título del producto, línea en "La promesa Tesky" y respuestas de preguntas frecuentes, guardados en el tema en vivo y pendientes de publicar. La garantía sale de ajustes del tema según la etiqueta `exhibicion`, no de un dato por producto. La política de reembolso quedó reescrita en `docs/politicas.md` y en la página para pegar; el dueño debe volver a pegar solo esa.
 - Hojas de personaje de Amy y Kevin: ver `docs/marketing/formatos.md`, sección 14, y `brand/personajes/`.
+
+## 2026-12-26 · La tienda ya vende: causa real del "Agotado", envío, recogida, WhatsApp y tema v10
+
+- El dueño activó Bold como pasarela. Los productos seguían "Agotado".
+- **Causa real del "Agotado":** la tienda usa envío por mercados (`MARKET_DRIVEN_SHIPPING_ACTIVE`) y el mercado COL no tenía envío (`delivery.shipping: null`). Los perfiles de envío clásicos no cuentan en ese modo. Se arregló con `marketUpdate`: envío activo, opción de tarifa fija "Envío gratis" en $0 y la ubicación "Tesky Facatativá" como origen. Sin la ubicación de origen la opción no surtía efecto. La explicación anterior (faltan medios de pago) estaba equivocada.
+- Comprobado en vivo: 0 de 44 tarjetas con "Agotado", botón "Comprar ahora", y pantalla de pago con dirección de Colombia: "Envío gratis · A toda Colombia · GRATIS", pago con Bold, total correcto. No se hizo un pago real.
+- Perfil de envío clásico: se dejó también en $0 (no afecta mientras el envío sea por mercados).
+- Recogida en tienda activada en la ubicación (24 horas, con instrucciones).
+- WhatsApp: no se reprodujo el fallo en un navegador normal (computador, Android, iPhone). Se cambió igual el comportamiento para hacerlo más resistente: en celular los enlaces abren en la misma pestaña; en computador abren WhatsApp Web sin la página intermedia; el formulario de financiación ya no intenta abrir WhatsApp solo (los navegadores bloquean ventanas que no nacen de un toque, y las pruebas automáticas no lo mostraban porque no bloquean ventanas): al enviar muestra "Falta un paso", con botón "Abrir WhatsApp", "Copiar mensaje" y el número.
+- Exhibición: sello "Batería 85 %" y línea "Condición de batería: 85 %", dato del dueño. Los colores dependen del proveedor (nota ya existente).
+- Garantía de 12 y 6 meses publicada (v9) y **Tesky v10** publicado (id 169615360229) con la autorización del dueño en su mensaje. Catálogo: 95 de 95 correctos.
+- TikTok Ads: en Shopify no está instalado el canal de TikTok. Guía completa en `docs/marketing/tiktok-ads.md`.

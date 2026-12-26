@@ -1,44 +1,104 @@
-# TikTok Ads — preparación (sin publicar anuncios)
+# TikTok Ads — guía de configuración para Tesky
 
-Estado al 24 de diciembre de 2026: cuenta orgánica `@teskycell` (unos 1.200 seguidores, 121 videos, enlace a teskycell.com en el perfil). Todavía no hay cuenta de anuncios conectada a esta sesión. No se publica nada hasta tener los 10 videos.
+Actualizada el 26 de diciembre de 2026. La cuenta de anuncios ya existe (la creó el dueño). Desde esta sesión no se puede entrar a TikTok Ads Manager: no hay conexión con esa herramienta. Esta guía deja todo listo para copiar y pegar.
 
-## 1. Lo que ya quedó listo en la tienda
+Estado de la tienda: ya se puede comprar (pago con Bold, envío gratis a toda Colombia) y cotizar financiación por WhatsApp. En Shopify **no está instalado el canal de TikTok**, así que todavía no hay píxel.
 
-- La tienda emite dos eventos propios que un píxel puede leer:
-  - `tesky_financiacion`: alguien envió el formulario "Cotiza tu financiación" (trae el equipo).
-  - `tesky_whatsapp`: alguien tocó un enlace de WhatsApp.
-- Son los eventos que importan: casi toda la venta financiada se cierra por WhatsApp, no en el pago de la web. Si la campaña se optimiza solo a "compra", TikTok casi no recibirá señales.
+## 1. Conectar la tienda con TikTok (una vez, unos 10 minutos)
 
-## 2. Pasos que hace el dueño (necesitan su inicio de sesión)
+1. En Shopify: Configuración → Aplicaciones y canales de venta → buscar **TikTok** e instalarlo.
+2. Dentro de la aplicación, iniciar sesión con la cuenta de TikTok for Business y elegir la cuenta de anuncios.
+3. En "Compartir datos", elegir el nivel **Máximo** y crear el píxel. Anotar el identificador del píxel.
+4. Vincular el perfil `@teskycell` y autorizar el uso de sus publicaciones en anuncios (Spark Ads).
 
-1. Crear la cuenta en TikTok for Business / Business Center con el correo de la tienda y vincular `@teskycell`.
-2. Crear la cuenta de anuncios: país Colombia, moneda COP, zona horaria Bogotá. La moneda y la zona horaria no se pueden cambiar después.
-3. Agregar el medio de pago.
-4. En Shopify, instalar el canal de ventas **TikTok**, conectar la cuenta y crear el píxel con el nivel máximo de datos compartidos.
-5. Autorizar que los anuncios usen las publicaciones del perfil (Spark Ads). Así los "me gusta" y seguidores de cada anuncio se quedan en `@teskycell`.
-6. Pasarme el identificador del píxel. Con eso dejo listo el píxel personalizado que convierte `tesky_financiacion` en "SubmitForm" y `tesky_whatsapp` en "Contact".
+Con eso TikTok recibe solo estos eventos: ver producto, agregar al carrito, iniciar pago y compra.
 
-## 3. Estructura propuesta para cuando estén los videos
+## 2. Medir lo que más importa: formularios y clics a WhatsApp
 
-| Campaña | Objetivo | Público | Anuncios |
+Casi toda la venta financiada se cierra por WhatsApp. La tienda ya emite dos eventos propios:
+
+- `tesky_financiacion`: alguien envió el formulario "Cotiza tu financiación".
+- `tesky_whatsapp`: alguien tocó un enlace de WhatsApp.
+
+Para que TikTok los reciba hace falta un píxel personalizado en Shopify (Configuración → Eventos de clientes → Agregar píxel personalizado, nombre "TikTok Tesky"):
+
+1. Pegar primero el **código base del píxel** que TikTok muestra en Administrador de eventos → Configurar manualmente (trae el identificador incluido). Quitarle la línea `ttq.page();` para no contar dos veces las visitas.
+2. Debajo, pegar estas líneas:
+
+```js
+analytics.subscribe('tesky_financiacion', (event) => {
+  ttq.track('SubmitForm', { content_name: (event.customData && event.customData.equipo) || 'Financiación' });
+});
+analytics.subscribe('tesky_whatsapp', () => {
+  ttq.track('Contact');
+});
+```
+
+3. Guardar y pulsar **Conectar**.
+
+Comprobación: en el Administrador de eventos de TikTok, pestaña "Probar eventos", abrir teskycell.com, tocar el botón de WhatsApp y enviar un formulario de prueba. Deben aparecer "Contact" y "SubmitForm".
+
+## 3. Primera campaña: probar los 10 videos
+
+| Ajuste | Valor |
+|---|---|
+| Objetivo | **Tráfico** mientras el píxel junta datos. Pasar a **Clientes potenciales / Conversiones** con el evento "SubmitForm" cuando haya unas 50 conversiones por semana |
+| Nombre de la campaña | Tesky · Prueba de videos · enero 2027 |
+| Presupuesto | A nivel de grupo de anuncios. Empezar con el mínimo diario que TikTok muestre al crearlo |
+| Ubicación | Solo TikTok |
+| Lugar | Colombia |
+| Edad | 18 a 44 |
+| Idioma | Español |
+| Intereses | Ninguno (segmentación amplia): el video hace el filtro |
+| Dispositivos | Todos |
+| Optimización | Clics (con objetivo Tráfico) |
+| Identidad | Perfil `@teskycell` (Spark Ads), para que los "me gusta" se queden en el perfil |
+
+Dos grupos de anuncios, para comparar ángulos:
+
+- **Grupo A · Comprar bien** (consejos y producto): videos 1, 2, 3, 6, 8, 9 y 10.
+- **Grupo B · Año nuevo** (historia, humor y precio): videos 4, 5 y 7.
+
+## 4. Los 10 anuncios: texto y enlace
+
+El texto del anuncio en TikTok admite hasta 100 caracteres. El botón recomendado es **"Más información"**; en el video 7, **"Comprar ahora"**.
+Todos los enlaces llevan etiquetas para saber de qué video vino cada visita.
+
+| # | Video | Texto del anuncio | Enlace |
 |---|---|---|---|
-| Prueba de videos | Tráfico o clientes potenciales (evento SubmitForm cuando tenga datos) | Colombia, 18 a 45 años, amplio, sin intereses | Los 10 videos, 3 a 5 por grupo |
-| Recontacto | Clientes potenciales | Quien vio el 50 % de un video o visitó la web en 14 días | Los 2 o 3 videos con mejor resultado |
+| 1 | Ojo antes de sacar un celular a crédito | 3 preguntas antes de financiar tu celular. Te las respondemos sin enredos. | `https://teskycell.com/pages/credito?utm_source=tiktok&utm_medium=paid&utm_campaign=prueba-videos&utm_content=video-01` |
+| 2 | La pregunta que casi nadie hace | La pregunta que más plata cuesta al comprar celular. En Tesky te la respondemos antes. | `https://teskycell.com/pages/credito?utm_source=tiktok&utm_medium=paid&utm_campaign=prueba-videos&utm_content=video-02` |
+| 3 | ¿Te negaron el crédito? | ¿Te negaron el crédito del celular? Hay más de una financiera. Cotiza con nosotros. | `https://teskycell.com/pages/credito?utm_source=tiktok&utm_medium=paid&utm_campaign=prueba-videos&utm_content=video-03` |
+| 4 | Se le apagó el 31 | Si tu celular lleva meses avisando, no esperes al 31. Estrénalo con envío gratis. | `https://teskycell.com/collections/celulares?utm_source=tiktok&utm_medium=paid&utm_campaign=prueba-videos&utm_content=video-04` |
+| 5 | Tu celular ya no da más | Si te viste ahí, ya es hora de cambiarlo. Celulares de contado o financiados. | `https://teskycell.com/collections/celulares?utm_source=tiktok&utm_medium=paid&utm_campaign=prueba-videos&utm_content=video-05` |
+| 6 | 2 iPhone según tu bolsillo | ¿iPhone 13 o iPhone 17? Depende de tu bolsillo. Nuevos, con envío gratis. | `https://teskycell.com/collections/iphone?utm_source=tiktok&utm_medium=paid&utm_campaign=prueba-videos&utm_content=video-06` |
+| 7 | iPhone 17, precio | iPhone 17 de 256 GB, nuevo y sellado. De contado o financiado, con envío gratis. | `https://teskycell.com/products/iphone-17?utm_source=tiktok&utm_medium=paid&utm_campaign=prueba-videos&utm_content=video-07` |
+| 8 | Compara antes de comprar | Antes de comprar iPhone, compara. Te mostramos el precio en otras tiendas y el nuestro. | `https://teskycell.com/products/iphone-17?utm_source=tiktok&utm_medium=paid&utm_campaign=prueba-videos&utm_content=video-08` |
+| 9 | Cotiza en un minuto | Cotiza tu celular financiado en 1 minuto, sin salir de la casa. No te compromete. | `https://teskycell.com/collections/celulares?utm_source=tiktok&utm_medium=paid&utm_campaign=prueba-videos&utm_content=video-09` |
+| 10 | ¿Vale la pena el iPhone 17? | ¿Vale la pena el iPhone 17 en 2027? Lo bueno y lo que debes saber, sin rodeos. | `https://teskycell.com/products/iphone-17?utm_source=tiktok&utm_medium=paid&utm_campaign=prueba-videos&utm_content=video-10` |
 
-- Presupuesto de prueba: definirlo con el dueño. Regla práctica: no juzgar un video con menos de 1.000 reproducciones pagadas.
-- Página de destino: la del producto del video, no el inicio.
-- Qué mirar: costo por clic en WhatsApp y costo por formulario enviado, no las reproducciones.
+Antes de subir cada video: pasarlo por el sistema de edición con su prompt, confirmar los precios en la página y marcar "contenido generado con IA".
 
-## 4. Cuidados con las políticas de anuncios
+## 5. Cómo leer los resultados
 
-- Los anuncios hablan de **celulares**, no de créditos. TikTok restringe la publicidad de servicios financieros; un comercio que vende un producto financiado suele pasar, pero frases como "crédito para reportados" o "aprobación garantizada" pueden hacer que rechacen el anuncio.
-- No prometer aprobación, cupo ni valor de cuota. La financiera decide.
-- Los videos con presentadores generados deben llevar la etiqueta de contenido hecho con IA.
-- La ventana que aparece al tocar "atrás" puede contar como página que dificulta salir. Si un anuncio es rechazado por la página de destino, se apaga con un interruptor en el tema.
+- No juzgar un video con menos de 1.000 reproducciones pagadas.
+- Mirar primero: costo por clic al enlace, y después costo por "Contact" y por "SubmitForm". Las reproducciones solas no dicen nada.
+- A los 3 o 4 días: apagar los videos que cuestan el doble que el promedio y dejar correr los demás.
+- Con el ganador, hacer las variaciones previstas (3 ganchos, versión corta, 2 cierres).
 
-## 5. Pendiente para terminar
+## 6. Cuidados con las políticas de anuncios
 
-- Cuenta de anuncios y píxel (dueño).
-- Píxel personalizado con los dos eventos (yo, cuando haya identificador).
-- Los videos 6 a 10.
-- Cuenta de Instagram, para repetir lo mismo en Meta.
+- Los anuncios hablan de **celulares**, no de créditos. Frases como "crédito para reportados" o "aprobación garantizada" pueden hacer que rechacen el anuncio.
+- No prometer aprobación, cupo ni valor de cuota: la financiera decide.
+- El video 4 dice "a cuotas, financiado o de contado"; no afecta la aprobación del anuncio.
+- Si rechazan un anuncio por la página de destino, apagar la ventana que aparece al tocar "atrás" (tema → pie de página → Tesky · Bienvenida → "Mostrarla al tocar atrás").
+
+## 7. Lo que falta
+
+| Qué | Quién |
+|---|---|
+| Instalar el canal de TikTok en Shopify y crear el píxel | Dueño (necesita su inicio de sesión) |
+| Crear el píxel personalizado con el código de la sección 2 | Dueño, o yo si me pasa el código base |
+| Editar los 10 videos y subirlos | Dueño |
+| Presupuesto diario de la prueba | Dueño |
+| Cuenta de Instagram, para repetirlo en Meta | Dueño |
