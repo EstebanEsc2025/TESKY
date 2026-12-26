@@ -14,7 +14,8 @@
     endif
   -%}
   {%- if gar != blank -%}<span class="tk-badge">{{ gar | escape }}</span>{%- endif -%}
+  {%- if p.tags contains 'exhibicion' and block.settings.battery_exhibition != blank -%}<span class="tk-badge">{{ block.settings.battery_exhibition | escape }}</span>{%- endif -%}
 </div>
 {% schema %}
-{"name":"Tesky · Sellos","settings":[{"type":"text","id":"state","label":"Estado","default":"Nuevo y sellado"},{"type":"text","id":"state_exhibition","label":"Estado (productos con la etiqueta exhibicion)","default":"De exhibición"},{"type":"text","id":"warranty","label":"Garantía (equipos nuevos)","default":"Garantía 12 meses"},{"type":"text","id":"warranty_exhibition","label":"Garantía (equipos de exhibición)","default":"Garantía 6 meses"}],"presets":[{"name":"Tesky · Sellos"}]}
+{"name":"Tesky · Sellos","settings":[{"type":"text","id":"state","label":"Estado","default":"Nuevo y sellado"},{"type":"text","id":"state_exhibition","label":"Estado (productos con la etiqueta exhibicion)","default":"De exhibición"},{"type":"text","id":"warranty","label":"Garantía (equipos nuevos)","default":"Garantía 12 meses"},{"type":"text","id":"warranty_exhibition","label":"Garantía (equipos de exhibición)","default":"Garantía 6 meses"},{"type":"text","id":"battery_exhibition","label":"Batería (equipos de exhibición)","default":"Batería 85 %"}],"presets":[{"name":"Tesky · Sellos"}]}
 {% endschema %}

@@ -17,9 +17,20 @@
 </a>
 {%- endif -%}
 <script>
-/* Evento de medición: clic en cualquier enlace de WhatsApp. Lo puede leer un píxel personalizado (Configuración → Eventos de clientes). */
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="https://wa.me/"]');if(!a)return;try{if(window.Shopify&&Shopify.analytics&&Shopify.analytics.publish)Shopify.analytics.publish('tesky_whatsapp',{pagina:location.pathname})}catch(_){}});
+/* Enlaces de WhatsApp de toda la tienda.
+   Celular: se abren en la misma pestaña, para que el sistema pase directo a la app (también dentro de TikTok o Instagram).
+   Computador: se abre WhatsApp Web en una pestaña nueva, sin pasar por la página intermedia de WhatsApp.
+   Además avisa el clic con el evento "tesky_whatsapp" para los píxeles. */
+(function(){
+  var mob=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+  function destino(h){var m=h.match(/^https:\/\/wa\.me\/(\d+)(?:\?text=(.*))?$/);if(!m||mob)return h;return 'https://web.whatsapp.com/send?phone='+m[1]+(m[2]?'&text='+m[2].replace(/\+/g,'%20'):'')}
+  window.tkWa={mob:mob,destino:destino};
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="https://wa.me/"]');if(!a)return;
+    try{if(window.Shopify&&Shopify.analytics&&Shopify.analytics.publish)Shopify.analytics.publish('tesky_whatsapp',{pagina:location.pathname})}catch(_){}
+    if(mob){a.removeAttribute('target')}else{a.href=destino(a.href)}},true);
+})();
 </script>
+
 {% stylesheet %}
 .tk-waf{position:fixed;right:16px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:29;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-width:58px;height:58px;padding:0 13px;border-radius:999px;background:#25D366;color:#fff;font-weight:700;font-size:.9375rem;text-decoration:none;box-shadow:0 8px 24px rgba(11,16,38,.28)}
 .tk-waf svg{flex:none;display:block}

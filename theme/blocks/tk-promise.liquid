@@ -23,6 +23,7 @@
         assign gar = 'Garantía de ' | append: p.metafields.tesky.garantia_meses.value | append: ' meses'
       endif
     -%}
+    {%- if p.tags contains 'exhibicion' and block.settings.battery_exhibition != blank -%}<li>{% render 'tk-icon', name: 'check', size: 20 %}<span>{{ block.settings.battery_exhibition | escape }}</span></li>{%- endif -%}
     {%- if gar != blank -%}<li>{% render 'tk-icon', name: 'shield', size: 20 %}<span>{{ gar | escape }}</span></li>{%- endif -%}
   </ul>
 </div>
@@ -38,6 +39,7 @@
 {"type":"text","id":"item_4","label":"Punto 4","default":"Atención de una tienda real, por WhatsApp o en el local"},
 {"type":"text","id":"item_5","label":"Punto 5"},
 {"type":"text","id":"warranty","label":"Garantía (equipos nuevos)","default":"Garantía de 12 meses"},
-{"type":"text","id":"warranty_exhibition","label":"Garantía (equipos de exhibición)","default":"Garantía de 6 meses"}],
+{"type":"text","id":"warranty_exhibition","label":"Garantía (equipos de exhibición)","default":"Garantía de 6 meses"},
+{"type":"text","id":"battery_exhibition","label":"Batería (equipos de exhibición)","default":"Condición de batería: 85 %"}],
 "presets":[{"name":"Tesky · Promesa"}]}
 {% endschema %}
