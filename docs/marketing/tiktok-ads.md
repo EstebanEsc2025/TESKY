@@ -77,6 +77,14 @@ Todos los enlaces llevan etiquetas para saber de qué video vino cada visita.
 | 9 | Cotiza en un minuto | Cotiza tu celular financiado en 1 minuto, sin salir de la casa. No te compromete. | `https://teskycell.com/collections/celulares?utm_source=tiktok&utm_medium=paid&utm_campaign=prueba-videos&utm_content=video-09` |
 | 10 | ¿Vale la pena el iPhone 17? | ¿Vale la pena el iPhone 17 en 2027? Lo bueno y lo que debes saber, sin rodeos. | `https://teskycell.com/products/iphone-17?utm_source=tiktok&utm_medium=paid&utm_campaign=prueba-videos&utm_content=video-10` |
 
+### Anuncio de temporada: Día de Reyes
+
+| # | Video | Texto del anuncio | Enlace |
+|---|---|---|---|
+| 11 | ¿Quién pidió mirra? | Este Día de Reyes nadie quiere mirra. Regala un celular nuevo, con envío gratis a toda Colombia. | `https://teskycell.com/collections/celulares?utm_source=tiktok&utm_medium=paid&utm_campaign=reyes-2027&utm_content=video-11` |
+
+Va en una campaña aparte, "Tesky · Reyes 2027", con fecha de fin: el Día de Reyes es el miércoles 6 de enero y el festivo es el lunes 11. Conviene empezar cuanto antes y apagarla el 11 en la noche. Botón: "Comprar ahora". No prometer entrega antes del 6.
+
 Antes de subir cada video: pasarlo por el sistema de edición con su prompt, confirmar los precios en la página y marcar "contenido generado con IA".
 
 ## 5. Cómo leer los resultados

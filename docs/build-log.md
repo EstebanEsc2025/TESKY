@@ -201,3 +201,7 @@ Pedido del dueño en 18 puntos. Hecho:
 - Exhibición: sello "Batería 85 %" y línea "Condición de batería: 85 %", dato del dueño. Los colores dependen del proveedor (nota ya existente).
 - Garantía de 12 y 6 meses publicada (v9) y **Tesky v10** publicado (id 169615360229) con la autorización del dueño en su mensaje. Catálogo: 95 de 95 correctos.
 - TikTok Ads: en Shopify no está instalado el canal de TikTok. Guía completa en `docs/marketing/tiktok-ads.md`.
+
+## 2026-12-29 · Video 11: Día de Reyes
+
+- Anuncio de temporada de 27,6 segundos con Amy y Kevin. Detalle en `docs/marketing/formatos.md`, sección 15.

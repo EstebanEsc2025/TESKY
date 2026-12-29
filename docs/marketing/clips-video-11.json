@@ -1,0 +1,86 @@
+[
+ {
+  "clip": "video-11-c1",
+  "trabajo": "19793a40-bb1f-4fd5-beec-692c37cab605",
+  "duracion": 10,
+  "medias": [
+   {
+    "value": "903e9706-1716-4f3e-a422-3d37ac3e613c",
+    "role": "image_references"
+   },
+   {
+    "value": "617e7698-bef9-4fd4-af78-1d980b8e403e",
+    "role": "image_references"
+   },
+   {
+    "value": "e0e856a5-2a39-405f-9b71-41d10c9fc56f",
+    "role": "image_references"
+   },
+   {
+    "value": "9b11c1a4-bd42-45ee-aac1-c9c8454a3de7",
+    "role": "image_references"
+   },
+   {
+    "value": "2078a309-8b26-4ba7-b1cc-ad24f73481c3",
+    "role": "audio_references"
+   },
+   {
+    "value": "69172f0a-4824-4eb6-aabf-f5f82dd95660",
+    "role": "audio_references"
+   }
+  ],
+  "prompt": "@Image1 is a close portrait of AMY and is the single source of truth for her face: the same facial structure, brows, eyes, nose, lips and skin tone, a full likeness match. @Image2 is AMY's character sheet and fixes her hair from every side and her body proportions. @Image3 is a close portrait of KEVIN and is the single source of truth for his face: the same facial structure, brows, eyes, nose, lips, beard outline and skin tone, a full likeness match. @Image4 is KEVIN's character sheet and fixes his hair from every side and his body proportions. Amy is a woman in her late 20s with an oval face, defined cheekbones, dark brown wavy shoulder-length hair parted in the middle and tucked behind one ear, small gold hoop earrings, warm light-brown skin, dark brown eyes. Kevin is a man in his late 20s with a lean angular face, short black curly hair with a low fade, a short trimmed dark beard, thick dark eyebrows, warm tan-brown skin, dark brown eyes. Only their identity comes from the reference images: in this video both wear DIFFERENT clothes. Amy wears a burgundy fine-knit crew-neck sweater. Kevin wears a cream cable-knit crew-neck sweater and a simple plain gold-coloured paper party crown resting on top of his curly hair, leaving his forehead and face fully visible. @Audio1 fixes only Amy's voice and @Audio2 fixes only Kevin's voice — timbre, pitch and accent; neither repeats the words heard in the audio references, and each says only the line written for them in the Audio section.\n\nStyle & Mood: UGC iPhone aesthetic, warm cosy evening light, one STATIC locked-off shot filmed on a phone propped on a table, deep focus with the background sharp, mild phone-wide look, pore-level skin with no smoothing, social media vertical format. Dry, friendly humour.\n\nNarrative Summary: Two young Colombian friends from Bogotá, both hosts of the same phone store, sit close together on a sofa on Three Kings Day. He counts the three traditional gifts on his fingers and is honestly puzzled by the last one; she answers deadpan and then leans in as if sharing a secret. Natural comic timing, never staged screaming energy.\n\nDynamic Description:\nShot 1 (0-10.0s) — STATIC MEDIUM CLOSE-UP TWO-SHOT framed from the chest up, one continuous take with no cuts, both faces large in the frame: Amy on the left and Kevin on the right, shoulders almost touching, both facing the camera. From 0 to 5.0s Kevin looks at the lens and starts speaking at once, raising one, two, three fingers of his right hand as he names the three gifts, then frowns, turns his head to Amy and asks his question with a puzzled face, while Amy listens with her mouth closed and slowly turns her eyes to him. From 5.0s to 10.0s Amy answers him deadpan with a tiny shake of the head, then turns to the lens, raises one eyebrow and finishes her line leaning slightly toward the camera; Kevin's mouth stays closed while she speaks and he looks at her, curious.\n\nStatic Description: A cosy Colombian living room in the evening: a light beige sofa, a plain cream wall, a string of small warm white lights along the wall, one green houseplant and, on a wooden side table behind them, three small simple clay figurines of kings and one small gift box wrapped in plain gold paper with a red ribbon. No signs and no readable text anywhere. Main light from a warm floor lamp on the left, consistent warm white balance.\n\nAudio: Both speak Spanish with a strong, clear Colombian accent from Bogotá, iPhone microphone audio with natural room tone. Kevin, in the same warm, relaxed, medium-low male voice as @Audio2, says: \"Oro, incienso y mirra. ¿Quién pidió mirra?\" Then Amy, in the same warm, melodic female voice as @Audio1, answers: \"Nadie, Kevin. Este año la lista de Reyes trae otra cosa.\"\n\nFacial features clear and undistorted, each person keeps exactly their own face from their portrait for the whole shot, no rounder or younger faces, consistent clothing throughout. Shot on iPhone, natural lighting, social media aesthetic, locked-off frozen frame. Spanish speech only, no English words, no neutral accent, no generic American voice, no flat monotone delivery. No music. No on-screen text, no subtitles, no captions, no watermarks, no legible text on any object, no real brand logos anywhere, no phones visible, no cinematic grade, no film grain, no bokeh, no lens flare, no fisheye lens, no ultra-wide distortion, no slow motion, no beauty filter, no third person, no third arm, no extra hands, no duplicated limbs, no deformed hands, no face swap between the two people."
+ },
+ {
+  "clip": "video-11-c2",
+  "trabajo": "8a3480f8-a9b1-4125-9266-61a90625a9e1",
+  "duracion": 10,
+  "medias": [
+   {
+    "value": "903e9706-1716-4f3e-a422-3d37ac3e613c",
+    "role": "image_references"
+   },
+   {
+    "value": "617e7698-bef9-4fd4-af78-1d980b8e403e",
+    "role": "image_references"
+   },
+   {
+    "value": "2078a309-8b26-4ba7-b1cc-ad24f73481c3",
+    "role": "audio_references"
+   }
+  ],
+  "prompt": "@Image1 is a close portrait of AMY and is the single source of truth for her face: the same facial structure, brows, eyes, nose, lips and skin tone, a full likeness match. @Image2 is AMY's character sheet and fixes her hair from every side and her body proportions. Amy is a woman in her late 20s with an oval face, defined cheekbones, dark brown wavy shoulder-length hair parted in the middle and tucked behind one ear, small gold hoop earrings, warm light-brown skin, dark brown eyes. Only her identity comes from the reference images: in this video she wears DIFFERENT clothes, a burgundy fine-knit crew-neck sweater and dark blue jeans. @Audio1 fixes only her voice — its timbre, pitch and accent; she never repeats the words heard in @Audio1 and says only the line written in the Audio section.\n\nStyle & Mood: UGC iPhone aesthetic, warm cosy evening light, MIXED: starts SELFIE handheld, hard-cuts to STATIC locked-off, hard-cuts back to SELFIE handheld — POV alternates per cut, deep focus with the background sharp, mild phone-wide look, pore-level skin with no smoothing, social media vertical format.\n\nNarrative Summary: A young Colombian woman from Bogotá, friendly and straight-talking. As a phone store host on Three Kings Day she reveals what is on the gift list this year and says you do not need to be a king to give it, because it can be paid in cash or financed. Natural, engaged, lively but human, never staged screaming energy. She talks continuously through every cut with no silent pauses.\n\nDynamic Description:\nCut 1 (0-2.2s) — CLOSE-UP SELFIE: left hand holds the camera phone at arm's length out of frame, she leans toward the lens as if telling a secret and starts speaking at once with a small smile. Hard cut to.\nCut 2 (2.2-5.0s) — MEDIUM STATIC, phone propped on a table: she sits on the beige sofa and lifts a simple plain gold-coloured paper crown off her lap with both hands, looks at it amused and sets it aside while talking to the lens. Hard cut to.\nCut 3 (5.0-7.6s) — MEDIUM CLOSE-UP SELFIE: left hand holds the camera phone, right hand shows one raised finger and then two raised fingers beside her face, small nods. Hard cut to.\nCut 4 (7.6-10.0s) — CLOSE-UP SELFIE: left hand holds the camera phone, she finishes the last words with lifted eyebrows and a short confident nod, a relaxed natural smile.\n\nStatic Description: A cosy Colombian living room in the evening: a light beige sofa, a plain cream wall, a string of small warm white lights along the wall, one green houseplant and, on a wooden side table, three small simple clay figurines of kings and one small gift box wrapped in plain gold paper with a red ribbon. No signs and no readable text anywhere. Main light from a warm floor lamp on the left, consistent warm white balance.\n\nAudio: She speaks to camera in Spanish with a strong, clear Colombian accent from Bogotá — warm, melodic, crisp consonants, friendly pace — in the same voice as @Audio1, iPhone microphone audio with natural room tone: \"Un celular nuevo. Y no hay que ser rey para regalarlo: en Tesky lo llevas de contado o financiado.\"\n\nFacial features clear and undistorted, exactly the same face as the portrait in every cut, no rounder or younger face, consistent clothing throughout. Shot on iPhone, natural lighting, social media aesthetic, handheld micro-shake during selfie cuts, locked-off frozen frame during static-camera cuts. Spanish speech only, no English words, no neutral accent, no generic American voice, no flat monotone delivery. No music. No on-screen text, no subtitles, no captions, no watermarks, no legible text on any object, no real brand logos anywhere, no phones visible, no cinematic grade, no film grain, no bokeh, no lens flare, no fisheye lens, no ultra-wide distortion, no slow motion, no beauty filter, no third arm, no extra hands, no duplicated limbs, no deformed hands."
+ },
+ {
+  "clip": "video-11-c3",
+  "trabajo": "807ac79c-6e71-4801-8515-d74b7ba3d418",
+  "duracion": 12,
+  "medias": [
+   {
+    "value": "903e9706-1716-4f3e-a422-3d37ac3e613c",
+    "role": "image_references"
+   },
+   {
+    "value": "617e7698-bef9-4fd4-af78-1d980b8e403e",
+    "role": "image_references"
+   },
+   {
+    "value": "e0e856a5-2a39-405f-9b71-41d10c9fc56f",
+    "role": "image_references"
+   },
+   {
+    "value": "9b11c1a4-bd42-45ee-aac1-c9c8454a3de7",
+    "role": "image_references"
+   },
+   {
+    "value": "2078a309-8b26-4ba7-b1cc-ad24f73481c3",
+    "role": "audio_references"
+   },
+   {
+    "value": "69172f0a-4824-4eb6-aabf-f5f82dd95660",
+    "role": "audio_references"
+   }
+  ],
+  "prompt": "@Image1 is a close portrait of AMY and is the single source of truth for her face: the same facial structure, brows, eyes, nose, lips and skin tone, a full likeness match. @Image2 is AMY's character sheet and fixes her hair from every side and her body proportions. @Image3 is a close portrait of KEVIN and is the single source of truth for his face: the same facial structure, brows, eyes, nose, lips, beard outline and skin tone, a full likeness match. @Image4 is KEVIN's character sheet and fixes his hair from every side and his body proportions. Amy is a woman in her late 20s with an oval face, defined cheekbones, dark brown wavy shoulder-length hair parted in the middle and tucked behind one ear, small gold hoop earrings, warm light-brown skin, dark brown eyes. Kevin is a man in his late 20s with a lean angular face, short black curly hair with a low fade, a short trimmed dark beard, thick dark eyebrows, warm tan-brown skin, dark brown eyes. Only their identity comes from the reference images: in this video both wear DIFFERENT clothes. Amy wears a burgundy fine-knit crew-neck sweater. Kevin wears a cream cable-knit crew-neck sweater and a simple plain gold-coloured paper party crown resting on top of his curly hair, leaving his forehead and face fully visible. @Audio1 fixes only Amy's voice and @Audio2 fixes only Kevin's voice — timbre, pitch and accent; neither repeats the words heard in the audio references, and each says only the lines written for them in the Audio section.\n\nStyle & Mood: UGC iPhone aesthetic, warm cosy evening light, two STATIC locked-off shots filmed on a phone propped on a table, deep focus with the background sharp, mild phone-wide look, pore-level skin with no smoothing, social media vertical format. Dry, friendly humour.\n\nNarrative Summary: Two young Colombian friends from Bogotá, both hosts of the same phone store, sit close together on a sofa on Three Kings Day. He asks a silly question about the camel, she answers patiently that shipping is free, and he then invites the viewer to the store's website. Natural comic timing, never staged screaming energy.\n\nDynamic Description:\nShot 1 (0-7.0s) — STATIC MEDIUM CLOSE-UP TWO-SHOT framed from the chest up, both faces large in the frame: Amy on the left and Kevin on the right, shoulders almost touching. From 0 to 2.0s Kevin turns to Amy and asks his short question very seriously, while Amy listens with her mouth closed. From 2.0s to 7.0s Amy lets out a short amused breath, looks at him and then at the lens, and answers with one open palm; Kevin's mouth stays closed while she speaks and he nods slowly, convinced. Hard cut to.\nShot 2 (7.0-12.0s) — STATIC CLOSE-UP of Kevin alone from the shoulders up on the same sofa, crown slightly tilted, looking straight at the lens: he speaks the final line, points straight down below the frame twice with his right index finger, and ends with a short nod and a relaxed smile.\n\nStatic Description: A cosy Colombian living room in the evening: a light beige sofa, a plain cream wall, a string of small warm white lights along the wall, one green houseplant and, on a wooden side table behind them, three small simple clay figurines of kings and one small gift box wrapped in plain gold paper with a red ribbon. No signs and no readable text anywhere. Main light from a warm floor lamp on the left, consistent warm white balance.\n\nAudio: Both speak Spanish with a strong, clear Colombian accent from Bogotá, iPhone microphone audio with natural room tone. Kevin, in the same warm, relaxed, medium-low male voice as @Audio2, asks: \"¿Y el camello?\" Then Amy, in the same warm, melodic female voice as @Audio1, answers: \"No hace falta: el envío es gratis a toda Colombia.\" Then, in shot 2, Kevin says to the camera: \"Entra a nuestra página y elige tu regalo de Reyes.\"\n\nFacial features clear and undistorted, each person keeps exactly their own face from their portrait for the whole video, no rounder or younger faces, consistent clothing throughout. Shot on iPhone, natural lighting, social media aesthetic, locked-off frozen frame. Spanish speech only, no English words, no neutral accent, no generic American voice, no flat monotone delivery. No music. No on-screen text, no subtitles, no captions, no watermarks, no legible text on any object, no real brand logos anywhere, no phones visible, no cinematic grade, no film grain, no bokeh, no lens flare, no fisheye lens, no ultra-wide distortion, no slow motion, no beauty filter, no third person, no third arm, no extra hands, no duplicated limbs, no deformed hands, no face swap between the two people."
+ }
+]

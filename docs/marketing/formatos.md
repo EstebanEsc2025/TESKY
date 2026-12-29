@@ -166,3 +166,12 @@ El dueño aclaró que no existe "a cuotas" como forma aparte: es de contado o fi
 - Prueba de uso (dos clips de 7 segundos, los dos juntos, otra ropa, terraza de un café): con las hojas solas y plano abierto las caras se parecen pero no son las mismas; con retrato más hoja de cada uno y plano medio corto sí se conservan. Cada uno habla con su voz y el otro no mueve la boca. La receta quedó escrita en `brand/personajes/README.md`.
 - Costo: 21 créditos (4 hojas y 2 clips de prueba). Saldo: 1.192.
 - Regla nueva para los videos que vienen: dos imágenes por personaje (retrato y hoja) y su audio de referencia; la ropa y el fondo se cambian en el texto.
+
+## 15. Video 11: Día de Reyes (2026-12-29)
+
+- Pedido del dueño: anuncio con el Día de Reyes como tema principal. Formato de humor, 27,6 segundos, con Amy y Kevin juntos por primera vez en un anuncio.
+- Hecho con la receta de `brand/personajes/README.md` (retrato, hoja y voz de cada uno): ropa y sala nuevas, las caras se conservan en los tres clips.
+- Costo: 32 créditos (3 clips de 10, 10 y 12 segundos).
+- Sin celulares generados: en la edición van las fotos oficiales. Precio usado: "desde $380.000 de contado" (ZTE Blade A35e de 64 GB, confirmado en vivo el 29 de diciembre).
+- Defecto: al decir "mirra", Kevin muestra cuatro dedos; el prompt de edición lo tapa con las fichas. Las figuras de los reyes cambian de estilo entre los clips 1 y 2.
+- Pedidos exactos: `docs/marketing/clips-video-11.json`. Prompt de edición: `docs/marketing/edicion/video-11-prompt.md`.
